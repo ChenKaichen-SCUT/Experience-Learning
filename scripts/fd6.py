@@ -1,84 +1,154 @@
 """FD6 stage entry points. A sealed study can only be inspected or verified."""
+
 import argparse
 import asyncio
-import subprocess
-import sys
 import time
-from common import ROOT,dump,read,write
-from fd6_paths import FD,LEARN,P,R,initialize,live,utc
+
+from common import dump, read, write
+from fd6_paths import FD, LEARN, P, R, initialize, live, utc
+
 
 def main():
-    pa=argparse.ArgumentParser()
-    pa.add_argument("stage",choices=("freeze","service","preflight","baseline","diagnose","validate","transfer","evaluate","report","verify","seal","public-verify"))
-    stage=pa.parse_args().stage
-    if stage=="public-verify":
+    pa = argparse.ArgumentParser()
+    pa.add_argument(
+        "stage",
+        choices=(
+            "freeze",
+            "service",
+            "preflight",
+            "baseline",
+            "diagnose",
+            "validate",
+            "transfer",
+            "evaluate",
+            "report",
+            "verify",
+            "seal",
+            "public-verify",
+        ),
+    )
+    stage = pa.parse_args().stage
+    if stage == "public-verify":
         from fd6_release import verify
-        print(verify());return
+
+        print(verify())
+        return
     initialize()
-    if stage not in ("report","verify","seal"):live()
-    if stage=="freeze":
+    if stage not in ("report", "verify", "seal"):
+        live()
+    if stage == "freeze":
         from fd6_setup import setup
+
         setup()
-    elif stage=="service":
+    elif stage == "service":
         from fd6_service import serve
+
         serve()
-    elif stage=="preflight":
-        from fd6_setup import setup
+    elif stage == "preflight":
+        from fd6_baseline import provider
         from fd6_sandbox import self_test
         from fd6_search import calibrate
-        from fd6_baseline import provider
+        from fd6_setup import setup
         from fd6_verify import old_anchor
-        setup();self_test();asyncio.run(calibrate());old_anchor();provider()
-    elif stage=="baseline":
-        from fd6_baseline import original,provider
+
+        setup()
+        self_test()
+        asyncio.run(calibrate())
+        old_anchor()
+        provider()
+    elif stage == "baseline":
+        from fd6_baseline import original, provider
         from fd6_runner import run
         from fd6_score import scored
+
         provider()
+
         async def all_sources():
             await original()
-            for c in LEARN:await scored(read(FD/"runs"/("learn-"+c+"-O.json")))
-            for a in "PH":await scored(await run("reference-T07-"+a,"T07",a,"source_reference"))
+            for c in LEARN:
+                await scored(read(FD / "runs" / ("learn-" + c + "-O.json")))
+            for a in "PH":
+                await scored(
+                    await run("reference-T07-" + a, "T07", a, "source_reference")
+                )
+
         asyncio.run(all_sources())
-    elif stage=="diagnose":
+    elif stage == "diagnose":
         from fd6_resume_learning import resolved_learning as learn
+
         asyncio.run(learn())
-    elif stage=="validate":
+    elif stage == "validate":
         from fd6_evaluate import frozen
-        from fd6_paths import digest
-        from fd6_runner import EMPTY
-        from fd6_score import scored
+        from fd6_freeze import final_audit
+
+        final_audit()
         frozen()
         for c in LEARN:
             for a in "ABC":
-                assert (FD/"final_assets"/(a+"-"+c+".json")).exists()
-        for p in (FD/"resolved").glob("*.json"):
+                assert (FD / "final_assets" / (a + "-" + c + ".json")).exists()
+        for p in (FD / "resolved").glob("*.json"):
             if "." not in p.stem:
-                d=read(p)
-                assert not d["accepted"] or (d["trial"] and d["benefit"] and d["guard_ok"] and d["review"]["decision"]=="retain")
+                d = read(p)
+                assert not d["accepted"] or (
+                    d["trial"]
+                    and d["benefit"]
+                    and d["guard_ok"]
+                    and d["review"]["decision"] == "retain"
+                )
         print("Source checks and arm assets verified")
-    elif stage in ("transfer","evaluate"):
-        from fd6_evaluate import transfer,evaluate
-        asyncio.run(transfer() if stage=="transfer" else evaluate())
-    elif stage=="report":
+    elif stage in ("transfer", "evaluate"):
+        from fd6_evaluate import evaluate, transfer
+
+        asyncio.run(transfer() if stage == "transfer" else evaluate())
+    elif stage == "report":
         from fd6_report import generate
+
         generate()
-    elif stage=="verify":
+    elif stage == "verify":
         from fd6_verify import authenticated
-        counts=authenticated()
-        dump(R/"engineering_checks.json",dict(receipts=counts,prior_files=read(P/"prior_files.lock.json"),retriever=read(FD/"system/ready.json"),
-               provider=read(FD/"system/format.json"),sandbox=read(FD/"system/sandbox.json"),source_hashes_rechecked=True,
-               held_answers_sealed=read(FD/"system/new_first_answers.json"),verified_utc=utc()))
+
+        counts = authenticated()
+        dump(
+            R / "engineering_checks.json",
+            {
+                "receipts": counts,
+                "prior_files": read(P / "prior_files.lock.json"),
+                "retriever": read(FD / "system/ready.json"),
+                "provider": read(FD / "system/format.json"),
+                "sandbox": read(FD / "system/sandbox.json"),
+                "source_hashes_rechecked": True,
+                "held_answers_sealed": read(FD / "system/new_first_answers.json"),
+                "verified_utc": utc(),
+            },
+        )
     else:
         # Descriptive report and release must already exist before closing the paid service.
-        for name in ("engineering_checks.json","summary.md","qualitative_cases.md","next_direction.md","comparison_summary.json","cost_summary.json"):
-            if not (R/name).is_file():raise RuntimeError("Incomplete release: "+name)
-        if not (FD/"system/closed.json").exists():
+        for name in (
+            "engineering_checks.json",
+            "summary.md",
+            "qualitative_cases.md",
+            "next_direction.md",
+            "comparison_summary.json",
+            "cost_summary.json",
+        ):
+            if not (R / name).is_file():
+                raise RuntimeError("Incomplete release: " + name)
+        if not (FD / "system/closed.json").exists():
             from fd6_paths import immutable
-            immutable(FD/"system/closed.json",{"utc":utc(),"study":"FD6","reason":"fixed schedule completed"})
-        write(FD/"system/stop","FD6 sealed\n")
-        while not (FD/"system/service_end.json").exists():time.sleep(.5)
-        end=read(FD/"system/service_end.json")
-        dump(R/"closure.json",dict(close=read(FD/"system/closed.json"),service=end))
 
-if __name__=="__main__":
+            immutable(
+                FD / "system/closed.json",
+                {"utc": utc(), "study": "FD6", "reason": "fixed schedule completed"},
+            )
+        write(FD / "system/stop", "FD6 sealed\n")
+        while not (FD / "system/service_end.json").exists():
+            time.sleep(0.5)
+        end = read(FD / "system/service_end.json")
+        dump(
+            R / "closure.json",
+            {"close": read(FD / "system/closed.json"), "service": end},
+        )
+
+
+if __name__ == "__main__":
     main()

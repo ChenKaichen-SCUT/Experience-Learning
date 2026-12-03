@@ -1,0 +1,1 @@
+{"state":"awaiting_completed_source_validation","utc":"2026-12-03T17:28:01.257930+00:00","rule":"Every newly retained named tool must have a successful authenticated source invocation of its exact code. Keep the last whole eligible bundle, without further task draws."}
