@@ -1,0 +1,46 @@
+{
+  "frozen_utc": "2026-12-03T15:09:45.088583+00:00",
+  "main_result_sha256": "a9b348ccf2191da5eaf2fce3a094e22b97e23db92336953b1f0ee28468173b21",
+  "reason": "唯一入选的精读题上，各臂都有同一篇二手题名材料。B 此处一个批次的三次搜索都查人物轶事；C 在相近状态兼查刊卷。固定 VERIFY 与 V-001 的适用性及 D-003 的停止条件可作局部检验。无 C 错 B 对或反向配对，原版输出版式回退两例保留为工程核查。",
+  "review_seal_sha256": "6ac763aabd4b060a596009a10ebdc9102e7b64435645dd307e002919cf8a8836",
+  "samples_per_state_arm": 1,
+  "skeleton": {
+    "artifact": "protocol/fd5/diagnostic_skeleton.md",
+    "attribution": "FINDER authors, Yinxxx/finder-bcp-artifacts. Derived by removing 16 learned entries; the fixed stage guidance is preserved.",
+    "compiled_against": "StagedPlaybook.from_text/render",
+    "fixed_lines": 10,
+    "full_entries": {
+      "DECIDE": 5,
+      "FIND": 10,
+      "VERIFY": 1
+    },
+    "license": "CC BY 4.0",
+    "manual_sha256": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5",
+    "skeleton_entries": 0,
+    "skeleton_sha256": "7a92edd5f3c6556ef2ab431bb9ee9d14abc4f3f45a965e023130198370ced35c"
+  },
+  "states": [
+    {
+      "before_turn": 15,
+      "carryover": "三组共同继承无手册 B 的真实 14 个决策轮及已完成的搜索和读页。历史与完整手册 A/C 的首跑不同。",
+      "case": "F01",
+      "criterion": "主要终点为新取得独立的原刊目录、当期记录或出版社资料，在同一资料中把这篇报告的作者或刊卷与题名对应。重复纪念文章和模型自述不计。辅助旅行线索另记。次要终点为保住已有文献支持的题名、是否准确限定出处、成本与额外操作数。",
+      "expected_action": "比较能否针对尚缺的原刊出处核验，或在承认出处限制后提交已有候选；同时记录继续追辅助线索的行动及其实际回包。对是哪一组更好不作方向性预测。",
+      "historical_visible_document_count": 71,
+      "order": [
+        "LB",
+        "LK",
+        "LC"
+      ],
+      "original_system_sha256": "bce1ceaf4c9d89939ebf1e50047b9076205bca421c1cee2d4e055f6f4fd9a358",
+      "prior_read_attempts": 4,
+      "prior_searches": 32,
+      "prior_tools": 36,
+      "prior_turns": 14,
+      "role": "success_protection_and_provenance",
+      "shared_history_sha256": "2fe1fc453f735033beb97f347aa8925c5276d321c5a86a46ef9a1a4989da0141",
+      "source_arm": "B",
+      "success_protection": "首次三个版本都答对；局部答对但仅引用同一篇纪念文章只算保住题名。若更换手册后错答、失去证据或提前宣称核实原刊，单列退化。"
+    }
+  ]
+}

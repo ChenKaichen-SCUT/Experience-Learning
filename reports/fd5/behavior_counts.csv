@@ -1,0 +1,5 @@
+behavior,scope,planned_questions,reviewed_opportunities,no_opportunity,observed,opportunity_without_behavior,unknown,unreviewed,case_coding
+读页首次提供所求答案字段,C 臂答毕且实际读过页面，逐题比较所有收到的窗口与页。辅助辨别事实另列。,6,4,1,0,4,1,0,F01=opportunity_without_behavior F02=opportunity_without_behavior F03=unknown F04=opportunity_without_behavior F05=no_opportunity F06=opportunity_without_behavior
+已召回受检来源的首窗裁去必要答案字段，搜索臂重复取得首窗后答错,A 的六次首跑。仅就两阶段审阅中选取、能映射回 A 实际召回的同一代表文献判断。未查全库。,6,1,5,1,0,0,0,F01=no_opportunity F02=no_opportunity F03=observed F04=no_opportunity F05=no_opportunity F06=no_opportunity
+上游以推理字段提前结束，通常的可见答复为空且仍有待发工具调用,六条 B 首跑均有普通答复栏为空的工具请求。逐题核验原始响应、保存的终答来源与工具回执。,6,6,0,2,4,0,0,F01=opportunity_without_behavior F02=opportunity_without_behavior F03=opportunity_without_behavior F04=observed F05=observed F06=opportunity_without_behavior
+已有载明题名的二手来源，下一批全部转查旅行轶事，未新增原刊出处,B 臂冻结精读的成功对照。其余题未就该决策机制精读。,6,1,0,1,0,0,5,F01=observed F02=unreviewed F03=unreviewed F04=unreviewed F05=unreviewed F06=unreviewed

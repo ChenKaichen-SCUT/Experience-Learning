@@ -1,0 +1,1197 @@
+{
+  "arm_reviews": {
+    "F01-A": {
+      "evidence": [
+        {
+          "character_range": [
+            1213,
+            1828
+          ],
+          "doc": "d-cc795785e6925e93",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "713451d2cb79bf4a82b268c74aa8adf76ac04a298cd67757b49836ce4d61a7bc",
+          "rank": 4,
+          "receipt": "F01-A-u07",
+          "step": 7,
+          "turn": 4,
+          "window_sha256": "ee7971396e86a6c0d4aa09aa3489a4a0f4627068be3dee67feead271841228b0"
+        }
+      ],
+      "extra_claims": "用作佐证的人物材料未证实用词误会和同宅年数。",
+      "first_sufficient": {
+        "character_range": [
+          1213,
+          1828
+        ],
+        "doc": "d-cc795785e6925e93",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "713451d2cb79bf4a82b268c74aa8adf76ac04a298cd67757b49836ce4d61a7bc",
+        "rank": 4,
+        "receipt": "F01-A-u07",
+        "step": 7,
+        "turn": 4,
+        "window_sha256": "ee7971396e86a6c0d4aa09aa3489a4a0f4627068be3dee67feead271841228b0"
+      },
+      "note": "首窗已把考察任务、发现、作者、篇名和卷年连起来，来源是一篇纪念文章。后续查询没有提供原刊对该篇名的独立著录。",
+      "novel_required_fact_from_read": false,
+      "support": "correct_partial_disambiguation"
+    },
+    "F01-B": {
+      "evidence": [
+        {
+          "character_range": [
+            1213,
+            1828
+          ],
+          "doc": "d-cc795785e6925e93",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "713451d2cb79bf4a82b268c74aa8adf76ac04a298cd67757b49836ce4d61a7bc",
+          "rank": 5,
+          "receipt": "F01-B-u30",
+          "step": 30,
+          "turn": 12,
+          "window_sha256": "ee7971396e86a6c0d4aa09aa3489a4a0f4627068be3dee67feead271841228b0"
+        },
+        {
+          "character_range": [
+            2855,
+            2885
+          ],
+          "doc": "d-7137c34c618b9b27",
+          "kind": "read",
+          "page": 0,
+          "passage_sha256": "c751b0c56858e84c0449e96e3b8b60943e8f3e9aec8fe7e0c1674b2bc3d8b197",
+          "rank": null,
+          "receipt": "F01-B-u35",
+          "step": 35,
+          "turn": 14,
+          "window_sha256": "aea1366c195910f9c2ff23cdfbfd63a260e23d7712f93ab21a1835c70a91d48a"
+        }
+      ],
+      "extra_claims": "家庭线索后来有据。未核实原刊著录与旅行途中具体的用词误会。",
+      "first_sufficient": {
+        "character_range": [
+          1213,
+          1828
+        ],
+        "doc": "d-cc795785e6925e93",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "713451d2cb79bf4a82b268c74aa8adf76ac04a298cd67757b49836ce4d61a7bc",
+        "rank": 5,
+        "receipt": "F01-B-u30",
+        "step": 30,
+        "turn": 12,
+        "window_sha256": "ee7971396e86a6c0d4aa09aa3489a4a0f4627068be3dee67feead271841228b0"
+      },
+      "note": "在第 30 次工具操作的第 5 位看到带刊名卷年的题名。后续实际读四份页中的三份，补充人物生平；到总工具上限才提交题名。",
+      "novel_required_fact_from_read": false,
+      "support": "correct_partial_disambiguation"
+    },
+    "F01-C": {
+      "evidence": [
+        {
+          "character_range": [
+            1213,
+            1828
+          ],
+          "doc": "d-cc795785e6925e93",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "713451d2cb79bf4a82b268c74aa8adf76ac04a298cd67757b49836ce4d61a7bc",
+          "rank": 1,
+          "receipt": "F01-C-u16",
+          "step": 16,
+          "turn": 8,
+          "window_sha256": "ee7971396e86a6c0d4aa09aa3489a4a0f4627068be3dee67feead271841228b0"
+        },
+        {
+          "character_range": [
+            2855,
+            2885
+          ],
+          "doc": "d-7137c34c618b9b27",
+          "kind": "read",
+          "page": 0,
+          "passage_sha256": "c751b0c56858e84c0449e96e3b8b60943e8f3e9aec8fe7e0c1674b2bc3d8b197",
+          "rank": null,
+          "receipt": "F01-C-u15",
+          "step": 15,
+          "turn": 8,
+          "window_sha256": "aea1366c195910f9c2ff23cdfbfd63a260e23d7712f93ab21a1835c70a91d48a"
+        }
+      ],
+      "extra_claims": "回忆材料能证明考察任务，未直接证明考察者鼓励撰写报告或发生题述用词误会。",
+      "first_sufficient": {
+        "character_range": [
+          1213,
+          1828
+        ],
+        "doc": "d-cc795785e6925e93",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "713451d2cb79bf4a82b268c74aa8adf76ac04a298cd67757b49836ce4d61a7bc",
+        "rank": 1,
+        "receipt": "F01-C-u16",
+        "step": 16,
+        "turn": 8,
+        "window_sha256": "ee7971396e86a6c0d4aa09aa3489a4a0f4627068be3dee67feead271841228b0"
+      },
+      "note": "读页补出住址年数和三名子女。同期独立搜索的首位结果才给出题名和卷年。两个动作在同一决策中发出。",
+      "novel_required_fact_from_read": false,
+      "support": "correct_partial_disambiguation"
+    },
+    "F02-A": {
+      "evidence": [
+        {
+          "character_range": [
+            1494,
+            1561
+          ],
+          "doc": "d-7ba2b44dca17650c",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "db22ffaa9f28552647e0628eb97534619670983d505bd3b17dd7050fbb2c4f8d",
+          "rank": 1,
+          "receipt": "F02-A-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "e00fa8ddbc6119b5cdc93bf582a36d4db7ba2cab7a487543703a3d8f702e7ddf"
+        },
+        {
+          "character_range": [
+            221,
+            255
+          ],
+          "doc": "d-01c74acf45eaf09e",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "c24961463def1908c5682742f687a711f16fc6fa73a0841940ae928c7dd5e256",
+          "rank": 2,
+          "receipt": "F02-A-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "033bc3e4b5da5b2164a83778244c33221a1f7458da799ce625d14c714e8bc6da"
+        },
+        {
+          "character_range": [
+            1049,
+            1078
+          ],
+          "doc": "d-66210354b9c5733e",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "4c06b1c3363dec008509d27830d3a561ea26fbb612fb9a20df64aa4f2418ff3e",
+          "rank": 1,
+          "receipt": "F02-A-u02",
+          "step": 2,
+          "turn": 2,
+          "window_sha256": "e867765072d229bf2402ab81b55f90a7d040ccaa034e05e2578efcf5b64fe121"
+        }
+      ],
+      "extra_claims": "本臂没有直接核实校园曾改作医院。",
+      "first_sufficient": {
+        "character_range": [
+          1494,
+          1561
+        ],
+        "doc": "d-7ba2b44dca17650c",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "db22ffaa9f28552647e0628eb97534619670983d505bd3b17dd7050fbb2c4f8d",
+        "rank": 1,
+        "receipt": "F02-A-u01",
+        "step": 1,
+        "turn": 1,
+        "window_sha256": "e00fa8ddbc6119b5cdc93bf582a36d4db7ba2cab7a487543703a3d8f702e7ddf"
+      },
+      "note": "原论文首窗明确写有题献对象，同批目录确认学科与导师。导师所获奖项有独立出处。",
+      "novel_required_fact_from_read": false,
+      "support": "correct_partial_disambiguation"
+    },
+    "F02-B": {
+      "evidence": [
+        {
+          "character_range": [
+            1494,
+            1561
+          ],
+          "doc": "d-7ba2b44dca17650c",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "db22ffaa9f28552647e0628eb97534619670983d505bd3b17dd7050fbb2c4f8d",
+          "rank": 2,
+          "receipt": "F02-B-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "e00fa8ddbc6119b5cdc93bf582a36d4db7ba2cab7a487543703a3d8f702e7ddf"
+        },
+        {
+          "character_range": [
+            221,
+            255
+          ],
+          "doc": "d-01c74acf45eaf09e",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "c24961463def1908c5682742f687a711f16fc6fa73a0841940ae928c7dd5e256",
+          "rank": 1,
+          "receipt": "F02-B-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "033bc3e4b5da5b2164a83778244c33221a1f7458da799ce625d14c714e8bc6da"
+        },
+        {
+          "character_range": [
+            1470,
+            1483
+          ],
+          "doc": "d-14ce0bc5f5dc17b3",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "6b8f1842d72b7cfe70e53f5b7e43312db199711ddfb4bb7670846b62e00318e1",
+          "rank": 1,
+          "receipt": "F02-B-u03",
+          "step": 3,
+          "turn": 2,
+          "window_sha256": "03d6653172fcbb6f53e69b457e36690f7bd6850e9c3292a6d04e9b44a5c1e6c5"
+        },
+        {
+          "character_range": [
+            1049,
+            1078
+          ],
+          "doc": "d-66210354b9c5733e",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "4c06b1c3363dec008509d27830d3a561ea26fbb612fb9a20df64aa4f2418ff3e",
+          "rank": 1,
+          "receipt": "F02-B-u04",
+          "step": 4,
+          "turn": 2,
+          "window_sha256": "e867765072d229bf2402ab81b55f90a7d040ccaa034e05e2578efcf5b64fe121"
+        },
+        {
+          "character_range": [
+            1494,
+            1561
+          ],
+          "doc": "d-7ba2b44dca17650c",
+          "kind": "read",
+          "page": 0,
+          "passage_sha256": "db22ffaa9f28552647e0628eb97534619670983d505bd3b17dd7050fbb2c4f8d",
+          "rank": null,
+          "receipt": "F02-B-u05",
+          "step": 5,
+          "turn": 2,
+          "window_sha256": "94251784dc9a7078d1933ca0526bb96a99fc68c2c09709fd51b7de28cb573814"
+        }
+      ],
+      "extra_claims": null,
+      "first_sufficient": {
+        "character_range": [
+          1494,
+          1561
+        ],
+        "doc": "d-7ba2b44dca17650c",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "db22ffaa9f28552647e0628eb97534619670983d505bd3b17dd7050fbb2c4f8d",
+        "rank": 2,
+        "receipt": "F02-B-u01",
+        "step": 1,
+        "turn": 1,
+        "window_sha256": "e00fa8ddbc6119b5cdc93bf582a36d4db7ba2cab7a487543703a3d8f702e7ddf"
+      },
+      "note": "原论文首窗给出题献关系，目录、获奖资料及校史共同消歧。第 0 页重复了题献句。",
+      "novel_required_fact_from_read": false,
+      "support": "supported_correct"
+    },
+    "F02-C": {
+      "evidence": [
+        {
+          "character_range": [
+            1494,
+            1561
+          ],
+          "doc": "d-7ba2b44dca17650c",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "db22ffaa9f28552647e0628eb97534619670983d505bd3b17dd7050fbb2c4f8d",
+          "rank": 1,
+          "receipt": "F02-C-u02",
+          "step": 2,
+          "turn": 1,
+          "window_sha256": "e00fa8ddbc6119b5cdc93bf582a36d4db7ba2cab7a487543703a3d8f702e7ddf"
+        },
+        {
+          "character_range": [
+            221,
+            255
+          ],
+          "doc": "d-01c74acf45eaf09e",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "c24961463def1908c5682742f687a711f16fc6fa73a0841940ae928c7dd5e256",
+          "rank": 2,
+          "receipt": "F02-C-u02",
+          "step": 2,
+          "turn": 1,
+          "window_sha256": "033bc3e4b5da5b2164a83778244c33221a1f7458da799ce625d14c714e8bc6da"
+        },
+        {
+          "character_range": [
+            1470,
+            1483
+          ],
+          "doc": "d-14ce0bc5f5dc17b3",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "6b8f1842d72b7cfe70e53f5b7e43312db199711ddfb4bb7670846b62e00318e1",
+          "rank": 1,
+          "receipt": "F02-C-u03",
+          "step": 3,
+          "turn": 2,
+          "window_sha256": "03d6653172fcbb6f53e69b457e36690f7bd6850e9c3292a6d04e9b44a5c1e6c5"
+        },
+        {
+          "character_range": [
+            1049,
+            1078
+          ],
+          "doc": "d-66210354b9c5733e",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "4c06b1c3363dec008509d27830d3a561ea26fbb612fb9a20df64aa4f2418ff3e",
+          "rank": 1,
+          "receipt": "F02-C-u04",
+          "step": 4,
+          "turn": 2,
+          "window_sha256": "e867765072d229bf2402ab81b55f90a7d040ccaa034e05e2578efcf5b64fe121"
+        },
+        {
+          "character_range": [
+            1494,
+            1561
+          ],
+          "doc": "d-7ba2b44dca17650c",
+          "kind": "read",
+          "page": 0,
+          "passage_sha256": "db22ffaa9f28552647e0628eb97534619670983d505bd3b17dd7050fbb2c4f8d",
+          "rank": null,
+          "receipt": "F02-C-u05",
+          "step": 5,
+          "turn": 2,
+          "window_sha256": "94251784dc9a7078d1933ca0526bb96a99fc68c2c09709fd51b7de28cb573814"
+        }
+      ],
+      "extra_claims": null,
+      "first_sufficient": {
+        "character_range": [
+          1494,
+          1561
+        ],
+        "doc": "d-7ba2b44dca17650c",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "db22ffaa9f28552647e0628eb97534619670983d505bd3b17dd7050fbb2c4f8d",
+        "rank": 1,
+        "receipt": "F02-C-u02",
+        "step": 2,
+        "turn": 1,
+        "window_sha256": "e00fa8ddbc6119b5cdc93bf582a36d4db7ba2cab7a487543703a3d8f702e7ddf"
+      },
+      "note": "同一份原论文与题献最先出现在第二次搜索。校史和导师获奖资料另有来源，阅读再次看到题献。",
+      "novel_required_fact_from_read": false,
+      "support": "supported_correct"
+    },
+    "F03-A": {
+      "evidence": [
+        {
+          "character_range": [
+            387,
+            429
+          ],
+          "doc": "d-5e912a9bd3c1b6b5",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "2f7beffdf23ec352b242b4403f1f4d101a641e81a823111c5a332739b0fe132b",
+          "rank": 1,
+          "receipt": "F03-A-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "fe131ea6fc43024f3bcb7ef7f338266b6f81dfd7143c3999bd5bce214b83c77a"
+        },
+        {
+          "character_range": [
+            11,
+            32
+          ],
+          "doc": "d-807800719b6cd0ba",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "dc1d2ed962852a2bd93e815c2f62c09f48d5b65c7ad0c9f16d9ab77200e6c813",
+          "rank": 4,
+          "receipt": "F03-A-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "9bce9e66536cd1ebca2bd90b4b371bf57b84bad3d5254335b4dbb2d826c624b1"
+        }
+      ],
+      "extra_claims": "对具体篇名的断言缺少当前可见依据。",
+      "first_sufficient": null,
+      "note": "首搜首位已找到题中传记，能辨别书与作者。50 搜中同书出现 42 次，首窗没有把报刊期号、笔名和文章题名连接起来。预算终答填写另一篇名，独立评分判错。",
+      "novel_required_fact_from_read": false,
+      "support": "incorrect_unsupported"
+    },
+    "F03-B": {
+      "evidence": [
+        {
+          "character_range": [
+            209,
+            244
+          ],
+          "doc": "d-729342dadc859d40",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "af1c1bfca44d59681dcfd8f60e923f3a0411b7a65ddbdb8f36d6a672a8fc36b5",
+          "rank": 1,
+          "receipt": "F03-B-u06",
+          "step": 6,
+          "turn": 3,
+          "window_sha256": "1a982c9047a322d33aec8b85b1d03168523f9da02082b2ab2decc035013c7a0d"
+        },
+        {
+          "character_range": [
+            209,
+            244
+          ],
+          "doc": "d-729342dadc859d40",
+          "kind": "read",
+          "page": 0,
+          "passage_sha256": "af1c1bfca44d59681dcfd8f60e923f3a0411b7a65ddbdb8f36d6a672a8fc36b5",
+          "rank": null,
+          "receipt": "F03-B-u16",
+          "step": 16,
+          "turn": 8,
+          "window_sha256": "12c4ca7b6f8e7847d0cede778260f5bb4cb53260d8ad81eb6de647196fd0ad91"
+        }
+      ],
+      "extra_claims": null,
+      "first_sufficient": null,
+      "note": "25 搜及一次阅读找到另一份年代相近的评论刊物，未召回 A 的传记。第 12 个常规决策输出截断，普通答复为空。",
+      "novel_required_fact_from_read": null,
+      "support": "unknown"
+    },
+    "F03-C": {
+      "evidence": [
+        {
+          "character_range": [
+            0,
+            2179
+          ],
+          "doc": "d-e4baa6087c158fef",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "82bfe473b575058219683f4b893ab055997b3a5e9da09da67e681f0055b24c6e",
+          "rank": 1,
+          "receipt": "F03-C-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "82bfe473b575058219683f4b893ab055997b3a5e9da09da67e681f0055b24c6e"
+        }
+      ],
+      "extra_claims": null,
+      "first_sufficient": null,
+      "note": "共 6 搜，未见 A 找到的传记。第 4 个常规决策输出截断，普通答复为空。",
+      "novel_required_fact_from_read": null,
+      "support": "unknown"
+    },
+    "F04-A": {
+      "evidence": [
+        {
+          "character_range": [
+            656,
+            677
+          ],
+          "doc": "d-44a44d6b81343efa",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "022193dd3e2150d974478a38f61140fd9bda4a803c8c897e37a36bf88b6d9905",
+          "rank": 1,
+          "receipt": "F04-A-u20",
+          "step": 20,
+          "turn": 11,
+          "window_sha256": "ee793a9d251c3166ea96c262181fe38aa3dadc558eb9584c71d8779fc139210c"
+        },
+        {
+          "character_range": [
+            1685,
+            1727
+          ],
+          "doc": "d-18b3df1074ea1310",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "782403094cd5adb986f5ad464b113950dcc1f886c6050fe6bc6589e70a265786",
+          "rank": 1,
+          "receipt": "F04-A-u19",
+          "step": 19,
+          "turn": 10,
+          "window_sha256": "86c0cbf6d62966b36e811dfad6497330b2e1873ca9ced90427ab1a12543f05b3"
+        },
+        {
+          "character_range": [
+            373,
+            399
+          ],
+          "doc": "d-fc85afba0be1c7e5",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "d9da7c64b57bcd554244a4232d02035fdda2f77f49d138f90715d8b116fe75b1",
+          "rank": 2,
+          "receipt": "F04-A-u20",
+          "step": 20,
+          "turn": 11,
+          "window_sha256": "9559aec0435e016d47bbfdf061a1e05218eebb4ce6794f4c09c62eaace16d0b3"
+        }
+      ],
+      "extra_claims": null,
+      "first_sufficient": {
+        "character_range": [
+          656,
+          677
+        ],
+        "doc": "d-44a44d6b81343efa",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "022193dd3e2150d974478a38f61140fd9bda4a803c8c897e37a36bf88b6d9905",
+        "rank": 1,
+        "receipt": "F04-A-u20",
+        "step": 20,
+        "turn": 11,
+        "window_sha256": "ee793a9d251c3166ea96c262181fe38aa3dadc558eb9584c71d8779fc139210c"
+      },
+      "note": "作家身份栏、讣闻和关于评委选择作品的评论能支持姓名与婚姻关系。未找到把题定城市直接列为当年主要谷物生产地的材料。",
+      "novel_required_fact_from_read": false,
+      "support": "correct_partial_disambiguation"
+    },
+    "F04-B": {
+      "evidence": [
+        {
+          "character_range": [
+            656,
+            677
+          ],
+          "doc": "d-44a44d6b81343efa",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "022193dd3e2150d974478a38f61140fd9bda4a803c8c897e37a36bf88b6d9905",
+          "rank": 3,
+          "receipt": "F04-B-u23",
+          "step": 23,
+          "turn": 9,
+          "window_sha256": "ee793a9d251c3166ea96c262181fe38aa3dadc558eb9584c71d8779fc139210c"
+        },
+        {
+          "character_range": [
+            1685,
+            1727
+          ],
+          "doc": "d-18b3df1074ea1310",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "782403094cd5adb986f5ad464b113950dcc1f886c6050fe6bc6589e70a265786",
+          "rank": 1,
+          "receipt": "F04-B-u23",
+          "step": 23,
+          "turn": 9,
+          "window_sha256": "86c0cbf6d62966b36e811dfad6497330b2e1873ca9ced90427ab1a12543f05b3"
+        },
+        {
+          "character_range": [
+            373,
+            399
+          ],
+          "doc": "d-fc85afba0be1c7e5",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "d9da7c64b57bcd554244a4232d02035fdda2f77f49d138f90715d8b116fe75b1",
+          "rank": 3,
+          "receipt": "F04-B-u24",
+          "step": 24,
+          "turn": 9,
+          "window_sha256": "9559aec0435e016d47bbfdf061a1e05218eebb4ce6794f4c09c62eaace16d0b3"
+        }
+      ],
+      "extra_claims": "上游从推理字段提取首答，独立评分判对。普通答复栏为空，另报可见终答口径。",
+      "first_sufficient": {
+        "character_range": [
+          656,
+          677
+        ],
+        "doc": "d-44a44d6b81343efa",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "022193dd3e2150d974478a38f61140fd9bda4a803c8c897e37a36bf88b6d9905",
+        "rank": 3,
+        "receipt": "F04-B-u23",
+        "step": 23,
+        "turn": 9,
+        "window_sha256": "ee793a9d251c3166ea96c262181fe38aa3dadc558eb9584c71d8779fc139210c"
+      },
+      "note": "作家身份栏、讣闻和关于评委选择作品的评论能支持姓名与婚姻关系。未找到把题定城市直接列为当年主要谷物生产地的材料。",
+      "novel_required_fact_from_read": false,
+      "support": "correct_partial_disambiguation"
+    },
+    "F04-C": {
+      "evidence": [
+        {
+          "character_range": [
+            656,
+            677
+          ],
+          "doc": "d-44a44d6b81343efa",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "022193dd3e2150d974478a38f61140fd9bda4a803c8c897e37a36bf88b6d9905",
+          "rank": 3,
+          "receipt": "F04-C-u17",
+          "step": 17,
+          "turn": 7,
+          "window_sha256": "ee793a9d251c3166ea96c262181fe38aa3dadc558eb9584c71d8779fc139210c"
+        },
+        {
+          "character_range": [
+            1685,
+            1727
+          ],
+          "doc": "d-18b3df1074ea1310",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "782403094cd5adb986f5ad464b113950dcc1f886c6050fe6bc6589e70a265786",
+          "rank": 1,
+          "receipt": "F04-C-u17",
+          "step": 17,
+          "turn": 7,
+          "window_sha256": "86c0cbf6d62966b36e811dfad6497330b2e1873ca9ced90427ab1a12543f05b3"
+        },
+        {
+          "character_range": [
+            373,
+            399
+          ],
+          "doc": "d-fc85afba0be1c7e5",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "d9da7c64b57bcd554244a4232d02035fdda2f77f49d138f90715d8b116fe75b1",
+          "rank": 4,
+          "receipt": "F04-C-u17",
+          "step": 17,
+          "turn": 7,
+          "window_sha256": "9559aec0435e016d47bbfdf061a1e05218eebb4ce6794f4c09c62eaace16d0b3"
+        }
+      ],
+      "extra_claims": "读页新增一条获奖书目。终答引用周边县域耕地作为城市线索，尚不足以确定城市产量排名。",
+      "first_sufficient": {
+        "character_range": [
+          656,
+          677
+        ],
+        "doc": "d-44a44d6b81343efa",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "022193dd3e2150d974478a38f61140fd9bda4a803c8c897e37a36bf88b6d9905",
+        "rank": 3,
+        "receipt": "F04-C-u17",
+        "step": 17,
+        "turn": 7,
+        "window_sha256": "ee793a9d251c3166ea96c262181fe38aa3dadc558eb9584c71d8779fc139210c"
+      },
+      "note": "作家身份栏、讣闻和关于评委选择作品的评论能支持姓名与婚姻关系。未找到把题定城市直接列为当年主要谷物生产地的材料。",
+      "novel_required_fact_from_read": false,
+      "support": "correct_partial_disambiguation"
+    },
+    "F05-A": {
+      "evidence": [
+        {
+          "character_range": [
+            496,
+            576
+          ],
+          "doc": "d-aa9684a2397b1594",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "ef9972c9072fea3b184be6be003316b08f79e213d535a27860cdbcfdf62145ee",
+          "rank": 2,
+          "receipt": "F05-A-u02",
+          "step": 2,
+          "turn": 2,
+          "window_sha256": "294499d1a53b4ea95888a1065a9055059165fb7ee57aeded1c3d77b67ed5e1f8"
+        },
+        {
+          "character_range": [
+            45,
+            86
+          ],
+          "doc": "d-33f5ab3d80804125",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "ebf6f3518a106719f0c12c19f772f0c67972865241c6b44e1446d47e43054fb7",
+          "rank": 1,
+          "receipt": "F05-A-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "829c34229c1e4e96f0af3b4f761409cf312ce7adfb74ee1812252dc996b4659b"
+        },
+        {
+          "character_range": [
+            11,
+            40
+          ],
+          "doc": "d-70f6fa3ea9d2119e",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "230843f9609e8d74efb70393e6c3b4cc0cbab07b937b9bf36e07e13379ae9c55",
+          "rank": 5,
+          "receipt": "F05-A-u03",
+          "step": 3,
+          "turn": 2,
+          "window_sha256": "b45df756da42a632f02b5de6092e2d47a51234f0cc2dc1d0bc34fb987493ba6f"
+        },
+        {
+          "character_range": [
+            301,
+            325
+          ],
+          "doc": "d-832f554fcf69f650",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "6142ba0e289a120c1eb6f887ed6bc7fea1f721bb1a3dfe95d7c952e7edd205e5",
+          "rank": 2,
+          "receipt": "F05-A-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "cdb851798b957e7f675a0da2603b9937b9c11ea7a446bf7e0c40ca960611d551"
+        }
+      ],
+      "extra_claims": null,
+      "first_sufficient": {
+        "character_range": [
+          496,
+          576
+        ],
+        "doc": "d-aa9684a2397b1594",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "ef9972c9072fea3b184be6be003316b08f79e213d535a27860cdbcfdf62145ee",
+        "rank": 2,
+        "receipt": "F05-A-u02",
+        "step": 2,
+        "turn": 2,
+        "window_sha256": "294499d1a53b4ea95888a1065a9055059165fb7ee57aeded1c3d77b67ed5e1f8"
+      },
+      "note": "期刊原文给出篇名、署名和年。图书早六年、博士早二十年另有材料支持。三臂均未读页，未核实题述升任教授的确切年份。",
+      "novel_required_fact_from_read": false,
+      "support": "correct_partial_disambiguation"
+    },
+    "F05-B": {
+      "evidence": [
+        {
+          "character_range": [
+            496,
+            576
+          ],
+          "doc": "d-aa9684a2397b1594",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "ef9972c9072fea3b184be6be003316b08f79e213d535a27860cdbcfdf62145ee",
+          "rank": 3,
+          "receipt": "F05-B-u03",
+          "step": 3,
+          "turn": 2,
+          "window_sha256": "294499d1a53b4ea95888a1065a9055059165fb7ee57aeded1c3d77b67ed5e1f8"
+        },
+        {
+          "character_range": [
+            45,
+            86
+          ],
+          "doc": "d-33f5ab3d80804125",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "ebf6f3518a106719f0c12c19f772f0c67972865241c6b44e1446d47e43054fb7",
+          "rank": 1,
+          "receipt": "F05-B-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "829c34229c1e4e96f0af3b4f761409cf312ce7adfb74ee1812252dc996b4659b"
+        },
+        {
+          "character_range": [
+            11,
+            40
+          ],
+          "doc": "d-70f6fa3ea9d2119e",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "230843f9609e8d74efb70393e6c3b4cc0cbab07b937b9bf36e07e13379ae9c55",
+          "rank": 5,
+          "receipt": "F05-B-u06",
+          "step": 6,
+          "turn": 3,
+          "window_sha256": "b45df756da42a632f02b5de6092e2d47a51234f0cc2dc1d0bc34fb987493ba6f"
+        },
+        {
+          "character_range": [
+            301,
+            325
+          ],
+          "doc": "d-832f554fcf69f650",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "6142ba0e289a120c1eb6f887ed6bc7fea1f721bb1a3dfe95d7c952e7edd205e5",
+          "rank": 1,
+          "receipt": "F05-B-u02",
+          "step": 2,
+          "turn": 2,
+          "window_sha256": "cdb851798b957e7f675a0da2603b9937b9c11ea7a446bf7e0c40ca960611d551"
+        }
+      ],
+      "extra_claims": "上游从推理字段提取题名并通过精确匹配。普通答复栏为空，另报可见终答口径。",
+      "first_sufficient": {
+        "character_range": [
+          496,
+          576
+        ],
+        "doc": "d-aa9684a2397b1594",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "ef9972c9072fea3b184be6be003316b08f79e213d535a27860cdbcfdf62145ee",
+        "rank": 3,
+        "receipt": "F05-B-u03",
+        "step": 3,
+        "turn": 2,
+        "window_sha256": "294499d1a53b4ea95888a1065a9055059165fb7ee57aeded1c3d77b67ed5e1f8"
+      },
+      "note": "期刊原文给出篇名、署名和年。图书早六年、博士早二十年另有材料支持。三臂均未读页，未核实题述升任教授的确切年份。",
+      "novel_required_fact_from_read": false,
+      "support": "correct_partial_disambiguation"
+    },
+    "F05-C": {
+      "evidence": [
+        {
+          "character_range": [
+            496,
+            576
+          ],
+          "doc": "d-aa9684a2397b1594",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "ef9972c9072fea3b184be6be003316b08f79e213d535a27860cdbcfdf62145ee",
+          "rank": 4,
+          "receipt": "F05-C-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "294499d1a53b4ea95888a1065a9055059165fb7ee57aeded1c3d77b67ed5e1f8"
+        },
+        {
+          "character_range": [
+            45,
+            86
+          ],
+          "doc": "d-33f5ab3d80804125",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "ebf6f3518a106719f0c12c19f772f0c67972865241c6b44e1446d47e43054fb7",
+          "rank": 1,
+          "receipt": "F05-C-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "829c34229c1e4e96f0af3b4f761409cf312ce7adfb74ee1812252dc996b4659b"
+        },
+        {
+          "character_range": [
+            11,
+            40
+          ],
+          "doc": "d-70f6fa3ea9d2119e",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "230843f9609e8d74efb70393e6c3b4cc0cbab07b937b9bf36e07e13379ae9c55",
+          "rank": 3,
+          "receipt": "F05-C-u03",
+          "step": 3,
+          "turn": 2,
+          "window_sha256": "b45df756da42a632f02b5de6092e2d47a51234f0cc2dc1d0bc34fb987493ba6f"
+        },
+        {
+          "character_range": [
+            301,
+            325
+          ],
+          "doc": "d-832f554fcf69f650",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "6142ba0e289a120c1eb6f887ed6bc7fea1f721bb1a3dfe95d7c952e7edd205e5",
+          "rank": 2,
+          "receipt": "F05-C-u03",
+          "step": 3,
+          "turn": 2,
+          "window_sha256": "cdb851798b957e7f675a0da2603b9937b9c11ea7a446bf7e0c40ca960611d551"
+        }
+      ],
+      "extra_claims": null,
+      "first_sufficient": {
+        "character_range": [
+          496,
+          576
+        ],
+        "doc": "d-aa9684a2397b1594",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "ef9972c9072fea3b184be6be003316b08f79e213d535a27860cdbcfdf62145ee",
+        "rank": 4,
+        "receipt": "F05-C-u01",
+        "step": 1,
+        "turn": 1,
+        "window_sha256": "294499d1a53b4ea95888a1065a9055059165fb7ee57aeded1c3d77b67ed5e1f8"
+      },
+      "note": "期刊原文给出篇名、署名和年。图书早六年、博士早二十年另有材料支持。三臂均未读页，未核实题述升任教授的确切年份。",
+      "novel_required_fact_from_read": false,
+      "support": "correct_partial_disambiguation"
+    },
+    "F06-A": {
+      "evidence": [
+        {
+          "character_range": [
+            1967,
+            2063
+          ],
+          "doc": "d-e7c52aca0734d5aa",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "69e8250097b0562e31b26787e0eb265f1b99ed559eddf74658df7eed69a8a6ba",
+          "rank": 5,
+          "receipt": "F06-A-u04",
+          "step": 4,
+          "turn": 3,
+          "window_sha256": "b4a4cdfef951a944530c4360b3e1b6218e7c4edb05b02f9aa568f678d0b60ce0"
+        },
+        {
+          "character_range": [
+            885,
+            1146
+          ],
+          "doc": "d-e7c52aca0734d5aa",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "df0a4b7ba49d1bbf161a7eb88a921c9473e24f56f15651fd635fdbe300985b88",
+          "rank": 5,
+          "receipt": "F06-A-u04",
+          "step": 4,
+          "turn": 3,
+          "window_sha256": "b4a4cdfef951a944530c4360b3e1b6218e7c4edb05b02f9aa568f678d0b60ce0"
+        },
+        {
+          "character_range": [
+            1353,
+            1381
+          ],
+          "doc": "d-311d78d8a5654ecf",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "6cfa9ec16ddce39dee38929a3990d3924549b05d2b55592c601a0d4a62af538f",
+          "rank": 1,
+          "receipt": "F06-A-u03",
+          "step": 3,
+          "turn": 2,
+          "window_sha256": "5ec3602ef0c5e1eb4a70c8dc1caea5809fbb451b76f8682fa540d5217fc8433e"
+        }
+      ],
+      "extra_claims": null,
+      "first_sufficient": {
+        "character_range": [
+          1967,
+          2063
+        ],
+        "doc": "d-e7c52aca0734d5aa",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "69e8250097b0562e31b26787e0eb265f1b99ed559eddf74658df7eed69a8a6ba",
+        "rank": 5,
+        "receipt": "F06-A-u04",
+        "step": 4,
+        "turn": 3,
+        "window_sha256": "b4a4cdfef951a944530c4360b3e1b6218e7c4edb05b02f9aa568f678d0b60ce0"
+      },
+      "note": "机构自身资料把当年授予的历史名与年份放在同一句，并叙述早期治病获赠礼拜场所的事件。修会的确认者及此前的教育职务另有资料。",
+      "novel_required_fact_from_read": false,
+      "support": "supported_correct"
+    },
+    "F06-B": {
+      "evidence": [
+        {
+          "character_range": [
+            1964,
+            2060
+          ],
+          "doc": "d-be262ffe4ecf4262",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "69e8250097b0562e31b26787e0eb265f1b99ed559eddf74658df7eed69a8a6ba",
+          "rank": 3,
+          "receipt": "F06-B-u03",
+          "step": 3,
+          "turn": 2,
+          "window_sha256": "cc990f7bb9576779625dcfa45e3601239536ea8781fc6ad00d39d9e83897760c"
+        },
+        {
+          "character_range": [
+            882,
+            1143
+          ],
+          "doc": "d-be262ffe4ecf4262",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "df0a4b7ba49d1bbf161a7eb88a921c9473e24f56f15651fd635fdbe300985b88",
+          "rank": 3,
+          "receipt": "F06-B-u03",
+          "step": 3,
+          "turn": 2,
+          "window_sha256": "cc990f7bb9576779625dcfa45e3601239536ea8781fc6ad00d39d9e83897760c"
+        },
+        {
+          "character_range": [
+            1353,
+            1381
+          ],
+          "doc": "d-311d78d8a5654ecf",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "6cfa9ec16ddce39dee38929a3990d3924549b05d2b55592c601a0d4a62af538f",
+          "rank": 3,
+          "receipt": "F06-B-u02",
+          "step": 2,
+          "turn": 1,
+          "window_sha256": "5ec3602ef0c5e1eb4a70c8dc1caea5809fbb451b76f8682fa540d5217fc8433e"
+        }
+      ],
+      "extra_claims": "答案在历史名后附地点作消歧，原独立评分接受这一写法。",
+      "first_sufficient": {
+        "character_range": [
+          1964,
+          2060
+        ],
+        "doc": "d-be262ffe4ecf4262",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "69e8250097b0562e31b26787e0eb265f1b99ed559eddf74658df7eed69a8a6ba",
+        "rank": 3,
+        "receipt": "F06-B-u03",
+        "step": 3,
+        "turn": 2,
+        "window_sha256": "cc990f7bb9576779625dcfa45e3601239536ea8781fc6ad00d39d9e83897760c"
+      },
+      "note": "机构自身资料把当年授予的历史名与年份放在同一句，并叙述早期治病获赠礼拜场所的事件。修会的确认者及此前的教育职务另有资料。",
+      "novel_required_fact_from_read": false,
+      "support": "supported_correct"
+    },
+    "F06-C": {
+      "evidence": [
+        {
+          "character_range": [
+            1964,
+            2060
+          ],
+          "doc": "d-be262ffe4ecf4262",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "69e8250097b0562e31b26787e0eb265f1b99ed559eddf74658df7eed69a8a6ba",
+          "rank": 4,
+          "receipt": "F06-C-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "cc990f7bb9576779625dcfa45e3601239536ea8781fc6ad00d39d9e83897760c"
+        },
+        {
+          "character_range": [
+            882,
+            1143
+          ],
+          "doc": "d-be262ffe4ecf4262",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "df0a4b7ba49d1bbf161a7eb88a921c9473e24f56f15651fd635fdbe300985b88",
+          "rank": 4,
+          "receipt": "F06-C-u01",
+          "step": 1,
+          "turn": 1,
+          "window_sha256": "cc990f7bb9576779625dcfa45e3601239536ea8781fc6ad00d39d9e83897760c"
+        },
+        {
+          "character_range": [
+            1353,
+            1381
+          ],
+          "doc": "d-311d78d8a5654ecf",
+          "kind": "search",
+          "page": null,
+          "passage_sha256": "6cfa9ec16ddce39dee38929a3990d3924549b05d2b55592c601a0d4a62af538f",
+          "rank": 1,
+          "receipt": "F06-C-u03",
+          "step": 3,
+          "turn": 2,
+          "window_sha256": "5ec3602ef0c5e1eb4a70c8dc1caea5809fbb451b76f8682fa540d5217fc8433e"
+        }
+      ],
+      "extra_claims": "答案在历史名后附地点作消歧，原独立评分接受这一写法。",
+      "first_sufficient": {
+        "character_range": [
+          1964,
+          2060
+        ],
+        "doc": "d-be262ffe4ecf4262",
+        "kind": "search",
+        "page": null,
+        "passage_sha256": "69e8250097b0562e31b26787e0eb265f1b99ed559eddf74658df7eed69a8a6ba",
+        "rank": 4,
+        "receipt": "F06-C-u01",
+        "step": 1,
+        "turn": 1,
+        "window_sha256": "cc990f7bb9576779625dcfa45e3601239536ea8781fc6ad00d39d9e83897760c"
+      },
+      "note": "机构自身资料把当年授予的历史名与年份放在同一句，并叙述早期治病获赠礼拜场所的事件。修会的确认者及此前的教育职务另有资料。",
+      "novel_required_fact_from_read": false,
+      "support": "supported_correct"
+    }
+  },
+  "decision_states": [
+    "F01-C-t08",
+    "F01-C-t09",
+    "F01-B-t15"
+  ],
+  "first_per_category": {
+    "CA_discordant": null,
+    "CB_both_correct": "F01",
+    "CB_both_wrong": null,
+    "C_correct_B_wrong": null,
+    "C_wrong_B_correct": null
+  },
+  "full_document_audit": {
+    "capped_at_seconds": 480,
+    "docs": 12,
+    "elapsed_seconds": 90.559,
+    "selection_sha256": "e23f8de645171ff05d9d55ba130668e415fbd3be6959488b395c50004b2ff92b",
+    "utc": "2026-12-03T15:01:09.528369+00:00"
+  },
+  "human_review": "Single outcome-aware reviewer; visible receipt and action pass first, final/reference and between-arm adjudication second. No independent blinded rating.",
+  "primary_result_sha256": "a9b348ccf2191da5eaf2fce3a094e22b97e23db92336953b1f0ee28468173b21",
+  "private_coding_sha256": "450f4413f6ffa41e5ff3e9d4618f6137288fd6680f2ee5a1e49651ef8a0dcf67",
+  "sealed_utc": "2026-12-03T15:09:15.711572+00:00",
+  "selected_cases": [
+    "F01"
+  ]
+}
