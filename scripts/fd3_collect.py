@@ -61,7 +61,8 @@ async def collect():
     if phase()["phase"] != "A" or (FD / "system/A_end.json").exists():
         return
     results = []
-    estimates = []
+    admission_file = FD / "system/admissions.json"
+    estimates = read(admission_file) if admission_file.is_file() else []
     reason = "queue_end"
     costs = []
     async with client() as conn:
@@ -78,16 +79,17 @@ async def collect():
             dollars = (
                 max(0.085, 1.25 * median([v["usd"] for v in costs])) if costs else 0.105
             )
-            estimates.append(
-                {
-                    "case": case,
-                    "timestamp": iso(),
-                    "expected_seconds": round(sec, 1),
-                    "expected_usd": round(dollars, 6),
-                    "available_seconds": round(left(), 1),
-                    "available_usd": float(D(".70") - exposure()),
-                }
-            )
+            if not any(record["case"] == case for record in estimates):
+                estimates.append(
+                    {
+                        "case": case,
+                        "timestamp": iso(),
+                        "expected_seconds": round(sec, 1),
+                        "expected_usd": round(dollars, 6),
+                        "available_seconds": round(left(), 1),
+                        "available_usd": float(D(".70") - exposure()),
+                    }
+                )
             dump(FD / "system/admissions.json", estimates)
             if not path.exists() and (
                 left() < sec or D(".70") - exposure() < D(str(dollars))
@@ -120,7 +122,11 @@ async def collect():
                 exposure(),
                 flush=True,
             )
-            if run.get("fault") or grade["correct"] is None:
+            if run["status"] == "truncated":
+                continue
+            if run.get("fault") or any(
+                r["status"] == "identity_changed" for r in receipts
+            ):
                 reason = (
                     run["fault"] or reason
                     if reason != "queue_end"
