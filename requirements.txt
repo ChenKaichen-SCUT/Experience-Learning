@@ -1,0 +1,5 @@
+requests==2.34.2
+pyarrow==26.0.1
+matplotlib==3.10.8
+numpy==2.4.2
+pillow==12.1.1

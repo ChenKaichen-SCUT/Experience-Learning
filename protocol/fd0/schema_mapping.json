@@ -1,0 +1,99 @@
+{
+  "experience_unit": [
+    "model",
+    "method",
+    "level (empty for flat lists)",
+    "entry_id (bullet_id or id)"
+  ],
+  "fields_by_schema": {
+    "experience/ace": [
+      [
+        "abbreviation",
+        "bullet_id",
+        "bullet_text",
+        "error",
+        "reason",
+        "section"
+      ]
+    ],
+    "experience/finder": [
+      [
+        "abbreviation",
+        "bullet_id",
+        "bullet_text",
+        "error",
+        "reason",
+        "section"
+      ]
+    ],
+    "experience/hiexp": [
+      [
+        "abbreviation",
+        "error",
+        "id",
+        "level",
+        "reason",
+        "source_ids",
+        "title",
+        "type"
+      ]
+    ],
+    "trajectory/ace": [
+      [
+        "abbreviation",
+        "error",
+        "query_id",
+        "r_idx",
+        "run_file"
+      ]
+    ],
+    "trajectory/finder": [
+      [
+        "abbreviation",
+        "error",
+        "query_id",
+        "r_idx"
+      ]
+    ],
+    "trajectory/hiexp": [
+      [
+        "abbreviation",
+        "error",
+        "query_id",
+        "r_idx",
+        "run_file"
+      ]
+    ],
+    "trajectory/vanilla": [
+      [
+        "abbreviation",
+        "error",
+        "query_id",
+        "r_idx"
+      ]
+    ]
+  },
+  "fields_kept_private": [
+    "source_path",
+    "source_row",
+    "source_fields",
+    "row_sha256",
+    "reason_if_present",
+    "error_if_present",
+    "entry_text_if_present",
+    "raw_abbreviation",
+    "query_id"
+  ],
+  "id_rule": "String conversion preserves leading zeros. Empty, missing, Boolean or composite IDs are invalid.",
+  "missing": "A failed trajectory remains failed for missing family, annotation error, or conflicting copies; normalized UNKNOWN. Raw ERROR separately tallied. Unrecognized non-error codes retained.",
+  "original_paths": "Relative source paths plus JSON pointers locate every private row. run_file is a path and error is annotation diagnostics; neither is a behavioral reason.",
+  "row_hash": "SHA-256 of UTF-8 canonical JSON (sorted keys, no whitespace, ensure_ascii=False); original file SHA-256 in lock.",
+  "source_format": "UTF-8 JSON. Source row positions are zero-based JSON pointers.",
+  "stage": "ACE/FINDER section preserved. HiExp e1/e2 arrays are checked against the row level; title is a title, not a trajectory description.",
+  "trajectory_unit": [
+    "model",
+    "method",
+    "query_id"
+  ],
+  "verification": "A missing or disputed configuration has no imputed correct results. The fourth backbone has playbooks only."
+}
