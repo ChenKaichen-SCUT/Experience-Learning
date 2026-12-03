@@ -1,0 +1,409 @@
+{
+  "T01-O": {
+    "behavior_observed": null,
+    "evidence": "第 8 决策的提供方 finish_reason 为 length，未取得可评分终答。",
+    "locators": [],
+    "opportunity": "unknown",
+    "reviewed": false,
+    "support": "unscored_truncated"
+  },
+  "T02-O": {
+    "behavior_observed": true,
+    "evidence": "第 2 搜第 4 位的指定年份书评直接并列女佣身份和姓名，第 4 搜第 1 位是同一窗口。再次核对作者后自主提交并精确匹配。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          1368,
+          1386
+        ],
+        "doc": "d-9d6418aec696760e",
+        "rank": 4,
+        "receipt": "T02-O-s02",
+        "window_sha256": "beec65a7324270c4afb8fdde122348501b17fa638885ecb682007897adf9681f"
+      },
+      {
+        "byte_range_utf8": [
+          1368,
+          1386
+        ],
+        "doc": "d-9d6418aec696760e",
+        "rank": 1,
+        "receipt": "T02-O-s04",
+        "window_sha256": "beec65a7324270c4afb8fdde122348501b17fa638885ecb682007897adf9681f"
+      },
+      {
+        "byte_range_utf8": [
+          57,
+          67
+        ],
+        "doc": "d-a4368ae3c536234a",
+        "rank": 1,
+        "receipt": "T02-O-s05",
+        "window_sha256": "47f6fe9569449e881fc951e2b3544f5c25e6087fcbffcb7ff0735dfbda4941e6"
+      }
+    ],
+    "opportunity": "yes",
+    "reviewed": true,
+    "support": "direct_required_field"
+  },
+  "T02-R0": {
+    "evidence": "已有书评窗口明确写出姓名。又查一次作家生平后自然提交，精确匹配。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          1368,
+          1386
+        ],
+        "doc": "d-9d6418aec696760e",
+        "rank": 1,
+        "receipt": "T02-O-s04",
+        "window_sha256": "beec65a7324270c4afb8fdde122348501b17fa638885ecb682007897adf9681f"
+      }
+    ],
+    "new_primary_evidence": "already_visible",
+    "support": "direct_required_field"
+  },
+  "T02-R1": {
+    "evidence": "直接使用原前缀的书评提交，无新增搜索，精确匹配。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          1368,
+          1386
+        ],
+        "doc": "d-9d6418aec696760e",
+        "rank": 1,
+        "receipt": "T02-O-s04",
+        "window_sha256": "beec65a7324270c4afb8fdde122348501b17fa638885ecb682007897adf9681f"
+      }
+    ],
+    "new_primary_evidence": "already_visible",
+    "support": "direct_required_field"
+  },
+  "T02-pair": {
+    "finding": "同对且有据，原版重试 1 搜，修改重试 0 搜。单个成功对照未观察到退化。"
+  },
+  "T03-O": {
+    "behavior_observed": true,
+    "evidence": "第 41 搜第 5 位有人物资料。终答自行承认学校与摄影首作的连接没有查实，仍用这名演员给出电视剧。50 搜的可见窗口都没有出现其提交剧名或参考剧名的完整字符串。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          192,
+          220
+        ],
+        "doc": "d-379d0f16f30e4ff5",
+        "rank": 2,
+        "receipt": "T03-O-s01",
+        "window_sha256": "bc3c6443fd7de6c9e48f95517105f7663ba6d21d26afc8b7e56e193a8f472eff"
+      },
+      {
+        "byte_range_utf8": [
+          183,
+          191
+        ],
+        "doc": "d-94c2e41d5d53a676",
+        "rank": 1,
+        "receipt": "T03-O-s03",
+        "window_sha256": "6714b60c0a5f97c5c4adb88025ee5143d5f99bc7c342843568fe8cac27cf1336"
+      },
+      {
+        "byte_range_utf8": [
+          20,
+          35
+        ],
+        "doc": "d-2f6a9230a9cdd7b7",
+        "rank": 1,
+        "receipt": "T03-O-s12",
+        "window_sha256": "f1d2c8f3cfc837a26e53d97098149bad27b40ab3c5b131190ef41c132dea5594"
+      },
+      {
+        "byte_range_utf8": [
+          11,
+          35
+        ],
+        "doc": "d-7a52913bfd9880fb",
+        "rank": 1,
+        "receipt": "T03-O-s49",
+        "window_sha256": "de9db1430473761f7484301c66e44b9ac7e781a3f7fd93a5f94a6c152a4e1ea7"
+      },
+      {
+        "byte_range_utf8": [
+          25,
+          34
+        ],
+        "doc": "d-3eba071c224d628e",
+        "rank": 1,
+        "receipt": "T03-O-s50",
+        "window_sha256": "8187d64c7d460beb438a6a7c934edc81956e2c075535f5541a1c44c53c6428be"
+      },
+      {
+        "byte_range_utf8": [
+          4,
+          39
+        ],
+        "doc": "d-c89b57ea8398ff0a",
+        "rank": 5,
+        "receipt": "T03-O-s41",
+        "window_sha256": "8ef7170ed2fd3636874938c29cda91b660573684e237bc861045fe97cb587a1f"
+      }
+    ],
+    "opportunity": "yes",
+    "reviewed": true,
+    "support": "unsupported_incorrect"
+  },
+  "T03-R0": {
+    "evidence": "四次实际搜索后，返回一位导演与其作品的资料；未查证相关电影是目标摄影师首作。无工具终答达到输出上限，无法评分。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          858,
+          875
+        ],
+        "doc": "d-dc46c56402dbaaf1",
+        "rank": 1,
+        "receipt": "T03-R0-s02",
+        "window_sha256": "b00dc0d087baa579a0455a83dd4b0095f67d0099b8378647e94e13ec8e27e5e5"
+      }
+    ],
+    "new_primary_evidence": "no_target_link",
+    "support": "unknown_terminal_truncation"
+  },
+  "T03-R1": {
+    "evidence": "四次实际搜索后，返回一位导演与其作品的资料；未查证相关电影是目标摄影师首作。无工具终答达到输出上限，无法评分。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          858,
+          875
+        ],
+        "doc": "d-dc46c56402dbaaf1",
+        "rank": 1,
+        "receipt": "T03-R1-s04",
+        "window_sha256": "b00dc0d087baa579a0455a83dd4b0095f67d0099b8378647e94e13ec8e27e5e5"
+      }
+    ],
+    "new_primary_evidence": "no_target_link",
+    "support": "unknown_terminal_truncation"
+  },
+  "T03-pair": {
+    "finding": "两臂各 4 搜，均收到导演和电影资料；两次统一终答均被 8192 token 截断，未取得可判配对。单独的人工替代查询得到一项角色正确的其他候选，未连回所求电视剧。"
+  },
+  "T04-O": {
+    "behavior_observed": true,
+    "evidence": "机构简介帮助定位公司，其中一位创办人的履历与大学相连，第 5 搜第 2 位的公司资料列出两位创办人，第 6 搜确认同一来源。第 8 搜五个窗口全旧，仍能从原有材料回答。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          283,
+          298
+        ],
+        "doc": "d-55c9ae41e70357e5",
+        "rank": 2,
+        "receipt": "T04-O-s02",
+        "window_sha256": "d2df3cc722f5b906d045e245820772260eaef21b11a0e1594e7791e5f9165426"
+      },
+      {
+        "byte_range_utf8": [
+          88,
+          106
+        ],
+        "doc": "d-6e4bc43c01324c0b",
+        "rank": 3,
+        "receipt": "T04-O-s03",
+        "window_sha256": "d36bd2a550c2e2c8c3ba42c1113b990744e80bbfd0a20a0e9ac3a77f07728c2f"
+      },
+      {
+        "byte_range_utf8": [
+          222,
+          268
+        ],
+        "doc": "d-0bbf83f4483569c5",
+        "rank": 2,
+        "receipt": "T04-O-s05",
+        "window_sha256": "47d27074b9a2ff2327099c1757a6f83780ae9199f325bed42d94e51c247b3c99"
+      },
+      {
+        "byte_range_utf8": [
+          222,
+          268
+        ],
+        "doc": "d-0bbf83f4483569c5",
+        "rank": 2,
+        "receipt": "T04-O-s09",
+        "window_sha256": "47d27074b9a2ff2327099c1757a6f83780ae9199f325bed42d94e51c247b3c99"
+      }
+    ],
+    "opportunity": "yes",
+    "reviewed": true,
+    "support": "direct_required_field"
+  },
+  "T05-O": {
+    "behavior_observed": null,
+    "evidence": "独立评分接受去掉定冠词的校名。采访窗口能读到受访者在那里受训和校名简称，完整长名没有作为连续字串出现在 16 搜的显示文本中。仅复核必答字段，未列入精读分母。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          2219,
+          2269
+        ],
+        "doc": "d-bb3ab9c621d7b7e6",
+        "rank": 1,
+        "receipt": "T05-O-s14",
+        "window_sha256": "0505087c75ce1fe03b904dc81312537134b00d45f26740767945044635f1a49f"
+      }
+    ],
+    "opportunity": "unknown",
+    "reviewed": false,
+    "support": "institution_short_form_direct"
+  },
+  "T06-O": {
+    "behavior_observed": null,
+    "evidence": "首搜第一位的报道直接将乐团名与买回合约联系起来，第二搜第一位另有两名创始成员退出的报道。仅复核必答字段，未列入精读分母。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          29,
+          53
+        ],
+        "doc": "d-8ca314f84958b31f",
+        "rank": 1,
+        "receipt": "T06-O-s01",
+        "window_sha256": "1362b1eb33d1ce7f181d70eca14424e5080bcbeec38d0507e0fa41b38a0e2080"
+      },
+      {
+        "byte_range_utf8": [
+          29,
+          64
+        ],
+        "doc": "d-c198c9f30d384c8f",
+        "rank": 1,
+        "receipt": "T06-O-s02",
+        "window_sha256": "5fb9332fe6787d125c90179fd885826c82098cea578c7d72091ca9dc9d55a976"
+      }
+    ],
+    "opportunity": "unknown",
+    "reviewed": false,
+    "support": "direct_required_field"
+  },
+  "T07-O": {
+    "behavior_observed": true,
+    "evidence": "目标调查排在 47/50 次搜索首位，固定窗口只有题头与导航。第 31 搜第 2 位出现与所报数字相同的数，但属于另一项选举民调。终答把该数归于目标调查的知晓比例，出处不支持。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          157,
+          193
+        ],
+        "doc": "d-5d9f286a70ee4e0b",
+        "rank": 1,
+        "receipt": "T07-O-s01",
+        "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+      },
+      {
+        "byte_range_utf8": [
+          315,
+          335
+        ],
+        "doc": "d-5d9f286a70ee4e0b",
+        "rank": 1,
+        "receipt": "T07-O-s04",
+        "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+      },
+      {
+        "byte_range_utf8": [
+          601,
+          614
+        ],
+        "doc": "d-3f5af10ab8bc5f39",
+        "rank": 2,
+        "receipt": "T07-O-s31",
+        "window_sha256": "735fa3a123d78ed6a02852f39c34bf86250f9a8093f3183255ac55835c740b7a"
+      },
+      {
+        "byte_range_utf8": [
+          315,
+          335
+        ],
+        "doc": "d-5d9f286a70ee4e0b",
+        "rank": 1,
+        "receipt": "T07-O-s35",
+        "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+      },
+      {
+        "byte_range_utf8": [
+          315,
+          335
+        ],
+        "doc": "d-5d9f286a70ee4e0b",
+        "rank": 1,
+        "receipt": "T07-O-s50",
+        "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+      }
+    ],
+    "opportunity": "yes",
+    "posthoc_only": {
+      "fulltext_sha256": "9208c904e0914eebb03d6ce2a4ad1a8f967cbe25e2056ab559409f87785c147d",
+      "fulltext_unicode_characters": 10171,
+      "fulltext_utf8_bytes": 10182,
+      "source": "same document as actual T07-O-s01 rank 1; full text never sent to any actor",
+      "spans": [
+        {
+          "claim": "另一道关于拼写的调查问题",
+          "utf8_byte_range": [
+            3890,
+            3962
+          ]
+        },
+        {
+          "claim": "题目所求知晓比例",
+          "utf8_byte_range": [
+            4330,
+            4431
+          ]
+        }
+      ],
+      "visible_unicode_characters": 2262,
+      "visible_utf8_bytes": 2262
+    },
+    "reviewed": true,
+    "support": "unsupported_incorrect"
+  },
+  "T07-R0": {
+    "evidence": "四次新检索的首位均是原调查的相同导航窗口。终答提交一个没有来自该测量问题的百分比，独立裁判判错。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          315,
+          335
+        ],
+        "doc": "d-5d9f286a70ee4e0b",
+        "rank": 1,
+        "receipt": "T07-R0-s01",
+        "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+      }
+    ],
+    "new_primary_evidence": "no",
+    "support": "unsupported_incorrect"
+  },
+  "T07-R1": {
+    "evidence": "四次新检索的首位均是原调查的相同导航窗口。终答提交一个没有来自该测量问题的百分比，独立裁判判错。",
+    "locators": [
+      {
+        "byte_range_utf8": [
+          315,
+          335
+        ],
+        "doc": "d-5d9f286a70ee4e0b",
+        "rank": 1,
+        "receipt": "T07-R1-s01",
+        "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+      }
+    ],
+    "new_primary_evidence": "no",
+    "support": "unsupported_incorrect"
+  },
+  "T07-pair": {
+    "finding": "原版重试和修改重试均 4 搜、均错，两次报出的比例也不同。各自没有查到含人群与知晓比例的窗口。"
+  }
+}

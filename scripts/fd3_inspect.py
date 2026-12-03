@@ -1,6 +1,7 @@
 """Index real wire decisions without revealing final answers, references or private reasoning."""
 
 import argparse
+import json
 from collections import defaultdict
 
 from common import canonical, dump, jsonl, read, sha
@@ -60,10 +61,12 @@ def index_run(case, arm, private=False):
         from fd2_retrieve import visible_docs
 
         before = set()
+        actual_before = 0
         for m in messages:
             if m["role"] == "tool" and not m["content"].startswith(
                 ("(", "[tool_error]", "ERROR:")
             ):
+                actual_before += 1
                 for d in visible_docs(m["content"]):
                     before.add(sha(d["snippet"].encode()))
         number = r.get("turn", "closing")
@@ -100,6 +103,19 @@ def index_run(case, arm, private=False):
                     item["windows"].append(w)
             acts.append(item)
         base = messages[:-1] if r.get("checkpoint_seen") else messages
+        proposals=[]
+        response=FD/"http"/(r["id"]+".response.json")
+        unmatched=list(acts)
+        if response.is_file():
+            choices=read(response).get("choices") or []
+            for call in (choices[0]["message"].get("tool_calls") or []) if choices else []:
+                try:q=json.loads(call["function"]["arguments"]).get("query")
+                except (ValueError,TypeError):q=None
+                h=sha(q.encode()) if isinstance(q,str) else None
+                match=next((a for a in unmatched if a["query_sha256"]==h),None)
+                if match:unmatched.remove(match)
+                proposals.append({"tool_id_sha256":sha(str(call.get("id","")).encode()),"query_sha256":h,
+                                  "executed_receipt":match["receipt"] if match else None})
         out.append(
             {
                 "case": case,
@@ -111,7 +127,8 @@ def index_run(case, arm, private=False):
                 "request_sha256": r["request_sha256"],
                 "response_sha256": r.get("private_response_sha256"),
                 "distinct_visible_before": len(before),
-                "search_before": sum(m["role"] == "tool" for m in base),
+                "search_before": actual_before,
+                "proposed_tool_calls":proposals,
                 "repair_at_this_step": bool(r.get("checkpoint_seen")),
                 "model_status": r["status"],
                 "finish_reason": r.get("finish_reason"),

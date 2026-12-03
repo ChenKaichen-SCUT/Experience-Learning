@@ -1,0 +1,26 @@
+{
+  "finished_utc": "2026-12-03T09:55:54.194908+00:00",
+  "old_protocol_results_patches_changed": false,
+  "private_test_log_sha256": "c698a961431c90588e1c133a8a60b4713991d4efd714b85831585ea14cdfa30d",
+  "real_preflight": {
+    "log_sha256": "95c56466894e5f3e9387b7e1ea39de6d175611676abe47764bd656b201243c6f",
+    "success": true,
+    "suite": "test_fd3_agent",
+    "utc": "2026-12-03T09:32:45.675770+00:00"
+  },
+  "release_verifier": "scripts/fd3_verify.py",
+  "running_model_and_calibration": "retriever_preflight.json",
+  "start_utc": "2026-12-03T09:55:52.884181+00:00",
+  "synthetic_test_count": 11,
+  "synthetic_tests": "all passed in the deployed runtime",
+  "tasks": [
+    "deterministic validation selection and exclusions",
+    "stage clock independent from FD2 and capped phase holds",
+    "interruption and truncation are unknown",
+    "original manual and zero FD2 reminders",
+    "exact 50-search multi-call boundary including unexecuted ID",
+    "lossless prefix, legitimate paired tool IDs and restored remaining budget",
+    "R1 only first decision; both terminal calls identical on synthetic history",
+    "isolated scoring and incomplete pairs"
+  ]
+}

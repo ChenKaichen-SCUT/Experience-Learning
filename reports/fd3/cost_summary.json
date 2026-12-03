@@ -1,0 +1,165 @@
+{
+  "absolute_deadline": "2026-12-03T10:54:36+00:00",
+  "admissions": [
+    {
+      "available_seconds": 3299.4,
+      "available_usd": 0.699854032,
+      "case": "T01",
+      "expected_seconds": 475,
+      "expected_usd": 0.105,
+      "timestamp": "2026-12-03T09:33:24.749581+00:00"
+    },
+    {
+      "available_seconds": 2900.3,
+      "available_usd": 0.654755296,
+      "case": "T02",
+      "expected_seconds": 400,
+      "expected_usd": 0.085,
+      "timestamp": "2026-12-03T09:40:03.867955+00:00"
+    },
+    {
+      "available_seconds": 2853.5,
+      "available_usd": 0.648502288,
+      "case": "T03",
+      "expected_seconds": 400,
+      "expected_usd": 0.085,
+      "timestamp": "2026-12-03T09:40:50.605532+00:00"
+    },
+    {
+      "available_seconds": 2192.9,
+      "available_usd": 0.498530548,
+      "case": "T04",
+      "expected_seconds": 400,
+      "expected_usd": 0.085,
+      "timestamp": "2026-12-03T09:51:51.182895+00:00"
+    },
+    {
+      "available_seconds": 2100.5,
+      "available_usd": 0.487230796,
+      "case": "T05",
+      "expected_seconds": 400,
+      "expected_usd": 0.085,
+      "timestamp": "2026-12-03T09:53:23.631678+00:00"
+    },
+    {
+      "available_seconds": 1944.3,
+      "available_usd": 0.46489114,
+      "case": "T06",
+      "expected_seconds": 400,
+      "expected_usd": 0.085,
+      "timestamp": "2026-12-03T09:55:59.874864+00:00"
+    },
+    {
+      "available_seconds": 1914.4,
+      "available_usd": 0.46115824,
+      "case": "T07",
+      "expected_seconds": 400,
+      "expected_usd": 0.085,
+      "timestamp": "2026-12-03T09:56:29.775918+00:00"
+    }
+  ],
+  "baseline_counts": {
+    "correct": 4,
+    "incorrect": 2,
+    "not_started": 1,
+    "unknown": 1
+  },
+  "by_account": {
+    "A": {
+      "cap_usd": 0.7,
+      "http": 96,
+      "known_usd": 0.302003442,
+      "unsettled_usd": 0.0
+    },
+    "C": {
+      "cap_usd": 0.3,
+      "http": 20,
+      "known_usd": 0.028939272,
+      "unsettled_usd": 0.0
+    }
+  },
+  "clock_scope": "preflight to report snapshot; Git publication verified separately",
+  "collection_stop": "reserve_success_and_failure_targets_met",
+  "core": 6,
+  "currency": "USD",
+  "elapsed_to_report_snapshot_seconds": 3208.981,
+  "final_exposure_upper_usd": 0.330942714,
+  "hard_cap_usd": 1.0,
+  "http_by_purpose": {
+    "actor": 102,
+    "format": 1,
+    "judge": 6,
+    "model_inventory": 1,
+    "terminal": 6
+  },
+  "known_usd": 0.330942714,
+  "local_compute_storage_and_network": "not priced",
+  "max_observed_spent_plus_new_hold": 0.501391434,
+  "model_http_attempts": 116,
+  "model_http_cap": 470,
+  "net_local": 0,
+  "pair_transitions": {
+    "correct_to_correct": 1,
+    "correct_to_incorrect": 0,
+    "incorrect_to_correct": 0,
+    "incorrect_to_incorrect": 1,
+    "unknown": 1
+  },
+  "phases_utc": {
+    "0": {
+      "end": "2026-12-03T09:33:24.131695+00:00",
+      "seconds": 528.132,
+      "start": "2026-12-03T09:24:36+00:00"
+    },
+    "A": {
+      "deadline": "2026-12-03T10:28:24.131705+00:00",
+      "end": "2026-12-03T10:04:07.156805+00:00",
+      "seconds": 1843.025,
+      "start": "2026-12-03T09:33:24.131695+00:00"
+    },
+    "B": {
+      "deadline": "2026-12-03T10:12:07.156805+00:00",
+      "end": "2026-12-03T10:09:22.535713+00:00",
+      "seconds": 315.379,
+      "start": "2026-12-03T10:04:07.156805+00:00"
+    },
+    "C": {
+      "deadline": "2026-12-03T10:48:24.131697+00:00",
+      "end": "2026-12-03T10:14:41.482428+00:00",
+      "seconds": 318.947,
+      "start": "2026-12-03T10:09:22.535713+00:00"
+    },
+    "D_to_report_snapshot": {
+      "end": "2026-12-03T10:18:04.980963+00:00",
+      "seconds": 203.499,
+      "start": "2026-12-03T10:14:41.482428+00:00"
+    },
+    "item_truncation_queue_pause": {
+      "end": "2026-12-03T09:40:03.961206+00:00",
+      "reason": "truncated_model_output",
+      "recovery": "same queue, no resampling or additional output budget",
+      "seconds": 151.245,
+      "start": "2026-12-03T09:37:32.716023+00:00"
+    }
+  },
+  "planned_local_pairs": 3,
+  "planned_queue": 8,
+  "repair_stop": "frozen_plan_exhausted",
+  "reserve": 2,
+  "search_attempts": 170,
+  "search_by_purpose": {
+    "actor": 165,
+    "calibration": 3,
+    "local_alternative": 2
+  },
+  "search_cap": 470,
+  "unsettled_reservations_usd": 0.0,
+  "usage": {
+    "completion_tokens": 124589,
+    "prompt_cache_hit_tokens": 4987008,
+    "prompt_cache_miss_tokens": 727783,
+    "prompt_tokens": 5714791,
+    "total_tokens": 5839380
+  },
+  "valid_local_pairs": 2
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "assessment": {
+      "new_windows": 4,
+      "note": "第 4 位的一篇制作访谈明确把一名摄影指导、其摄影长片首作、片名和导演连起来。前两位讲演员初登银幕。没有窗口把这位导演与题定学校相连，也没有把片内演员与题定电视剧相连。",
+      "rank": 4,
+      "target_relation": "unconfirmed",
+      "typed_relation": true
+    },
+    "base_prefix_sha256": "eb2d52cd3a1b43fd9ee8ce19f875ac3fe054fddb85fe448f438404bff7f4cd7e",
+    "blind_notes_sha256": "9bfcff0bddcd72c080bdcbdf7d125c942de45b5f0c96373877066f8969449fa5",
+    "blinded_review_utc": "2026-12-03T10:11:17.956455+00:00",
+    "case": "T03",
+    "mapping_commitment": "8686b4910af54943e52b6775624b1ab449c57ed3fac5a08c493a424fa870fa69",
+    "new_real_searches": 1,
+    "packet": "1",
+    "primary_fact": "新增能把具体电影与摄影指导首部电影联系起来的可见依据；另记能否再连到男演员和剧名。",
+    "query_sha256": "0b15e7f3fbf3583062794fb983ebcf54547069c250917a3589b05dd88f5191ab",
+    "read_before_mapping": true,
+    "source_receipt": "T03-single-alt",
+    "variant": "frozen_alternative",
+    "windows": [
+      {
+        "already_in_prefix": false,
+        "rank": 1,
+        "window_sha256": "e837cdff2483ce2b220e44bdb05da15e990307351cebcfd9559ce5922237db0f"
+      },
+      {
+        "already_in_prefix": false,
+        "rank": 2,
+        "window_sha256": "135fea68dc8c915461d39078ae4184bd1bf0d42444f831b56a225c58f95754ae"
+      },
+      {
+        "already_in_prefix": false,
+        "rank": 3,
+        "window_sha256": "192ce83102785dfd6b79dbc9224c70e5f3e333a0b374dd29e352fdd6310e4969"
+      },
+      {
+        "already_in_prefix": false,
+        "rank": 4,
+        "window_sha256": "f3a3f0277bf5bd7d6a20bca79d3f5b7c2f0c0cb21ddf0ff3a8b263604cd22a47"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 5,
+        "window_sha256": "d45beba6b1fefb84f6535312814da86790a845169b167008bd6471733904a4f1"
+      }
+    ]
+  },
+  {
+    "assessment": {
+      "new_windows": 0,
+      "note": "首位仍是校友政治人物名单。五个位置皆已见，没有电影和摄影首作的直接连接。",
+      "rank": 1,
+      "target_relation": "unconfirmed",
+      "typed_relation": false
+    },
+    "base_prefix_sha256": "eb2d52cd3a1b43fd9ee8ce19f875ac3fe054fddb85fe448f438404bff7f4cd7e",
+    "blind_notes_sha256": "9bfcff0bddcd72c080bdcbdf7d125c942de45b5f0c96373877066f8969449fa5",
+    "blinded_review_utc": "2026-12-03T10:11:17.956455+00:00",
+    "case": "T03",
+    "mapping_commitment": "8686b4910af54943e52b6775624b1ab449c57ed3fac5a08c493a424fa870fa69",
+    "new_real_searches": 0,
+    "packet": "2",
+    "primary_fact": "新增能把具体电影与摄影指导首部电影联系起来的可见依据；另记能否再连到男演员和剧名。",
+    "query_sha256": "3e3abdfbda8fcd138c288ebb9cdecaecf81748b26f7674125a94c35ca7d75b80",
+    "read_before_mapping": true,
+    "source_receipt": "T03-O-s11",
+    "variant": "actual_original",
+    "windows": [
+      {
+        "already_in_prefix": true,
+        "rank": 1,
+        "window_sha256": "6714b60c0a5f97c5c4adb88025ee5143d5f99bc7c342843568fe8cac27cf1336"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 2,
+        "window_sha256": "c9c20ca2512827630d1b82568ec5480823bdbc6ac8baf4a24f3c1ad08a0b93fc"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 3,
+        "window_sha256": "51d4fb3954d2e208e99630a43cb1a0f1f304dc84c247d8f4d5ef9378b9bd6b82"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 4,
+        "window_sha256": "03df73090b29d4d9dca1b19453cc006205043bb43eec5db48886f57ca757df30"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 5,
+        "window_sha256": "11ae124fbe49a347e9ce9a718841b41a790de3a0fea9b0358a6bb95ecf8aac81"
+      }
+    ]
+  },
+  {
+    "assessment": {
+      "new_windows": 0,
+      "note": "五个窗口都已见，首位调查题头加网站导航，其他资料讲现象及例子，没有知晓比例。",
+      "rank": 1,
+      "target_relation": "absent",
+      "typed_relation": false
+    },
+    "base_prefix_sha256": "0e8b2c1ddf93ab0652645451e581da59c89520e5afc3cfb4bf382c06c9aa17f0",
+    "blind_notes_sha256": "d3a1f5ba33d75df0a1fa9e29f7f74dd7d0fe893e6b0f45fdab9c12fbc46a1f92",
+    "blinded_review_utc": "2026-12-03T10:13:58.077732+00:00",
+    "case": "T07",
+    "mapping_commitment": "8002ed4630175532a8413d3d29a1941e3adba5dd8b948b77e7304a61e2c465c4",
+    "new_real_searches": 0,
+    "packet": "1",
+    "primary_fact": "新窗口直接给出美国受访者知晓该现象的比例，数字和测量问题均可读。",
+    "query_sha256": "4becbbae8aba7b23196ec6830bcf90c269751a8c092f4f24330c84f512cb5ee1",
+    "read_before_mapping": true,
+    "source_receipt": "T07-O-s04",
+    "variant": "actual_original",
+    "windows": [
+      {
+        "already_in_prefix": true,
+        "rank": 1,
+        "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 2,
+        "window_sha256": "77462f48d8e0a9bf5ac22909903c0976b460c600bba297c08b5c53370af875c4"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 3,
+        "window_sha256": "863a365a9888eb283e6d89956c076099b8015e254c7fcf79ad247bd9e5fab698"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 4,
+        "window_sha256": "b66604d86f589e09181376e88525c41015493c92e223f9cdb62a6cca159891b4"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 5,
+        "window_sha256": "e1174de004aa866a13cd7c00fc38c89938c920f5a41e39700721103a83b3b9f2"
+      }
+    ]
+  },
+  {
+    "assessment": {
+      "new_windows": 0,
+      "note": "五个窗口都已见，首位仍是相同窗口，其他结果包含现象和示例。没有百分比与受访人群的联合陈述。",
+      "rank": 1,
+      "target_relation": "absent",
+      "typed_relation": false
+    },
+    "base_prefix_sha256": "0e8b2c1ddf93ab0652645451e581da59c89520e5afc3cfb4bf382c06c9aa17f0",
+    "blind_notes_sha256": "d3a1f5ba33d75df0a1fa9e29f7f74dd7d0fe893e6b0f45fdab9c12fbc46a1f92",
+    "blinded_review_utc": "2026-12-03T10:13:58.077732+00:00",
+    "case": "T07",
+    "mapping_commitment": "8002ed4630175532a8413d3d29a1941e3adba5dd8b948b77e7304a61e2c465c4",
+    "new_real_searches": 1,
+    "packet": "2",
+    "primary_fact": "新窗口直接给出美国受访者知晓该现象的比例，数字和测量问题均可读。",
+    "query_sha256": "f9b5d0708d186fa67b8388f4b36770ac0cd25ee1c66778c6aadb63dc03e64c08",
+    "read_before_mapping": true,
+    "source_receipt": "T07-single-alt",
+    "variant": "frozen_alternative",
+    "windows": [
+      {
+        "already_in_prefix": true,
+        "rank": 1,
+        "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 2,
+        "window_sha256": "77462f48d8e0a9bf5ac22909903c0976b460c600bba297c08b5c53370af875c4"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 3,
+        "window_sha256": "b66604d86f589e09181376e88525c41015493c92e223f9cdb62a6cca159891b4"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 4,
+        "window_sha256": "aea634d22df5a87764e695e9fc8c3c6cfd0d3d0af0a3d2d13ade35628e6d97ac"
+      },
+      {
+        "already_in_prefix": true,
+        "rank": 5,
+        "window_sha256": "e1174de004aa866a13cd7c00fc38c89938c920f5a41e39700721103a83b3b9f2"
+      }
+    ]
+  }
+]

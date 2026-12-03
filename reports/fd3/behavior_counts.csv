@@ -1,0 +1,6 @@
+first_answer,unique_planned_qids,reviewed_qids,opportunity_qids,observed_behavior_qids,no_opportunity_qids,unknown_opportunity_qids,actual_searches,actual_decisions
+correct,4,2,2,2,0,2,34,22
+incorrect,2,2,2,2,0,0,100,58
+unknown,1,0,0,0,0,1,14,8
+not_started,1,0,0,0,0,1,0,0
+all,8,4,4,4,0,4,148,88

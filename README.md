@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+**FD3 已完成采集并封存。** 原版恢复 50 搜 / 50 轮，在 7 道验证题取得 4 对、2 错、1 次截断。实际从两道错题和一道成功题的同一前缀运行了六条续跑，一组同错、一组同对、一组因终答截断无法判断。两道原版错题均未观察到有据救回。研究中发现一篇被召回 47 次的调查，所求数字始终在模型可见窗口之后。本轮 DeepSeek 费用 US$0.330942714。[FD3 中文报告](reports/fd3/summary.md) · [逐案证据](reports/fd3/qualitative_cases.md) · [研究取舍](reports/fd3/research_candidates.md) · [复核说明](reports/fd3/README.md)
+
+## FD2 历史结果
+
 **FD2 已完成。** 用原版 Qwen3-Embedding-8B 实际执行 FD1 的四条查询。三条点名查询找到了同一篇独立职业报道，四条均未补上指定的亲属任职、童年参演或特定时期的职务。随后在同样三道开发题上从头运行原版 FINDER 与加一条临时查证提醒的版本。两版均答对三题，各搜了 36 次与 33 次。身份有据之后，三题的解释仍各有未查实的细节。六条轨迹及评分已封存，DeepSeek 费用共 US$0.143473092。[FD2 中文报告](reports/fd2/summary.md) · [逐题案例](reports/fd2/qualitative_cases.md) · [复核说明与上游归属](reports/fd2/README.md) · [费用账本](reports/fd2/cost_summary.json)
 
 ## FD1 历史结果
