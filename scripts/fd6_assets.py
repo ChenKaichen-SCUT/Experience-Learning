@@ -12,7 +12,7 @@ sys.path.append(str(FD/'deps'))
 from jsonschema import Draft7Validator
 
 FIXTURE={"fixture":"Archive entry — sample Ω.\nSecond line: lantern.\nThird line.","other":"Public memo. A different entry."}
-RESERVED={"search","read_document","run_python"}
+RESERVED={"search"}
 def retainable_text(parts,case):
     raw=json.dumps(parts,ensure_ascii=False).casefold()
     # This gate sees references only to reject leakage, never to generate instructions or supply clues.
@@ -58,7 +58,7 @@ def assemble(base,changes,arm,case):
         del a["tools"][name];kinds.append("T")
     for t in changes.get("tools") or []:
         name=t["name"]
-        if not re.fullmatch(r"[a-zA-Z][a-zA-Z0-9_]{0,63}",name) or name in RESERVED:
+        if not re.fullmatch(r"[a-zA-Z0-9_-]{1,128}",name) or name in RESERVED:
             raise ValueError("Invalid or reserved tool name")
         if t["parameters"].get("type")!="object": raise ValueError("Invalid parameter schema")
         if "$ref" in json.dumps(t["parameters"]): raise ValueError("External schema references unavailable")

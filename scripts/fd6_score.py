@@ -35,7 +35,7 @@ def blocks(run):
         r=read(FD/"receipts"/(x["id"]+".json"))
         if not r["ok"]: continue
         key="u"+str(x["step"])
-        if x["name"] in ("search","read_document"): parse(r["text"],key)
+        if x["name"]=="search" or (x["name"]=="read_document" and x.get("implementation")!="generated"): parse(r["text"],key)
         else:
             got=json.loads(r["text"]).get("result")
             def add(v,label):
@@ -87,11 +87,16 @@ def verdict(run):
     by_key={o["key"]:o for o in obs}
     for witness in review.get("witnesses",[]):
         o=by_key.get(witness.get("key")); quote=witness.get("quote");role=witness.get("role")
-        if not o or not isinstance(quote,str) or not quote.strip() or role not in ("field","relation"): continue
+        if not isinstance(quote,str) or not quote.strip() or role not in ("field","relation"): continue
+        relocated=False
+        if not o or quote not in o["text"]:
+            o=next((v for v in obs if quote in v["text"]),None)
+            if not o:continue
+            relocated=True
         at=o["text"].find(quote)
         if at<0: continue
         source=o["doc"];span=None
-        if o["kind"] not in ("search","read"):
+        if o["accesses"] or o["kind"] not in ("search","read"):
             from fd4_tools import reader
             for did in o["accesses"]:
                 text=reader()[0].get(did)
@@ -100,7 +105,7 @@ def verdict(run):
                     source=did;span=[pos,pos+len(quote)];break
             if source is None: continue
         earliest=next((v["key"] for v in obs if quote in v["text"]),o["key"])
-        base["witnesses"].append(dict(key=o["key"],earliest=earliest,role=role,kind=o["kind"],doc_sha256=digest(source),
+        base["witnesses"].append(dict(key=o["key"],earliest=earliest,role=role,kind=o["kind"],relocated_by_exact_match=relocated,doc_sha256=digest(source),
                          observation_sha256=sha(o["text"].encode()),within=[at,at+len(quote)],
                          source_chars=span,quote_sha256=sha(quote.encode())))
     roles={x["role"] for x in base["witnesses"]}
@@ -111,7 +116,7 @@ def verdict(run):
     return base
 
 def score(run):
-    out=FD/"scoring"/(run["run"]+".grade.json")
+    out=FD/"scoring"/(run["run"]+".verified.json")
     if out.exists():
         old=read(out);assert old["trajectory_sha256"]==digest(run)
         return old

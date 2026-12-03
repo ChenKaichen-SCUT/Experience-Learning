@@ -1,7 +1,7 @@
 """Resume only completed logical stages, without opening held material during learning."""
 import asyncio
 from fd6_paths import FD,LEARN,read
-from fd6_learn import main as learn
+from fd6_resume_learning import resolved_learning as learn
 from fd6_score import scored
 from fd6_evaluate import transfer,evaluate
 

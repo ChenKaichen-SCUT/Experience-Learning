@@ -37,7 +37,8 @@ def schema_for(base,arm,assets):
     menus=list(base)
     if arm=="P": menus.append(PYTHON)
     if arm=="H" and READ not in menus: menus.append(READ)
-    menus.extend(tool_schema(t) for t in assets["tools"].values())
+    inherited={m["function"]["name"] for m in menus}
+    menus.extend(tool_schema(t) for t in assets["tools"].values() if t["name"] not in inherited)
     names=[x["function"]["name"] for x in menus]
     if len(set(names))!=len(names): raise ValueError("Overlapping menu")
     return menus
@@ -152,6 +153,9 @@ class Run:
         self.ops=[];self.decisions=[];self.routes=[];self.denials=[];self.last_choice={}
     async def operate(self,name,args,tool_id,seen):
         self.used+=1; ident=self.id+f"-u{self.used:02d}"; path=FD/"receipts"/(ident+".json")
+        inherited={x["function"]["name"] for x in self.base["schemas"]}
+        impl=("search" if name=="search" else "reference_or_inherited_read" if name=="read_document" and
+              (self.arm=="H" or name in inherited) else "transient_python" if name=="run_python" and self.arm=="P" else "generated")
         request=dict(name=name,args=args,call_id=tool_id,seen_sha256=digest(sorted(seen)))
         if path.exists():
             rec=read(path)
@@ -165,7 +169,7 @@ class Run:
                     if not isinstance(args.get("query"),str) or not args["query"].strip():
                         raise ValueError("Empty query")
                     rec.update(await retrieve(self.mcp,args["query"]))
-                elif name=="read_document":
+                elif impl=="reference_or_inherited_read":
                     did=args.get("docid"); page=args.get("page",0)
                     if did not in seen: raise ValueError("Document not visible to this task")
                     corpus,tok=reader(); source=corpus.get(did)
@@ -174,7 +178,7 @@ class Run:
                                ranges=[dict(doc=did,chars=span,sha256=sha(part.encode()))],tokens=ts,
                                accesses=[dict(id=did,allowed=True,source_sha256=sha(source.encode()))])
                 else:
-                    code,arguments=(args.get("code"),args.get("arguments",{})) if name=="run_python" else (self.assets["tools"][name]["code"],args)
+                    code,arguments=(args.get("code"),args.get("arguments",{})) if impl=="transient_python" else (self.assets["tools"][name]["code"],args)
                     w=await asyncio.to_thread(execute,code,arguments,seen,lambda did: reader()[0].get(did))
                     value={k:v for k,v in w.items() if k in ("result","error")}
                     rec.update(text=json.dumps(value,ensure_ascii=False,separators=(",",":")),ok="error" not in value,
@@ -188,7 +192,10 @@ class Run:
         public=dict(id=ident,**self.meta,turn=self.turn,step=self.used,name=name,ok=rec["ok"],call_sha256=digest(tool_id),
                     args_sha256=digest(args),visible_sha256=sha(rec["text"].encode()),receipt_sha256=digest(rec),
                     seconds=rec["seconds"],accesses=len(rec.get("accesses",[])),source_spans=len(rec.get("ranges",[])))
-        immutable(FD/"ops"/(ident+".json"),public)
+        op_path=FD/"ops"/(ident+".json")
+        if not op_path.exists() or "implementation" in read(op_path):
+            public["implementation"]=impl
+        immutable(op_path,public)
         self.ops.append(public)
         return rec
     async def go(self):

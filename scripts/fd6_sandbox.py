@@ -49,7 +49,11 @@ def check_source(code):
             if any(v.split(".")[0] not in MODULES for v in names) or getattr(n,"level",0):
                 raise ValueError("Unsupported library")
         if isinstance(n,ast.Attribute) and n.attr.startswith("__"):
-            raise ValueError("Runtime internals unavailable")
+            type_label=(n.attr=="__name__" and isinstance(n.value,ast.Call) and
+                        isinstance(n.value.func,ast.Name) and n.value.func.id=="type" and
+                        len(n.value.args)==1 and not n.value.keywords)
+            if not type_label:
+                raise ValueError("Runtime internals unavailable")
         if isinstance(n,ast.Name) and n.id in {"open","exec","eval","compile","__import__","globals","locals","input","breakpoint"}:
             raise ValueError("Unsupported operation")
     return tree

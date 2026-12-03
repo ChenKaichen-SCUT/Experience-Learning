@@ -8,7 +8,7 @@ def frozen():
     lock=read(P/"asset_freeze.json")
     assets={"O":EMPTY,"P":EMPTY,"H":EMPTY}
     for a in "ABC":
-        asset=read(FD/"assets"/(a+"-T02.json"))["assets"]
+        asset=read(FD/"final_assets"/(a+"-T02.json"))["assets"]
         assert digest(asset)==lock["arm_sha256"][a]
         assets[a]=asset
     return assets

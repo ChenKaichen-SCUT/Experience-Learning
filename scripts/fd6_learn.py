@@ -60,7 +60,7 @@ def contract_fixed(r):
 
 def improvement(c,g,o,og,kinds):
     if "T" in kinds:
-        new_calls=[x for x in c["ops"] if x["name"] not in ("search","read_document") and x["ok"]]
+        new_calls=[x for x in c["ops"] if (x.get("implementation")=="generated" or x["name"] not in ("search","read_document")) and x["ok"]]
         if not new_calls:
             return None
     if "W" in kinds and contract_fixed(c) and not contract_fixed(o):
