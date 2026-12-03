@@ -1,0 +1,34 @@
+{
+  "stage": "FD0",
+  "questions": [
+    "各模型在同一评估集上还剩哪些失败，分别占多少？",
+    "同题更换方法后，哪些共同失败，哪些至少有一次判对？",
+    "作者对轨迹的文字解释中，有哪些可以区分的状态、动作和后果反复出现？",
+    "原有固定骨架及学习条目是否写明对应的前提、动作和例外？",
+    "哪些小规模验证可能区分竞争解释，哪些问题还缺证据？"
+  ],
+  "primary_model": "deepseek",
+  "reference_models": ["gptoss", "qwen36_35b"],
+  "unlabeled_model": "qwen35_9b",
+  "baselines": ["vanilla", "ace", "hiexp"],
+  "unit": "每个模型、方法、评估题；不把跨模型同题合并为独立样本",
+  "families": ["SR", "EM", "EG", "PC", "CH", "IP"],
+  "unknown_rule": "缺少分类仍计入明确判错。冲突重复用 UNKNOWN，保留新代码；缺题、缺评测与未标注不得用正确补齐。",
+  "denominators": ["已核对的630题评估集", "配置内全部已知判错题", "方法与模型内已分类及未分类经验总数"],
+  "verification": "从官方题库仅读取 query_id。按固定提交的划分代码核对集合、记录数、同目录汇总、论文原始准确率，并对照论文配对。对账逐配置判断；无法确定的配置只报告失败集合差异，不以差额补题。",
+  "pairing": "同模型按字符串 query_id 匹配。核实后四格为旧错新对、旧对新错、均错、均对；否则仅发布两个差集和交集。每格及分类转移保留原始整数。",
+  "sample": {
+    "seed": 20261202,
+    "order": "ascending SHA256(UTF8(seed|model|method|query_id)); break ties by query_id",
+    "primary": "DeepSeek FINDER 残余最多的三个类别，每类至多10题；类别同数按缩写排序",
+    "supplement": "去除已抽题后，按相同哈希顺序，先抽至多6个 Vanilla 成功/FINDER失败，再抽至多6个四法共同失败。未核实配对时只用标签集合命名。",
+    "reference": "另两个模型各从残余最多的一类按同一顺序抽至多4题，单独描述，可有跨模型重复题",
+    "open_coding": "若存在逐题理由，从主样本按类轮流取前12条开放编码，冻结子类后核对其余；每题一个主要子类或未知。补充样本不外推。",
+    "self_check": "若存在可读解释，按固定哈希顺序重读至少8条，包含支持、邻近和未知，记录分歧。",
+    "stop": "逐题理由全无或均不可用时，终止行为编码。发布空案例表、可读性分母和停止原因。严禁以经验条目的说明代替轨迹理由。"
+  },
+  "evidence": "区分全量标签、标注叙述、真实轨迹与干预。无逐题理由时仍可描述配对与手册的文本覆盖，不能指定实际行为根因。",
+  "budget": {"new_model_calls": 0, "new_model_tokens": 0, "new_api_cost_usd": 0, "target_minutes": 30, "exception_deadline_minutes": 45},
+  "privacy": "原始文字、原始题号、单题映射和轨迹不发布。测试汇总仅用于研究动机，后续验证独立选题。",
+  "next_stage_authorized": false
+}
