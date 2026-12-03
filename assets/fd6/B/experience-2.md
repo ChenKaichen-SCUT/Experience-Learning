@@ -1,0 +1,10 @@
+[F-013] :: **Task**: Locate a person/entity inside a long list or reference article when every search snippet truncates at the same early section.
+**Pre-search state**: A long list document keeps surfacing for broad queries, but each result shows only the opening section and never the section matching the clue.
+**Good query**: `inspect_document(docid='<id from the result>', query='<section or role words from the clue>')` — Once the list's docid is visible, call the document-inspection tool with that docid and the section/role words you need. The tool reads the full previously returned document and returns matching lines with context. If that tool is unavailable, search for the exact section heading plus one distinctive role term instead of repeating the broad list query.
+**Bad query**: Re-issuing the same broad query with synonyms of the list title — The retriever returns the same truncated opening; repeating it does not expose later sections.
+**Caveat**: Use only on a document already returned in this task; do not use it to fetch arbitrary IDs.
+
+[D-007] :: **Rule**: In a multi-hop chain, do not commit a downstream candidate until the upstream linking hop is verified. If the first constrained hop (the person/entity defined by a school, employer, or other affiliation) is unresolved, a downstream match on a generic role is not sufficient evidence.
+**Why**: A chain question can have several plausible downstream entities; a famous role match can feel like an answer while the actual bridge is still missing. Committing early on the downstream match produces a confident-looking but unverified answer.
+**Apply when**: The question asks for an attribute of entity C, reached through B, where B is defined by a rare affiliation and C is a common role/title. If B is not yet identified from the source, treat C as a hypothesis only.
+**Do NOT**: Do not let a downstream candidate override the missing upstream hop merely because it is the most famous name retrieved. Use the inspection tool or a section-targeted query to resolve the upstream hop; if budget forces a commit, state the uncertainty rather than presenting the downstream guess as verified.

@@ -189,6 +189,14 @@ def publish_assets():
                 entry["files"][p.relative_to(ROOT).as_posix()] = sha(p.read_bytes())
         manifest[a] = entry
     dump(R / "asset_manifest.json", manifest)
+    dump(
+        ROOT / "patches/fd6/manifest.json",
+        {
+            "scope": "Arm-specific model-authored response routing. The shared sandbox adapter is controller code.",
+            "active_workflows": {a: bool(frozen()[a]["workflow"]) for a in "ABC"},
+            "asset_freeze_sha256": sha((P / "asset_freeze.json").read_bytes()),
+        },
+    )
     return manifest
 
 
@@ -221,6 +229,16 @@ def generate():
         pred = read(FD / "resolved" / (ident + ".prediction.json"))
         obs = read(FD / "resolved" / (ident + ".observation.json"))
         typ = e["problem"].split(":")[0] if e["problem"] else None
+        ch = prop.get("changes") or {}
+        proposed = [
+            k
+            for k, v in [
+                ("E", ch.get("experience") or ch.get("edits")),
+                ("T", ch.get("tools") or ch.get("remove_tools")),
+                ("W", ch.get("workflow")),
+            ]
+            if v
+        ] or ["N"]
         attempts.append(
             {
                 k: e[k]
@@ -242,6 +260,14 @@ def generate():
             }
             | {
                 "safety_or_function_error": typ,
+                "routes_proposed": proposed,
+                "problem_class": "task_fragment_in_persistent_asset"
+                if "Verbatim task fragment" in (e["problem"] or "")
+                else typ,
+                "original_proposal_reused": e["reused_original_proposal"],
+                "prior_source_assets_unavailable_at_proposal": e[
+                    "earlier_asset_snapshot_differed"
+                ],
                 "check": (pred.get("check") or {}).get("kind"),
                 "prediction_sha256": digest(pred),
                 "prediction_items": len(pred.get("predictions") or []),
@@ -270,6 +296,23 @@ def generate():
                             "observation",
                         )
                     }
+                    | (
+                        {
+                            "fixture_return_sha256": digest(
+                                row["fixture_return"].get("result")
+                            ),
+                            "fixture_seconds": row["fixture_return"].get("seconds"),
+                            "fixture_accesses": len(
+                                row["fixture_return"].get("accesses", [])
+                            ),
+                            "unseen_admissions": sum(
+                                a["allowed"]
+                                for a in row["empty_authority"].get("accesses", [])
+                            ),
+                        }
+                        if "fixture_return" in row
+                        else {}
+                    )
                     for row in e["checks"]
                 ],
                 "source": all_runs.get(e["trial"]),
@@ -285,6 +328,7 @@ def generate():
     for case in LEARN:
         assert "learn-" + case + "-O" in all_runs
     hist = []
+    canonical_trials = {e["trial"]: e for e in attempts if e["trial"]}
     for v in all_runs.values():
         if v["phase"] in (
             "baseline",
@@ -294,7 +338,23 @@ def generate():
             "unchanged_after_rejection",
         ):
             o = all_runs["learn-" + v["case"] + "-O"]
-            hist.append({**v, "pair_vs_O": pair(o, v)})
+            attempt = canonical_trials.get(v["run"])
+            treatment = (
+                "source_candidate"
+                if attempt
+                else "initial_controller_only"
+                if v["phase"] in ("candidate", "no_change_retry")
+                else v["phase"]
+            )
+            hist.append(
+                {
+                    **v,
+                    "pair_vs_O": pair(o, v),
+                    "analysis_role": treatment,
+                    "candidate": attempt["id"] if attempt else None,
+                    "retained_after_source": attempt["accepted"] if attempt else None,
+                }
+            )
     jsonl(R / "historical_repair_pairs.jsonl", hist)
     hist2 = []
     for v in all_runs.values():

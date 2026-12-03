@@ -105,6 +105,7 @@ def main():
 
         generate()
     elif stage == "verify":
+        from fd6_design import audit as design_checks
         from fd6_verify import authenticated
 
         counts = authenticated()
@@ -112,6 +113,7 @@ def main():
             R / "engineering_checks.json",
             {
                 "receipts": counts,
+                "design": design_checks(),
                 "prior_files": read(P / "prior_files.lock.json"),
                 "retriever": read(FD / "system/ready.json"),
                 "provider": read(FD / "system/format.json"),

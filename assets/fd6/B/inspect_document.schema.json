@@ -1,0 +1,31 @@
+{
+  "description": "Search within a previously returned document by its docid and return matching lines with context. Use when a search snippet is truncated and the needed section appears later in a long list, reference article, or biography. This does not perform a new search and only accepts docids already returned in this task.",
+  "name": "inspect_document",
+  "parameters": {
+    "properties": {
+      "context_lines": {
+        "default": 1,
+        "description": "Number of surrounding lines to include with each match (0-3, default 1).",
+        "type": "integer"
+      },
+      "docid": {
+        "description": "The docid of a document already returned by the search tool.",
+        "type": "string"
+      },
+      "max_matches": {
+        "default": 20,
+        "description": "Maximum number of matching regions to return (1-50, default 20).",
+        "type": "integer"
+      },
+      "query": {
+        "description": "Section headings, role words, or other keywords to find inside the document. Use a short phrase, not a boolean expression.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "docid",
+      "query"
+    ],
+    "type": "object"
+  }
+}

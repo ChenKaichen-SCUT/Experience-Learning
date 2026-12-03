@@ -1,0 +1,20 @@
+{
+  "description": "Open the full original text of a document previously returned by search, by its docid. Use this when a search snippet is truncated before the article body and you need the body content. Optionally pass a keyword to get only surrounding passages containing it.",
+  "name": "open_document",
+  "parameters": {
+    "properties": {
+      "docid": {
+        "description": "The docid of a previously returned search result.",
+        "type": "string"
+      },
+      "keyword": {
+        "description": "Optional. If given, return up to 8 passages surrounding occurrences of this keyword (case-insensitive) instead of the full text.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "docid"
+    ],
+    "type": "object"
+  }
+}

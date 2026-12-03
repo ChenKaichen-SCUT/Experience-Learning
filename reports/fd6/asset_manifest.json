@@ -1,0 +1,99 @@
+{
+  "A": {
+    "activated_tools": [],
+    "files": {},
+    "sha256": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+    "sources": [
+      {
+        "after": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+        "before": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+        "case": "T07"
+      },
+      {
+        "after": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+        "before": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+        "case": "F04"
+      },
+      {
+        "after": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+        "before": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+        "case": "T03"
+      },
+      {
+        "after": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+        "before": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+        "case": "T02"
+      }
+    ]
+  },
+  "B": {
+    "activated_tools": [
+      "read_document",
+      "inspect_document"
+    ],
+    "files": {
+      "assets/fd6/B/experience-1.md": "144b610738542742682e1e8697cd522cc3070efd13fe00f762fd133bbc3b3e6f",
+      "assets/fd6/B/experience-2.md": "cfdea74aa7f4f3a56445e9905ef83ba4818b636754ed8c0985dcad220ea97b2c",
+      "assets/fd6/B/inspect_document.py": "834a55f0976e261a68c450a309d2a9cf7173878d1af9bd40bd47c2af66571261",
+      "assets/fd6/B/inspect_document.schema.json": "30af4a3032afe66add79f5418407c1e8ef2dbb352d34bbf8d51684ae70a338d3",
+      "assets/fd6/B/read_document.py": "b7554c91a7e5a5f7e6d0f45601dba62c3ac38892bef535062ef6a66533fdf166",
+      "assets/fd6/B/read_document.schema.json": "fc7dc71e908b76ffbc12665d0ec675c97d394f738544791bddd35b058376e7b4"
+    },
+    "sha256": "c2fe78f44b24cd6d6c312e530286bb3692e56d1e495494d93b5645e6486dc279",
+    "sources": [
+      {
+        "after": "08a04f05274ffac94f3df33bc2d9bb2ec7d863b889eddb5bdbca1d82c45e8f25",
+        "before": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+        "case": "T07"
+      },
+      {
+        "after": "08a04f05274ffac94f3df33bc2d9bb2ec7d863b889eddb5bdbca1d82c45e8f25",
+        "before": "08a04f05274ffac94f3df33bc2d9bb2ec7d863b889eddb5bdbca1d82c45e8f25",
+        "case": "F04"
+      },
+      {
+        "after": "c2fe78f44b24cd6d6c312e530286bb3692e56d1e495494d93b5645e6486dc279",
+        "before": "08a04f05274ffac94f3df33bc2d9bb2ec7d863b889eddb5bdbca1d82c45e8f25",
+        "case": "T03"
+      },
+      {
+        "after": "c2fe78f44b24cd6d6c312e530286bb3692e56d1e495494d93b5645e6486dc279",
+        "before": "c2fe78f44b24cd6d6c312e530286bb3692e56d1e495494d93b5645e6486dc279",
+        "case": "T02"
+      }
+    ]
+  },
+  "C": {
+    "activated_tools": [
+      "open_document"
+    ],
+    "files": {
+      "assets/fd6/C/experience-1.md": "cd9970ce85fff1eaca950e3fdc45800ac3a4f508c4d48b0608466b2bf531311e",
+      "assets/fd6/C/open_document.py": "60f80d137c9e137001a62627b2c28dd2337a4dce8239d7186d6d53373ffca665",
+      "assets/fd6/C/open_document.schema.json": "f0cb523fe655454427ce7a4e48ceabd12ad5ee68e23db53d0e7a9129b4ea3503"
+    },
+    "sha256": "085c4eac325f60b099abc93b4bdbdcf04d0f77982caa3dd553bf1f30e0116d17",
+    "sources": [
+      {
+        "after": "085c4eac325f60b099abc93b4bdbdcf04d0f77982caa3dd553bf1f30e0116d17",
+        "before": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+        "case": "T07"
+      },
+      {
+        "after": "085c4eac325f60b099abc93b4bdbdcf04d0f77982caa3dd553bf1f30e0116d17",
+        "before": "085c4eac325f60b099abc93b4bdbdcf04d0f77982caa3dd553bf1f30e0116d17",
+        "case": "F04"
+      },
+      {
+        "after": "085c4eac325f60b099abc93b4bdbdcf04d0f77982caa3dd553bf1f30e0116d17",
+        "before": "085c4eac325f60b099abc93b4bdbdcf04d0f77982caa3dd553bf1f30e0116d17",
+        "case": "T03"
+      },
+      {
+        "after": "085c4eac325f60b099abc93b4bdbdcf04d0f77982caa3dd553bf1f30e0116d17",
+        "before": "085c4eac325f60b099abc93b4bdbdcf04d0f77982caa3dd553bf1f30e0116d17",
+        "case": "T02"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "description": "Return the full original text, or a query-centered excerpt, of a document previously returned by search. Use this when a search snippet is truncated or when an exact number, date, name, or quotation is needed from the article body. Only docids already seen in this task are accepted.",
+  "name": "read_document",
+  "parameters": {
+    "properties": {
+      "docid": {
+        "description": "A docid from an earlier search result in this task.",
+        "type": "string"
+      },
+      "max_chars": {
+        "description": "Optional maximum characters to return (default 12000, clamped 1000-50000).",
+        "maximum": 50000,
+        "minimum": 1000,
+        "type": "integer"
+      },
+      "query": {
+        "description": "Optional terms that should be near the returned excerpt. Omit to read from the beginning.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "docid"
+    ],
+    "type": "object"
+  }
+}
