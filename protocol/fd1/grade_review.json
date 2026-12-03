@@ -1,0 +1,98 @@
+{
+  "S03-gpt5": [
+    "incorrect",
+    "compound_answer_one_correct_component_conflicting_explicit_count"
+  ],
+  "S03-o3": [
+    "incorrect",
+    "compound_answer_incompatible_count_in_numerals"
+  ],
+  "S06-gpt5": [
+    "incorrect",
+    "different_identifiable_author_in_final_field"
+  ],
+  "S07-o3": [
+    "incorrect",
+    "complete_final_explicitly_declines_to_identify"
+  ],
+  "S09-gpt5": [
+    "incorrect",
+    "different_named_institution_in_final_field"
+  ],
+  "S09-o3": [
+    "incorrect",
+    "complete_final_explicitly_declines_to_name_school"
+  ],
+  "S11-gpt5": [
+    "unknown",
+    "distinct_title_strings_alias_not_verified"
+  ],
+  "S11-o3": [
+    "incorrect",
+    "explicit_no_answer_NA"
+  ],
+  "S12-gpt5": [
+    "incorrect",
+    "different_identifiable_person_in_final_field"
+  ],
+  "S12-o3": [
+    "incorrect",
+    "complete_final_explicitly_declines_to_answer"
+  ],
+  "S13-gpt5": [
+    "incorrect",
+    "explicit_abstention_in_final_field"
+  ],
+  "S16-gpt5": [
+    "incorrect",
+    "different_named_production_in_final_field"
+  ],
+  "S17-gpt5": [
+    "correct",
+    "same_given_and_family_names_with_middle_initial"
+  ],
+  "S17-o3": [
+    "correct",
+    "same_given_and_family_names_with_middle_initial"
+  ],
+  "S18-o3": [
+    "incorrect",
+    "percentage_same_unit_different_numeric_value"
+  ],
+  "S21-gpt5": [
+    "unknown",
+    "alternate_personal_name_identity_unverified"
+  ],
+  "S21-o3": [
+    "unknown",
+    "possible_religious_name_alias_unverified"
+  ],
+  "S23-gpt5": [
+    "correct",
+    "same_quantity_with_equivalent_unit_abbreviation"
+  ],
+  "S23-o3": [
+    "correct",
+    "same_quantity_with_equivalent_unit_abbreviation"
+  ],
+  "S25-gpt5": [
+    "correct",
+    "all_three_components_match_expanded_name_plus_acronym"
+  ],
+  "S25-o3": [
+    "incorrect",
+    "complete_final_explicitly_declines_to_supply_compound_answer"
+  ],
+  "S26-gpt5": [
+    "correct",
+    "identical_date_interval_different_order_of_components"
+  ],
+  "S26-o3": [
+    "correct",
+    "identical_date_interval_extra_context_does_not_change_dates"
+  ],
+  "S27-gpt5": [
+    "incorrect",
+    "explicit_abstention_in_final_field"
+  ]
+}
