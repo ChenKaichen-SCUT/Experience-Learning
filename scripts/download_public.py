@@ -55,13 +55,14 @@ def fetch(url, max_bytes, *, region=None):
 
 def git(*args):
     command = ["git", *args]
-    result = subprocess.run(command, capture_output=True, check=False)
+    # The vendored ACE/AppWorld bundles are unrelated to the FINDER source audit.
+    env = {**os.environ, "GIT_LFS_SKIP_SMUDGE": "1"}
+    result = subprocess.run(command, capture_output=True, env=env, check=False)
     if result.returncode and ("clone" in args or "fetch" in args):
         # Git on Windows can have an obsolete route while public HTTPS requests work.
         # Apply the OS route to this public upstream only, for one retry.
         proxy = requests.utils.get_environ_proxies(UPSTREAM).get("https")
         if proxy:
-            env = os.environ.copy()
             index = int(env.get("GIT_CONFIG_COUNT", "0"))
             env.update(
                 {
@@ -81,7 +82,17 @@ def git(*args):
 def checkout():
     if not (CODE / ".git").is_dir():
         CODE.parent.mkdir(parents=True, exist_ok=True)
-        git("clone", "--depth", "1", "--no-tags", "--no-checkout", UPSTREAM, str(CODE))
+        git(
+            "clone",
+            "--config",
+            "core.longpaths=true",
+            "--depth",
+            "1",
+            "--no-tags",
+            "--no-checkout",
+            UPSTREAM,
+            str(CODE),
+        )
     if git("-C", str(CODE), "remote", "get-url", "origin").decode().strip() != UPSTREAM:
         raise ValueError("Unexpected upstream origin")
     if git("-C", str(CODE), "rev-parse", "HEAD").decode().strip() != FINDER_REV:
