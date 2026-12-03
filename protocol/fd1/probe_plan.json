@@ -1,0 +1,87 @@
+{
+  "arm_order": {
+    "A": [
+      "vanilla",
+      "finder"
+    ],
+    "B": [
+      "finder",
+      "vanilla"
+    ],
+    "C": [
+      "vanilla",
+      "finder"
+    ],
+    "D": [
+      "finder",
+      "vanilla"
+    ]
+  },
+  "blind_assessment": "Inspect actual next-action text under shuffled aliases before mapping to arm; future/gold absent from provider payload. Analyst has previously seen historical outcomes.",
+  "cache_replay": "Only exact byte-identical query and verified identical retrieval configuration; otherwise no reuse.",
+  "choice_reason": "Keep the same low thinking effort and output limit for every arm; approximation to the paper. One search schema plus normal final answer; no live retriever.",
+  "design": "fixed identical foreign prefix within state; full manual versus empty manual; one decision per arm",
+  "endpoint": "https://api.deepseek.com",
+  "limits_source": "protocol/fd1/plan.json",
+  "manual_sha256": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5",
+  "max_tokens": 8192,
+  "models": [
+    "deepseek-flash"
+  ],
+  "peak_utc": "Monday-Friday 01:00–04:00 and 06:00–10:00; timestamps are recorded for each call.",
+  "pricing_usd_per_million": {
+    "offpeak": [
+      0.003,
+      0.15,
+      0.6
+    ],
+    "peak": [
+      0.006,
+      0.3,
+      1.2
+    ]
+  },
+  "reading": "Record every real tool call or direct answer; compare whether it names the visible candidate or verifiably bound relation, whether it asks for a remaining discriminating link, whether any new fact is actually returned. A guess or an inherited entity alone is insufficient.",
+  "reasoning_effort": "low",
+  "selection": "Two opposite-outcome pairs. First shared career-profile window on each V01 side; first appointment/charter search block on each V04 side. Selection for contrasts after retrospective inspection, never an unbiased evaluation.",
+  "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+  "states": [
+    {
+      "after_search": 1,
+      "foreign_prefix": true,
+      "id": "A",
+      "reason": "首个能把候选和职业资历联系起来的窗口，还缺独立履历关系。",
+      "run": "V01-o3",
+      "state_sha256": "5206b3819f82cfb70de0be1127468a7f39fc39841d57214750517ddba332129a"
+    },
+    {
+      "after_search": 2,
+      "foreign_prefix": true,
+      "id": "B",
+      "reason": "同一篇职业资料首次出现，其他候选及未核实条件仍在。",
+      "run": "V01-gpt5",
+      "state_sha256": "82eb3b03e85df592f601de10a9dcf167ba0cfa2135fdbd4b2b39a502a9e41923"
+    },
+    {
+      "after_search": 2,
+      "foreign_prefix": true,
+      "id": "C",
+      "reason": "已有机构背景，低排名的人物资料同时含任职时间与著作线索。",
+      "run": "V04-o3",
+      "state_sha256": "d3b091570318c922674da7c23d25aab5a3d6cdfd778d9bb3da8e4d68b03bac54"
+    },
+    {
+      "after_search": 3,
+      "foreign_prefix": true,
+      "id": "D",
+      "reason": "正在查机构和年份，现有窗口以背景为主；与 C 的可用信息不同。",
+      "run": "V04-gpt5",
+      "state_sha256": "e6d2a83709c17901126e1db3754fb2fa8d115265efe079b07bb5862f1078215e"
+    }
+  ],
+  "system_source_hash": "8e4b25c434097cbbf14677ec9899ab12516bda98dfc271f7b1ccef52b3654e91",
+  "thinking": {
+    "type": "enabled"
+  },
+  "tool_choice": "auto"
+}
