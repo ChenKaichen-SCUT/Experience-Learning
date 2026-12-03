@@ -1,0 +1,360 @@
+{
+  "attribution": "FINDER authors (CC BY 4.0), Tevatron BrowseComp-Plus authors, Qwen Team. Upstream artifacts are obtained at their licensed repositories.",
+  "base_commit": "714b3cc0ec83c41a0cee29a9fc40d17bc242e510",
+  "files": [
+    {
+      "bytes": 218510750,
+      "git_blob": "3add794e0f9cae2156c1fd5c9821b3ea888d614d",
+      "group": "corpus",
+      "relative": "data/train-00000-of-00007.parquet",
+      "sha256": "7c07f9e23b1ca548110fd831714cadc67d44db5223bace6e45fcaa795d3153d0"
+    },
+    {
+      "bytes": 271758203,
+      "git_blob": "2acda8517208db7829599c5606a7aadaa3481853",
+      "group": "corpus",
+      "relative": "data/train-00001-of-00007.parquet",
+      "sha256": "e92d8202e0f656a85b262153dbcd22ecf80ea2d0c96d9884f9c8e25480b869ab"
+    },
+    {
+      "bytes": 257605847,
+      "git_blob": "b0629598d656da7f25053d93e528a4f2f2a2c390",
+      "group": "corpus",
+      "relative": "data/train-00002-of-00007.parquet",
+      "sha256": "0e4113a4503342527258d8f2c49877747435f3e65bfe1f7306b4f488c8d225fe"
+    },
+    {
+      "bytes": 239125125,
+      "git_blob": "6b74604da17d51d9245410052c923ce01d9f5188",
+      "group": "corpus",
+      "relative": "data/train-00003-of-00007.parquet",
+      "sha256": "0ceea5e703332a2e3ce700f641273400d84583fad84b659d3248ed06d3a9fef3"
+    },
+    {
+      "bytes": 259072824,
+      "git_blob": "e66dfc62197b61be753757b398d404674118007f",
+      "group": "corpus",
+      "relative": "data/train-00004-of-00007.parquet",
+      "sha256": "15b62914ddc3de6946893c770f07d5d84d29646e833ca1447955668f2b57940c"
+    },
+    {
+      "bytes": 257706279,
+      "git_blob": "b89895d4007db00a3277c51ed637afdffc694df0",
+      "group": "corpus",
+      "relative": "data/train-00005-of-00007.parquet",
+      "sha256": "a9a75708ad37c522e93a774e5a968a3129e12b0559971c8f950a5628e0201df0"
+    },
+    {
+      "bytes": 257801458,
+      "git_blob": "7300cf6f47896bc80db7601151ee98ffe0969107",
+      "group": "corpus",
+      "relative": "data/train-00006-of-00007.parquet",
+      "sha256": "290062b60c1a6ebba7d5469a37a431f0a2596e68788295284b1b2d35db07b62c"
+    },
+    {
+      "bytes": 410600746,
+      "git_blob": "ac2a2bd26171568219faa12169e38c7a92140e55",
+      "group": "index",
+      "relative": "qwen3-embedding-8b/corpus.shard1_of_4.pkl",
+      "sha256": "4bfad4863cc4f38d2a6bef1ee54f81b8021a0cad985abd153b91fc0e29f22c7e"
+    },
+    {
+      "bytes": 410600745,
+      "git_blob": "498c9e4829bd284b6a93be644ced3a83b081e4db",
+      "group": "index",
+      "relative": "qwen3-embedding-8b/corpus.shard2_of_4.pkl",
+      "sha256": "0285996dd37e58f5ad21ea4ed12d61d933c7e223c885955174e71ee30002dbd8"
+    },
+    {
+      "bytes": 410600731,
+      "git_blob": "6b7b4aa8fa4fc4358fe5d1b14729915c6f7e1ed8",
+      "group": "index",
+      "relative": "qwen3-embedding-8b/corpus.shard3_of_4.pkl",
+      "sha256": "0701099f6c806c086b0a1eda1b3dc6f76449236f0339bc5cc153c79eb56140ae"
+    },
+    {
+      "bytes": 410584287,
+      "git_blob": "efb75f2df5418d43494b13dde72dbdcfe6a0a781",
+      "group": "index",
+      "relative": "qwen3-embedding-8b/corpus.shard4_of_4.pkl",
+      "sha256": "b117e2d9f08c2dcf6f50229f34e1302f10a3b6960ef5dfa7f3719c21aaf0024a"
+    },
+    {
+      "bytes": 11343,
+      "git_blob": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab",
+      "group": "model",
+      "relative": "LICENSE",
+      "sha256": null
+    },
+    {
+      "bytes": 729,
+      "git_blob": "39c68b7e1512f93926bf7439cee0e88d3437f0ce",
+      "group": "model",
+      "relative": "config.json",
+      "sha256": null
+    },
+    {
+      "bytes": 1671853,
+      "git_blob": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+      "group": "model",
+      "relative": "merges.txt",
+      "sha256": null
+    },
+    {
+      "bytes": 4900037024,
+      "git_blob": "2f0768fcea375c345662438a54f13367b058d5db",
+      "group": "model",
+      "relative": "model-00001-of-00004.safetensors",
+      "sha256": "99b343597fe840706146144699a8b9188dd3387e43eb61faf0231b70b249d451"
+    },
+    {
+      "bytes": 4915959512,
+      "git_blob": "bc01ceb7957aae14a6f7c237553f6d006bb00cf5",
+      "group": "model",
+      "relative": "model-00002-of-00004.safetensors",
+      "sha256": "dff635b0f6dbbaad2a2d633ef037ec0a39bc165cc1806c712fbd6fcbcb4526c0"
+    },
+    {
+      "bytes": 4983067656,
+      "git_blob": "add33559225ee97b915a04fc032f33ea7dfb3e31",
+      "group": "model",
+      "relative": "model-00003-of-00004.safetensors",
+      "sha256": "30b1d4c53d84eb018f642cad7b373f0aabf79699872d8702c1f38577c0a59a2f"
+    },
+    {
+      "bytes": 335570376,
+      "git_blob": "40279a78b40cd91d4f789dd0a35409bd755a33bc",
+      "group": "model",
+      "relative": "model-00004-of-00004.safetensors",
+      "sha256": "36cbc9c60375693629f25743c1e77ebb1724af58e671b2376463193c7fd21ef6"
+    },
+    {
+      "bytes": 30432,
+      "git_blob": "ccf940ee00f0f478e333660f274e770fbbfa5bab",
+      "group": "model",
+      "relative": "model.safetensors.index.json",
+      "sha256": null
+    },
+    {
+      "bytes": 11422947,
+      "git_blob": "982862dae5cfde7feac135a6367874a81a4a9fd5",
+      "group": "model",
+      "relative": "tokenizer.json",
+      "sha256": "83cdf8c3a34f68862319cb1810ee7b1e2c0a44e0864ae930194ddb76bb7feb8d"
+    },
+    {
+      "bytes": 7256,
+      "git_blob": "df3a9d96759529ca1006eb6db024bbb099a97578",
+      "group": "model",
+      "relative": "tokenizer_config.json",
+      "sha256": null
+    },
+    {
+      "bytes": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "group": "model",
+      "relative": "vocab.json",
+      "sha256": null
+    },
+    {
+      "bytes": 11343,
+      "git_blob": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab",
+      "group": "tokenizer",
+      "relative": "LICENSE",
+      "sha256": null
+    },
+    {
+      "bytes": 726,
+      "git_blob": "f5c3703b78ae2a478ae15b247e9f855e0ce2107b",
+      "group": "tokenizer",
+      "relative": "config.json",
+      "sha256": null
+    },
+    {
+      "bytes": 1671853,
+      "git_blob": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+      "group": "tokenizer",
+      "relative": "merges.txt",
+      "sha256": null
+    },
+    {
+      "bytes": 11422654,
+      "git_blob": "cd71f61a15a522601badb3dc960d800d9cb3766c",
+      "group": "tokenizer",
+      "relative": "tokenizer.json",
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    {
+      "bytes": 9732,
+      "git_blob": "417d038a63fa3de29cfde265caedae14d1a58d92",
+      "group": "tokenizer",
+      "relative": "tokenizer_config.json",
+      "sha256": null
+    },
+    {
+      "bytes": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "group": "tokenizer",
+      "relative": "vocab.json",
+      "sha256": null
+    }
+  ],
+  "finder_code": {
+    "files": [
+      {
+        "git_blob_bytes": 4992,
+        "git_blob_sha256": "a075d52ed7ef28dc2f17f1b6143fec413ad4a7dfd6a15128e305d1738db14be2",
+        "local_bytes": 5102,
+        "local_sha256": "8e4b25c434097cbbf14677ec9899ab12516bda98dfc271f7b1ccef52b3654e91",
+        "path": "src/search_ttl/agent/prompts.py"
+      },
+      {
+        "git_blob_bytes": 31709,
+        "git_blob_sha256": "da304e4f13fd64c4ad2e16514a39afee41bc4701253eeb922711506bb7913203",
+        "local_bytes": 32408,
+        "local_sha256": "a31218612c9ef97ca24a12301e6c38022462a4bb0d32962002072931a5fdd363",
+        "path": "src/search_ttl/agent/search_agent.py"
+      },
+      {
+        "git_blob_bytes": 15404,
+        "git_blob_sha256": "cfe93801dfb1235532cee0801f6e0ff447ed35d929147d68887abbc162c284f6",
+        "local_bytes": 15786,
+        "local_sha256": "a093c1fecce8290738180959413cbcbbb4db1ff5969c725c4e3082b1ad056c86",
+        "path": "src/search_ttl/experience/staged_playbook.py"
+      },
+      {
+        "git_blob_bytes": 37639,
+        "git_blob_sha256": "34c7fbb3ef6c167bfe2ef5cd63de90ec669790d2977e4225bd077dc2952be86c",
+        "local_bytes": 38530,
+        "local_sha256": "2a79a19776f911d86c53a50a971dec56fd181e01649e0634e983e379541ad958",
+        "path": "src/search_ttl/reflector/querychain_staged.py"
+      },
+      {
+        "git_blob_bytes": 34208,
+        "git_blob_sha256": "ab9247d6a75d12e37321172f2ee02603bb0c0b390bfe5cb2678e66f42cef170e",
+        "local_bytes": 35003,
+        "local_sha256": "ef621a93e315cb34f5f7c5a50299dba7f89b5ee22ea3c191109fea94800fe13b",
+        "path": "src/search_ttl/curator/react_staged.py"
+      },
+      {
+        "git_blob_bytes": 4511,
+        "git_blob_sha256": "0cb52b1746533cc59687ad69d3b96cf37823793202f943bf0e188e1deea342a4",
+        "local_bytes": 4644,
+        "local_sha256": "bc051f5137679eb571ffbd0651f42956fa5172512db2d4148d1dd311d185a722",
+        "path": "scripts/data_prep/ttl/build_split.py"
+      },
+      {
+        "git_blob_bytes": 2529,
+        "git_blob_sha256": "2120d558bd06ad51bab1efb750359e7b2ce6c65befdf88e0eedd2abe97164823",
+        "local_bytes": 2600,
+        "local_sha256": "511b71e3de2ea7b140e459c0686a6b35dae98e70ec8ba3c054c1a15dd8765980",
+        "path": "third_party/BrowseComp-Plus/scripts_build_index/download_and_decrypt_run.py"
+      },
+      {
+        "git_blob_bytes": 4598,
+        "git_blob_sha256": "d25c7565ee7c1d9c8ec37f610b1f67756db8f8924ac6b8175ffff6d261a0e32d",
+        "local_bytes": 4729,
+        "local_sha256": "caf2e4e5890e4589254fa66399adb77ef01c33a6575e4ff420eb51ec5fa04325",
+        "path": "third_party/BrowseComp-Plus/scripts_build_index/decrypt_dataset.py"
+      },
+      {
+        "git_blob_bytes": 1960,
+        "git_blob_sha256": "694e00a8909efe56f48896c567a47c8913219adff1ad05d0fb49b41fa683af6c",
+        "local_bytes": 2027,
+        "local_sha256": "36b65e582defc4227c30c74b11746b97e4dceb5c8ad5a15324ccc8f16b809a79",
+        "path": "third_party/BrowseComp-Plus/searcher/searchers/base.py"
+      },
+      {
+        "git_blob_bytes": 10275,
+        "git_blob_sha256": "12f6035f4e8bbf24dab5c2680a7b1b028c2e4dac8cea6bbc64e7cc7808ac6f86",
+        "local_bytes": 10503,
+        "local_sha256": "4fd133c4cc36329b3d4902c617cc1f005295aba520f6c79a40f33d82892fafd4",
+        "path": "third_party/BrowseComp-Plus/README.md"
+      },
+      {
+        "git_blob_bytes": 1379,
+        "git_blob_sha256": "a292063ec5f8922db40070e0d1b8ca33124777b586f907f710b5e78780195995",
+        "local_bytes": 1410,
+        "local_sha256": "d6c6afd665e4e47468ad767d35d53a8b99b2f2a5a6a9386859ffb5faa45aebab",
+        "path": "third_party/BrowseComp-Plus/docs/netmind_mcp.md"
+      }
+    ],
+    "license": "CC BY 4.0 (repository LICENSE)",
+    "repository": "https://github.com/larryinx/finder.git",
+    "revision": "5ec44da85fc3a98463c8326cd0fd6e82a150b77f",
+    "status": "FD0 checkout verified",
+    "use": "Official prompt rendering, tool definition, split and decryption, review of playbook workflow"
+  },
+  "manual_and_release": {
+    "files": [
+      {
+        "bytes": 9939,
+        "git_blob": "412ec4c662438d92cce399208cd989b57104e532",
+        "path": "README.md",
+        "sha256": "f461b8e41b7dce19e9f1b49a940a34c76afd6d3fd9f1213aa81bc4cc482b2a36"
+      },
+      {
+        "bytes": 37951,
+        "git_blob": "79308ba0a1db20a29c857cbd21323730528b04b9",
+        "path": "experience/deepseek/finder.md",
+        "sha256": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5"
+      }
+    ],
+    "license": "CC BY 4.0",
+    "repository": "Yinxxx/finder-bcp-artifacts",
+    "revision": "a59109512ba3b4fae8673efed9dd8159c4c1ee77",
+    "status": "FD0 cache verified",
+    "use": "Published catalog and original DeepSeek playbook: 16 learned entries plus fixed scaffold"
+  },
+  "question_dataset": {
+    "repo": "Tevatron/browsecomp-plus",
+    "revision": "144cff8e35b5eaef7e526346aa60774a9deb941f",
+    "split_hashes": {
+      "evaluation": {
+        "n": 630,
+        "sha256": "db42482a7a450fa561e5c079f298393f49c0aa4c22d2147790c7fcf7fd57f38d"
+      },
+      "learn": {
+        "n": 100,
+        "sha256": "5b35ce5e42814496fd3a53decf8ebb6124a054e0106d00fcaecf1d4438f63d8c"
+      },
+      "validation": {
+        "n": 100,
+        "sha256": "75e7be54aa5b666408733769e58bb6c71d634ac7140bb550fa2cb256fed99d62"
+      }
+    },
+    "use": "FD1 cached projections; only three preselected val items"
+  },
+  "retrieval_resources": {
+    "corpus": {
+      "license": "mit",
+      "repo": "Tevatron/browsecomp-plus-corpus",
+      "sha": "b27b02bc3e45511b8b82a13e6f90ce761df726f6"
+    },
+    "index": {
+      "license": "mit",
+      "repo": "Tevatron/browsecomp-plus-indexes",
+      "sha": "b3f37f70c33829eb09d04784a54277a31871fd63"
+    },
+    "model": {
+      "license": "apache-2.0",
+      "repo": "Qwen/Qwen3-Embedding-8B",
+      "sha": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af"
+    },
+    "tokenizer": {
+      "license": "apache-2.0",
+      "repo": "Qwen/Qwen3-0.6B",
+      "sha": "c1899de289a04d12100db370d81485cdf75e47ca"
+    }
+  },
+  "runtime_wheel": {
+    "bytes": 2862036321,
+    "git_blob": null,
+    "group": "runtime",
+    "relative": "torch-2.9.1+cu128-cp313-cp313-win_amd64.whl",
+    "sha256": "ad9183864acdd99fc5143d7ca9d3d2e7ddfc9a9600ff43217825d4e5e9855ccc",
+    "url": "https://download-r2.pytorch.org/whl/cu128/torch-2.9.1%2Bcu128-cp313-cp313-win_amd64.whl"
+  },
+  "source_of_tevatron_pin": "fixed FINDER vendored BrowseComp-Plus uv.lock",
+  "tevatron_revision": "67eb67604c0e7d1753fefe3b232ddfb84795f5ea"
+}

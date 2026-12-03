@@ -1,0 +1,19 @@
+{
+  "currency": "USD per million tokens",
+  "deployment": "DeepSeek-V4.1-Flash-1017",
+  "html_sha256": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157",
+  "offpeak": {
+    "hit": 0.003,
+    "miss": 0.15,
+    "out": 0.6
+  },
+  "peak": {
+    "hit": 0.006,
+    "miss": 0.3,
+    "out": 1.2
+  },
+  "peak_utc": "01-04, 06-10 weekdays except Chinese public holidays",
+  "reservation": "peak miss input plus maximum output; retain at least $0.04 for final answers and judging",
+  "study_date_utc": "2026-12-03",
+  "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+}

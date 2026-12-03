@@ -1,6 +1,8 @@
 api*.txt
 .env*
 .local/
+vendor/
+/FINDER_FD2_LIVE_INTERVENTION_GUIDE.md
 .venv/
 .tools/
 /.cache/

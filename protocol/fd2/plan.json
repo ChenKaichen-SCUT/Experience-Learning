@@ -1,0 +1,31 @@
+{
+  "budget_usd": 0.5,
+  "cache": "None. Every accepted tool call is executed; no cross-arm histories.",
+  "decision_rule": "Execute four real queries first. Freeze exactly one reversible post-tool reminder if a supported anchor and unresolved relation are visible and actual retrieval does not contradict the direction. An absence of local advantage is labeled unsupported. If clearly misleading, original-only diagnosis.",
+  "decisions_per_arm": 12,
+  "design_basis": "Before FD2 results: 8 GB GPU, partial host offload and peak token tariffs. Use the same 12/12 limit across all six planned trajectories to prioritize complete pairs.",
+  "final_and_grading_floor_usd": 0.04,
+  "final_permission": 1,
+  "hard_cutoff_utc": "2026-12-03T08:50:02+00:00",
+  "judge": "Same model/effort, isolated original BCP grading template; confidence is separate from evidence. Exact casefold/whitespace equality shortcut, no change to names/numbers.",
+  "local_extra_queries": 0,
+  "max_tokens": 8192,
+  "model": "deepseek-flash",
+  "model_concurrency": 1,
+  "next_stage_authorized": false,
+  "paid_attempts": 160,
+  "post_ready_minutes": 45,
+  "preflight_utc": "2026-12-03T07:35:02+00:00",
+  "reasoning_effort": "low",
+  "reserve_close_minutes": 5,
+  "retrieval_concurrency": 1,
+  "search_attempts": 180,
+  "search_per_arm": 12,
+  "selection": "V01/V04/V03 from independent FD1 val100; no new fourth item, no replacements",
+  "setup_cutoff_utc": "2026-12-03T08:05:02+00:00",
+  "stage": "FD2",
+  "thinking": {
+    "type": "enabled"
+  },
+  "top_p": 0.95
+}

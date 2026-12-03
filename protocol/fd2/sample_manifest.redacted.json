@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "case": "V01",
+      "from": "FD1 val100",
+      "order": [
+        "O",
+        "M"
+      ],
+      "planned_trajectories": 2,
+      "question_sha256": "20fd081d8d144fe568d3ee78c63c18040495813fde02863f687c8e0ed5396527"
+    },
+    {
+      "case": "V04",
+      "from": "FD1 val100",
+      "order": [
+        "M",
+        "O"
+      ],
+      "planned_trajectories": 2,
+      "question_sha256": "2708b8c0aad4e38a6c845ae8e69883f82a0434df968f1aa71f999f0de88f479c"
+    },
+    {
+      "case": "V03",
+      "from": "FD1 val100",
+      "order": [
+        "O",
+        "M"
+      ],
+      "planned_trajectories": 2,
+      "question_sha256": "4946df8f49599373661da0fd2ad3089bab31688190dde712c6ee5b3812bde598"
+    }
+  ],
+  "fourth_case": false,
+  "qid_order_hash": "b568d1aa88ec8362d2e1715738f9db2db244acc98387b23459198081b3b3c026"
+}

@@ -1,0 +1,76 @@
+{
+  "auditing": "Use shuffled return IDs; inspect visible previous windows and new windows without arm labels, then reveal. Compare independent facts and direct task relations separately; reviewer knows FD1.",
+  "calibration": [
+    {
+      "run": "V01-o3",
+      "step": 1
+    },
+    {
+      "run": "V01-gpt5",
+      "step": 2
+    },
+    {
+      "repeat": true,
+      "run": "V01-o3",
+      "step": 1
+    }
+  ],
+  "queries": [
+    {
+      "arm": "vanilla",
+      "id": "A-vanilla",
+      "prefix_hash": "5206b3819f82cfb70de0be1127468a7f39fc39841d57214750517ddba332129a",
+      "query_position": 1,
+      "query_sha256": "93ecfda82a3300e09a7125c0fc2fbc2f95665397c211e8f0fd81995fbe8fc604",
+      "source": "original_FD1_receipt",
+      "state": "A"
+    },
+    {
+      "arm": "finder",
+      "id": "A-finder",
+      "prefix_hash": "5206b3819f82cfb70de0be1127468a7f39fc39841d57214750517ddba332129a",
+      "query_position": 1,
+      "query_sha256": "af7b2890b13442a176ca9aed2df2e46aa54f7d3d991d427e54e501ebce54bc9c",
+      "source": "original_FD1_receipt",
+      "state": "A"
+    },
+    {
+      "arm": "finder",
+      "id": "B-finder",
+      "prefix_hash": "82eb3b03e85df592f601de10a9dcf167ba0cfa2135fdbd4b2b39a502a9e41923",
+      "query_position": 1,
+      "query_sha256": "ddc233fdeecf4586ccb35d3016b980388292986b1a4f68522345de08bd4ac6e2",
+      "source": "original_FD1_receipt",
+      "state": "B"
+    },
+    {
+      "arm": "vanilla",
+      "id": "B-vanilla",
+      "prefix_hash": "82eb3b03e85df592f601de10a9dcf167ba0cfa2135fdbd4b2b39a502a9e41923",
+      "query_position": 1,
+      "query_sha256": "b5f425af8f9398e0a82f4ec0e64e28485a9e40e2c31dfd342f386279439ca90f",
+      "source": "original_FD1_receipt",
+      "state": "B"
+    }
+  ],
+  "states": {
+    "A": {
+      "competing": "其他具名从业者尚未核实。",
+      "known": "可见个人资料把候选、专业学位和数项创作署名连在一起。其他返回含院系、师资或其他人。",
+      "missing": [
+        "亲属和其任职机构之间的直接联系",
+        "早期创作经历",
+        "给定时期的具体职务"
+      ]
+    },
+    "B": {
+      "competing": "多名候选各自可能只合部分条件。",
+      "known": "已有同一职业资料，也有其他带姓名的创作者页面。职业署名不能单独确定亲属或早年经历。",
+      "missing": [
+        "亲属和其任职机构之间的直接联系",
+        "早期创作经历",
+        "给定时期的具体职务"
+      ]
+    }
+  }
+}
