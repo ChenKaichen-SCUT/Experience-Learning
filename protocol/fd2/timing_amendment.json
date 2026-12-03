@@ -1,0 +1,9 @@
+{
+  "authorized_at_utc_observed": "2026-12-03T08:05:59+00:00",
+  "origin": "User instructed FD2 to continue downloading and disregard time after the first bandwidth stop.",
+  "wall_clock_limit_active": false,
+  "applies_to": ["resource_preparation", "post_ready_execution", "reporting"],
+  "unchanged": ["FD2 budget USD 0.50 including holds", "160 model HTTP attempts", "180 search attempts", "three preregistered pairs at 12/12", "FD1 original query hashes", "no FD3"],
+  "preregistration_commit": "d2c0a00c9e5b1c7db7b77a65d3a0eafce40a9c26",
+  "previous_transfer_stop_utc": "2026-12-03T07:59:29.5059670Z"
+}
