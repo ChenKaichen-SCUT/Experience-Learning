@@ -1,3 +1,4 @@
 * text=auto eol=lf
 docs/FINDER_FAILURE_ANALYSIS_GUIDE.md -text
+docs/FINDER_FD1_SUCCESS_FAILURE_COMPARISON_GUIDE.md -text
 *.png binary

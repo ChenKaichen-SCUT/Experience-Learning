@@ -1,0 +1,52 @@
+{
+  "stage": "FD1",
+  "fd0_base": "701471632ad9f9a33f3ddeea120051f90f5ee088",
+  "first_preflight_utc": "2026-12-03T04:56:01Z",
+  "no_new_model_after_utc": "2026-12-03T05:31:01Z",
+  "deadline_utc": "2026-12-03T05:41:01Z",
+  "split": "FD0 locked val100 only",
+  "sampling": {
+    "order": "ascending SHA256(UTF8('FD1-v1|val|'+qid)), qid tie-break",
+    "screen_n": 30,
+    "grade": "Before action review, use run-matched official score if available; else isolated final exact answer vs official reference. Normalized equality, explicit abstention, incompatible single numeric/date answers, or documented local semantic review; ambiguity stays unknown. Status completed alone is not a score.",
+    "strata": [
+      [
+        "mixed",
+        4
+      ],
+      [
+        "both_correct",
+        1
+      ],
+      [
+        "both_incorrect",
+        1
+      ]
+    ],
+    "shortfall": "Retain all available within each stratum; if no mixed pairs, use first available correct and incorrect from one run for an explicitly cross-question contrast. No story-based substitutions.",
+    "coverage": "Complete selected trajectories; at most 8 distinct qids and 16 histories. One independent unit per qid per outcome, disaggregate trajectories.",
+    "aliases": "S01..S30 refer to scan positions, V01.. assigned after stratum selection; never release raw IDs."
+  },
+  "review": {
+    "pass1": "Blind local prefix views: question representation plus actual previous visible returns; no gold, qrels, grade, future or final. Freeze first-pass observations and prefix hashes before unblinding. Preserve chronological/original event indices.",
+    "pass2": "Examine original actions and returned windows, eventual answers and scoring; validate support, early clues and alternatives. Seek a successful counterexample and unsuccessful case without behavior. Preserve disagreements.",
+    "max_focal_points": 32
+  },
+  "probe": {
+    "preferred": "After evidence review, freeze 2–4 complete visible foreign prefixes including both sides, test exact same prefix with empty vs complete DeepSeek FINDER manual. Ship only necessary val prefixes to authorized DeepSeek. No foreign reasoning. No live search unless identical index/settings guaranteed; unexecuted calls remain proposals.",
+    "limits": {
+      "max_actor": 12,
+      "max_total_http_attempts": 24,
+      "new_usd": 0.5,
+      "max_concurrency": 2,
+      "max_complete_new_tasks": 0
+    },
+    "stop": "Probe IDs and state hashes committed before any experimental output. No new model calls after minute 35 or beyond budget; unsettled amounts retained."
+  },
+  "public_evidence": [
+    "FINDER_ORIGINAL_VAL",
+    "FINDER_NEW_LOCAL",
+    "BCP_EXTERNAL"
+  ],
+  "next_stage_authorized": false
+}
