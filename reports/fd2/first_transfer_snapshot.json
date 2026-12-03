@@ -1,0 +1,124 @@
+{
+  "initial_coverage_and_window_check": {
+    "corpus_rows": 100195,
+    "dimension": 4096,
+    "distinct_known_ids": 9,
+    "duplicate_ids": 0,
+    "faiss_device": "CPU",
+    "finished_utc": "2026-12-03T08:00:33.395951+00:00",
+    "fixtures": [
+      {
+        "equal_visible_windows": 5,
+        "positions": 5,
+        "source": {
+          "run": "V01-o3",
+          "step": 1
+        }
+      },
+      {
+        "equal_visible_windows": 5,
+        "positions": 5,
+        "source": {
+          "run": "V01-gpt5",
+          "step": 2
+        }
+      }
+    ],
+    "index_rows": 100195,
+    "index_type": "IndexFlatIP",
+    "lookup_id_sets_equal": true,
+    "method": "historical_docid_lookup_only",
+    "packages": {
+      "accelerate": "1.10.1",
+      "faiss-cpu": "1.12.0",
+      "fastmcp": "2.9.2",
+      "mcp": "1.9.4",
+      "numpy": "2.2.6",
+      "pyarrow": "26.0.1",
+      "pydantic": "2.9.2",
+      "transformers": "4.56.2"
+    },
+    "query_encoder_used": false,
+    "search_calls": 0,
+    "shards": [
+      {
+        "rows": 25049,
+        "stored_dtype": "float32"
+      },
+      {
+        "rows": 25049,
+        "stored_dtype": "float32"
+      },
+      {
+        "rows": 25049,
+        "stored_dtype": "float32"
+      },
+      {
+        "rows": 25048,
+        "stored_dtype": "float32"
+      }
+    ],
+    "started_utc": "2026-12-03T08:00:29.843109+00:00"
+  },
+  "prior_byte_totals": {
+    "corpus": {
+      "expected_bytes": 1761580486,
+      "files": 7,
+      "received_bytes": 1761580486,
+      "verified_files": 7
+    },
+    "encoder_weights": {
+      "expected_bytes": 15134634568,
+      "files": 4,
+      "received_bytes": 9460278728,
+      "verified_files": 1
+    },
+    "index": {
+      "expected_bytes": 1642386509,
+      "files": 4,
+      "received_bytes": 1642386509,
+      "verified_files": 4
+    },
+    "model": {
+      "expected_bytes": 15921393,
+      "files": 7,
+      "received_bytes": 15921393,
+      "verified_files": 7
+    },
+    "runtime": {
+      "expected_bytes": 2862036321,
+      "files": 1,
+      "received_bytes": 1681129472,
+      "verified_files": 0
+    },
+    "tokenizer": {
+      "expected_bytes": 15893141,
+      "files": 6,
+      "received_bytes": 15893141,
+      "verified_files": 6
+    }
+  },
+  "prior_status": "preparation_paused_then_resumed",
+  "prior_stop_utc": "2026-12-03T07:59:29.5059670Z",
+  "prior_transfer_stop": {
+    "additional_unmeasured_steps": [
+      "torch installation",
+      "encoder load/offload",
+      "three real calibration searches"
+    ],
+    "cuda_wheel_bytes_missing": 1180906849,
+    "long_sample_MB_s": 11.06,
+    "long_sample_delta_bytes": 1402208256,
+    "long_sample_end_utc": "2026-12-03T07:59:29.5059670Z",
+    "long_sample_seconds": 126.78,
+    "long_sample_start_utc": "2026-12-03T07:57:22.726268+00:00",
+    "measurement_units": "decimal MB/s; saved unique bytes across all target files",
+    "minimum_weight_and_wheel_MB_s_at_stop": 20.618,
+    "minimum_weight_only_MB_s_at_stop": 17.066,
+    "remaining_setup_seconds_at_transfer_stop": 332.494,
+    "sample_12s_MB_s": 10.881396046474812,
+    "weight_bytes_missing": 5674355840
+  },
+  "resume_utc": "2026-12-03T08:06:17.761331+00:00",
+  "start_utc": "2026-12-03T07:35:02+00:00"
+}

@@ -1,0 +1,9 @@
+arm,answer_outcome,distinct_tasks,observed_decisions,eligible_decisions,known_no_opportunity,uncertain_opportunity,forced_terminal_no_search_option,used_linked_anchor_when_eligible,use_fraction_when_eligible,evidence_new_for_missing_relation
+O,correct,3,34,24,4,3,3,15,0.625,9
+O,incorrect,0,0,0,0,0,0,0,,0
+O,unknown,0,0,0,0,0,0,0,,0
+O,all,3,34,24,4,3,3,15,0.625,9
+M,correct,3,22,9,6,6,1,9,1.0,7
+M,incorrect,0,0,0,0,0,0,0,,0
+M,unknown,0,0,0,0,0,0,0,,0
+M,all,3,22,9,6,6,1,9,1.0,7

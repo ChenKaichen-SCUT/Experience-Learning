@@ -1,0 +1,28 @@
+{
+  "pytorch": "Pinned official PyTorch wheel SHA256 and size. Initial ranges used official PyTorch endpoints. Resumed ranges also used the SJTU and Aliyun PyTorch mirrors; the complete wheel matched the official SHA256 before pip installed it.",
+  "repository": "https://modelscope.cn/models/Qwen/Qwen3-Embedding-8B",
+  "revision": "fcd9221ff0c460fdd81bfd04f4bc5b014e58da5b",
+  "verification": "Qwen official mirror file digests and sizes match the already frozen Hugging Face revision, before switching transport. Verify assembled bytes again.",
+  "weight_files": [
+    {
+      "bytes": 4900037024,
+      "file": "model-00001-of-00004.safetensors",
+      "sha256": "99b343597fe840706146144699a8b9188dd3387e43eb61faf0231b70b249d451"
+    },
+    {
+      "bytes": 4915959512,
+      "file": "model-00002-of-00004.safetensors",
+      "sha256": "dff635b0f6dbbaad2a2d633ef037ec0a39bc165cc1806c712fbd6fcbcb4526c0"
+    },
+    {
+      "bytes": 4983067656,
+      "file": "model-00003-of-00004.safetensors",
+      "sha256": "30b1d4c53d84eb018f642cad7b373f0aabf79699872d8702c1f38577c0a59a2f"
+    },
+    {
+      "bytes": 335570376,
+      "file": "model-00004-of-00004.safetensors",
+      "sha256": "36cbc9c60375693629f25743c1e77ebb1724af58e671b2376463193c7fd21ef6"
+    }
+  ]
+}

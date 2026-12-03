@@ -1,0 +1,193 @@
+{
+  "actual_calibration_latencies_seconds": [
+    8.749,
+    7.465,
+    7.488
+  ],
+  "actual_exposed_tool": {
+    "description": "Perform a search on a knowledge source. Returns top-5 hits with docid, score, and snippet. The snippet contains the document's contents (may be truncated based on token limits).",
+    "inputSchema": {
+      "properties": {
+        "query": {
+          "title": "Query",
+          "type": "string"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "type": "object"
+    },
+    "name": "search"
+  },
+  "actual_service": {
+    "corpus_rows": 100195,
+    "coverage_equal": true,
+    "cuda": "12.8",
+    "dimension": 4096,
+    "faiss": "1.12.0",
+    "faiss_device": "CPU",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "index_rows": 100195,
+    "index_type": "IndexFlatIP",
+    "loaded_utc": "2026-12-03T08:17:47.116122+00:00",
+    "model_dtype": "torch.float16",
+    "model_placement": {
+      "0": 9,
+      "cpu": 30
+    },
+    "torch": "2.9.1+cu128",
+    "unique_document_ids": 100195
+  },
+  "file_checks": "download_inventory.json",
+  "first_transfer_period": "first_transfer_snapshot.json",
+  "historical_id_lookup_only": {
+    "corpus_rows": 100195,
+    "dimension": 4096,
+    "distinct_known_ids": 9,
+    "duplicate_ids": 0,
+    "faiss_device": "CPU",
+    "finished_utc": "2026-12-03T08:00:33.395951+00:00",
+    "fixtures": [
+      {
+        "equal_visible_windows": 5,
+        "positions": 5,
+        "source": {
+          "run": "V01-o3",
+          "step": 1
+        }
+      },
+      {
+        "equal_visible_windows": 5,
+        "positions": 5,
+        "source": {
+          "run": "V01-gpt5",
+          "step": 2
+        }
+      }
+    ],
+    "index_rows": 100195,
+    "index_type": "IndexFlatIP",
+    "lookup_id_sets_equal": true,
+    "method": "historical_docid_lookup_only",
+    "packages": {
+      "accelerate": "1.10.1",
+      "faiss-cpu": "1.12.0",
+      "fastmcp": "2.9.2",
+      "mcp": "1.9.4",
+      "numpy": "2.2.6",
+      "pyarrow": "26.0.1",
+      "pydantic": "2.9.2",
+      "transformers": "4.56.2"
+    },
+    "query_encoder_used": false,
+    "search_calls": 0,
+    "shards": [
+      {
+        "rows": 25049,
+        "stored_dtype": "float32"
+      },
+      {
+        "rows": 25049,
+        "stored_dtype": "float32"
+      },
+      {
+        "rows": 25049,
+        "stored_dtype": "float32"
+      },
+      {
+        "rows": 25048,
+        "stored_dtype": "float32"
+      }
+    ],
+    "started_utc": "2026-12-03T08:00:29.843109+00:00"
+  },
+  "initial_stop_superseded_by_user": true,
+  "max_with_three_calibrations_and_four_local_replays": 79,
+  "maximum_planned_actor_searches": 72,
+  "observed_resource_samples": [
+    {
+      "available_host_RAM_bytes": 5911420928,
+      "service_process_tree_working_set_bytes": 14767833088,
+      "service_tree_sum_process_peak_working_set_bytes": 18175524864,
+      "system_gpu_MiB_used_free": "5907, 2043",
+      "utc": "2026-12-03T08:23:56.836623+00:00"
+    }
+  ],
+  "readiness": {
+    "calibration": [
+      {
+        "call": "cal-1",
+        "historical_run": "V01-o3",
+        "response_hash": "f98d41db554f7e839d5f6fed41800fd53bd59567f97f7db902091eb0530ba069",
+        "same_ids_out_of_five": 5,
+        "same_rank_count": 5,
+        "same_visible_windows": 5,
+        "search_no": 1
+      },
+      {
+        "call": "cal-2",
+        "historical_run": "V01-gpt5",
+        "response_hash": "4fb43f286afb9f1e8c89693251db3b0a60de25049b6d1f94093ee3e028552ffe",
+        "same_ids_out_of_five": 5,
+        "same_rank_count": 5,
+        "same_visible_windows": 5,
+        "search_no": 2
+      },
+      {
+        "call": "cal-3",
+        "historical_run": "V01-o3",
+        "response_hash": "f98d41db554f7e839d5f6fed41800fd53bd59567f97f7db902091eb0530ba069",
+        "same_ids_out_of_five": 5,
+        "same_rank_count": 5,
+        "same_visible_windows": 5,
+        "search_no": 1
+      }
+    ],
+    "config_sha256": "69b9187757d95dbf853add7fee4eb95ea0fcc3e482d35ca537830c0d1ebf3616",
+    "historical_reproduction": "exact_top5_and_windows",
+    "ready_utc": "2026-12-03T08:18:12.941047+00:00",
+    "tools": [
+      "search"
+    ],
+    "total_deadline_epoch": null
+  },
+  "resumed_utc": "2026-12-03T08:06:17.761331+00:00",
+  "retrieval_sources": {
+    "corpus": {
+      "license": "mit",
+      "repo": "Tevatron/browsecomp-plus-corpus",
+      "sha": "b27b02bc3e45511b8b82a13e6f90ce761df726f6"
+    },
+    "index": {
+      "license": "mit",
+      "repo": "Tevatron/browsecomp-plus-indexes",
+      "sha": "b3f37f70c33829eb09d04784a54277a31871fd63"
+    },
+    "model": {
+      "license": "apache-2.0",
+      "repo": "Qwen/Qwen3-Embedding-8B",
+      "sha": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af"
+    },
+    "tokenizer": {
+      "license": "apache-2.0",
+      "repo": "Qwen/Qwen3-0.6B",
+      "sha": "c1899de289a04d12100db370d81485cdf75e47ca"
+    }
+  },
+  "starting_host": {
+    "cpu": "Intel Core i7-13700F",
+    "gpu": {
+      "driver": "610.88",
+      "initial_available_MiB": 6506,
+      "name": "NVIDIA GeForce RTX 4060 Ti",
+      "total_MiB": 8188
+    },
+    "initial_available_RAM_KiB": 18273180,
+    "os": "Windows 11 x64 10.0.26200",
+    "python": "3.13.12",
+    "total_visible_RAM_KiB": 33363256,
+    "workspace_free_bytes_initial": 200507342848
+  },
+  "status": "live_calibrated"
+}

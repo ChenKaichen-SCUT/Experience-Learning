@@ -1,0 +1,142 @@
+{
+  "actual_exposure_upper_usd": 0.143473092,
+  "charged_token_totals": {
+    "completion_tokens": 35029,
+    "prompt_cache_hit_tokens": 1151232,
+    "prompt_cache_miss_tokens": 315103,
+    "prompt_tokens": 1466335,
+    "total_tokens": 1501364
+  },
+  "completed_trajectories": 6,
+  "currency": "USD",
+  "deepseek_http_attempts": 60,
+  "hard_limit_usd": 0.5,
+  "http_by_purpose": {
+    "actor": 52,
+    "format": 1,
+    "judge": 2,
+    "model_inventory": 1,
+    "terminal": 4
+  },
+  "infrastructure_interrupted": 0,
+  "interval_note": "UTC timestamps; intervals can overlap; the report cut precedes git publication.",
+  "known_cost_by_purpose_usd": {
+    "actor": 0.101712924,
+    "format": 0.0001788,
+    "judge": 0.000871068,
+    "model_inventory": 0.0,
+    "terminal": 0.0407103
+  },
+  "known_cost_usd": 0.143473092,
+  "maximum_spent_plus_pending_usd": 0.193291092,
+  "net_improvement": 0,
+  "not_started": 0,
+  "phases": {
+    "actor_and_judging_window": {
+      "end_utc": "2026-12-03T08:33:27.266277+00:00",
+      "start_utc": "2026-12-03T08:21:26.264569+00:00",
+      "wall_seconds": 721.002
+    },
+    "analysis_after_last_arm_to_report_snapshot": {
+      "end_utc": "2026-12-03T08:44:03.475171+00:00",
+      "start_utc": "2026-12-03T08:33:27.266277+00:00",
+      "wall_seconds": 636.209
+    },
+    "blind_review_and_freeze": {
+      "end_utc": "2026-12-03T08:20:53.201192+00:00",
+      "start_utc": "2026-12-03T08:18:57.559160+00:00",
+      "wall_seconds": 115.642
+    },
+    "dependency_install_log_intervals": {
+      "deps-compat.log": {
+        "end_utc": "2026-12-03T07:52:58.444274+00:00",
+        "start_utc": "2026-12-03T07:52:42.274849+00:00",
+        "wall_seconds": 16.169
+      },
+      "deps-extra.log": {
+        "end_utc": "2026-12-03T07:46:05.207396+00:00",
+        "start_utc": "2026-12-03T07:45:31.561616+00:00",
+        "wall_seconds": 33.646
+      },
+      "deps-final.log": {
+        "end_utc": "2026-12-03T07:49:48.163851+00:00",
+        "start_utc": "2026-12-03T07:49:20.614401+00:00",
+        "wall_seconds": 27.549
+      },
+      "deps-install.log": {
+        "end_utc": "2026-12-03T07:45:45.132818+00:00",
+        "start_utc": "2026-12-03T07:39:16.531717+00:00",
+        "wall_seconds": 388.601
+      },
+      "torch-install.log": {
+        "end_utc": "2026-12-03T08:15:24.042987+00:00",
+        "start_utc": "2026-12-03T08:14:39.178309+00:00",
+        "wall_seconds": 44.865
+      }
+    },
+    "elapsed_preparation_including_user_pause": {
+      "end_utc": "2026-12-03T08:18:12.941047+00:00",
+      "start_utc": "2026-12-03T07:35:02+00:00",
+      "wall_seconds": 2590.941
+    },
+    "entire_wall_to_report_snapshot": {
+      "end_utc": "2026-12-03T08:44:03.475171+00:00",
+      "start_utc": "2026-12-03T07:35:02+00:00",
+      "wall_seconds": 4141.475
+    },
+    "four_local_searches": {
+      "end_utc": "2026-12-03T08:18:57.559160+00:00",
+      "start_utc": "2026-12-03T08:18:26.535472+00:00",
+      "wall_seconds": 31.024
+    },
+    "model_data_first_window": {
+      "end_utc": "2026-12-03T07:59:29.5059670Z",
+      "start_utc": "2026-12-03T07:36:48.137438+00:00",
+      "wall_seconds": 1361.369
+    },
+    "resumed_download_and_verify": {
+      "end_utc": "2026-12-03T08:17:19.708884+00:00",
+      "start_utc": "2026-12-03T08:06:17.761331+00:00",
+      "wall_seconds": 661.948
+    },
+    "service_launch_to_ready": {
+      "end_utc": "2026-12-03T08:18:12.941047+00:00",
+      "start_utc": "2026-12-03T08:17:20.244204+00:00",
+      "wall_seconds": 52.697
+    },
+    "transfer_pause": {
+      "end_utc": "2026-12-03T08:06:17.761331+00:00",
+      "start_utc": "2026-12-03T07:59:29.5059670Z",
+      "wall_seconds": 408.255
+    }
+  },
+  "planned_arms": 6,
+  "planned_pairs": 3,
+  "real_search_attempts": 76,
+  "real_searches_by_purpose": {
+    "actor": 69,
+    "calibration": 3,
+    "local_replay": 4
+  },
+  "scheduled_final_and_grading_reserve_usd": 0.04,
+  "scored_arms": 6,
+  "scored_pairs": 3,
+  "started_arms": 6,
+  "time_amendment": "protocol/fd2/timing_amendment.json",
+  "tool_attempt_cap": 180,
+  "transitions": {
+    "correct_to_correct": 3,
+    "correct_to_incorrect": 0,
+    "incorrect_to_correct": 0,
+    "incorrect_to_incorrect": 0,
+    "unknown": 0
+  },
+  "unique_resource_file_bytes": 21432452418,
+  "unpriced": [
+    "network including retries",
+    "disk storage",
+    "electricity and local CPU/GPU time",
+    "analysis and publication"
+  ],
+  "unsettled_holds_usd": 0.0
+}

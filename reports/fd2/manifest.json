@@ -1,0 +1,298 @@
+{
+  "algorithm": "SHA-256",
+  "blind_review_freeze": "778e132306fd0305cdc14fc587201f679d4ca49f",
+  "fd1_base": "714b3cc0ec83c41a0cee29a9fc40d17bc242e510",
+  "files": {
+    ".gitattributes": {
+      "bytes": 293,
+      "data_rows": null,
+      "sha256": "68a31828cd4e461fe4a776dd1679848e3a0312d8051ccba7803bc4ca9f752469"
+    },
+    ".gitignore": {
+      "bytes": 498,
+      "data_rows": null,
+      "sha256": "bca1974d317e707e2a6aa57fe5009c0d1aaa0448d025f5b7781081d9b54f4fe9"
+    },
+    "README.md": {
+      "bytes": 7431,
+      "data_rows": null,
+      "sha256": "43266f9e8df9c747badadc6c6277288c29565de4b8222b2be0f9672f02f88e96"
+    },
+    "docs/FINDER_FD2_LIVE_INTERVENTION_GUIDE.md": {
+      "bytes": 43436,
+      "data_rows": null,
+      "sha256": "abb67c29fbd5c2fda26b317fa92a1255f431d6fda4d9e0c6c9d92fd465b451bf"
+    },
+    "patches/fd2_checkpoint.patch": {
+      "bytes": 2139,
+      "data_rows": null,
+      "sha256": "cf158aa74a04db7a1cee7b292920ccacd3d141887bb58e504a01c0c48f2194c8"
+    },
+    "patches/fd2_environment.patch": {
+      "bytes": 6799,
+      "data_rows": null,
+      "sha256": "c9e2f1763487cf4ce638beb858f89320651c4a71aa876ad6a5ca4e1af1536a93"
+    },
+    "project_state.json": {
+      "bytes": 2220,
+      "data_rows": null,
+      "sha256": "ea6e36d3a9d6d8a7083897d6fb743abd9c696f7134d5507ccaaf92193de44878"
+    },
+    "protocol/fd2/blind_findings.json": {
+      "bytes": 5112,
+      "data_rows": null,
+      "sha256": "ada351364fad4c8ffec670edb865fa84b016833658bfcca55d421ba6d03831cd"
+    },
+    "protocol/fd2/blind_receipt.json": {
+      "bytes": 731,
+      "data_rows": null,
+      "sha256": "ecba781cb33863cdac68a70961836b564b1f0a0c00648ae5bbabd16df32aa73f"
+    },
+    "protocol/fd2/config.redacted.json": {
+      "bytes": 3470,
+      "data_rows": null,
+      "sha256": "ed91b139f51dd55e20117cd8fbda87bc9dd0e433bf847cb8a4ed3fc0595279eb"
+    },
+    "protocol/fd2/download_transport.json": {
+      "bytes": 1264,
+      "data_rows": null,
+      "sha256": "c3c515ca2dfa9e14be2900b2208ad879d10758e638bef314065f153c9553df53"
+    },
+    "protocol/fd2/frozen_checkpoint.txt": {
+      "bytes": 736,
+      "data_rows": null,
+      "sha256": "8ae50afcf169604020a7059d86a58387b7c99222dfafeab77ad7f24042950d02"
+    },
+    "protocol/fd2/intervention_decision.json": {
+      "bytes": 1464,
+      "data_rows": null,
+      "sha256": "c65d2311d9bf794755bbd3c617474cd4e287bd5edaf73623ec521f3953aa7564"
+    },
+    "protocol/fd2/local_plan.json": {
+      "bytes": 2506,
+      "data_rows": null,
+      "sha256": "8502e39f65dea5dd085ea1481c8f76a680ac1d22697be146806033ee9cdfa160"
+    },
+    "protocol/fd2/plan.json": {
+      "bytes": 1540,
+      "data_rows": null,
+      "sha256": "bf61781a3d20f82a7d08ec8216cec8b67a7a04c3162f3e6e970ddd3262f919fc"
+    },
+    "protocol/fd2/price_snapshot.json": {
+      "bytes": 586,
+      "data_rows": null,
+      "sha256": "7110fbf5617bd469cce65cfdee2f6bb2e778a6e80fd60004ce32397501c49ecd"
+    },
+    "protocol/fd2/review_rules.md": {
+      "bytes": 2296,
+      "data_rows": null,
+      "sha256": "cce57147f31d60e24acc23e68594d8ad9db3e5960f141ef9cc7db15d6081f2a5"
+    },
+    "protocol/fd2/runtime.lock.json": {
+      "bytes": 1138,
+      "data_rows": null,
+      "sha256": "9c5757fcb0ca0abb38ed2d914328587a8c61c4ad68e0a2df8298cc40c3ef5ca3"
+    },
+    "protocol/fd2/sample_manifest.redacted.json": {
+      "bytes": 846,
+      "data_rows": null,
+      "sha256": "6f8368a2fd74066692460b07ebfa510c8edba0a3bb82d025b3795dc2ac76b47d"
+    },
+    "protocol/fd2/sources.lock.json": {
+      "bytes": 13212,
+      "data_rows": null,
+      "sha256": "d419b07046fa65bba7ff922666c29808abf68537e03f95451026d2e3eb10b03c"
+    },
+    "protocol/fd2/task_review.json": {
+      "bytes": 21886,
+      "data_rows": null,
+      "sha256": "54254245c869bb806c0770035dc5bcdb410b8072b4dc310e434d0cc0788ebd4b"
+    },
+    "protocol/fd2/timing_amendment.json": {
+      "bytes": 608,
+      "data_rows": null,
+      "sha256": "72089b5c61f2083ee14da05b55dd1bcec9ec16f4fa6c69529ddd844293e08bf6"
+    },
+    "reports/fd2/README.md": {
+      "bytes": 5250,
+      "data_rows": null,
+      "sha256": "a36947904a206c4f34c13e961f371a06ee4a8d7e4965ba5f1acf3b55fc7d9067"
+    },
+    "reports/fd2/behavior_counts.csv": {
+      "bytes": 478,
+      "data_rows": 8,
+      "sha256": "d0807f9fc445580ffa2fd8af4e6fea69f38e00ab03dc0a846bad74cff728322d"
+    },
+    "reports/fd2/calls.redacted.jsonl": {
+      "bytes": 77915,
+      "data_rows": 60,
+      "sha256": "c03249a61336b0004eaa86702ca57cd58b175d80f68137299c73c69ff46b7bad"
+    },
+    "reports/fd2/cost_summary.json": {
+      "bytes": 4426,
+      "data_rows": null,
+      "sha256": "f842fc6cb013fdcef7fbf2a65b71b7696f19b25974719f1d823b6cb975ccb444"
+    },
+    "reports/fd2/decision_events.redacted.jsonl": {
+      "bytes": 117320,
+      "data_rows": 56,
+      "sha256": "5ea80cb14735031de802d104e79f00aad9b1c10599dde911250b503c957ed80d"
+    },
+    "reports/fd2/download_inventory.json": {
+      "bytes": 12658,
+      "data_rows": null,
+      "sha256": "9b1d7ef6d86ae5ded291db19360baf7a17a8c6954eaeece118478557e60367df"
+    },
+    "reports/fd2/first_transfer_snapshot.json": {
+      "bytes": 3221,
+      "data_rows": null,
+      "sha256": "e36ad4886b6611f0bdb26060c6cc91fa8bfff347e2a71e7a1f55c4265e94d5ff"
+    },
+    "reports/fd2/local_query_comparison.jsonl": {
+      "bytes": 10535,
+      "data_rows": 4,
+      "sha256": "45632ebd87863ac2465f492904f8f9b38eee58ade6e66c22017616766a5ce85e"
+    },
+    "reports/fd2/paired_results.jsonl": {
+      "bytes": 7580,
+      "data_rows": 3,
+      "sha256": "facb56f3eda7712c7ba4d759de4fe537c3196a5763c033862ee9584df2f71762"
+    },
+    "reports/fd2/qualitative_cases.md": {
+      "bytes": 6001,
+      "data_rows": null,
+      "sha256": "d18e90a7fa60c86f68730a526a3c9077edd79c135a7b07b78af1992f26027d88"
+    },
+    "reports/fd2/retriever_preflight.json": {
+      "bytes": 5294,
+      "data_rows": null,
+      "sha256": "216938856f8f3d351035ee0b596358546f0e7207963331ae10e8a3fae3d18ae1"
+    },
+    "reports/fd2/search_calls.redacted.jsonl": {
+      "bytes": 62855,
+      "data_rows": 76,
+      "sha256": "73b98c0f279b9b92fc18d3f087e7e5804051d54eb7f48d293cee6ff2821cceb7"
+    },
+    "reports/fd2/summary.md": {
+      "bytes": 10126,
+      "data_rows": null,
+      "sha256": "32944da52126a8041a065cdd53bac2eb99f7b50496f8d4f20cbf4c04cbc6a80a"
+    },
+    "scripts/fd2_control.py": {
+      "bytes": 4957,
+      "data_rows": null,
+      "sha256": "e7f1e1f28495dbc5a7dc3ccd17d09684dfb5d03fbe5219be8956603d25907873"
+    },
+    "scripts/fd2_download.py": {
+      "bytes": 10741,
+      "data_rows": null,
+      "sha256": "634bc7bdd2a98d0b6c8636ad2fcbbc07f7b98836f1c8ef33cac18f4f6c741bf8"
+    },
+    "scripts/fd2_http.py": {
+      "bytes": 8010,
+      "data_rows": null,
+      "sha256": "7808d563d8bcd00fed67f16fe0679b5d57c10d08098e90722ffdaaf1a15e568c"
+    },
+    "scripts/fd2_inventory.py": {
+      "bytes": 4186,
+      "data_rows": null,
+      "sha256": "884fd24b3f2c0a30142bcf20ed8928f29ee1f80cf60694dc0ab68b7163e31958"
+    },
+    "scripts/fd2_launch.py": {
+      "bytes": 4776,
+      "data_rows": null,
+      "sha256": "625f84582e49c4763208e6218d43785a12d3c0e22dfd603bd608aac02e345397"
+    },
+    "scripts/fd2_model_access.py": {
+      "bytes": 2138,
+      "data_rows": null,
+      "sha256": "84480b4552649e346d6ff86341e5008ed8edf1933710e52ab583ba69dbdfbc2a"
+    },
+    "scripts/fd2_preflight.py": {
+      "bytes": 4021,
+      "data_rows": null,
+      "sha256": "a6655c79a9aecaeef810d0806cec7c42bbaaae82e059524a8db3900c755b974b"
+    },
+    "scripts/fd2_prepare.py": {
+      "bytes": 9868,
+      "data_rows": null,
+      "sha256": "05d92194aa350597f46b7dc351412b0572a70f61040177058f845996b153b736"
+    },
+    "scripts/fd2_report.py": {
+      "bytes": 19503,
+      "data_rows": null,
+      "sha256": "e962d67b9aa66a147e189bddce57c397749d8322f232a25540c7786953471763"
+    },
+    "scripts/fd2_retrieve.py": {
+      "bytes": 8367,
+      "data_rows": null,
+      "sha256": "b0d236249bdff5fb190bdf0085daf0d06b6e3f71e8916691dfe9de17c4952eb7"
+    },
+    "scripts/fd2_review.py": {
+      "bytes": 6053,
+      "data_rows": null,
+      "sha256": "8ef6afdeab7e6d9eebb6776238834a1cb13d077926cfc1c9148c14a0eba951f4"
+    },
+    "scripts/fd2_run.py": {
+      "bytes": 12915,
+      "data_rows": null,
+      "sha256": "7f5069d68f5c883bc625a25d46fe842d8bf9a99e676f71fdfe947c7348c3ee07"
+    },
+    "scripts/fd2_score.py": {
+      "bytes": 2634,
+      "data_rows": null,
+      "sha256": "ad82d778db83efbeb27ebc6b73eeeaea38c56758f88809e3298973c3fe5923fd"
+    },
+    "scripts/fd2_store.py": {
+      "bytes": 2638,
+      "data_rows": null,
+      "sha256": "36387a68bf210549662f198a3cd1e03e4a6f2f36fff6f163f251f489175aaed1"
+    },
+    "scripts/fd2_trace_review.py": {
+      "bytes": 2892,
+      "data_rows": null,
+      "sha256": "e13dbdf64aa25a3822be4a2168cf0452962cbc9e556fed707cdf8d01d8c6fc60"
+    },
+    "scripts/fd2_upstream.py": {
+      "bytes": 584,
+      "data_rows": null,
+      "sha256": "48f2e7ab3d107a5b824cf2f5de660f720d6d02bb84281c4e1857a29d0ad45b90"
+    },
+    "scripts/fd2_verify.py": {
+      "bytes": 26019,
+      "data_rows": null,
+      "sha256": "d279fb6fba1d7999b9819c581424e02ad675f4b89be07a4e32e911329401f551"
+    },
+    "tests/test_fd2.py": {
+      "bytes": 6927,
+      "data_rows": null,
+      "sha256": "d4ed39812fa4d88e38ea0f1346ad710b088cd356d26bfecba5fa6c02dfe1b6f0"
+    },
+    "tests/test_fd2_agent.py": {
+      "bytes": 6371,
+      "data_rows": null,
+      "sha256": "4c11f31bbd5a97e345065f453ef958dcc1362506f79a2a875c44c1c07c137856"
+    }
+  },
+  "intervention_freeze": "6ad7b86317791db25f8361828a8baccd8df09c32",
+  "private_checks": {
+    "actual_ranked_windows_validated": 380,
+    "original_guide_and_patches_verified": true,
+    "protected_content_scan": "passed",
+    "provider_wire_receipts_verified": true
+  },
+  "protocol_freeze": "d2c0a00c9e5b1c7db7b77a65d3a0eafce40a9c26",
+  "public_checks": {
+    "all_search_attempts": 76,
+    "calibration_searches": 3,
+    "events": 56,
+    "known_usd": 0.143473092,
+    "local_real_replays": 4,
+    "model_http_attempts": 60,
+    "planned_pairs": 3,
+    "scored_pairs": 3,
+    "unsettled_usd": 0.0
+  },
+  "scope": "FD2 release changes except this manifest",
+  "time_amendment": "176c2f4cc1bd1d3a09ee622f2539799e18706dfe"
+}

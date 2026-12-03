@@ -1,0 +1,74 @@
+{
+  "actor": "original SearchAgent.arun, official prompts and MCPToolBuilder, DeepSeek wire adapter, one common no-tool final when capped",
+  "actual_retrieval": {
+    "attention": "sdpa",
+    "bind": "127.0.0.1",
+    "cache": false,
+    "get_document": false,
+    "index_device": "CPU",
+    "mcp_tools": [
+      "search"
+    ],
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "normalize": true,
+    "placement": {
+      "0": 9,
+      "cpu": 30
+    },
+    "pooling": "eos",
+    "precision": "torch.float16",
+    "query_max_length": 8192,
+    "query_prefix": "fixed upstream default",
+    "snippet_tokens": 512,
+    "tokenizer": "Qwen/Qwen3-0.6B",
+    "top_k": 5,
+    "transport": "sse"
+  },
+  "finder_revision": "5ec44da85fc3a98463c8326cd0fd6e82a150b77f",
+  "intervention": {
+    "arms": "Same upstream arun, original manual, session-local interactions, provider interface, retrieval, scoring and limits in both arms. The O flag is empty.",
+    "blind_review_commit": "778e132306fd0305cdc14fc587201f679d4ca49f",
+    "checkpoint_patch_sha256": "cf158aa74a04db7a1cee7b292920ccacd3d141887bb58e504a01c0c48f2194c8",
+    "checkpoint_text_sha256": "fa82258c6f64a99153bb8e01c6fc0533027f0b3a9e7b9ea25982675b191b9e81",
+    "decided_utc": "2026-12-03T08:20:53.201192+00:00",
+    "frozen_before_any_actor_task": true,
+    "local_primary_endpoint": "0/4 directly filled a prespecified missing relation; no demonstrated advantage on primary endpoint",
+    "local_report_sha256": "45632ebd87863ac2465f492904f8f9b38eee58ade6e66c22017616766a5ce85e",
+    "method": "Original guide reminder, reflowed into one paragraph. Ephemeral HumanMessage after a successful search; never in the first or forced final call.",
+    "no_further_edits_after_first_arm": true,
+    "reason": "A 的点名查询取得独立职业报道和新的制作署名，重述履历只返回已见候选资料及课程等。B 两种点名查询的前两位相同。四条都未补齐预先指定的三个关系。值得检验一次温和提醒是否改善后续查证，也要保留换人、换方向和提交的能力。",
+    "run_modified": true,
+    "secondary_evidence": "A: only the named query independently corroborated a linked work and production activity; B: both did. One selected validation task."
+  },
+  "local_scoring": "Independent original BCP parser/template. No actor receives evaluation inputs.",
+  "manual": {
+    "bytes": 37951,
+    "learned_entries": 16,
+    "sha256": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5",
+    "source": "experience/deepseek/finder.md",
+    "stages": [
+      "FIND",
+      "VERIFY",
+      "DECIDE"
+    ]
+  },
+  "private_paths": {
+    "accounting": ".local/fd2/ledger/attempts.sqlite",
+    "arm": ".local/fd2/runs/<case>-<arm>.trajectory.json",
+    "judge": ".local/fd2/scoring/<case>-<arm>.judgment.json",
+    "raw_model_wire": ".local/fd2/http/<id>.{request,response}.json",
+    "retrieval": ".local/fd2/retrievals/<id>.json"
+  },
+  "provider_format": {
+    "normal_tool_call": true,
+    "synthetic_queries_dispatched": 0,
+    "utc": "2026-12-03T08:19:09.540663+00:00"
+  },
+  "provider_observed": {
+    "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "model": "deepseek-flash"
+  },
+  "shared_environment_patch_sha256": "c9e2f1763487cf4ce638beb858f89320651c4a71aa876ad6a5ca4e1af1536a93",
+  "tevatron_revision": "67eb67604c0e7d1753fefe3b232ddfb84795f5ea",
+  "wire_tool_sha256": "4f9fda04ea44caed92894ba7b8105ef84b3ef8584cd0e7c0c8d9373821ffc3b3"
+}

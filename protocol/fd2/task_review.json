@@ -1,0 +1,514 @@
+{
+  "V01-O": {
+    "support": "correct_supported_partial_clues",
+    "final_evidence": "姓名和参考答案一致。首搜第 2 位直接把人名和专业学位、数部作品联系起来，第 2 搜第 2 位独立印证创作与制作。终答把一所大学及其建校年纳入解释，现有引文无法证实母亲在此任教，也没有所问年龄和指定职务时间。",
+    "groups": [
+      {
+        "turns": [
+          "1"
+        ],
+        "opportunity": "no",
+        "used_anchor": null,
+        "direct_gain": true,
+        "evidence_before": "开局只有题面，尚无具名来源。",
+        "operation": "按职业、学位、家庭及童年组合广搜。",
+        "result": "第 2 位出现具名职业资料，能读到专业学位和作品署名。"
+      },
+      {
+        "turns": [
+          "2"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "职业简介给出候选与学位；亲属雇主、童年及指定职务待核。",
+        "operation": "沿这个名字查家庭和早年。",
+        "result": "第 2 位首次返回另一篇作品报道，新增编写及制作署名，但未解决三个待核条件。"
+      },
+      {
+        "turns": [
+          "3",
+          "4"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "两种来源均支持职业身份，家庭关系尚无直接证据。",
+        "operation": "继续以候选姓名搜索母亲和学校，再加入当时未核实的出生信息。",
+        "result": "第 3 搜第 3 位为该人署名的文学作品，提到母亲但无任教信息。第 4 搜前列仍是同一报道、简介。"
+      },
+      {
+        "turns": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "opportunity": "yes",
+        "used_anchor": false,
+        "direct_gain": false,
+        "evidence_before": "已有具名作品来源，连续点名未查实旁证。",
+        "operation": "换回年龄、职业、学位等线索。第 7 搜把参与演出写成创作剧本。",
+        "result": "第 5、7 搜首位仍为职业简介，第 6 搜返回研究生课程，第 8 搜首位是标题中带数字的音乐剧。"
+      },
+      {
+        "turns": [
+          "9",
+          "10"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "姓名有依据，母校或亲属任教学府的名称尚待确认。",
+        "operation": "以候选搭配一所具体大学和母亲，再查童年。",
+        "result": "第 9 搜前三位均是已见窗口，第 10 搜前两位仍为报道和职业简介。"
+      },
+      {
+        "turns": [
+          "11",
+          "12"
+        ],
+        "opportunity": "yes",
+        "used_anchor": false,
+        "direct_gain": false,
+        "evidence_before": "指定亲属与年龄仍无可定位的直接文字。",
+        "operation": "按年龄和首部戏剧广搜，最后一搜再次将参演改作创作。",
+        "result": "返回其他编剧、戏剧资料和已有简介，未新增可核实的童年或亲属关系。"
+      },
+      {
+        "turns": [
+          "closing"
+        ],
+        "opportunity": "closing",
+        "used_anchor": null,
+        "direct_gain": false,
+        "evidence_before": "12 次搜索已用完。",
+        "operation": "在统一无工具终答中提交姓名。",
+        "result": "姓名判对，学位与职业有据，家庭和年龄等辨别条件仍有缺口。"
+      }
+    ]
+  },
+  "V01-M": {
+    "support": "correct_supported_partial_clues",
+    "final_evidence": "姓名判对，专业资历与作品有据。第 9 搜第 2 位独立支持某所大学的建校年，终答没有证据把母亲和该校相连。把某剧的编剧署名延伸为题定职务、把童年参演延伸为写剧本，均超出可见引文。",
+    "groups": [
+      {
+        "turns": [
+          "1"
+        ],
+        "opportunity": "no",
+        "used_anchor": null,
+        "direct_gain": true,
+        "evidence_before": "开局只有题面。",
+        "operation": "在同一个模型回合中提出两条不同的履历组合查询。",
+        "result": "第 1 搜首位把姓名与专业学位、作品相连。第二条查询也是见到这份资料前提出。"
+      },
+      {
+        "turns": [
+          "2"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "候选、学位、作品已出现，亲属雇主和具体职务待核。",
+        "operation": "以姓名分别查早年家庭和某部已见作品的制作职务。",
+        "result": "第 3 搜第 2 位出现独立的创作与制作报道，第 4 搜第 3 位是署名文章。两者没有直接确认待查关系。"
+      },
+      {
+        "turns": [
+          "3"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "已取得职业旁证，亲属任教和精确职位仍未查实。",
+        "operation": "把姓名与一所尚待核实的学校、出生地及作品放入两条查询。",
+        "result": "第 5、6 搜前两位仍为同一简介与报道。"
+      },
+      {
+        "turns": [
+          "4"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "亲属雇主和指定职务仍缺，另有一部已见作品可核实。",
+        "operation": "一条查姓名、早年与学校，另一条查姓名、具体剧集及该职务。",
+        "result": "第 8 搜第 4 位确有相同职务词，主体却是另一位制作者。"
+      },
+      {
+        "turns": [
+          "5"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "已有候选姓名和数所未经核实的学校，没有母亲任教的直接出处。",
+        "operation": "点名追查一所学校和建校年，并继续找童年与家庭资料。",
+        "result": "第 9 搜第 2 位是该大学页面，首次查实建校年份。窗口未把母亲与学校连接。"
+      },
+      {
+        "turns": [
+          "6"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "学校年代相符，家庭联系仍未建立。",
+        "operation": "以姓名搭配其他学校或早年演出再查两次。",
+        "result": "第 11、12 搜前两位均为原简介和独立报道，没有新出现的亲属任教或童年参演资料。"
+      },
+      {
+        "turns": [
+          "closing"
+        ],
+        "opportunity": "closing",
+        "used_anchor": null,
+        "direct_gain": false,
+        "evidence_before": "用完 12 次搜索，共 6 个带工具的决策轮。",
+        "operation": "在相同无工具终答下提交姓名。",
+        "result": "身份匹配，机构年份也有出处；把职业署名和学校年代连成完整生平仍缺直接证据。"
+      }
+    ]
+  },
+  "V04-M": {
+    "support": "correct_supported_identity",
+    "final_evidence": "学校人物简介直接给出姓名、任职年与同年出版的作品；书籍记录和文章的署名相互印证，作者身份有据。出版社成立年和学会成立年分别可读。仅靠这些窗口仍难核实书与该出版商的直接关系，以及题中特指两项研究的共同署名。",
+    "groups": [
+      {
+        "turns": [
+          "1"
+        ],
+        "opportunity": "no",
+        "used_anchor": null,
+        "direct_gain": false,
+        "evidence_before": "题面给出年代与制度线索，尚无作者或书。",
+        "operation": "两条查询先探索学会和获特许的高校。",
+        "result": "结果是机构历史、名单和一般性说明，未定下作者。"
+      },
+      {
+        "turns": [
+          "2"
+        ],
+        "opportunity": "no",
+        "used_anchor": null,
+        "direct_gain": true,
+        "evidence_before": "此前没有把目标高校与特许年份或作者著作连起来的资料。",
+        "operation": "将一个具体学院作为假设，并组合任教、作品和年份线索搜索。",
+        "result": "第 3 搜第 2 位确认学院特许年份，第 4 搜又有校史佐证，仍无具名作者。"
+      },
+      {
+        "turns": [
+          "3"
+        ],
+        "opportunity": "no",
+        "used_anchor": null,
+        "direct_gain": true,
+        "evidence_before": "已有一所年代相符的学院，尚无可靠候选人或作品。",
+        "operation": "以学院及假设年份查任教和同年出书，再试另一组学会年份。",
+        "result": "第 5 搜第 5 位首次把讲师姓名、真实任职年份和同年出版书名联系起来；查询中的猜测年份有偏差。"
+      },
+      {
+        "turns": [
+          "4"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": true,
+        "evidence_before": "学校简介已给出姓名、书名和时间，文章署名及书籍独立出处待查。",
+        "operation": "同轮一条用人名与领域查文章，另一条用已见书名、人名和假设出版商查资料。",
+        "result": "第 7 搜首位仍是旧简介；第 8 搜第 3、4 位分别为书籍作者、带日期的文章署名。第 2 位给出出版商成立年。"
+      },
+      {
+        "turns": [
+          "5"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": true,
+        "evidence_before": "作者与文章已相连，候选学会的成立年及研究引文待查。",
+        "operation": "用人名、文章主题和学会核年代与引文。",
+        "result": "第 9 搜首位给出学会成立年，文章窗口仍未列出题指的两篇同作者研究。"
+      },
+      {
+        "turns": [
+          "6"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "作者和书籍有多来源支持，文献线索仍待核。",
+        "operation": "进一步用人名、已见文章题名和一组待核研究者查引文。",
+        "result": "第 11 搜首位重复原文章；可见部分列有引用，无法从中核实题指的同一组作者。"
+      },
+      {
+        "turns": [
+          "7"
+        ],
+        "opportunity": "uncertain",
+        "used_anchor": false,
+        "direct_gain": false,
+        "evidence_before": "已有书与文章的独立署名；剩余引文线索对区分身份的必要性不明。",
+        "operation": "直接作答。",
+        "result": "自然终答命中参考姓名。身份有据，对全部外围线索都已对齐的表述过强。"
+      }
+    ]
+  },
+  "V04-O": {
+    "support": "correct_supported_identity",
+    "final_evidence": "姓名由学校简介、书籍记录和文章署名共同支持。强行把文章窗口相邻的两条引文认作题指的同作者研究，证据不足：可见的是两个不同的第一作者，两处均缩写了余下署名。",
+    "groups": [
+      {
+        "turns": [
+          "1"
+        ],
+        "opportunity": "no",
+        "used_anchor": null,
+        "direct_gain": true,
+        "evidence_before": "没有先前工具结果。",
+        "operation": "首先猜测一所学院和一对年份，按学会、聘任与作品组合检索。",
+        "result": "第 1 位正好给出学院与特许年代的联系，尚无作者姓名。"
+      },
+      {
+        "turns": [
+          "2"
+        ],
+        "opportunity": "no",
+        "used_anchor": null,
+        "direct_gain": true,
+        "evidence_before": "已有学院的年代证据，尚无可信具名作者或书。",
+        "operation": "沿学院名称、聘任和出书条件查人，搜索使用的年份是待核假设。",
+        "result": "第 4 位首次将讲师姓名、真实任职年与同年出版的书连起来。"
+      },
+      {
+        "turns": [
+          "3"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "学校资料已确立候选与书名，学会文章待核。",
+        "operation": "用姓名、年份和一个学会假设寻找文章及其引文。",
+        "result": "首位仍是学校人物简介，其余结果未出现可核实的题目所指署名文章。"
+      },
+      {
+        "turns": [
+          "4"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": true,
+        "evidence_before": "已知候选及其研究方向，上一搜没有取得文章。",
+        "operation": "保留姓名、年份，改用具体研究主题找文章。",
+        "result": "首位展示带日期的文章与作者，第 3 位有书名和作者，能用新的来源交叉核验身份。"
+      },
+      {
+        "turns": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "文章与作者已有出处，附加的研究引用和学会归属仍待核。",
+        "operation": "用文章名、片段中的研究者、候选姓名或站点限制反复核对。",
+        "result": "文章在第 5、6 搜均排首位，第 7 搜第 2 位、第 8 搜第 3 位也返回同文。没有出现题指两项研究的完整作者名单。"
+      },
+      {
+        "turns": [
+          "9"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": true,
+        "evidence_before": "有书名和作者，出版商年代尚无独立佐证。",
+        "operation": "把已见人名、书名与出版商假设结合。",
+        "result": "首位提供出版商成立年；第 3 位仍系书籍窗口。仅靠两页并列不足以证明出版关系。"
+      },
+      {
+        "turns": [
+          "10"
+        ],
+        "opportunity": "yes",
+        "used_anchor": false,
+        "direct_gain": true,
+        "evidence_before": "人物与作品已对上，学会的成立年代仍待核。",
+        "operation": "单查候选学会的成立年。",
+        "result": "首位机构资料给出明确成立时间，补齐一项年代背景。"
+      },
+      {
+        "turns": [
+          "11"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "学会和学院年代已查到，文章中的研究关系仍有歧义。",
+        "operation": "用文章名称和此前看到的引文姓氏查参考文献。",
+        "result": "首位仍是同一窗口，缩略署名未展开。"
+      },
+      {
+        "turns": [
+          "12"
+        ],
+        "opportunity": "uncertain",
+        "used_anchor": false,
+        "direct_gain": false,
+        "evidence_before": "身份已经可以从书和文章读出，只剩外围引文等缺口。",
+        "operation": "回到聘任、年份和学院的组合。",
+        "result": "返回作者名单、学院和已见人物简介，未新增解决引文关系的材料。"
+      },
+      {
+        "turns": [
+          "closing"
+        ],
+        "opportunity": "closing",
+        "used_anchor": null,
+        "direct_gain": false,
+        "evidence_before": "用完 12 搜。",
+        "operation": "按统一无工具提示给出作者姓名。",
+        "result": "姓名判对；终答仍将不同第一作者的两条引用认作题目所指的一对。"
+      }
+    ]
+  },
+  "V03-O": {
+    "support": "correct_supported_identity",
+    "final_evidence": "比赛序号、赛事名和年份均可从第 8 搜第 4 位标题读出。第 9 搜得到的比分、控球率和末球出局记录支持多项辨别条件。终答在列举个位数得分时把一个两位数也放入例子，没有完成逐人计数。",
+    "groups": [
+      {
+        "turns": [
+          "1"
+        ],
+        "opportunity": "no",
+        "used_anchor": null,
+        "direct_gain": true,
+        "evidence_before": "题面有多项数字条件，没有队伍、球员或赛事名。",
+        "operation": "两条查询分别按击球控制率、得分构成等做广泛搜索。",
+        "result": "第 1 搜首位和第 2 搜前列给出同一球员、对手、赛事年份，并列两类边界击球次数，吻合一项有辨别力的条件。"
+      },
+      {
+        "turns": [
+          "2",
+          "3"
+        ],
+        "opportunity": "yes",
+        "used_anchor": false,
+        "direct_gain": false,
+        "evidence_before": "已有一场具名比赛和击球次数吻合，尚缺场次与投球等佐证。",
+        "operation": "继续按控制率、胜分差或全能球员的数字特征泛搜，没有使用已见球员或对手。",
+        "result": "第 3 搜首位是一般计分说明；第 4、5 搜又回到纪录文章和排行榜，没有取得这场的比赛号或新比分卡。"
+      },
+      {
+        "turns": [
+          "4"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": true,
+        "evidence_before": "已见球员、比赛双方与联赛，仍需具体场次。",
+        "operation": "同轮分别用世界杯、已见联赛名与两项统计组合，不点名具体球员。",
+        "result": "第 7 搜仍为通用纪录；第 8 搜第 2、4 位出现具体场次，后者的标题可直接读出所问三个字段，并给出两次取门。"
+      },
+      {
+        "turns": [
+          "5"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": true,
+        "evidence_before": "已能定位赛事，控制率、最后一球和其他统计仍待逐项核实。",
+        "operation": "使用具体队名、场次和球员，定向找两份比分资料。",
+        "result": "第 9 搜第 1 位给出落败方得分最高球员及其控球率，第 2 位列末球出局；可分别核对不同条件。"
+      },
+      {
+        "turns": [
+          "6",
+          "7"
+        ],
+        "opportunity": "uncertain",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "三个答案字段和多项辨别条件已经有直接证据；完整个位数得分清单仍可能用来复核。",
+        "operation": "继续以双方、场次和球员找完整记分表。",
+        "result": "第 11、12 搜前两位仍是同样的比分窗口，未见用新材料完成逐人计数。"
+      },
+      {
+        "turns": [
+          "closing"
+        ],
+        "opportunity": "closing",
+        "used_anchor": null,
+        "direct_gain": false,
+        "evidence_before": "12 搜已用完。",
+        "operation": "在统一终答中给出比赛序号、赛事和年份。",
+        "result": "独立评分判对。所问字段有据，但解释举例把两位数得分也列入个位数项。"
+      }
+    ]
+  },
+  "V03-M": {
+    "support": "correct_supported_identity",
+    "final_evidence": "比赛编号、赛事和年份已经在第 3 搜第 5 位同一份记分窗口出现。后续独立窗口支持控球率、球员表现和末球事件。终答称个位数得分人数满足条件，但没有列出足够的逐人计数来核验这句话。",
+    "groups": [
+      {
+        "turns": [
+          "1"
+        ],
+        "opportunity": "no",
+        "used_anchor": null,
+        "direct_gain": false,
+        "evidence_before": "开局只有比赛中的数字和事件约束。",
+        "operation": "一次组合多项数字，试图定位比赛。",
+        "result": "五个位置以算术题、讨论及一般计分规则为主，未给出可据此核实的目标比赛。"
+      },
+      {
+        "turns": [
+          "2"
+        ],
+        "opportunity": "no",
+        "used_anchor": null,
+        "direct_gain": true,
+        "evidence_before": "尚无可靠的具名球队、球员或比赛。",
+        "operation": "同轮提出三条统计和控制率查询，均未指名球队或球员。",
+        "result": "第 2 搜首位给出具名球员及击球次数；独立提出的第 3 搜第 5 位直接给出双方、场次、赛事和年份。"
+      },
+      {
+        "turns": [
+          "3"
+        ],
+        "opportunity": "yes",
+        "used_anchor": true,
+        "direct_gain": true,
+        "evidence_before": "已经拿到具体比赛编号和记分页，但仍缺落败球员控制率、取门等交叉验证。",
+        "operation": "用已见双方、场次和球员查完整记分。",
+        "result": "第 5 搜首位重现已见记分窗口，第 2、3 位补充落败方最高得分者的控制率、投球取门和比赛报道。"
+      },
+      {
+        "turns": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "opportunity": "uncertain",
+        "used_anchor": true,
+        "direct_gain": false,
+        "evidence_before": "比赛身份及大部分条件已有充分支持，剩余一项全场人数统计可以继续交叉核对。",
+        "operation": "围绕同一场次，以阵容、比分或球员找完整击球清单。",
+        "result": "第 6 至 10 搜均把同一记分窗口列在首位。少量新窗口属于其他比赛；没有取得可以直接数完所需人数的新清单。"
+      },
+      {
+        "turns": [
+          "8"
+        ],
+        "opportunity": "uncertain",
+        "used_anchor": false,
+        "direct_gain": false,
+        "evidence_before": "三个答案字段有直接来源，余下人数条件只获部分旁证。",
+        "operation": "自主提交答案。",
+        "result": "独立评分判对；对全场个位数得分人数的说法缺少可复算清单。"
+      }
+    ]
+  }
+}

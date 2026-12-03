@@ -1,8 +1,12 @@
 # FINDER 公开失败调查
 
+**FD2 已完成。** 用原版 Qwen3-Embedding-8B 实际执行 FD1 的四条查询。三条点名查询找到了同一篇独立职业报道，四条均未补上指定的亲属任职、童年参演或特定时期的职务。随后在同样三道开发题上从头运行原版 FINDER 与加一条临时查证提醒的版本。两版均答对三题，各搜了 36 次与 33 次。身份有据之后，三题的解释仍各有未查实的细节。六条轨迹及评分已封存，DeepSeek 费用共 US$0.143473092。[FD2 中文报告](reports/fd2/summary.md) · [逐题案例](reports/fd2/qualitative_cases.md) · [复核说明与上游归属](reports/fd2/README.md) · [费用账本](reports/fd2/cost_summary.json)
+
+## FD1 历史结果
+
 **FD1 已完成。** 6 道验证题的 12 条官方外部轨迹，提供了 4 组同题一对一错、1 组双对、1 组双错。另用 DeepSeek 在四个真实前缀各做了一次无手册与完整 FINDER 手册对照。在同一份具名职业资料前，两种条件有一次选了不同的下一步。8 个主体决策尚无新检索回包。按实际 token 回执核算，新增费用 US$0.011083854。[FD1 中文结论](reports/fd1/summary.md) · [六道题的过程对照](reports/fd1/qualitative_cases.md) · [两个研究问题](reports/fd1/research_candidates.md)
 
-FD1 的运行命令、统计分母、逐步证据、费用和完整性核验见 [复核说明](reports/fd1/README.md)。下一阶段等待授权。
+FD1 的运行命令、统计分母、逐步证据、费用和完整性核验见 [复核说明](reports/fd1/README.md)。
 
 ## FD0 历史结果
 
