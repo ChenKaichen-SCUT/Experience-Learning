@@ -1,0 +1,49 @@
+{
+  "actor_requests": 8,
+  "actual_attempts": 10,
+  "analysis_release_preparation_frozen_utc": "2026-12-03T05:26:00.261289+00:00",
+  "basis": "usage receipts × official off-peak list rates; account invoice/balance was not queried",
+  "budget_usd": 0.5,
+  "complete_new_agent_tasks": 0,
+  "cost_by_purpose_usd": {
+    "actor": 0.010961304,
+    "format": 0.00012255,
+    "model_list": 0.0
+  },
+  "currency": "USD",
+  "elapsed_preflight_to_freeze_seconds": 1799.261,
+  "first_api_attempt_utc": "2026-12-03T05:07:43.172941+00:00",
+  "first_preflight_utc": "2026-12-03T04:56:01+00:00",
+  "known_cost_usd": 0.011083854,
+  "last_api_receipt_utc": "2026-12-03T05:08:10.343065+00:00",
+  "local_resources": {
+    "QA_and_qrel_column_range_bytes": 790360,
+    "local_computation": "CPU, disk and network; not assigned a monetary value. No GPU inference or paid grading.",
+    "new_large_model_weights_or_index_bytes": 0,
+    "official_encrypted_run_bytes": 557512458
+  },
+  "maximum_spend_plus_inflight_reservation_usd": 0.040128858,
+  "model_call_window_elapsed_seconds": 27.17,
+  "new_search_executions": 0,
+  "no_new_model_after_utc": "2026-12-03T05:31:01Z",
+  "peak_concurrent_model_requests": 1,
+  "purpose_counts": {
+    "actor": 8,
+    "format": 1,
+    "model_list": 1
+  },
+  "reasoning_tokens_already_in_completion": 3595,
+  "retries": 0,
+  "settled_plus_unsettled_usd": 0.011083854,
+  "stage_deadline_utc": "2026-12-03T05:41:01Z",
+  "tokens": {
+    "completion_tokens": 4480,
+    "prompt_cache_hit_tokens": 26368,
+    "prompt_cache_miss_tokens": 55445,
+    "prompt_tokens": 81813,
+    "total_tokens": 86293
+  },
+  "unknown_billing_attempts": 0,
+  "unknown_usage_policy": "Unknown usage holds the full reservation. Reasoning is included in completion tokens. No prior-stage credit was applied.",
+  "unsettled_holds_usd": 0.0
+}

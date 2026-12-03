@@ -1,0 +1,201 @@
+{
+  "linked_person": {
+    "cases": [
+      "V01 两侧首次具名职业资料",
+      "V02 o3 第31搜",
+      "V04 o3 第2、20搜"
+    ],
+    "question": "Q1",
+    "condition": "目标人物已与至少一项职业事实或作品绑定，仍缺第二条独立关系。",
+    "probe": "A/B/C",
+    "default_reason": "该条目的前提涉及未定位对象、特定领域或终答名称格式；这几个具名人物的下一步是核关系。",
+    "matches": {
+      "VERIFY": [
+        "applicable",
+        "covered_action",
+        "逐项核缺失属性，直接覆盖此类下一步选择。"
+      ],
+      "V-001": [
+        "applicable",
+        "covered_action",
+        "明确可用已见人物或作品名查下一跳，但无法保证该片段含新事实。"
+      ],
+      "DECIDE": [
+        "unknown",
+        "partial",
+        "只有证据足以区分同类候选才适合停止。"
+      ],
+      "D-003": [
+        "unknown",
+        "partial",
+        "该条要求稀有条件已收敛。是否已唯一识别、缺的是否只是旁证仍须判断。"
+      ]
+    }
+  },
+  "no_linked_person": {
+    "cases": [
+      "V02 GPT-5 特殊个人线索与职业线索分离",
+      "V04 GPT-5 只有机构背景"
+    ],
+    "question": "Q1",
+    "condition": "有搜索线索或机构，没有已绑定任务条件的目标人名。",
+    "probe": "D；V02 失败侧无主体实测",
+    "default_reason": "该状态尚不具备此条所需的实体、领域或终答约束。",
+    "matches": {
+      "FIND": [
+        "applicable",
+        "covered_action",
+        "选择有区分度的线索和对象类型定位人。"
+      ],
+      "F-002": [
+        "applicable",
+        "partial",
+        "宽泛履历只给名单时可借实名作品，但这些窗口尚无可靠的作品名。"
+      ],
+      "F-003": [
+        "unknown",
+        "partial",
+        "V02 私人事件具体，但是否满足条目强调的可按日期唯一定位仍未知。"
+      ],
+      "F-007": [
+        "applicable",
+        "covered_action",
+        "可将有辨别力的用词和少量互补事实同搜。"
+      ],
+      "F-008": [
+        "applicable",
+        "partial",
+        "V04 有候选机构，可把机构同职务一起核，机构名本身不能确立作者。"
+      ],
+      "F-011": [
+        "applicable",
+        "partial",
+        "可先由较容易定位的一侧入手，未给出这两个状态哪一侧更容易。"
+      ]
+    }
+  },
+  "fixture_fields_visible": {
+    "cases": [
+      "V03 GPT-5 第1至17搜"
+    ],
+    "question": "Q2",
+    "condition": "同一赛事的明确身份字段已在记分窗口出现，还有附加统计待核。",
+    "probe": "未测",
+    "default_reason": "该条目的特定适用条件与已出现的比赛身份字段无对应。",
+    "matches": {
+      "VERIFY": [
+        "applicable",
+        "covered_action",
+        "可用已见赛事把附加数字逐一核验。"
+      ],
+      "DECIDE": [
+        "applicable",
+        "covered_action",
+        "辨认身份、核最强数值与时间约束后可提交。"
+      ],
+      "D-003": [
+        "applicable",
+        "covered_action",
+        "当多个稀有事实与所问字段都吻合，可停止为次要线索反复重搜。"
+      ],
+      "V-001": [
+        "applicable",
+        "partial",
+        "可针对同场未明属性，条目不保证返回不同窗口。"
+      ]
+    }
+  },
+  "fixture_not_identified": {
+    "cases": [
+      "V03 o3 查询多个赛事和运动员"
+    ],
+    "question": "Q1 对照边界",
+    "condition": "数值分散，尚无同时符合的赛事。",
+    "probe": "未测",
+    "default_reason": "该条目所需的领域、候选或终答状态尚未出现。",
+    "matches": {
+      "FIND": [
+        "applicable",
+        "covered_action",
+        "将较稀有统计组合与赛事类型放进一个检索。"
+      ],
+      "F-001": [
+        "applicable",
+        "partial",
+        "涉及赛制及罕见统计，但本题要求具体场次，手册示例的对象层级不同。"
+      ],
+      "F-005": [
+        "unknown",
+        "partial",
+        "只有地域仍有歧义才适用。"
+      ],
+      "F-007": [
+        "applicable",
+        "partial",
+        "可结合互补数字，但缺少唯一可靠的数字锚点。"
+      ]
+    }
+  },
+  "site_visible_link_missing": {
+    "cases": [
+      "V05 两条成功轨迹"
+    ],
+    "question": "Q2",
+    "condition": "站点与标题可见，用于消歧的作者自述在被引用的窗口中未核实。",
+    "probe": "未测",
+    "default_reason": "这些状态只涉及站点识别和缺失的自述关系，未观察到条目所需的其他前提。",
+    "matches": {
+      "VERIFY": [
+        "applicable",
+        "covered_action",
+        "可以检索一个具体自述关系。"
+      ],
+      "V-001": [
+        "applicable",
+        "covered_action",
+        "可以用已见站点或作品名称加目标关系搜；历史动作已示范回包可能完全相同。"
+      ],
+      "D-003": [
+        "unknown",
+        "partial",
+        "若自述是决定选择哪篇文章的必要线索，就不能当作旁证忽略。"
+      ],
+      "DECIDE": [
+        "applicable",
+        "partial",
+        "能核身份字段，却仍须判断区分文章所需的证据质量。"
+      ]
+    }
+  },
+  "compound_required_missing": {
+    "cases": [
+      "V06 两条失败轨迹"
+    ],
+    "question": "Q2",
+    "condition": "关系名称已见；另一个明确要求填写的数量没有可见列举。",
+    "probe": "未测",
+    "default_reason": "该条目的具体场景或名称形式不涉及这个必答数量。",
+    "matches": {
+      "VERIFY": [
+        "applicable",
+        "covered_action",
+        "逐项核目标属性，实际搜索未带来可数清单。"
+      ],
+      "V-001": [
+        "applicable",
+        "covered_action",
+        "直接要求用实体名加所求属性查询，历史双方都尝试过类似动作。"
+      ],
+      "DECIDE": [
+        "applicable",
+        "partial",
+        "要求核显式数字，但缺少定向查询持续返回旧窗口时的取证手段。"
+      ],
+      "D-003": [
+        "not_applicable",
+        "not_covered",
+        "这个数是必填答案的一部分，不能作为次要线索略过。"
+      ]
+    }
+  }
+}

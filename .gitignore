@@ -3,6 +3,9 @@ api*.txt
 .local/
 .venv/
 .tools/
+/.cache/
+/cache/
+/.ruff_cache/
 __pycache__/
 *.py[cod]
 *.log

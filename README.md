@@ -1,5 +1,11 @@
 # FINDER 公开失败调查
 
+**FD1 已完成。** 6 道验证题的 12 条官方外部轨迹，提供了 4 组同题一对一错、1 组双对、1 组双错。另用 DeepSeek 在四个真实前缀各做了一次无手册与完整 FINDER 手册对照。在同一份具名职业资料前，两种条件有一次选了不同的下一步。8 个主体决策尚无新检索回包。按实际 token 回执核算，新增费用 US$0.011083854。[FD1 中文结论](reports/fd1/summary.md) · [六道题的过程对照](reports/fd1/qualitative_cases.md) · [两个研究问题](reports/fd1/research_candidates.md)
+
+FD1 的运行命令、统计分母、逐步证据、费用和完整性核验见 [复核说明](reports/fd1/README.md)。下一阶段等待授权。
+
+## FD0 历史结果
+
 FD0 已完成。用作者发布的失败标签核对同一道题在不同方法下的结果，再回到冻结手册，检查哪些建议确实已写在里面。
 
 **DeepSeek FINDER 的 250 道错题中，173 道被标为搜索与检索失败；87 道相同题目在三个模型上都获这个标签。** 作者发布的 4,451 条错题记录均无逐题理由，因此尚无法识别反复出现的具体错误动作或验证任何改法。研究结论、四道脱敏例和证据缺口见 [中文总结](reports/fd0/summary.md)。
@@ -14,12 +20,13 @@ FD0 已完成。用作者发布的失败标签核对同一道题在不同方法�
 | 值得取证的问题、最近邻工作、最低成本验证 | [研究问题](reports/fd0/research_candidates.md) · [待批准的下一阶段](reports/fd0/next_step_proposal.md) |
 | 协议、来源、费用与发布完整性 | [预先冻结的计划](protocol/fd0/analysis_plan.json) · [版本与哈希](protocol/fd0/sources.lock.json) · [成本](reports/fd0/cost_summary.json) · [发布清单](reports/fd0/manifest.json) |
 
-## 从空目录复算
+## 在独立目录复算原版 FD0
 
 需要 Git 和 Python，本文实际使用 CPython 3.13.12。以下命令从空的项目目录开始。若已克隆，跳过第一行。安装依赖只用于公共文件下载、Parquet 列裁剪及画图。所有再计算都在本机完成。
 
 ```powershell
 git clone https://github.com/ChenKaichen-SCUT/Experience-Learning.git .
+git switch --detach 701471632ad9f9a33f3ddeea120051f90f5ee088
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe scripts/download_public.py
@@ -39,7 +46,7 @@ macOS / Linux 使用 `.venv/bin/python`。若本地到 Hugging Face 主站连接
 - SR 为搜索与检索，EM 为对象对应，EG 为证据支撑，PC 为过程控制，CH 为约束处理，IP 为信息处理。每条判错轨迹最多有一个主要类别。一条分类失败保留为 UNKNOWN。
 - `CORRECT` 表示原实验判对，只在对应配置对账通过时使用。`UNLISTED` 表示缺少失败标签。DeepSeek ACE 与 Qwen3.6 ACE 的未列题目，无法逐题确认全部判对。部分矩阵只覆盖两个失败集合的并集。
 - `failure_counts.csv` 的 `listed_incidence_pct` 以全部 630 题为分母，`failure_composition_pct` 以该配置的已列失败为分母。`family_flows.csv` 的变化量是 FINDER 减基线；论文图 3(a) 的“失败减少”取相反方向。百分比变化以百分点计。
-- 论文每个配置只跑一次；相同题的多个模型和多个方法属于配对观测。测试汇总只用于提出研究动机。FD1 尚未授权。
+- 论文每个配置只跑一次；相同题的多个模型和多个方法属于配对观测。测试汇总只用于提出研究动机。后续 FD1 的行为审阅使用了独立验证集。
 
 ## 来源与归属
 

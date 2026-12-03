@@ -1,0 +1,478 @@
+{
+  "benchmark": {
+    "bytes_projected": 790360,
+    "col_names": [
+      "query_id",
+      "query",
+      "answer",
+      "gold_docs.list.element.docid",
+      "evidence_docs.list.element.docid"
+    ],
+    "license": "MIT (dataset card)",
+    "repository": "Tevatron/browsecomp-plus",
+    "revision": "144cff8e35b5eaef7e526346aa60774a9deb941f",
+    "shards": [
+      {
+        "file_bytes": 508023004,
+        "path": "data/test-00000-of-00006.parquet",
+        "ranges": [
+          {
+            "bytes": 8,
+            "offset": 508022996,
+            "sha256": "213a6c22272277e9a4ced7b1542cc623675cc4c6ad0052aa3ae25dafa44c9a8f"
+          },
+          {
+            "bytes": 6965,
+            "offset": 508016031,
+            "sha256": "7cd7d0507600e1a985e7a58a0b379721f84b5593a0978f0b2c05aa7e9532971a"
+          },
+          {
+            "bytes": 792,
+            "offset": 4,
+            "sha256": "ad457b3c460e67923c144a6cd0935fbd2a9278f6f2cb745974eb91258f0cfe1b"
+          },
+          {
+            "bytes": 103144,
+            "offset": 796,
+            "sha256": "a6a8e26e3a3da6fad2a9f6db6816e3be11adc5ab315e0677f3eddf1d4d539961"
+          },
+          {
+            "bytes": 3813,
+            "offset": 103940,
+            "sha256": "f240d0c1f1b206a3c0f0ca2008d7a151f593b1ea6784527abbaf794d12540f88"
+          },
+          {
+            "bytes": 3338,
+            "offset": 107753,
+            "sha256": "976910a6b66185a836e94f641b4851cbe4c3e2fc6b852ffab2dc0a80589c639d"
+          },
+          {
+            "bytes": 6707,
+            "offset": 482211638,
+            "sha256": "fdd45a20f71644ead1d9ce4a15007afb57865b7334e23a680009aa7928b1d372"
+          }
+        ]
+      },
+      {
+        "file_bytes": 439458597,
+        "path": "data/test-00001-of-00006.parquet",
+        "ranges": [
+          {
+            "bytes": 8,
+            "offset": 439458589,
+            "sha256": "35154f337a05d160ba3e72a7094ec0a6598ca8fde89d13afac1bc3736fa4a496"
+          },
+          {
+            "bytes": 13911,
+            "offset": 439444678,
+            "sha256": "7a2a21fe66eca84c97beb26c5d0374da6472e803b07b7e7530d4b4a1b6a399d7"
+          },
+          {
+            "bytes": 793,
+            "offset": 4,
+            "sha256": "805ed114d3a30fe2bfe86a57dcb96e2c9ce092fe6d26bd94865dbdd13609ce28"
+          },
+          {
+            "bytes": 110047,
+            "offset": 797,
+            "sha256": "57659e0f8e8b714aa3c2346bf180df24758306ba7078cb5c67eb43d4e69d53f5"
+          },
+          {
+            "bytes": 4210,
+            "offset": 110844,
+            "sha256": "08bcaeaa1e09d7f71ef69584d17b7f6d4e3b511b3033aacb8e4ba58945fd6584"
+          },
+          {
+            "bytes": 3151,
+            "offset": 115054,
+            "sha256": "e83aa0f6adaf69dc722ac86785047144748a6cf12e1793c24aec834326ecf3e7"
+          },
+          {
+            "bytes": 6467,
+            "offset": 418179176,
+            "sha256": "8c82e15ce459fe0bbb5fdd4c377e5b03e0e7210c7f371f3dd18ab7d9ae4f6a10"
+          }
+        ]
+      },
+      {
+        "file_bytes": 447012029,
+        "path": "data/test-00002-of-00006.parquet",
+        "ranges": [
+          {
+            "bytes": 8,
+            "offset": 447012021,
+            "sha256": "0c208442103c0008f13cfad1a64b0acfbe4bdde6b3124c9e9cb906d0d1b7be18"
+          },
+          {
+            "bytes": 14407,
+            "offset": 446997614,
+            "sha256": "1bc9ef545b375974b706f26edc1cb413060693ed5f80c93536fd432a92b62b94"
+          },
+          {
+            "bytes": 791,
+            "offset": 4,
+            "sha256": "69548b92a8c6c44b99c340635d2300f655efbbfadc917d3a22efcd426053262c"
+          },
+          {
+            "bytes": 108175,
+            "offset": 795,
+            "sha256": "f9027d98726dcf7e04190742bc927f2683eaff822e62d0859fda0227ea80d805"
+          },
+          {
+            "bytes": 3626,
+            "offset": 108970,
+            "sha256": "9be6ac37685670e92586014c1623f533a258c5dcc46eb5973438f718f6085ad3"
+          },
+          {
+            "bytes": 3090,
+            "offset": 112596,
+            "sha256": "cac79414c671478451cbbd993493a5c3d4727386233e97fbb37a43cad2ed05f9"
+          },
+          {
+            "bytes": 6008,
+            "offset": 428801574,
+            "sha256": "035eb941067d8fa306008799d159ae44453749b7ec04c749cc1f031def50d54d"
+          }
+        ]
+      },
+      {
+        "file_bytes": 415470437,
+        "path": "data/test-00003-of-00006.parquet",
+        "ranges": [
+          {
+            "bytes": 8,
+            "offset": 415470429,
+            "sha256": "50a7cd6a080fc3897be4e8c55187e81856db4757d1c9a1d6529afb46a3019647"
+          },
+          {
+            "bytes": 7599,
+            "offset": 415462830,
+            "sha256": "79a4aef56f3b879f1cf2e4b95dd10db217424cc4f425af02082fc3a9ba2f12b2"
+          },
+          {
+            "bytes": 791,
+            "offset": 4,
+            "sha256": "58369a04772e760c5ed90f3eadf5f0d8160af204ad2c7e1a17b717b52734cd7e"
+          },
+          {
+            "bytes": 99451,
+            "offset": 795,
+            "sha256": "51317a0068e13c8ec9b229da47387bf5110d98d4ca89f322cb1ad51a7aaf0955"
+          },
+          {
+            "bytes": 4040,
+            "offset": 100246,
+            "sha256": "702c80056ec610e7a51b82a37c8ba65635075f3cdb13e854b0650f182d1a507a"
+          },
+          {
+            "bytes": 3938,
+            "offset": 104286,
+            "sha256": "aff8cd8572a80ad2e3b2d4e88eec5d6e8120e1918a20913e675541195b94a24e"
+          },
+          {
+            "bytes": 7051,
+            "offset": 398496722,
+            "sha256": "ed87d064632e198a2f5c0e2516500410dafc14dfe974f60f5db90a07f9b0cb59"
+          }
+        ]
+      },
+      {
+        "file_bytes": 473281326,
+        "path": "data/test-00004-of-00006.parquet",
+        "ranges": [
+          {
+            "bytes": 8,
+            "offset": 473281318,
+            "sha256": "57da9308cbf685b430644b4aecbe36b4517e578fd6e7ab9eaef0c67af0cee23a"
+          },
+          {
+            "bytes": 9083,
+            "offset": 473272235,
+            "sha256": "aa34a4a5378984f7b948c6ca1cb26081d58d5204550e5f49f0552b4430b5c453"
+          },
+          {
+            "bytes": 798,
+            "offset": 4,
+            "sha256": "417e61023bfce7be078833d12bdebf6109b4b620e4e7f9099c88f1b12a3a0637"
+          },
+          {
+            "bytes": 109956,
+            "offset": 802,
+            "sha256": "2a9216c50fe5cf93b4c2daf835f64d9425e36712628531678398a47e1392637a"
+          },
+          {
+            "bytes": 3916,
+            "offset": 110758,
+            "sha256": "5200155912d047ec0ed37443d5c5eceff9446bb2c0b93ee97680860b565dab05"
+          },
+          {
+            "bytes": 3093,
+            "offset": 114674,
+            "sha256": "0ba7ab3c436df4f3210761331650d5d0f3f3795e83efc7d207a9fb008331e6e8"
+          },
+          {
+            "bytes": 6310,
+            "offset": 453147540,
+            "sha256": "c260595e127c7461bed0ae3fc6fd6cefddde3c4054f44625467e117e1b079a69"
+          }
+        ]
+      },
+      {
+        "file_bytes": 498182760,
+        "path": "data/test-00005-of-00006.parquet",
+        "ranges": [
+          {
+            "bytes": 8,
+            "offset": 498182752,
+            "sha256": "ef3b9f6bfb2626e26d036c57158d42d28a6a5ccef90c90d4ef4eeaaa8bd436c1"
+          },
+          {
+            "bytes": 8888,
+            "offset": 498173864,
+            "sha256": "8f876d2dca5377873939b83bdd3aa244f6390a2a48886afbb1999c8f31fc6425"
+          },
+          {
+            "bytes": 802,
+            "offset": 4,
+            "sha256": "3570147f19d28444f1cc6f14a15c558b4ec5c8b1176ec16d466464a2f531efff"
+          },
+          {
+            "bytes": 111571,
+            "offset": 806,
+            "sha256": "7ca4326309f05494a5cb7110ce162f6a9bcd75272c1a07aa525156cb38d2b56b"
+          },
+          {
+            "bytes": 3716,
+            "offset": 112377,
+            "sha256": "505f088c6d8f47853a9ecd62b0e14b6fb4ea8b35eaac5f95eaca3f8e2d0488bf"
+          },
+          {
+            "bytes": 2923,
+            "offset": 116093,
+            "sha256": "a4f17a33ce1574680747511c1de7bbbca683c77cf3bdc7945d9a0da1d4959714"
+          },
+          {
+            "bytes": 6951,
+            "offset": 468890300,
+            "sha256": "4a7df0e14c0bf130e86eab27fb16be693fde836e8f501d382f57bfa218234a02"
+          }
+        ]
+      }
+    ],
+    "split_fingerprints": {
+      "evaluation": {
+        "n": 630,
+        "sha256": "db42482a7a450fa561e5c079f298393f49c0aa4c22d2147790c7fcf7fd57f38d"
+      },
+      "learn": {
+        "n": 100,
+        "sha256": "5b35ce5e42814496fd3a53decf8ebb6124a054e0106d00fcaecf1d4438f63d8c"
+      },
+      "validation": {
+        "n": 100,
+        "sha256": "75e7be54aa5b666408733769e58bb6c71d634ac7140bb550fa2cb256fed99d62"
+      }
+    },
+    "use": "Query ID, question and answer ciphertext, gold/evidence document identifiers only. No gold text, evidence text or corpus."
+  },
+  "external_runs": {
+    "access": {
+      "gated": false,
+      "private": false
+    },
+    "configuration": "Official benchmark main defaults: top 5, 512 token context limit; selected records return exactly five original snippets. Per-run tokenizer, budgets, system prompt, model snapshot and optional document-tool availability are not recorded. No full-document calls observed.",
+    "files": {
+      "gpt5": {
+        "bytes": 267574248,
+        "path": "qwen3-embed-8b/gpt5.jsonl",
+        "sha256": "98b8e44f0dbd90937b0fe8f8cbda8bf8f474f37ba7489492cf281aebbd1fcd05"
+      },
+      "o3": {
+        "bytes": 289938210,
+        "path": "qwen3-embed-8b/o3.jsonl",
+        "sha256": "5ed53be412cc314d7e18e6cb1f6497b9af0043d9e985f883992248b4a973a10f"
+      }
+    },
+    "license": null,
+    "license_note": "No declared license observed in the fixed run dataset metadata. Official benchmark documentation publishes the trajectories for research. The benchmark dataset's MIT declaration is separate.",
+    "repository": "Tevatron/browsecomp-plus-runs",
+    "retriever": "qwen3-embed-8b",
+    "revision": "3c2b136c6382d2f7d43587bbc0a77f68b024c339",
+    "status": "downloaded_and_verified_against_HF_LFS",
+    "url": "https://huggingface.co/datasets/Tevatron/browsecomp-plus-runs"
+  },
+  "fd0_base": "701471632ad9f9a33f3ddeea120051f90f5ee088",
+  "finder_artifacts": {
+    "files": [
+      {
+        "bytes": 9939,
+        "git_blob": "412ec4c662438d92cce399208cd989b57104e532",
+        "path": "README.md",
+        "sha256": "f461b8e41b7dce19e9f1b49a940a34c76afd6d3fd9f1213aa81bc4cc482b2a36"
+      },
+      {
+        "bytes": 37951,
+        "git_blob": "79308ba0a1db20a29c857cbd21323730528b04b9",
+        "path": "experience/deepseek/finder.md",
+        "sha256": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5"
+      }
+    ],
+    "license": "CC BY 4.0",
+    "repository": "Yinxxx/finder-bcp-artifacts",
+    "revision": "a59109512ba3b4fae8673efed9dd8159c4c1ee77",
+    "status": "FD0 cache verified",
+    "use": "Published catalog and original DeepSeek playbook: 16 learned entries plus fixed scaffold"
+  },
+  "finder_code": {
+    "files": [
+      {
+        "git_blob_bytes": 4992,
+        "git_blob_sha256": "a075d52ed7ef28dc2f17f1b6143fec413ad4a7dfd6a15128e305d1738db14be2",
+        "local_bytes": 5102,
+        "local_sha256": "8e4b25c434097cbbf14677ec9899ab12516bda98dfc271f7b1ccef52b3654e91",
+        "path": "src/search_ttl/agent/prompts.py"
+      },
+      {
+        "git_blob_bytes": 31709,
+        "git_blob_sha256": "da304e4f13fd64c4ad2e16514a39afee41bc4701253eeb922711506bb7913203",
+        "local_bytes": 32408,
+        "local_sha256": "a31218612c9ef97ca24a12301e6c38022462a4bb0d32962002072931a5fdd363",
+        "path": "src/search_ttl/agent/search_agent.py"
+      },
+      {
+        "git_blob_bytes": 15404,
+        "git_blob_sha256": "cfe93801dfb1235532cee0801f6e0ff447ed35d929147d68887abbc162c284f6",
+        "local_bytes": 15786,
+        "local_sha256": "a093c1fecce8290738180959413cbcbbb4db1ff5969c725c4e3082b1ad056c86",
+        "path": "src/search_ttl/experience/staged_playbook.py"
+      },
+      {
+        "git_blob_bytes": 37639,
+        "git_blob_sha256": "34c7fbb3ef6c167bfe2ef5cd63de90ec669790d2977e4225bd077dc2952be86c",
+        "local_bytes": 38530,
+        "local_sha256": "2a79a19776f911d86c53a50a971dec56fd181e01649e0634e983e379541ad958",
+        "path": "src/search_ttl/reflector/querychain_staged.py"
+      },
+      {
+        "git_blob_bytes": 34208,
+        "git_blob_sha256": "ab9247d6a75d12e37321172f2ee02603bb0c0b390bfe5cb2678e66f42cef170e",
+        "local_bytes": 35003,
+        "local_sha256": "ef621a93e315cb34f5f7c5a50299dba7f89b5ee22ea3c191109fea94800fe13b",
+        "path": "src/search_ttl/curator/react_staged.py"
+      },
+      {
+        "git_blob_bytes": 4511,
+        "git_blob_sha256": "0cb52b1746533cc59687ad69d3b96cf37823793202f943bf0e188e1deea342a4",
+        "local_bytes": 4644,
+        "local_sha256": "bc051f5137679eb571ffbd0651f42956fa5172512db2d4148d1dd311d185a722",
+        "path": "scripts/data_prep/ttl/build_split.py"
+      },
+      {
+        "git_blob_bytes": 2529,
+        "git_blob_sha256": "2120d558bd06ad51bab1efb750359e7b2ce6c65befdf88e0eedd2abe97164823",
+        "local_bytes": 2600,
+        "local_sha256": "511b71e3de2ea7b140e459c0686a6b35dae98e70ec8ba3c054c1a15dd8765980",
+        "path": "third_party/BrowseComp-Plus/scripts_build_index/download_and_decrypt_run.py"
+      },
+      {
+        "git_blob_bytes": 4598,
+        "git_blob_sha256": "d25c7565ee7c1d9c8ec37f610b1f67756db8f8924ac6b8175ffff6d261a0e32d",
+        "local_bytes": 4729,
+        "local_sha256": "caf2e4e5890e4589254fa66399adb77ef01c33a6575e4ff420eb51ec5fa04325",
+        "path": "third_party/BrowseComp-Plus/scripts_build_index/decrypt_dataset.py"
+      },
+      {
+        "git_blob_bytes": 1960,
+        "git_blob_sha256": "694e00a8909efe56f48896c567a47c8913219adff1ad05d0fb49b41fa683af6c",
+        "local_bytes": 2027,
+        "local_sha256": "36b65e582defc4227c30c74b11746b97e4dceb5c8ad5a15324ccc8f16b809a79",
+        "path": "third_party/BrowseComp-Plus/searcher/searchers/base.py"
+      },
+      {
+        "git_blob_bytes": 10275,
+        "git_blob_sha256": "12f6035f4e8bbf24dab5c2680a7b1b028c2e4dac8cea6bbc64e7cc7808ac6f86",
+        "local_bytes": 10503,
+        "local_sha256": "4fd133c4cc36329b3d4902c617cc1f005295aba520f6c79a40f33d82892fafd4",
+        "path": "third_party/BrowseComp-Plus/README.md"
+      },
+      {
+        "git_blob_bytes": 1379,
+        "git_blob_sha256": "a292063ec5f8922db40070e0d1b8ca33124777b586f907f710b5e78780195995",
+        "local_bytes": 1410,
+        "local_sha256": "d6c6afd665e4e47468ad767d35d53a8b99b2f2a5a6a9386859ffb5faa45aebab",
+        "path": "third_party/BrowseComp-Plus/docs/netmind_mcp.md"
+      }
+    ],
+    "license": "CC BY 4.0 (repository LICENSE)",
+    "repository": "https://github.com/larryinx/finder.git",
+    "revision": "5ec44da85fc3a98463c8326cd0fd6e82a150b77f",
+    "status": "FD0 checkout verified",
+    "use": "Official prompt rendering, tool definition, split and decryption, review of playbook workflow"
+  },
+  "leaderboard": {
+    "path": "agent_results.csv",
+    "repository": "Tevatron/BrowseComp-Plus-results",
+    "revision": "11cd1768405cf2d505bb27b9f2a1ad68e797c998",
+    "use": "Aggregate metrics only, unsuitable for scoring individual trajectories"
+  },
+  "live_retrieval": {
+    "executed": false,
+    "reason": "No verified local matching index. Vendored remote-service instructions require a separate account/token. Historical windows are available."
+  },
+  "model_api": {
+    "deployment_as_documented": "DeepSeek-V4.1-Flash-1017",
+    "models": "official /models availability receipt in private probe directory; no tokens or credentials published",
+    "pricing_snapshot_applies_to": "2026-12-03 05 UTC; outside peak hours",
+    "url": "https://api.deepseek.com",
+    "use": "Only the next decision on selected validation prefixes"
+  },
+  "original_finder_val": {
+    "local_authorized_logs": 0,
+    "public_release_contains_full_val_traces": false
+  },
+  "paper": {
+    "file": {
+      "bytes": 203428,
+      "name": "paper.html",
+      "sha256": "445b8861f869cceb0c36d98d70e6b2e8fd155ed9050b7fef61ed2483ead9ce42"
+    },
+    "license": "CC BY 4.0 (arXiv abstract license)",
+    "url": "https://arxiv.org/html/2611.35455v1",
+    "use": "Protocol and source context, cached HTML verified",
+    "version": "2611.35455v1"
+  },
+  "prior_lock": "protocol/fd0/sources.lock.json",
+  "research_use": "Local review of public validation material. Only derived, redacted observations and hashes redistributed.",
+  "small_web_snapshots": {
+    "official_leaderboard": {
+      "bytes": 21515,
+      "http_status": 200,
+      "sha256": "e56843834767d29b9234f4cb17c0ac3eb30335004ba5249e0d28f70037a4b482",
+      "url": "https://huggingface.co/datasets/Tevatron/BrowseComp-Plus-results/resolve/11cd1768405cf2d505bb27b9f2a1ad68e797c998/agent_results.csv"
+    },
+    "prices": {
+      "bytes": 29510,
+      "http_status": 200,
+      "sha256": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+    },
+    "run_card": {
+      "bytes": 659,
+      "http_status": 200,
+      "sha256": "448db5c4af9126b451387d94513592d38d13b4a55190c3b1ed265643da0079d4",
+      "url": "https://huggingface.co/api/datasets/Tevatron/browsecomp-plus-runs/revision/3c2b136c6382d2f7d43587bbc0a77f68b024c339"
+    },
+    "run_tree": {
+      "bytes": 619,
+      "http_status": 200,
+      "sha256": "3f95d6953013ff0efd0c800c42b5640ee96916ddae10b3b9366c2b72ffe89553",
+      "url": "https://huggingface.co/api/datasets/Tevatron/browsecomp-plus-runs/tree/3c2b136c6382d2f7d43587bbc0a77f68b024c339/qwen3-embed-8b"
+    },
+    "thinking": {
+      "bytes": 120784,
+      "http_status": 200,
+      "sha256": "222452152e88a0939226910231635c64ffcd0dec4e0378ad891ac6048aa9d703",
+      "url": "https://api-docs.deepseek.com/guides/thinking_mode/"
+    }
+  }
+}

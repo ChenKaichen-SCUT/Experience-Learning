@@ -1,0 +1,82 @@
+{
+  "auto_grades": {
+    "correct": 31,
+    "incorrect": 5,
+    "unknown": 24
+  },
+  "comparability": "Same-question cross-model cases and single-draw local comparisons. The selected strata are unsuitable for estimating incidence in val100, test630 or FD0 failures.",
+  "correct_support_labels": {
+    "correct_supported": 3,
+    "correct_supported_partial_clues": 1,
+    "correct_unsubstantiated": 2
+  },
+  "decode_errors": 0,
+  "focal_events": 27,
+  "locked_validation_n": 100,
+  "max_window_versions_per_document_across_runs": 1,
+  "null_tool_returns": 0,
+  "original_tool_calls": 344,
+  "screened_final_grades": {
+    "correct": 38,
+    "incorrect": 19,
+    "unknown": 3
+  },
+  "screened_qids": 30,
+  "screened_records": 60,
+  "screening": "Official aggregate leaderboard offers no per-run grade. Final-output-only grading; 3 uncertain record scores retained. The behavioral reviewer also performed the isolated grading, so blinding is procedural and not independent.",
+  "selected_outcomes": {
+    "correct": 6,
+    "incorrect": 6
+  },
+  "selected_qids": 6,
+  "selected_runs": 12,
+  "selected_strata": {
+    "both_correct": 1,
+    "both_incorrect": 1,
+    "mixed": 4
+  },
+  "semantic_reviewed": 24,
+  "source_run_rows": {
+    "gpt5": {
+      "rows": 830,
+      "unique": 830,
+      "validation_available": 100
+    },
+    "o3": {
+      "rows": 830,
+      "unique": 830,
+      "validation_available": 100
+    }
+  },
+  "strata_screened": {
+    "both_correct": 17,
+    "both_incorrect": 7,
+    "mixed": 4,
+    "unknown": 2
+  },
+  "studied_source_kinds": {
+    "BCP_EXTERNAL": {
+      "complete_runs": 12,
+      "same_condition_pairs": 0,
+      "same_question_pairs": 6
+    },
+    "FINDER_NEW_LOCAL": {
+      "complete_runs": 0,
+      "conditions": "foreign_prefix=true; one next-decision draw per arm; no new retrieval",
+      "see": "local_probes.redacted.jsonl"
+    },
+    "FINDER_ORIGINAL_VAL": {
+      "complete_runs": 0,
+      "reason": "Author package has labels and experiences; no original val action logs found."
+    }
+  },
+  "tool_names": {
+    "search": 344
+  },
+  "unique_document_ids_across_selected_histories": 658,
+  "visibility": "Only observed tool payloads, no full corpus texts and no reasoning contents. The window hash checks text bytes, the source hash checks the encrypted row inclusive of newline.",
+  "window_appearances": 1720,
+  "window_count_distribution": {
+    "5": 344
+  }
+}
