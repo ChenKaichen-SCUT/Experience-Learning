@@ -1,0 +1,42 @@
+{
+  "base": "100abda21181d2b0bf63d16f61368309cec31f8a",
+  "budget_usd": 0.5,
+  "concurrency": 1,
+  "context_tokens": 1000000,
+  "experiment_cutoff_utc": "2026-12-03T11:58:18+00:00",
+  "final_and_grading_floor_usd": 0.006,
+  "first_runs": 0,
+  "freeze_utc": "2026-12-03T11:19:01.530782+00:00",
+  "grading": "Freeze visible relation support before opening new final or isolated grade. FD3 normalized exact then official BCP grader. UNKNOWN on incomplete/truncated.",
+  "http_cap": 90,
+  "max_tokens": 16384,
+  "model": "deepseek-flash",
+  "old_manual_entries": 16,
+  "optional": "After fixed pairs are archived only. P if R lacks necessary evidence; one additional D2 pair, first eligible O in V01,V04,V03,T01..T07 order. No target, later clues or reading for D2.",
+  "ordering": [
+    "T07-S",
+    "T07-R",
+    "T02-R",
+    "T02-S",
+    "T03-Q0",
+    "T03-Q1"
+  ],
+  "phase_caps": {
+    "D1": 0.2,
+    "D2": 0.3
+  },
+  "publish_deadline_utc": "2026-12-03T12:02:18+00:00",
+  "reasoning_effort": "low",
+  "reminders": [],
+  "setup_deadline_utc": "2026-12-03T11:58:18+00:00",
+  "start_utc": "2026-12-03T11:17:18+00:00",
+  "thinking": {
+    "type": "enabled"
+  },
+  "tool_caps": {
+    "D1": 30,
+    "D2": 32,
+    "calibration": 3
+  },
+  "top_p": 0.95
+}

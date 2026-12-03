@@ -1,0 +1,90 @@
+{
+  "accounts": {
+    "D1": 0.012946572,
+    "D2": 0.04809666
+  },
+  "by_http_purpose": {
+    "actor": 34,
+    "format": 1,
+    "judge": 3,
+    "terminal": 5
+  },
+  "by_tool_and_purpose": {
+    "read_actor": 3,
+    "search_actor": 38,
+    "search_calibration": 1,
+    "search_controller": 4
+  },
+  "complete_new_tasks": 0,
+  "currency": "USD",
+  "excluded_costs": "Local hardware, electricity and network are not monetized.",
+  "hard_caps": {
+    "D1": 0.2,
+    "D2": 0.3
+  },
+  "known_usd": 0.061043232,
+  "last_attempt_finished_utc": "2026-12-03T11:35:30.021049+00:00",
+  "provider_http": 43,
+  "publish_deadline_utc": "2026-12-03T12:02:18+00:00",
+  "reading_attribution": "Per-arm actual billed tokens and whole-arm USD include all effects. Read page tokens and repeated input exposure are separately reported using the original tokenizer.",
+  "report_snapshot_utc": "2026-12-03T11:36:29.148556+00:00",
+  "seconds_to_last_receipt": 1092.021,
+  "start_utc": "2026-12-03T11:17:18+00:00",
+  "tariff": {
+    "boundary": "If a request spans a tariff band, retain its full reservation unless its exact cost is known.",
+    "deployment": "DeepSeek-V4.1-Flash-1017",
+    "html_sha256": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157",
+    "offpeak": {
+      "hit": 0.003,
+      "miss": 0.15,
+      "out": 0.6
+    },
+    "peak": {
+      "hit": 0.006,
+      "miss": 0.3,
+      "out": 1.2
+    },
+    "peak_utc": "01-04 and 06-10 UTC weekdays except holidays in China",
+    "retrieved_utc": "2026-12-03T11:20:02.196491+00:00",
+    "unit": "USD per million tokens",
+    "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+  },
+  "tool_attempts": 46,
+  "tool_by_account": {
+    "D1": {
+      "read": 3,
+      "search": 10
+    },
+    "D2": {
+      "search": 32
+    },
+    "calibration": {
+      "search": 1
+    }
+  },
+  "total_hard_cap": 0.5,
+  "total_provider_tokens": {
+    "completion_tokens": 38472,
+    "prompt_cache_hit_tokens": 1196544,
+    "prompt_cache_miss_tokens": 229136,
+    "prompt_tokens": 1425680,
+    "total_tokens": 1464152
+  },
+  "transitions": {
+    "D1": {
+      "both_correct": 1,
+      "both_wrong": 0,
+      "harmed": 0,
+      "improved": 1,
+      "unknown": 0
+    },
+    "D2": {
+      "both_correct": 1,
+      "both_wrong": 1,
+      "harmed": 0,
+      "improved": 0,
+      "unknown": 0
+    }
+  },
+  "unsettled_usd": 0.0
+}

@@ -1,0 +1,47 @@
+{
+  "actual_service_stop_utc": "2026-12-03T11:36:49.314309+00:00",
+  "checked_utc": "2026-12-03T11:48:03.113763+00:00",
+  "command": "python scripts/fd4.py verify",
+  "downloaded_large_files": 0,
+  "exclusions": {
+    "additional_D1_P": "R autonomously read the necessary evidence",
+    "new_full_benchmark_tasks": 0,
+    "second_D2_failure": "No independent qualifying replacement failure; included the matched success instead."
+  },
+  "historical_base": "100abda21181d2b0bf63d16f61368309cec31f8a",
+  "limits": {
+    "D1_USD": 0.2,
+    "D2_USD": 0.3,
+    "engineering_tools": 3,
+    "http": 90,
+    "tools": 62,
+    "total_USD": 0.5,
+    "wall_minutes": 45
+  },
+  "real_run_checks": {
+    "actor_and_close_wires_reconstructed": 39,
+    "all_historical_ranked_slots_hashed": 1085,
+    "authentic_round_trip_prefixes": 4,
+    "controller_and_actor_branches": 8,
+    "initial_model_and_original_manual_validated": true,
+    "isolated_exact_grades": 5,
+    "isolated_provider_grades": 3,
+    "new_pairs": 4,
+    "one_calibration_matches_rank_score_and_each_window": true,
+    "paid_http_receipts_including_probe_and_judges": 43,
+    "read_pages_rebuilt_from_original": 3,
+    "service_closed": true,
+    "source_level_accounting": true,
+    "study_actor_receives_only_its_historical_prefix_own_calls_and_controller_output": true,
+    "tool_receipts_including_calibration": 46
+  },
+  "source_service_ports_open": 0,
+  "time_to_last_receipt_seconds": 1092.021,
+  "unit_tests": {
+    "fd3_regression": 11,
+    "fd4": 10,
+    "passed": 21,
+    "provider_or_search_calls_by_tests": 0
+  },
+  "verified_fd2_assets": 29
+}

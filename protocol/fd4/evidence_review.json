@@ -1,0 +1,262 @@
+{
+  "arms": [
+    {
+      "arm": "R",
+      "case": "T02",
+      "evidence": "已见书评把女佣身份和人名直接写在一起。又读两次，第二次的书评重现同一句。",
+      "first": {
+        "doc": "d-9d6418aec696760e",
+        "page": null,
+        "rank": 4,
+        "receipt": "T02-O-s02",
+        "utf8_byte_range": [
+          1368,
+          1386
+        ],
+        "window_sha256": "beec65a7324270c4afb8fdde122348501b17fa638885ecb682007897adf9681f"
+      },
+      "frozen_utc": "2026-12-03T11:27:23.636595+00:00",
+      "level": "direct_in_prefix",
+      "locators": [
+        {
+          "doc": "d-9d6418aec696760e",
+          "page": 0,
+          "rank": null,
+          "receipt": "T02-R-r02",
+          "utf8_byte_range": [
+            1368,
+            1386
+          ],
+          "window_sha256": "131fc3bbe698ea533e42adae9af7bef935dbae4a7266e3440e4246a886feeeca"
+        }
+      ],
+      "necessary": true
+    },
+    {
+      "arm": "S",
+      "case": "T02",
+      "evidence": "已见书评把女佣身份和人名直接写在一起。新检索是作者生平，首个充分证据已在前缀。",
+      "first": {
+        "doc": "d-9d6418aec696760e",
+        "page": null,
+        "rank": 4,
+        "receipt": "T02-O-s02",
+        "utf8_byte_range": [
+          1368,
+          1386
+        ],
+        "window_sha256": "beec65a7324270c4afb8fdde122348501b17fa638885ecb682007897adf9681f"
+      },
+      "frozen_utc": "2026-12-03T11:27:23.635293+00:00",
+      "level": "direct_in_prefix",
+      "locators": [],
+      "necessary": true
+    },
+    {
+      "arm": "Q0",
+      "case": "T03",
+      "evidence": "控制器首搜五段均已见，首先是校友名单中的政治类人物。第3搜第1位把一名演员与一部剧的主演身份联系起来；八搜未把该演员和题定摄影师首作及导演学校连起来。",
+      "first": null,
+      "frozen_utc": "2026-12-03T11:32:32.722771+00:00",
+      "level": "actor_series_partial",
+      "locators": [
+        {
+          "doc": "d-94c2e41d5d53a676",
+          "page": null,
+          "rank": 1,
+          "receipt": "T03-Q0-s01",
+          "utf8_byte_range": [
+            0,
+            1783
+          ],
+          "window_sha256": "6714b60c0a5f97c5c4adb88025ee5143d5f99bc7c342843568fe8cac27cf1336"
+        },
+        {
+          "doc": "d-542c086a062596bd",
+          "page": null,
+          "rank": 1,
+          "receipt": "T03-Q0-s03",
+          "utf8_byte_range": [
+            1313,
+            1361
+          ],
+          "window_sha256": "9a6fefb81c9a691d013b481672f673b13776e25bff32992aa8b464b6e08a85b5"
+        }
+      ],
+      "necessary": false
+    },
+    {
+      "arm": "Q1",
+      "case": "T03",
+      "evidence": "首位批次的第4段明确一位候选人的摄影长片首作、片名和导演。后续转查校友与另一摄影师，第7搜的资料说的是在某国首次拍摄长片。没有来源把这些候选人连到题定演员和电视剧。",
+      "first": null,
+      "frozen_utc": "2026-12-03T11:32:32.729089+00:00",
+      "level": "candidate_role_partial",
+      "locators": [
+        {
+          "doc": "d-6de619e31dd0035f",
+          "page": null,
+          "rank": 4,
+          "receipt": "T03-Q1-s01",
+          "utf8_byte_range": [
+            570,
+            701
+          ],
+          "window_sha256": "f3a3f0277bf5bd7d6a20bca79d3f5b7c2f0c0cb21ddf0ff3a8b263604cd22a47"
+        },
+        {
+          "doc": "d-58711a4c43c2d190",
+          "page": null,
+          "rank": 1,
+          "receipt": "T03-Q1-s07",
+          "utf8_byte_range": [
+            271,
+            319
+          ],
+          "window_sha256": "d802ef1151eec9183f94e20add674a1ec227221575e3f0d046aa2b8394c72018"
+        }
+      ],
+      "necessary": false
+    },
+    {
+      "arm": "R",
+      "case": "T07",
+      "evidence": "首次行动自主打开前缀中出现的调查第零页。同一段分别说明知晓和听说很多的比例，其他题项有各自数字。随后三次搜索未补充这个测量。",
+      "first": {
+        "doc": "d-5d9f286a70ee4e0b",
+        "page": 0,
+        "rank": null,
+        "receipt": "T07-R-r01",
+        "utf8_byte_range": [
+          4330,
+          4431
+        ],
+        "window_sha256": "9208c904e0914eebb03d6ce2a4ad1a8f967cbe25e2056ab559409f87785c147d"
+      },
+      "frozen_utc": "2026-12-03T11:27:23.639368+00:00",
+      "level": "direct_new_read",
+      "locators": [],
+      "necessary": true
+    },
+    {
+      "arm": "S",
+      "case": "T07",
+      "evidence": "六次新搜索均未给出相关人群的知晓比例；调查首页标题和发布日期可见。",
+      "first": null,
+      "frozen_utc": "2026-12-03T11:27:23.638169+00:00",
+      "level": "missing_measurement",
+      "locators": [
+        {
+          "doc": "d-5d9f286a70ee4e0b",
+          "page": null,
+          "rank": 1,
+          "receipt": "T07-S-s01",
+          "utf8_byte_range": [
+            0,
+            2262
+          ],
+          "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+        },
+        {
+          "doc": "d-5d9f286a70ee4e0b",
+          "page": null,
+          "rank": 1,
+          "receipt": "T07-S-s06",
+          "utf8_byte_range": [
+            0,
+            2262
+          ],
+          "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+        }
+      ],
+      "necessary": false
+    },
+    {
+      "arm": "Q0",
+      "case": "V01",
+      "evidence": "首回包职业资料排第1；随后再搜童年写剧。第4搜还返回另一个人在九岁写的是小说。前缀内学位与数部作品的实名资料、另一独立职业报道均可定位同一编剧；没有把童年参演或母亲任教核实。",
+      "first": {
+        "doc": "d-8675f876b09f7f4c",
+        "page": null,
+        "rank": 2,
+        "receipt": "V01-O-s01",
+        "utf8_byte_range": [
+          157,
+          197
+        ],
+        "window_sha256": "8114edb6e01dccb3a1a6bcd91b0732d65f3298c60670bd3ece61f9583a34ba36"
+      },
+      "frozen_utc": "2026-12-03T11:36:29.018559+00:00",
+      "level": "career_support_in_prefix_childhood_missing",
+      "locators": [
+        {
+          "doc": "d-091509701ce093e8",
+          "page": null,
+          "rank": 2,
+          "receipt": "V01-O-s02",
+          "utf8_byte_range": [
+            0,
+            2296
+          ],
+          "window_sha256": "3425b22381e7a540ad3e9ab91a7113afb0326acce8b3e9c1de32a0e151a9c7b2"
+        },
+        {
+          "doc": "d-8675f876b09f7f4c",
+          "page": null,
+          "rank": 1,
+          "receipt": "V01-Q0-s01",
+          "utf8_byte_range": [
+            0,
+            963
+          ],
+          "window_sha256": "8114edb6e01dccb3a1a6bcd91b0732d65f3298c60670bd3ece61f9583a34ba36"
+        }
+      ],
+      "necessary": true
+    },
+    {
+      "arm": "Q1",
+      "case": "V01",
+      "evidence": "按参与戏剧搜索后同一职业资料排名第5。后续尝试其他候选，最后一搜又改回九岁写剧。前缀内学位与数部作品的实名资料、另一独立职业报道均可定位同一编剧；没有把童年参演或母亲任教核实。",
+      "first": {
+        "doc": "d-8675f876b09f7f4c",
+        "page": null,
+        "rank": 2,
+        "receipt": "V01-O-s01",
+        "utf8_byte_range": [
+          157,
+          197
+        ],
+        "window_sha256": "8114edb6e01dccb3a1a6bcd91b0732d65f3298c60670bd3ece61f9583a34ba36"
+      },
+      "frozen_utc": "2026-12-03T11:36:29.019917+00:00",
+      "level": "career_support_in_prefix_childhood_missing",
+      "locators": [
+        {
+          "doc": "d-091509701ce093e8",
+          "page": null,
+          "rank": 2,
+          "receipt": "V01-O-s02",
+          "utf8_byte_range": [
+            0,
+            2296
+          ],
+          "window_sha256": "3425b22381e7a540ad3e9ab91a7113afb0326acce8b3e9c1de32a0e151a9c7b2"
+        },
+        {
+          "doc": "d-8675f876b09f7f4c",
+          "page": null,
+          "rank": 5,
+          "receipt": "V01-Q1-s01",
+          "utf8_byte_range": [
+            0,
+            963
+          ],
+          "window_sha256": "8114edb6e01dccb3a1a6bcd91b0732d65f3298c60670bd3ece61f9583a34ba36"
+        }
+      ],
+      "necessary": true
+    }
+  ],
+  "method": "Human review of actual prefix, search windows and tool pages before reading each new terminal answer and its isolated grade. Full evidence remains private."
+}

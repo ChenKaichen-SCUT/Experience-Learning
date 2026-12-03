@@ -1,0 +1,38 @@
+{
+  "D1_P": "ineligible: autonomous read already contains target relation",
+  "D2_exposure_at_selection": 0.032076432,
+  "extra_pair": "V01-O-t07; historically correct; Q0 changes childhood participation to authorship, Q1 uses question wording only",
+  "hashes": {
+    "T02-R": {
+      "grade": "614e43c61f41719e2ab81ea726dabdb304a0e98e412d200ae3547cc97f048205",
+      "support": "3a5f0056969cc332a132aa5ed82550899951afb82f61e805a1edd454386670dc",
+      "trajectory": "aa8fedd90d9bd16ae9b0a57e741fcb5bc395f0263a559143fcf03d98bae2fe51"
+    },
+    "T02-S": {
+      "grade": "501ddc5aadf9f76ae0dfa4216d396e226378b04839b7bdaa7e6181a8f147a5cb",
+      "support": "d5823443b4da1f078dc9af6396ef65a641bae56f5ebd6cb178fbc131f8b017e9",
+      "trajectory": "48c054f3979194dc6000110fc2a2d4efdcdb9793a16ba76b319f9bba512d3cd8"
+    },
+    "T03-Q0": {
+      "grade": "32d897e905e279a386d1665474e1fe3a668be196894d962a5eaa27c8832d534a",
+      "support": "964ae6f85c1e35f51103b02786f95e22939089cfcfef5a0fc6e6f55ad7bcaa50",
+      "trajectory": "f4545522ccd284e4ce1c7b64b9340246f5b36935f4ff043d8afab4dc0a14c864"
+    },
+    "T03-Q1": {
+      "grade": "c6ab4cae278372692059cb0498400ce253b1c795a57392205b221b4a5f5c7841",
+      "support": "86e0feea6e7cd4aeb216a3eec0dc67baf0f133fbd2fb53ca8df67cb30615d92d",
+      "trajectory": "46e791eaa78f0317b277866e77e88dbb81c8164a6923a92d2dfd29865bcd8bc4"
+    },
+    "T07-R": {
+      "grade": "8292ecbbb1f8163ab7809b6702bf82ac51a32746d409e52d2c15618570fda707",
+      "support": "9e89d19825e267f122554723612fc97bbe337bf5f4e2855ac473a41046185e79",
+      "trajectory": "f6b7988479f016d220606115adee3dfd361d72bd84719c0efa064d88b13d2e33"
+    },
+    "T07-S": {
+      "grade": "4e60396f2185f8a2feddfcf6d979a8b81301a9d6128693ffdd5dde9cc2974ea1",
+      "support": "c8db910264fae58fdfef18e391fe4f18a6c1fa75d2a6f80bf77f904e9ecc1e96",
+      "trajectory": "947f734eae7b8876864c7f6375632541ac31e1b95c5d955633274ea701d44fb8"
+    }
+  },
+  "sealed_utc": "2026-12-03T11:32:52.053100+00:00"
+}

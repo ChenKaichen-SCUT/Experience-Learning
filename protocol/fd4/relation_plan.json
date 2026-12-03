@@ -1,0 +1,19 @@
+{
+  "decision_limit": 8,
+  "first_query_included": true,
+  "freeze_utc": "2026-12-03T11:19:01.532007+00:00",
+  "original_receipt": "T03-O-s11",
+  "primary": {
+    "case": "T03",
+    "decision_id": "T03-O-t06",
+    "prefix_sha256": "eb2d52cd3a1b43fd9ee8ce19f875ac3fe054fddb85fe448f438404bff7f4cd7e",
+    "request_sha256": "e3c6dda33ea8d7012ff70e415e1f19ff678aad3446e1ebe4e92749fb995f5982",
+    "used_decisions": 5,
+    "used_searches": 10
+  },
+  "primary_fact": "A film is the cinematographer's first in that role. Distinguish candidate-level relation from its link to the specified school, performers and series.",
+  "provided": "One true externally executed query and its complete top five, identically formatted. No other clue.",
+  "q0_sha256": "3e3abdfbda8fcd138c288ebb9cdecaecf81748b26f7674125a94c35ca7d75b80",
+  "q1_sha256": "0b15e7f3fbf3583062794fb983ebcf54547069c250917a3589b05dd88f5191ab",
+  "tool_limit": 8
+}

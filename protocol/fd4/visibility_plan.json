@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "case": "T07",
+      "decision_id": "T07-O-t04",
+      "prefix_sha256": "0e8b2c1ddf93ab0652645451e581da59c89520e5afc3cfb4bf382c06c9aa17f0",
+      "request_sha256": "277d4942926adb9ffc60b65f8c0074886a592e043ac9a83581ba77585d966fb0",
+      "used_decisions": 3,
+      "used_searches": 3
+    },
+    {
+      "case": "T02",
+      "decision_id": "T02-O-t03",
+      "prefix_sha256": "a51420f762f753fd917d06d9eb40997179cc797590a804626b949cc330c6ae5c",
+      "request_sha256": "ea0268ccb377372f1a48d9d8ff9e121e3b893460968635af2e972c79258a5d72",
+      "used_decisions": 2,
+      "used_searches": 4
+    }
+  ],
+  "decision_limit": 6,
+  "freeze_utc": "2026-12-03T11:19:01.531814+00:00",
+  "necessary": {
+    "T02": "Review links specified character role and given name",
+    "T07": "Requested survey, population and awareness measure explicitly bound to its percentage"
+  },
+  "order": [
+    "T07-S",
+    "T07-R",
+    "T02-R",
+    "T02-S"
+  ],
+  "page_tokens": 4096,
+  "read_limit": 2,
+  "selector": "model selects previously seen docid and page; P only if R lacks necessary evidence, modal prefix document, lowest mean rank, first appearance, page 0 then page 1 if present",
+  "tool_limit": 6
+}

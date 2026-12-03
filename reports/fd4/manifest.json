@@ -1,0 +1,220 @@
+{
+  "base": "100abda21181d2b0bf63d16f61368309cec31f8a",
+  "checks": {
+    "actor_or_terminal_wires": 39,
+    "existing_stage_paths_unchanged": true,
+    "http": 43,
+    "private_scan": true,
+    "same_prefix_isolation": true,
+    "tool_receipts": 46
+  },
+  "created_utc": "2026-12-03T11:51:02.156392+00:00",
+  "files": {
+    ".gitattributes": {
+      "bytes": 472,
+      "sha256": "f0483d6b3538ac5167ab4f6c405226aac893646d2d7c9b654020d70d4648a7af"
+    },
+    ".gitignore": {
+      "bytes": 580,
+      "sha256": "e3b66f908d451f0593cda288f88b0c71e4a6a235c9768caf8ec82ae75799e022"
+    },
+    "README.md": {
+      "bytes": 8678,
+      "sha256": "e6721bcd466c0ea4c5c150da231e915ff2a5ea3ba22698d45ed8a146fa18bcce"
+    },
+    "docs/FINDER_FD4_TWO_DIAGNOSTICS_GUIDE.md": {
+      "bytes": 27865,
+      "sha256": "e98d3b1b76088ff9537ab615a421c13673e06b4ed3ac8aad625132a07199de2c"
+    },
+    "project_state.json": {
+      "bytes": 4451,
+      "sha256": "a0d4f78dd20fd53d542ca166becad72215b1474ed9b93ccdf90b67965f119a01"
+    },
+    "protocol/fd4/api_schema.json": {
+      "bytes": 383,
+      "sha256": "fd6e364f5d3c42c6140dc336c8682cb75fda2d75d611efa90c360aa112c59883"
+    },
+    "protocol/fd4/config.redacted.json": {
+      "bytes": 2603,
+      "sha256": "0a6fc625a6d4a6eb394fb5a3d552e6ad530071b576cd8669fac7ddc94981877d"
+    },
+    "protocol/fd4/evidence_review.json": {
+      "bytes": 8442,
+      "sha256": "c8e7584372cf38862f75077b73f7836e2087539edb0a595d0edbbe6aeb664ac5"
+    },
+    "protocol/fd4/fixed_completion.json": {
+      "bytes": 1986,
+      "sha256": "bd000608102d0bd6a90591a7a5238c2a04c205beeadcd7f3ee4f77970608e89b"
+    },
+    "protocol/fd4/plan.json": {
+      "bytes": 1248,
+      "sha256": "2ca88326b4e2285ba0742714202bd9ce327de2c90061877d4c99bd016066cd31"
+    },
+    "protocol/fd4/price_snapshot.json": {
+      "bytes": 606,
+      "sha256": "c6fcff2a39dddfce711f3b941decf7265528a03d9754d7ab39ab9f9ebd966f1b"
+    },
+    "protocol/fd4/relation_coding.json": {
+      "bytes": 8629,
+      "sha256": "8c668004813310591b87673c4956ab6ee1cda0d56b429e7e793b0a29be5c41f2"
+    },
+    "protocol/fd4/relation_control.json": {
+      "bytes": 1207,
+      "sha256": "336f345a6db6fc74fd51d436e4eecf2f42169bce89b1098b954f1f9fb2131f31"
+    },
+    "protocol/fd4/relation_fields.json": {
+      "bytes": 2451,
+      "sha256": "7f167964359c34da101e60132315e93f85f483a849add75fa5b426c3622071bf"
+    },
+    "protocol/fd4/relation_plan.json": {
+      "bytes": 918,
+      "sha256": "b217d976051bd96370317e96bce9a0b115f9cf1cb0471f91cfc77aadb5135b34"
+    },
+    "protocol/fd4/relation_review_rules.md": {
+      "bytes": 1592,
+      "sha256": "fa862968d22958775f7bf38d89caee98a4b49e77cc877220484c78ca13bcc371"
+    },
+    "protocol/fd4/sources.lock.json": {
+      "bytes": 5798,
+      "sha256": "d6207446a1f2572eef04b4f19b7704f860a2f08e5b2422345561d4b421017527"
+    },
+    "protocol/fd4/visibility_plan.json": {
+      "bytes": 1209,
+      "sha256": "4bfe81f874882652a8af3e805e2e1e28ca071d3227141b3a8649b62e6b3686be"
+    },
+    "reports/fd4/README.md": {
+      "bytes": 6278,
+      "sha256": "22b456c417dfcba5437e2276c926a6ab837b12307ff959090ed7b75114d4ab41"
+    },
+    "reports/fd4/calls.redacted.jsonl": {
+      "bytes": 59809,
+      "sha256": "b40e06bb717efe9e99190898573fb32edaf18f7a2cb22c43191149f062ad1e10"
+    },
+    "reports/fd4/cost_summary.json": {
+      "bytes": 2362,
+      "sha256": "b0b38598ad7ee6c402d897f245408426d78219d86714c4be04e63f6949e51a33"
+    },
+    "reports/fd4/engineering_checks.json": {
+      "bytes": 1611,
+      "sha256": "ce77889e642490294c17a17b98c3d04fd804478e2fdda6c9c004d2c581110e65"
+    },
+    "reports/fd4/historical_coverage.json": {
+      "bytes": 3201,
+      "sha256": "59fd1dd93ce5504d596ef41654648c922cb77f06fd078400b924d1ea654c61f7"
+    },
+    "reports/fd4/next_direction.md": {
+      "bytes": 2328,
+      "sha256": "b0981a2cec9bb3eaab64158dcce031c2365ac6c02bbe7a9e66adda4cc02a1c27"
+    },
+    "reports/fd4/qualitative_cases.md": {
+      "bytes": 5189,
+      "sha256": "3af2501d4a1787e92e71dd4b6f0de8b26c72a41c2e7291b31a0a782310dbf679"
+    },
+    "reports/fd4/relation_counts.csv": {
+      "bytes": 874,
+      "sha256": "2a9f5fe5e21c0d129094666983e19a1bbdee3c7eb9bb73ecf04498d002ecf30b"
+    },
+    "reports/fd4/relation_observations.redacted.jsonl": {
+      "bytes": 31790,
+      "sha256": "577ba0908055a9e3f938939e8b7c0c1ea9d941e2f35aa6ea7150533fb4cb5333"
+    },
+    "reports/fd4/relation_repair_pairs.jsonl": {
+      "bytes": 15855,
+      "sha256": "b80790a3adec0c2ef756a23b6c2ca25ff4c477a67788835eec5dcf49121ff9ff"
+    },
+    "reports/fd4/retriever_preflight.json": {
+      "bytes": 951,
+      "sha256": "0388f257a461f9e4ad6f67cc98981e676ca17d8314ece0527611aa40b5105b20"
+    },
+    "reports/fd4/review_coverage.json": {
+      "bytes": 481,
+      "sha256": "6c21f6c16344c168b9878b96cf95cc8e8fa78326185f0586b400b4c4e6c63e42"
+    },
+    "reports/fd4/summary.md": {
+      "bytes": 4600,
+      "sha256": "8cad3a4fd36b92de52a930f39bd02fa56c7b7c5e06102213ae59ad9248bf6b9d"
+    },
+    "reports/fd4/tool_calls.redacted.jsonl": {
+      "bytes": 40320,
+      "sha256": "f26e858ede01e84b1271afa500cf9b7691a8874f25da016e29a231b484e27e9b"
+    },
+    "reports/fd4/visibility_pairs.jsonl": {
+      "bytes": 9952,
+      "sha256": "561e877b239e61a17538f17a173c8dc59adff53baab7830d56180bb72080c38c"
+    },
+    "scripts/fd4.py": {
+      "bytes": 4826,
+      "sha256": "c1d6ace28f2eb660cfa375e5a7e445bb46c8558d45c45f9be0723271938a9429"
+    },
+    "scripts/fd4_audit.py": {
+      "bytes": 7413,
+      "sha256": "7bc2ff67a4882df1ca5231e4bf85d89f7f7cb96ac4104fd07461c3e50f412878"
+    },
+    "scripts/fd4_control.py": {
+      "bytes": 5411,
+      "sha256": "13d8afd89c6e8be96251b77f57b54b14a99f2bf54a9804c6149c0cedd5897967"
+    },
+    "scripts/fd4_evidence.py": {
+      "bytes": 1979,
+      "sha256": "bc166197e3c747b2a4b2540f6c81adc9a42eaf4ae26d03af510a3459dbc9c144"
+    },
+    "scripts/fd4_history.py": {
+      "bytes": 2732,
+      "sha256": "af7cf17b3bf0a0d0f9b5939f1586e314632278dc072eca7a2cd15f7fca7d1ce0"
+    },
+    "scripts/fd4_http.py": {
+      "bytes": 8470,
+      "sha256": "c243d9060da870899d523c31e81e0c2c39602b39db2f0ac4b7a778377e791298"
+    },
+    "scripts/fd4_paths.py": {
+      "bytes": 493,
+      "sha256": "a3bde372f98bb3a8017a08d9a4044832e26105183866cb7c04dfb71716d82d33"
+    },
+    "scripts/fd4_preflight.py": {
+      "bytes": 794,
+      "sha256": "d062e7b8c48f48d015038b2b13c3ddda9e148636cbe6d4fafb6414efe1135c79"
+    },
+    "scripts/fd4_report.py": {
+      "bytes": 9337,
+      "sha256": "acb6e953590fb91c200568fc1217a9875377a585fd58bcc2be69238d1a3d296a"
+    },
+    "scripts/fd4_retrieve.py": {
+      "bytes": 5835,
+      "sha256": "4fe2a09e2bb98723132f024ecf14ef9973defc091c98aebe9aa19c653429eb8c"
+    },
+    "scripts/fd4_review.py": {
+      "bytes": 8321,
+      "sha256": "f4044d847b195bbd666fb5f9c904ddbfa4bd943c76bb405d8114f051c2c751ff"
+    },
+    "scripts/fd4_run.py": {
+      "bytes": 13342,
+      "sha256": "a00c4d130d0ad57b93fc22a47941043d787764cf7eb57debb3952d8e190edcf8"
+    },
+    "scripts/fd4_score.py": {
+      "bytes": 2820,
+      "sha256": "fced0fbec492124d7fca9d343a2b0ead155ee955dae4230e856e4fcba42d9310"
+    },
+    "scripts/fd4_service.py": {
+      "bytes": 3371,
+      "sha256": "8425b3e40367cecc9b30fa621c307327c542207c302b47b20c2652fc8dbebe79"
+    },
+    "scripts/fd4_setup.py": {
+      "bytes": 4922,
+      "sha256": "364b9d3e52175d7f5d9a96f95f9f45c1cdfbeb912f161cda833ce0a666c5ffeb"
+    },
+    "scripts/fd4_tools.py": {
+      "bytes": 6927,
+      "sha256": "5ee3b6beaf9fc2c70dcd1a26c07390ae54d8cd74daf69ce18554ed8b5082964d"
+    },
+    "scripts/fd4_verify.py": {
+      "bytes": 21214,
+      "sha256": "1b339b9f2aee2a6585e3e8b42b8e5e8008055c1682eeeffcbd97171d064e333b"
+    },
+    "tests/test_fd4.py": {
+      "bytes": 9056,
+      "sha256": "42bbda63fe60cba12f61fbad0bacf234786d27d4767000226e5c2ba305583a6e"
+    }
+  },
+  "provenance": "Original FD2/FD3 prefixes, new isolated SQLite ledger, actual model and tool receipts, locally recomputed official source pages and original grader. Private wire blobs retained locally.",
+  "stage": "FD4"
+}

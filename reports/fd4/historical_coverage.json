@@ -1,0 +1,112 @@
+{
+  "independent_questions": 10,
+  "method": "Every executed query and all five hashed snippets; detailed human coding in relation observations; no concurrent batch feedback.",
+  "returned_window_slots": 1085,
+  "runs": [
+    {
+      "case": "V01",
+      "private_scan_sha256": "15019a461c5869ad9ecd7b7ed2b23b8a5e381102dfb19cd9dade7ad811a819ba",
+      "run": "V01-O",
+      "search_batches": 12,
+      "searches": 12,
+      "window_slots": 60
+    },
+    {
+      "case": "V01",
+      "private_scan_sha256": "9c4b968287d8882043ed156fcc116249da8482090af78be8da2bc4b259784a86",
+      "run": "V01-M",
+      "search_batches": 6,
+      "searches": 12,
+      "window_slots": 60
+    },
+    {
+      "case": "V04",
+      "private_scan_sha256": "9ed2c5219dfbe1c6a092fd5a8a675d9745c83945aa4f8b94f86172da8218e4eb",
+      "run": "V04-O",
+      "search_batches": 12,
+      "searches": 12,
+      "window_slots": 60
+    },
+    {
+      "case": "V04",
+      "private_scan_sha256": "2a5856582056394f1d8667bfb027c5fdd5ec37055cdc4da7366258bea38f1253",
+      "run": "V04-M",
+      "search_batches": 6,
+      "searches": 11,
+      "window_slots": 55
+    },
+    {
+      "case": "V03",
+      "private_scan_sha256": "723d10007fcf0b51fb04ed65272b5a2e7eea4a65e24bac9736865ba427035264",
+      "run": "V03-O",
+      "search_batches": 7,
+      "searches": 12,
+      "window_slots": 60
+    },
+    {
+      "case": "V03",
+      "private_scan_sha256": "c9b33653a4259aa72458bca0baeb50864d5d723b6a6768e8a29af7130e88cea6",
+      "run": "V03-M",
+      "search_batches": 7,
+      "searches": 10,
+      "window_slots": 50
+    },
+    {
+      "case": "T01",
+      "private_scan_sha256": "5cf81b21cd3f6c4c00a383f08eaeb9ed45228c8201c1af3721f84fcf89698ec0",
+      "run": "T01-O",
+      "search_batches": 7,
+      "searches": 14,
+      "window_slots": 70
+    },
+    {
+      "case": "T02",
+      "private_scan_sha256": "43dbd58bdc84364fdff0efa6f7438808830050831beaf85aec1f6831bdbd6ebf",
+      "run": "T02-O",
+      "search_batches": 3,
+      "searches": 5,
+      "window_slots": 25
+    },
+    {
+      "case": "T03",
+      "private_scan_sha256": "601d03db685d6a50d6b1c4e1e19e9bb769db1875e293ccd6a1566e6d8eb61f88",
+      "run": "T03-O",
+      "search_batches": 25,
+      "searches": 50,
+      "window_slots": 250
+    },
+    {
+      "case": "T04",
+      "private_scan_sha256": "6d1588eb8f4abd795d35a784f41df7448664982c83f3c48cb57ff045265de50c",
+      "run": "T04-O",
+      "search_batches": 5,
+      "searches": 10,
+      "window_slots": 50
+    },
+    {
+      "case": "T05",
+      "private_scan_sha256": "71ee230fa1010ebeab35f67e0ca314e95fae9bd6828ddc9384209e569a1ac467",
+      "run": "T05-O",
+      "search_batches": 8,
+      "searches": 16,
+      "window_slots": 80
+    },
+    {
+      "case": "T06",
+      "private_scan_sha256": "0d00188f785a4c4216dd9b591872999bef9b9fd132611bc0a94382bdd91f7116",
+      "run": "T06-O",
+      "search_batches": 2,
+      "searches": 3,
+      "window_slots": 15
+    },
+    {
+      "case": "T07",
+      "private_scan_sha256": "2872a77f685287c304545600bfb80894bfb5dcf9325ac259a00ddb09427306b4",
+      "run": "T07-O",
+      "search_batches": 33,
+      "searches": 50,
+      "window_slots": 250
+    }
+  ],
+  "searches": 217
+}

@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+**FD4 已封存。** 调查比例题中，仅能搜索的原版答错；开放阅读后，模型自主读到正确调查的正文并有据答对。电视剧题的替代查询找到了摄影师首作的一个真实例子，但两版都未答对剧名。两道成功保护题均保持正确。共 4 组同前缀配对，0 组未知，DeepSeek 新费用 US$0.061043232。[FD4 中文报告](reports/fd4/summary.md) · [四个真实案例](reports/fd4/qualitative_cases.md) · [研究取舍](reports/fd4/next_direction.md) · [协议与复核](reports/fd4/README.md)
+
+## FD3 历史结果
+
 **FD3 已完成采集并封存。** 原版恢复 50 搜 / 50 轮，在 7 道验证题取得 4 对、2 错、1 次截断。实际从两道错题和一道成功题的同一前缀运行了六条续跑，一组同错、一组同对、一组因终答截断无法判断。两道原版错题均未观察到有据救回。研究中发现一篇被召回 47 次的调查，所求数字始终在模型可见窗口之后。本轮 DeepSeek 费用 US$0.330942714。[FD3 中文报告](reports/fd3/summary.md) · [逐案证据](reports/fd3/qualitative_cases.md) · [研究取舍](reports/fd3/research_candidates.md) · [复核说明](reports/fd3/README.md)
 
 ## FD2 历史结果

@@ -1,0 +1,19 @@
+{
+  "boundary": "If a request spans a tariff band, retain its full reservation unless its exact cost is known.",
+  "deployment": "DeepSeek-V4.1-Flash-1017",
+  "html_sha256": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157",
+  "offpeak": {
+    "hit": 0.003,
+    "miss": 0.15,
+    "out": 0.6
+  },
+  "peak": {
+    "hit": 0.006,
+    "miss": 0.3,
+    "out": 1.2
+  },
+  "peak_utc": "01-04 and 06-10 UTC weekdays except holidays in China",
+  "retrieved_utc": "2026-12-03T11:20:02.196491+00:00",
+  "unit": "USD per million tokens",
+  "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+}

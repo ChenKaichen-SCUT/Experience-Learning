@@ -1,0 +1,84 @@
+{
+  "actor_input": "Original system and task, own complete old wire incl. tool-call IDs and own continuation. D1 R additionally registers read_document; D2 adds one explicitly controller-executed search result.",
+  "base": "100abda21181d2b0bf63d16f61368309cec31f8a",
+  "calibration": "reports/fd4/retriever_preflight.json",
+  "compared_with_fd3": 8192,
+  "fd2_checkpoint": "",
+  "fd3_inputs": {
+    "protocol/fd3/config.redacted.json": "89483046918736fd37cec3ab4ae7083d9ab42cc51d994bafe5f3392df0a6dc4a",
+    "protocol/fd3/repair_plan.json": "3a435584e4288de8f1def555203cf703086a8b71a96a626cee0ae3203c8ca2e3",
+    "protocol/fd3/sources.lock.json": "e9c3fdd6fd31a96e173e3adb40cc3e3ae7529fb41dcbc76360a47693d7c78867",
+    "reports/fd3/retriever_preflight.json": "089f0cc7420fc2bddf6bf2247bd4bb8754327410582220bfee7e4ce8be5506f2"
+  },
+  "fd3_reminder": "",
+  "manual": {
+    "bytes": 37951,
+    "learned_entries": 16,
+    "sha256": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5",
+    "source": "experience/deepseek/finder.md",
+    "stages": [
+      "FIND",
+      "VERIFY",
+      "DECIDE"
+    ]
+  },
+  "model_context": 1000000,
+  "normal_and_final_max_tokens": 16384,
+  "official": "5ec44da85fc3a98463c8326cd0fd6e82a150b77f",
+  "official_entries": 16,
+  "provider": {
+    "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "model": "deepseek-flash"
+  },
+  "read_schema": {
+    "function": {
+      "description": "Read a page of the original text of a document already returned by search. Use page 0 for the first page, and later pages when needed.",
+      "name": "read_document",
+      "parameters": {
+        "properties": {
+          "docid": {
+            "type": "string"
+          },
+          "page": {
+            "default": 0,
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "docid"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  "reasoning_aware_retrieval": false,
+  "reasoning_effort": "low",
+  "retrieval": {
+    "attention": "sdpa",
+    "bind": "127.0.0.1",
+    "cache": false,
+    "get_document": false,
+    "index_device": "CPU",
+    "mcp_tools": [
+      "search"
+    ],
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "normalize": true,
+    "placement": {
+      "0": 9,
+      "cpu": 30
+    },
+    "pooling": "eos",
+    "precision": "torch.float16",
+    "query_max_length": 8192,
+    "query_prefix": "fixed upstream default",
+    "snippet_tokens": 512,
+    "tokenizer": "Qwen/Qwen3-0.6B",
+    "top_k": 5,
+    "transport": "sse"
+  },
+  "thinking": "enabled",
+  "top_p": 0.95
+}

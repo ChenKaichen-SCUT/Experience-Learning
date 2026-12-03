@@ -1,0 +1,24 @@
+{
+  "case_selection": "First eligible original success in fixed review order. This historical search explicitly adds childhood authorship to a question about being in a play. Search 7, after six completed decisions. Q1 uses only the original question, with no named candidate.",
+  "condition": "Only after all fixed pairs are sealed and with sufficient time/cost remaining.",
+  "decision_limit": 8,
+  "freeze_utc": "2026-12-03T11:24:53.226530+00:00",
+  "order": [
+    "Q0",
+    "Q1"
+  ],
+  "original_receipt": "V01-O-s07",
+  "primary_fact": "A source links the same writer to childhood participation in a play, or supports the name by contemporary professional credits; report each separately.",
+  "q0_sha256": "11b9ea8c8dec272bf1b44a52ae42a4b694b54597695480a062322dac9ebc3b9b",
+  "q1_sha256": "cfd0b23fd9e7d5ed6f84aba0f4118bf7f799017672f820de3207b6da381f9807",
+  "role": "success_control",
+  "state": {
+    "case": "V01",
+    "decision_id": "V01-O-t07",
+    "prefix_sha256": "fce1603778ae371abe47f6afe4a02e0905a2a3624e2a4889e423d820782173a4",
+    "request_sha256": "91a20f0c4671bfb5a7c5cd291784dc02df3eeaf5c34d5235291365535cad4512",
+    "used_decisions": 6,
+    "used_searches": 6
+  },
+  "tool_limit": 8
+}

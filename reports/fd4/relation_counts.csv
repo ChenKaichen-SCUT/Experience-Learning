@@ -1,0 +1,22 @@
+outcome,code,independent_original_questions,observed_questions,aliases,detailed_original_states
+correct,ambiguous,7,1,T05,15
+correct,correction,7,2,V03 V04,15
+correct,explicit_reassignment_or_misplaced_constraint,7,2,V01 V03,15
+correct,exploration,7,4,T02 T04 T05 V04,15
+correct,misplaced_constraint,7,1,V03,15
+correct,preserved,7,2,T04 T06,15
+correct,substitution,7,1,V01,15
+incorrect,ambiguous,2,1,T07,6
+incorrect,correction,2,1,T03,6
+incorrect,explicit_reassignment_or_misplaced_constraint,2,1,T03,6
+incorrect,exploration,2,2,T03 T07,6
+incorrect,misplaced_constraint,2,1,T03,6
+incorrect,preserved,2,1,T07,6
+incorrect,substitution,2,0,,6
+unknown,ambiguous,1,1,T01,2
+unknown,correction,1,0,,2
+unknown,explicit_reassignment_or_misplaced_constraint,1,0,,2
+unknown,exploration,1,0,,2
+unknown,misplaced_constraint,1,0,,2
+unknown,preserved,1,1,T01,2
+unknown,substitution,1,0,,2

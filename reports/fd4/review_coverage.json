@@ -1,0 +1,16 @@
+{
+  "all_ranked_slots": 1085,
+  "all_searches": 217,
+  "auxiliary_modified_runs": 3,
+  "deep_read_states": 26,
+  "independent_original": 10,
+  "limit": "Single reviewer, retrospective FD3 familiarity. Full scan indexes all receipts. Detailed codes are state samples, not exhaustive frequencies of causal mechanisms.",
+  "not_deep_read_batches": 107,
+  "original_outcomes": {
+    "correct": 7,
+    "incorrect": 2,
+    "unknown": 1
+  },
+  "query_rows": 26,
+  "search_batches": 133
+}
