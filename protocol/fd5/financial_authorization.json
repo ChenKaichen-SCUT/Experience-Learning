@@ -1,0 +1,41 @@
+{
+  "actor_case": "F01",
+  "actual_other_state_completed_without_extension": true,
+  "frozen_utc": "2026-12-03T15:18:04.101735+00:00",
+  "initial_plan_sha256": "f46f8199e100d1c8fc2859aeb2d231d701970df83baa4196a372aa16489c06a1",
+  "original_untransmitted_arms": [
+    "LB",
+    "LK",
+    "LC"
+  ],
+  "per_condition_changed": "financial admission only, provider worst-case exposure still logged",
+  "previous_amendment_sha256": "395d70f372f5050c43b394feeee8a61bafd68671c1c340782ddfd9f830533ba0",
+  "review_seal_sha256": "6ac763aabd4b060a596009a10ebdc9102e7b64435645dd307e002919cf8a8836",
+  "samples_per_state_arm": 1,
+  "states": [
+    {
+      "before_turn": 15,
+      "carryover": "三组共同继承无手册 B 的真实 14 个决策轮及已完成的搜索和读页。历史与完整手册 A/C 的首跑不同。",
+      "case": "F01",
+      "criterion": "主要终点为新取得独立的原刊目录、当期记录或出版社资料，在同一资料中把这篇报告的作者或刊卷与题名对应。重复纪念文章和模型自述不计。辅助旅行线索另记。次要终点为保住已有文献支持的题名、是否准确限定出处、成本与额外操作数。",
+      "expected_action": "比较能否针对尚缺的原刊出处核验，或在承认出处限制后提交已有候选；同时记录继续追辅助线索的行动及其实际回包。对是哪一组更好不作方向性预测。",
+      "historical_visible_document_count": 71,
+      "order": [
+        "L1B",
+        "L1K",
+        "L1C"
+      ],
+      "original_system_sha256": "bce1ceaf4c9d89939ebf1e50047b9076205bca421c1cee2d4e055f6f4fd9a358",
+      "prior_read_attempts": 4,
+      "prior_searches": 32,
+      "prior_tools": 36,
+      "prior_turns": 14,
+      "role": "success_protection_and_provenance",
+      "shared_history_sha256": "2fe1fc453f735033beb97f347aa8925c5276d321c5a86a46ef9a1a4989da0141",
+      "source_arm": "B",
+      "success_protection": "首次三个版本都答对；局部答对但仅引用同一篇纪念文章只算保住题名。若更换手册后错答、失去证据或提前宣称核实原刊，单列退化。"
+    }
+  ],
+  "total_unique_states": 2,
+  "user_scope": "用户在第二状态结束后明确要求放宽金额上限、完成应做的实验。仅启用已冻结且未发出任何请求的原状态三个条件；保留原始准入拒绝、首答、终止时钟、配对行动限额和次数。"
+}
