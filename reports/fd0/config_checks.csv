@@ -1,0 +1,13 @@
+model,method,listed_failures,fig1_correct,published_accuracy_pct,universe,outside_universe,fig1_partition_gap,unlisted_share_pct,unlisted_minus_table1_pp,observed_vanilla_only_and_method_only,fig3_fixed_regressed,complement_verified
+deepseek,vanilla,309,321,50.95,630,0,0,50.952381,0.002381,,,True
+deepseek,ace,293,336,53.42,630,0,1,53.492063,0.072063,"[62, 46]","[61, 46]",False
+deepseek,hiexp,295,335,53.17,630,0,0,53.174603,0.004603,"[63, 49]","[63, 49]",True
+deepseek,finder,250,380,60.32,630,0,0,60.31746,-0.00254,"[85, 26]","[85, 26]",True
+gptoss,vanilla,420,210,33.33,630,0,0,33.333333,0.003333,,,True
+gptoss,ace,403,227,36.03,630,0,0,36.031746,0.001746,"[57, 40]","[57, 40]",True
+gptoss,hiexp,408,222,35.24,630,0,0,35.238095,-0.001905,"[62, 50]","[62, 50]",True
+gptoss,finder,382,248,39.37,630,0,0,39.365079,-0.004921,"[73, 35]","[73, 35]",True
+qwen36_35b,vanilla,464,166,26.35,630,0,0,26.349206,-0.000794,,,True
+qwen36_35b,ace,452,176,28.03,630,0,2,28.253968,0.223968,"[69, 57]","[67, 57]",False
+qwen36_35b,hiexp,432,198,31.43,630,0,0,31.428571,-0.001429,"[70, 38]","[70, 38]",True
+qwen36_35b,finder,343,287,45.56,630,0,0,45.555556,-0.004444,"[140, 19]","[140, 19]",True

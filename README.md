@@ -1,0 +1,48 @@
+# FINDER 公开失败调查
+
+FD0 已完成。用作者发布的失败标签核对同一道题在不同方法下的结果，再回到冻结手册，检查哪些建议确实已写在里面。
+
+**DeepSeek FINDER 的 250 道错题中，173 道被标为搜索与检索失败；87 道相同题目在三个模型上都获这个标签。** 作者发布的 4,451 条错题记录均无逐题理由，因此尚无法识别反复出现的具体错误动作或验证任何改法。研究结论、四道脱敏例和证据缺口见 [中文总结](reports/fd0/summary.md)。
+
+| 想核查的内容 | 入口 |
+|---|---|
+| 630 道题的分母、论文差异、两组 ACE 缺口 | [数据对账](reports/fd0/reconciliation.md) |
+| 各类错题占全部题目和占全部失败的比例 | [失败数与两种分母](reports/fd0/failure_counts.csv) |
+| 9 组同模型比较、逐类转移及修复比例 | [同题结果](reports/fd0/transitions.csv) · [转移矩阵](reports/fd0/transition_by_family.csv) · [类别流入流出](reports/fd0/family_flows.csv) |
+| 三模型共同题、四法共同失败与其他方法判对 | [剩余失败分解](reports/fd0/residual_profile.json) |
+| 失败解释可得性、个案、原有建议的适用条件 | [定性审阅](reports/fd0/qualitative_findings.md) · [手册索引](reports/fd0/experience_inventory.redacted.jsonl) |
+| 值得取证的问题、最近邻工作、最低成本验证 | [研究问题](reports/fd0/research_candidates.md) · [待批准的下一阶段](reports/fd0/next_step_proposal.md) |
+| 协议、来源、费用与发布完整性 | [预先冻结的计划](protocol/fd0/analysis_plan.json) · [版本与哈希](protocol/fd0/sources.lock.json) · [成本](reports/fd0/cost_summary.json) · [发布清单](reports/fd0/manifest.json) |
+
+## 从空目录复算
+
+需要 Git 和 Python，本文实际使用 CPython 3.13.12。以下命令从空的项目目录开始。若已克隆，跳过第一行。安装依赖只用于公共文件下载、Parquet 列裁剪及画图。所有再计算都在本机完成。
+
+```powershell
+git clone https://github.com/ChenKaichen-SCUT/Experience-Learning.git .
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe scripts/download_public.py
+.\.venv\Scripts\python.exe scripts/analyze.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe scripts/verify_release.py
+```
+
+macOS / Linux 使用 `.venv/bin/python`。若本地到 Hugging Face 主站连接超时，下载命令可加 `--hf-endpoint https://hf-mirror.com`。首次分析从镜像取得固定修订，再向官方主站逐一核对全部 59 个文件的 Git blob 和字节数。六个官方题库分片每次复现只需传输 65,668 字节的页脚和 ID 列数据。手册、标注、原始题号、行哈希映射和上游只读代码全部在被 Git 忽略的 `.local/`。
+
+下载完成后可以离线重跑分析。另一个干净项目副本从 Hugging Face 主站重新下载，在相同 Python 环境中生成的 16 份报告文件逐字节一致。脚本检查上游提交、文件内容和题号指纹，重建归一化表、统计 CSV、图、对账文档及脱敏结果例。中文语义笔记单独保存在 [经验审阅底稿](protocol/fd0/entry_notes.json)，以原条目 ID 连接，输出同时附原文哈希。没有逐题理由，行为案例 JSONL 为合法空文件。只有题号列未取得时，可先下载 `--part artifacts` 和 `--part code`，再执行 `scripts/analyze.py --without-ids`，集合差集会写入 `.local/partial_fd0/`。
+
+`verify_release.py` 对所有发布文件逐字节核对（清单自身除外），同时检查数据输入、敏感路径、密钥特征和受保护原文。图像字节也纳入校验；其他系统的图形库或字体渲染器若生成不同图像，可对照同一份清单单独核验 CSV、JSON 和对账文档。常规复现使用已提交的清单和来源锁。合成测试无需网络或密钥。
+
+## 怎样读数据
+
+- SR 为搜索与检索，EM 为对象对应，EG 为证据支撑，PC 为过程控制，CH 为约束处理，IP 为信息处理。每条判错轨迹最多有一个主要类别。一条分类失败保留为 UNKNOWN。
+- `CORRECT` 表示原实验判对，只在对应配置对账通过时使用。`UNLISTED` 表示缺少失败标签。DeepSeek ACE 与 Qwen3.6 ACE 的未列题目，无法逐题确认全部判对。部分矩阵只覆盖两个失败集合的并集。
+- `failure_counts.csv` 的 `listed_incidence_pct` 以全部 630 题为分母，`failure_composition_pct` 以该配置的已列失败为分母。`family_flows.csv` 的变化量是 FINDER 减基线；论文图 3(a) 的“失败减少”取相反方向。百分比变化以百分点计。
+- 论文每个配置只跑一次；相同题的多个模型和多个方法属于配对观测。测试汇总只用于提出研究动机。FD1 尚未授权。
+
+## 来源与归属
+
+轨迹类别和经验材料来自 Yinxi Li 等人的 FINDER 发布包，许可 CC BY 4.0。本项目新增归一化、配对统计、匿名化描述及中文解释。原作者的经验全文、测试题、答案、标注原文和判分日志均未随仓库分发。[原论文](https://arxiv.org/html/2611.35455v1) · [数据与许可](https://huggingface.co/datasets/Yinxxx/finder-bcp-artifacts) · [固定源码](https://github.com/larryinx/finder/tree/5ec44da85fc3a98463c8326cd0fd6e82a150b77f) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+题号来自 Tevatron 发布的 BrowseComp-Plus，数据卡标注 MIT。划分遵循 FINDER 的排序、打乱及切分代码。完整任务指引保存在仓库内。[官方题库](https://huggingface.co/datasets/Tevatron/browsecomp-plus) · [基准代码](https://github.com/texttron/BrowseComp-Plus) · [原始指引](docs/FINDER_FAILURE_ANALYSIS_GUIDE.md)

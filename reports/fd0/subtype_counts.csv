@@ -1,0 +1,13 @@
+model,method,failed_rows,rows_without_reason,eligible_for_behavior_review,primary_sample,supplement_sample,crosscheck_sample,behavior_count,prevalence,status
+deepseek,vanilla,309,309,0,0,0,0,,,not_estimable_no_trajectory_reason
+deepseek,ace,293,293,0,0,0,0,,,not_estimable_no_trajectory_reason
+deepseek,hiexp,295,295,0,0,0,0,,,not_estimable_no_trajectory_reason
+deepseek,finder,250,250,0,0,0,0,,,not_estimable_no_trajectory_reason
+gptoss,vanilla,420,420,0,0,0,0,,,not_estimable_no_trajectory_reason
+gptoss,ace,403,403,0,0,0,0,,,not_estimable_no_trajectory_reason
+gptoss,hiexp,408,408,0,0,0,0,,,not_estimable_no_trajectory_reason
+gptoss,finder,382,382,0,0,0,0,,,not_estimable_no_trajectory_reason
+qwen36_35b,vanilla,464,464,0,0,0,0,,,not_estimable_no_trajectory_reason
+qwen36_35b,ace,452,452,0,0,0,0,,,not_estimable_no_trajectory_reason
+qwen36_35b,hiexp,432,432,0,0,0,0,,,not_estimable_no_trajectory_reason
+qwen36_35b,finder,343,343,0,0,0,0,,,not_estimable_no_trajectory_reason

@@ -1,0 +1,10 @@
+model,baseline,target,baseline_only,finder_only,joint_failure,same_family,changed_family,pair_status,fixed,regressed,both_wrong,both_correct,universe
+deepseek,vanilla,finder,85,26,224,138,86,verified,85,26,224,295,630
+deepseek,ace,finder,74,31,219,128,91,label_sets_only,,,,,630
+deepseek,hiexp,finder,76,31,219,148,71,verified,76,31,219,304,630
+gptoss,vanilla,finder,73,35,347,161,186,verified,73,35,347,175,630
+gptoss,ace,finder,58,37,345,153,192,verified,58,37,345,190,630
+gptoss,hiexp,finder,71,45,337,171,166,verified,71,45,337,177,630
+qwen36_35b,vanilla,finder,140,19,324,176,148,verified,140,19,324,147,630
+qwen36_35b,ace,finder,142,33,310,173,137,label_sets_only,,,,,630
+qwen36_35b,hiexp,finder,126,37,306,154,152,verified,126,37,306,161,630

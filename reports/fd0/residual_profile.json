@@ -1,0 +1,173 @@
+{
+  "cross_model_same_ids": {
+    "failed_all_three": 209,
+    "same_primary_family_all_three": {
+      "CH": 1,
+      "EG": 2,
+      "EM": 0,
+      "IP": 0,
+      "PC": 0,
+      "SR": 87
+    },
+    "unit": "one distinct held-out query across three backbones; descriptive only"
+  },
+  "deepseek": {
+    "all_four_listed": 194,
+    "by_family": {
+      "CH": {
+        "all_four_listed": 2,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 0
+      },
+      "EG": {
+        "all_four_listed": 7,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 1
+      },
+      "EM": {
+        "all_four_listed": 2,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 3
+      },
+      "IP": {
+        "all_four_listed": 8,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 3
+      },
+      "PC": {
+        "all_four_listed": 37,
+        "other_outcome_unresolved": 4,
+        "verified_other_correct": 10
+      },
+      "SR": {
+        "all_four_listed": 138,
+        "other_outcome_unresolved": 8,
+        "verified_other_correct": 27
+      },
+      "UNKNOWN": {
+        "all_four_listed": 0,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 0
+      }
+    },
+    "conditional_other_correct_bounds_assuming_fig1_correct_totals": [
+      55,
+      56
+    ],
+    "figure_condition": "Only if Figure 1 correct totals describe the same runs and the released failure IDs are a subset of their non-correct IDs.",
+    "finder_failed": 250,
+    "other_correct_count_bounds_without_cross_figure_assumption": [
+      44,
+      56
+    ],
+    "other_outcome_unresolved": 12,
+    "unlisted_noncorrect_budget_fig1": 1,
+    "verified_other_correct": 44
+  },
+  "gptoss": {
+    "all_four_listed": 299,
+    "by_family": {
+      "CH": {
+        "all_four_listed": 12,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 7
+      },
+      "EG": {
+        "all_four_listed": 90,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 25
+      },
+      "EM": {
+        "all_four_listed": 4,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 2
+      },
+      "IP": {
+        "all_four_listed": 13,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 2
+      },
+      "PC": {
+        "all_four_listed": 13,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 4
+      },
+      "SR": {
+        "all_four_listed": 167,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 43
+      },
+      "UNKNOWN": {
+        "all_four_listed": 0,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 0
+      }
+    },
+    "conditional_other_correct_bounds_assuming_fig1_correct_totals": [
+      83,
+      83
+    ],
+    "figure_condition": "Only if Figure 1 correct totals describe the same runs and the released failure IDs are a subset of their non-correct IDs.",
+    "finder_failed": 382,
+    "other_correct_count_bounds_without_cross_figure_assumption": [
+      83,
+      83
+    ],
+    "other_outcome_unresolved": 0,
+    "unlisted_noncorrect_budget_fig1": null,
+    "verified_other_correct": 83
+  },
+  "qwen36_35b": {
+    "all_four_listed": 278,
+    "by_family": {
+      "CH": {
+        "all_four_listed": 14,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 5
+      },
+      "EG": {
+        "all_four_listed": 18,
+        "other_outcome_unresolved": 1,
+        "verified_other_correct": 3
+      },
+      "EM": {
+        "all_four_listed": 9,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 3
+      },
+      "IP": {
+        "all_four_listed": 3,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 1
+      },
+      "PC": {
+        "all_four_listed": 36,
+        "other_outcome_unresolved": 3,
+        "verified_other_correct": 9
+      },
+      "SR": {
+        "all_four_listed": 198,
+        "other_outcome_unresolved": 18,
+        "verified_other_correct": 22
+      },
+      "UNKNOWN": {
+        "all_four_listed": 0,
+        "other_outcome_unresolved": 0,
+        "verified_other_correct": 0
+      }
+    },
+    "conditional_other_correct_bounds_assuming_fig1_correct_totals": [
+      63,
+      65
+    ],
+    "figure_condition": "Only if Figure 1 correct totals describe the same runs and the released failure IDs are a subset of their non-correct IDs.",
+    "finder_failed": 343,
+    "other_correct_count_bounds_without_cross_figure_assumption": [
+      43,
+      65
+    ],
+    "other_outcome_unresolved": 22,
+    "unlisted_noncorrect_budget_fig1": 2,
+    "verified_other_correct": 43
+  }
+}

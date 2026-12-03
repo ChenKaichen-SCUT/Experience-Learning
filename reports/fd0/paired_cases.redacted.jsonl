@@ -1,0 +1,4 @@
+{"action_and_cause":"unobserved","case_id":"P-001","eligible":73,"evidence":"L0_paired_labels","method_results":{"ace":"SR","finder":"SR","hiexp":"SR","vanilla":"SR"},"model":"deepseek","pattern":"all_four_SR"}
+{"action_and_cause":"unobserved","case_id":"P-002","eligible":16,"evidence":"L0_paired_labels","method_results":{"ace":"SR","finder":"SR","hiexp":"SR","vanilla":"CORRECT"},"model":"deepseek","pattern":"vanilla_correct_finder_SR"}
+{"action_and_cause":"unobserved","case_id":"P-003","eligible":42,"evidence":"L0_paired_labels","method_results":{"ace":"PC","finder":"SR","hiexp":"SR","vanilla":"PC"},"model":"deepseek","pattern":"vanilla_PC_finder_SR"}
+{"action_and_cause":"unobserved","case_id":"P-004","eligible":28,"evidence":"L0_paired_labels","method_results":{"ace":"UNLISTED","finder":"CORRECT","hiexp":"CORRECT","vanilla":"PC"},"model":"deepseek","pattern":"vanilla_PC_finder_correct"}

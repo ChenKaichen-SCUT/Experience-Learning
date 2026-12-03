@@ -1,0 +1,71 @@
+{
+  "additional_experimental_api_usd": 0,
+  "additional_experimental_model_requests": 0,
+  "agent_runs": 0,
+  "downloaded_model_weights_bytes": 0,
+  "downloaded_retrieval_indexes_bytes": 0,
+  "fresh_replay": {
+    "artifacts_verified": 59,
+    "byte_identical_generated_reports": [
+      "reports/fd0/config_checks.csv",
+      "reports/fd0/coverage_review.csv",
+      "reports/fd0/deepseek_pairs.png",
+      "reports/fd0/experience_inventory.redacted.jsonl",
+      "reports/fd0/failure_counts.csv",
+      "reports/fd0/family_flows.csv",
+      "reports/fd0/figure_checks.csv",
+      "reports/fd0/finder_failures.png",
+      "reports/fd0/inventory.json",
+      "reports/fd0/paired_cases.redacted.jsonl",
+      "reports/fd0/reason_review.redacted.jsonl",
+      "reports/fd0/reconciliation.md",
+      "reports/fd0/residual_profile.json",
+      "reports/fd0/subtype_counts.csv",
+      "reports/fd0/transition_by_family.csv",
+      "reports/fd0/transitions.csv"
+    ],
+    "id_projection_bytes": 65668,
+    "other_identical_inputs_and_schema": [
+      "artifact file digests",
+      "six official range receipts",
+      "all IDs and private normalized rows",
+      "schema mapping"
+    ],
+    "same_python_environment": true,
+    "transport": "huggingface.co / official CDN and github.com"
+  },
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "phase": "FD0",
+  "research_payload_bytes": {
+    "arxiv_html_and_three_figures_bytes": 472322,
+    "author_release_bytes": 1921495,
+    "first_checkout_optional_vendor_lfs_bytes": 2018626,
+    "official_id_projection_bytes": 65668,
+    "upstream_git_pack_bytes_on_disk": 5290871
+  },
+  "resources": {
+    "cpu": "Intel Core i7-13700F",
+    "gpu_used": false,
+    "installed_ram_bytes": 34163974144,
+    "logical_processors": 24,
+    "measurement_scope": "One offline analysis process (not whole-session peak). Windows GetProcessMemoryInfo peak working set, process_time and perf_counter around analyze.main.",
+    "offline_analysis_cpu_seconds": 0.625,
+    "offline_analysis_peak_working_set_bytes": 81416192,
+    "offline_analysis_wall_seconds": 0.712,
+    "os": "Windows",
+    "unchanged_files_checked_including_private_tables": 25
+  },
+  "sum_distinct_first_capture_payloads_bytes": 9768982,
+  "tests": {
+    "includes_raw_set_crosscheck": true,
+    "unittest_passed": 11
+  },
+  "time_window_utc": {
+    "elapsed_seconds": 1611.8,
+    "first_clock_sample": "2026-12-03T03:35:43.818081+00:00",
+    "note": "First local clock reading through release packaging. Remote verification occurs afterwards.",
+    "packaging_snapshot": "2026-12-03T04:02:35.633420+00:00"
+  },
+  "traffic_note": "Logical artifact sizes and retained Git-pack bytes; not a packet capture. Excludes protocol overhead, duplicate downloads, PyPI installs, metadata and network retries. The first upstream clone materialized four ancillary ACE/AppWorld LFS bundles. The replay skips those bundles."
+}

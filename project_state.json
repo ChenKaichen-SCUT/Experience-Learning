@@ -1,0 +1,10 @@
+{
+  "completed_stage": "FD0",
+  "next_stage": "FD1",
+  "next_stage_authorized": false,
+  "status": "stopped_after_public_artifact_analysis",
+  "behavior_review_status": "not_estimable_no_trajectory_reasons",
+  "evidence_for_failure_mechanisms": "L0",
+  "verified_repairable_mechanisms": 0,
+  "diagnostic_questions_proposed": 1
+}
