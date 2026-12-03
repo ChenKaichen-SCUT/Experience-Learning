@@ -75,7 +75,17 @@ SCRIPT_NAMES = {
 
 
 def names():
-    return (
+    optional = (
+        {"protocol/fd5/diagnostic_skeleton.md"}
+        if (P / "diagnostic_plan.json").is_file()
+        and read(P / "diagnostic_plan.json")["states"]
+        else set()
+    )
+    if (P / "diagnostic_amendment.json").exists():
+        optional.add("protocol/fd5/diagnostic_amendment.json")
+    if (P / "financial_authorization.json").exists():
+        optional.add("protocol/fd5/financial_authorization.json")
+    return optional | (
         {
             GUIDE,
             ".gitattributes",
@@ -144,12 +154,21 @@ def finances(ledger):
             abs(phase[account] - D(str(r["prior_phase_exposure_usd"]))) < D("1e-11"),
             "phase exposure progression",
         )
-        need(
-            total + reserved + floor <= D(str(plan["budget_usd"]))
-            and phase[account] + reserved + floor
-            <= D(str(plan["phase_caps"][account])),
-            "admission caps",
-        )
+        if r.get("financial_authorization"):
+            auth = read(P / "financial_authorization.json")
+            need(
+                r["case"] == auth["actor_case"]
+                and r["arm"] in auth["states"][0]["order"]
+                and r["start_utc"] >= auth["frozen_utc"],
+                "prospective financial authorization for original state only",
+            )
+        else:
+            need(
+                total + reserved + floor <= D(str(plan["budget_usd"]))
+                and phase[account] + reserved + floor
+                <= D(str(plan["phase_caps"][account])),
+                "original monetary caps",
+            )
         path = FD / "http" / (r["id"] + ".request.json")
         need(sha(path.read_bytes()) == r["request_sha256"], "wire request")
         raw, bound, worst = conservative(read(path))
@@ -206,6 +225,31 @@ def public_check():
 
     p, s = comparisons(arms)
     need(p == pairs and s == data["comparisons"], "recomputed paired tables")
+    visible = [dict(a, correct=a["visible_only_correct"]) for a in arms]
+    need(
+        comparisons(visible)[1] == data["visible_only_sensitivity"],
+        "visible-only sensitivity",
+    )
+    local = lines(REPORT / "diagnostic_pairs.jsonl")
+    need(
+        len(local) <= 2
+        and len({(r["case"], r["source_arm"], r["before_turn"]) for r in local})
+        == len(local),
+        "distinct historical states",
+    )
+    for row in local:
+        need(
+            len(row["arms"]) == 3
+            and {a["arm"][-1] for a in row["arms"]} == {"B", "K", "C"},
+            "three local conditions",
+        )
+        need(
+            all(
+                a["total_tool_attempts"] <= 4 and a["decisions"] <= 4
+                for a in row["arms"]
+            ),
+            "local attempt budget",
+        )
     for x in s.values():
         need(
             sum(
@@ -251,12 +295,126 @@ def public_check():
     return n
 
 
+def deployed_patches():
+    vendor = ROOT / "vendor/finder"
+    lock = read(ROOT / "protocol/fd2/config.redacted.json")
+    out = {}
+    for patch, expected in (
+        ("fd2_environment.patch", lock["shared_environment_patch_sha256"]),
+        ("fd2_checkpoint.patch", lock["intervention"]["checkpoint_patch_sha256"]),
+    ):
+        value = (ROOT / "patches" / patch).read_bytes()
+        paths = [
+            s.decode()
+            for s in re.findall(
+                rb"^diff --git a/[^ ]+ b/([^\r\n]+)", value, re.MULTILINE
+            )
+        ]
+        deployed = subprocess.check_output(
+            ["git", "-C", str(vendor), "diff", "--no-color", "HEAD", "--", *paths],
+            stderr=subprocess.DEVNULL,
+        )
+        need(
+            paths
+            and sha(value) == expected
+            and deployed.splitlines() == value.splitlines(),
+            "deployed upstream patch " + patch,
+        )
+        out[patch] = expected
+    return out
+
+
+def historical_integrity():
+    """Verify old wire hashes and the set of logical attempts with a read-only SQLite connection."""
+    import sqlite3
+    from contextlib import closing
+
+    out = {}
+    for stage in ("fd2", "fd3", "fd4"):
+        root = FD.parent / stage
+        old_files = (
+            git("ls-tree", "--name-only", BASE + ":reports/" + stage)
+            .decode()
+            .splitlines()
+        )
+        counts = Counter()
+        identifiers = set()
+        with closing(
+            sqlite3.connect(
+                (root / "ledger/attempts.sqlite").as_uri() + "?mode=ro", uri=True
+            )
+        ) as db:
+            private = {
+                r["id"]: r
+                for (t,) in db.execute("SELECT value FROM attempts")
+                if (r := json.loads(t))
+            }
+        for name in (n for n in old_files if "calls" in n and n.endswith(".jsonl")):
+            for line in git(
+                "show", BASE + ":reports/" + stage + "/" + name
+            ).splitlines():
+                r = json.loads(line)
+                ident = r["id"]
+                identifiers.add(ident)
+                for key, suffix in (
+                    ("request_sha256", ".request.json"),
+                    ("private_response_sha256", ".response.json"),
+                    ("visible_sha256", ".json"),
+                ):
+                    if not r.get(key):
+                        continue
+                    tool = key == "visible_sha256"
+                    path = root / ("retrievals" if tool else "http") / (ident + suffix)
+                    data = (
+                        read(path)["tool_str"].encode() if tool else path.read_bytes()
+                    )
+                    need(
+                        sha(data) == r[key] == private[ident][key],
+                        "archived receipt " + stage,
+                    )
+                    counts["tool_returns" if tool else "wire_files"] += 1
+        need(identifiers == set(private), "archived attempt set " + stage)
+        out[stage] = dict(**counts, logical_attempts=len(identifiers))
+    return out
+
+
+def fallback_audit(ledger):
+    from search_ttl.agent.search_agent import _looks_like_final_answer
+
+    counts = {
+        a: {
+            "empty_visible_tool_rounds": 0,
+            "matching_upstream_stop_pattern": 0,
+            "cases": [],
+        }
+        for a in "ABC"
+    }
+    for r in ledger:
+        a = r.get("arm")
+        if (
+            a not in counts
+            or r["kind"] != "http"
+            or r["purpose"] != "actor"
+            or r["status"] != "ok"
+        ):
+            continue
+        message = read(FD / "http" / (r["id"] + ".response.json"))["choices"][0][
+            "message"
+        ]
+        if message.get("tool_calls") and not message.get("content"):
+            counts[a]["empty_visible_tool_rounds"] += 1
+            if _looks_like_final_answer(message.get("reasoning_content") or ""):
+                counts[a]["matching_upstream_stop_pattern"] += 1
+                counts[a]["cases"].append(r["case"])
+    return counts
+
+
 def private_checks():
 
     from fd2_upstream import evaluation
     from fd5_audit import freeze_results
     from fd5_control import rows
-    from fd5_diagnose import skeleton
+    from fd5_diagnose import plans, skeleton
     from fd5_report import public_rows
     from fd5_run import experience
     from fd5_sample import selection
@@ -264,6 +422,7 @@ def private_checks():
     from search_ttl.agent.prompts import render_system_prompt
 
     seal = freeze_results()
+    frozen = read(P / "config.redacted.json")
     ledger = rows()
     indexed = {r["id"]: r for r in ledger}
     t = finances(ledger)
@@ -321,6 +480,16 @@ def private_checks():
             if not path.exists():
                 continue
             run = read(path)
+            first_path = FD / "http" / (rid + "-t01.request.json")
+            if first_path.exists():
+                first = read(first_path)
+                need(
+                    len(first["messages"]) == 2
+                    and sha(first["messages"][0]["content"].encode())
+                    == frozen["system_sha256"][arm]
+                    and sha(canonical(first["tools"])) == frozen["schemas_sha256"][arm],
+                    "frozen official system and advertised tools",
+                )
             state = replay(c, arm, ledger=indexed)
             count += 1
             if last:
@@ -343,6 +512,16 @@ def private_checks():
             )
             if run["status"] not in ("infrastructure_error", "truncated"):
                 need(run["used"] == state.used, "complete tool linkage")
+            from fd5_audit import answer_origin
+
+            origin = answer_origin(run)
+            if origin["origin"] == "upstream_reasoning_fallback":
+                need(
+                    origin["provider_visible_characters"] == 0
+                    and origin["final_finish_reason"] == "tool_calls"
+                    and origin["undispatched_final_tool_calls"] > 0,
+                    "documented upstream fallback",
+                )
             grade = read(FD / "scoring" / (rid + ".judgment.json"))
             need(
                 grade["trajectory_sha256"] == sha(path.read_bytes()), "grade provenance"
@@ -366,7 +545,7 @@ def private_checks():
                     "isolated original grader",
                 )
     local = 0
-    for item in read(P / "diagnostic_plan.json")["states"]:
+    for item in (state for plan in plans() for state in plan["states"]):
         b = replay(
             item["case"], item["source_arm"], item["before_turn"], ledger=indexed
         )
@@ -400,8 +579,19 @@ def private_checks():
                 and u["read_attempts"] <= min(4, 8 - b.reads),
                 "local caps",
             )
-            local += 1
+            local += int(req.exists())
     return {
+        "deployed_patches": deployed_patches(),
+        "previous_stage_hashes": historical_integrity(),
+        "reasoning_fallback_counts": fallback_audit(ledger),
+        "actual_local_states": len(
+            {
+                (item["case"], item["source_arm"], item["before_turn"])
+                for plan in plans()
+                for item in plan["states"]
+            }
+        ),
+        "checkpoint_injection_disabled": True,
         "authenticated_primary_histories": count,
         "authenticated_local_histories": local,
         "private_http_and_tools": len(ledger),
@@ -437,7 +627,16 @@ def protected(material):
             not re.search(r'["\']docid["\']\s*:\s*["\']?\d{3,}', txt),
             "raw document ID " + name,
         )
-        text_grams[name] = set(phrases(txt))
+        if name == "protocol/fd5/diagnostic_skeleton.md":
+            need(
+                sha(data)
+                == read(P / "diagnostic_plan.json")["skeleton"]["skeleton_sha256"]
+                and data == (FD / "runtime/skeleton.md").read_bytes(),
+                "authorized fixed manual excerpt",
+            )
+            text_grams[name] = set()
+        else:
+            text_grams[name] = set(phrases(txt))
         keys.update(text_grams[name])
     # Existing published prompt/adapter phrases are safe. Never whitelist generated findings.
     exempt = set(phrases((ROOT / GUIDE).read_text(encoding="utf8")))

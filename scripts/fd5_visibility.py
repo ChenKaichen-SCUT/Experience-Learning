@@ -1,6 +1,7 @@
 """An eight-minute, read-only human review of documents actually returned to the specified arm."""
 
 import re
+from bisect import bisect_right
 from collections import Counter
 
 from common import canonical, dump, jsonl, read, sha
@@ -88,6 +89,7 @@ def open_checked():
             full, add_special_tokens=False, return_offsets_mapping=True, verbose=False
         )["offset_mapping"]
         boundary = offsets[511][1] if len(offsets) > 511 else len(full)
+        token_ends = [b for _, b in offsets]
         matches = []
         for pattern in i.get("patterns", []):
             for m in list(re.finditer(pattern, full, re.IGNORECASE))[:6]:
@@ -97,6 +99,7 @@ def open_checked():
                 matches.append(
                     {
                         "at": m.start(),
+                        "start_source_token": bisect_right(token_ends, m.start()),
                         "span": [a, b],
                         "context": full[a:b],
                         "in_prefix": m.end() <= boundary,
@@ -145,6 +148,7 @@ def finish(annotations):
         public["located_passages"] = [
             {
                 "source_char_range": row["matches"][n]["span"],
+                "start_source_token": row["matches"][n]["start_source_token"],
                 "passage_sha256": sha(row["matches"][n]["context"].encode()),
                 "in_prefix": row["matches"][n]["in_prefix"],
             }

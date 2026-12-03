@@ -18,7 +18,19 @@ class ArmTools:
     def __init__(self, case, arm, mcp, limit=50, read_limit=8, prior=()):
         self.case, self.arm, self.mcp = case, arm, mcp
         self.limit, self.read_limit = limit, read_limit
-        self.allow_read = arm in ("B", "C", "LB", "LK", "LC")
+        self.allow_read = arm in (
+            "B",
+            "C",
+            "LB",
+            "LK",
+            "LC",
+            "L2B",
+            "L2K",
+            "L2C",
+            "L1B",
+            "L1K",
+            "L1C",
+        )
         self.seen = set(map(str, prior))
         self.used = self.search_attempts = self.read_attempts = self.denied_reads = 0
         self.searches = self.pages = 0

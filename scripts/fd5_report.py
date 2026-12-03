@@ -5,7 +5,7 @@ from collections import Counter
 from statistics import mean
 
 from common import dump, jsonl, read, sha, table
-from fd5_audit import SUPPORT, freeze_results, outcome
+from fd5_audit import SUPPORT, answer_origin, freeze_results, outcome
 from fd5_control import rows
 from fd5_paths import FD, REPORT, P, epoch
 
@@ -72,6 +72,7 @@ def stats(case, arm, records, review):
             }
             for k in seen & repeats.keys():
                 repeats[k] += 1
+    origin = answer_origin(run)
     support = review.get("support", "unknown")
     if support not in SUPPORT:
         raise ValueError("Unknown support label")
@@ -91,6 +92,11 @@ def stats(case, arm, records, review):
         trajectory_sha256=sha(path.read_bytes()) if path.exists() else None,
         answer_sha256=score.get("answer_sha256"),
         grade_sha256=sha(judgment.read_bytes()) if judgment.exists() else None,
+        final_origin=origin["origin"],
+        final_origin_details=origin,
+        visible_only_correct=score.get("correct")
+        if origin["origin"] == "provider_visible_content"
+        else None,
         **billed,
         actor_known_usd=actor["known_usd"],
         grader_known_usd=grade["known_usd"],
@@ -100,7 +106,8 @@ def stats(case, arm, records, review):
         start_utc=run.get("start_utc"),
         end_utc=run.get("end_utc"),
         wall_seconds=run.get("seconds"),
-        decisions=run.get("turns", 0),
+        decisions=sum(r["kind"] == "http" and r["purpose"] == "actor" for r in ops),
+        controller_decision_entries=run.get("turns", 0),
         terminal_http=sum(
             r["purpose"] == "terminal" for r in ops if r["kind"] == "http"
         ),
@@ -233,6 +240,8 @@ def generate():
     pairs, summary = comparisons(arms)
     jsonl(REPORT / "arm_results.jsonl", arms)
     jsonl(REPORT / "paired_results.jsonl", pairs)
+    visible_arms = [dict(a, correct=a["visible_only_correct"]) for a in arms]
+    _, visible_pairs = comparisons(visible_arms)
     by_arm = {}
     for name in "ABC":
         group = [r for r in arms if r["arm"] == name]
@@ -265,6 +274,12 @@ def generate():
     dump(
         REPORT / "comparison_summary.json",
         {
+            "visible_only_sensitivity": visible_pairs,
+            "reasoning_fallback_arms": [
+                a["case"] + "-" + a["arm"]
+                for a in arms
+                if a["final_origin"] == "upstream_reasoning_fallback"
+            ],
             "comparisons": summary,
             "by_arm": by_arm,
             "complete_scored_triplets": sum(
@@ -275,6 +290,7 @@ def generate():
         },
     )
     omit = {
+        "final_origin_details",
         "field_evidence",
         "review_note",
         "novel_required_fact_from_read",
@@ -339,12 +355,28 @@ def generate():
     }
     for key, file, field in (
         ("local_end", "diagnostic_end", "utc"),
+        ("local_end", "diagnostic_second_end", "utc"),
+        ("local_end", "diagnostic_authorized_end", "utc"),
         ("ledger_closed", "closed", "utc"),
         ("service_end", "service_end", "end_utc"),
     ):
         path = FD / "system" / (file + ".json")
         if path.exists():
             milestones[key] = read(path)[field]
+    totals["fee_change"] = (
+        {
+            "scope": "Previously undisbursed original local state only",
+            "authorization": "protocol/fd5/financial_authorization.json",
+            "after_new_authorization": costs(
+                [r for r in records if r.get("financial_authorization")]
+            ),
+            "under_initial_monetary_policy": costs(
+                [r for r in records if not r.get("financial_authorization")]
+            ),
+        }
+        if (P / "financial_authorization.json").exists()
+        else None
+    )
     totals["milestones_utc"] = milestones
     totals["elapsed_minutes"] = {
         k: round((epoch(v) - epoch(milestones["start"])) / 60, 3)
@@ -390,11 +422,13 @@ def render_summary(narrative):
     m = [
         "# FD5 新开发题的阅读与经验对照",
         "",
-        f"计划 {ac['planned']} 题、{n} 条主轨迹，实际 {s['complete_scored_triplets']} 个三臂均可评分的题组，{unknow} 条首答未知。C 对 A 救回 {ac['rescued']} 题、退化 {ac['regressed']} 题；C 对 B 救回 {bc['rescued']} 题、退化 {bc['regressed']} 题。两项比较中严格有据救回分别为 {ac['supported_rescues']}、{bc['supported_rescues']}。包含预检、评分和局部诊断的费用为 US${c['known_usd']:.9f}，未结预约 US${c['unsettled_reserved_usd']:.9f}。",
+        f"计划 {ac['planned']} 题、{n} 条主轨迹，实际 {s['complete_scored_triplets']} 个三臂均可评分的题组，{unknow} 条首答未知。C 对 A 救回 {ac['rescued']} 题、退化 {ac['regressed']} 题。C 对 B 救回 {bc['rescued']} 题、退化 {bc['regressed']} 题。两项比较中严格有据救回分别为 {ac['supported_rescues']}、{bc['supported_rescues']}。包含预检、评分和局部诊断的费用为 US${c['known_usd']:.9f}，未结预约 US${c['unsettled_reserved_usd']:.9f}。",
         "",
         narrative["read"],
         "",
         narrative["manual"],
+        "",
+        narrative["visible"],
         "",
         "## 每道题的第一次完整作答",
         "",
@@ -413,6 +447,7 @@ def render_summary(narrative):
             )
             + " · "
             + sup[a["support"]]
+            + ("†" if a["final_origin"] == "upstream_reasoning_fallback" else "")
             for a in group
         ]
         trans = [
@@ -465,7 +500,7 @@ def render_summary(narrative):
     acct = c["by_account"]
     m += [
         "",
-        f"完整可评分任务的同题平均费用差计入独立评分，{diff}。主实验含校准及格式探针 US${acct['main']['known_usd']:.9f}，局部实验 US${acct['local']['known_usd']:.9f}。总曝光 US${c['exposure_usd']:.9f} / US${c['budget_usd']:.2f}，按提供方返回用量和当时官方费率核算。",
+        f"完整可评分任务的同题平均费用差计入独立评分，{diff}。主实验含校准及格式探针 US${acct['main']['known_usd']:.9f}，局部实验 US${acct['local']['known_usd']:.9f}。总曝光为 US${c['exposure_usd']:.9f}，按提供方返回用量和当时官方费率核算。原定总金额为 US${c['budget_usd']:.2f}。后续授权仅用于原前缀首次实跑时的金额准入。",
         "",
         f"从预检起算，首次正式请求在第 {minutes.get('first_main_request', 0):.1f} 分钟，首答队列在第 {minutes['main_end']:.1f} 分钟结束，主分析在第 {minutes['main_review_sealed']:.1f} 分钟封存，局部阶段在第 {minutes.get('local_end', 0):.1f} 分钟结束，服务在第 {minutes.get('service_end', 0):.1f} 分钟关闭。各次检索与读页延迟、读入和重带页面 token 及缓存用量可单独复核。[工具用量](tool_usage.csv) · [费用和时间](cost_summary.json)",
         "",
@@ -482,3 +517,155 @@ def render_summary(narrative):
         "六题从排除既有研究题后的 100 道官方验证题中按事前顺序抽取。两个原定外部成绩一对一错的题位没有合格候选，依协议改取未分层题。外部成绩只用于选题。每题每版本一次，轨迹内多次动作彼此相关。判断证据时由一名知道结果的审阅者分析真实窗口和页，使用原 BCP 规范单独判首答。局部诊断共用其历史行为。对完整手册在新工具环境里的观察只限本批开发题。[选样与版本](../../protocol/fd5/sample_manifest.redacted.json) · [评分与审阅规则](../../protocol/fd5/review_rules.md)",
     ]
     write(REPORT / "summary.md", "\n".join(m) + "\n")
+
+
+def render_cases(narrative):
+    from common import write
+
+    def load_lines(name):
+        return [
+            json.loads(s)
+            for s in (REPORT / name).read_text(encoding="utf8").splitlines()
+        ]
+
+    events = load_lines("decision_events.redacted.jsonl")
+    memory = {r["state"]: r for r in load_lines("memory_alignment.jsonl")}
+    vis = load_lines("visibility_audit.redacted.jsonl")
+    seal = read(REPORT / "main_review_seal.json")
+    primary = read(REPORT / "primary_seal.json")
+    out = [
+        "# 同一题里的成功、失败与可见证据",
+        "",
+        "首答封存后按五种事前类别各取第一题，跨类别去重。第一遍看实际搜索、阅读和回包，再看终答、独立参考以及其他臂。审阅者知道分组和部分成绩，没有第二位盲审者。一次决策中的多条操作共享当时的可见信息。",
+        "",
+        "| 精读类别 | 满足条件的题数 | 选中 |",
+        "|---|---:|---|",
+    ]
+    labels = {
+        "C_wrong_B_correct": "B 对、C 错",
+        "C_correct_B_wrong": "B 错、C 对",
+        "CA_discordant": "A 与 C 一对一错",
+        "CB_both_wrong": "B 和 C 同错",
+        "CB_both_correct": "B 和 C 同对",
+    }
+    for k, label in labels.items():
+        out.append(
+            f"| {label} | {len(primary['review']['eligible'][k])} | {seal['first_per_category'][k] or '无'} |"
+        )
+    for c in seal["selected_cases"]:
+        out += [
+            "",
+            "## " + c + "　" + narrative["deep"][c]["title"],
+            "",
+            narrative["deep"][c]["intro"],
+        ]
+        for e in [x for x in events if x["case"] == c]:
+            m = memory[e["id"]]
+            rules = "、".join(i["id"] for i in m["learned_entries"])
+
+            def brief(loc):
+                where = (
+                    f"第 {loc['rank']} 位"
+                    if loc["rank"] is not None
+                    else f"第 {loc['page']} 页"
+                )
+                return f"{loc['receipt']} {where}"
+
+            refs = "，".join(
+                dict.fromkeys(
+                    brief(loc)
+                    for loc in e["prior_locators"]
+                    + e["action_locators"]
+                    + e["comparison_locators"]
+                )
+            )
+            out += [
+                "",
+                f"### {e['arm']} 臂第 {e['turn']} 轮",
+                "",
+                e["missing"] + " " + e["visible_state"],
+                "",
+                e["action"] + " " + e["feedback"],
+                "",
+                e["success_contrast"] + " " + e["prefix_comparability"],
+                "",
+                (
+                    f"对照作者条目 {rules}。"
+                    if rules
+                    else "原手册没有一条在此状态直接给出这个具体操作。"
+                )
+                + m["applicability"]
+                + " "
+                + m["manifest_action"],
+                "",
+                e["alternative"] + " " + m["alternative_explanation"],
+                "",
+                "证据位置为 "
+                + refs
+                + "。[实际行动与窗口定位](decision_events.redacted.jsonl) · [经验适用条件与例外](memory_alignment.jsonl)",
+            ]
+    out += [
+        "",
+        "## F03　第一次就搜对书，错答仍发生在最后的篇名",
+        "",
+        narrative["failure_detail"],
+        "",
+        "这道题的 B、C 终答均截断，未进入按可评分配对选取的精读类别。这里记录逐臂核查及限时全文检查获得的实证。来源中真实段落可以独立复核。[首答与支持度](arm_results.jsonl) · [全文及页边界哈希](visibility_audit.redacted.jsonl)",
+        "",
+        "## 两次上游提前结束",
+        "",
+        narrative["visible"],
+        "",
+        "104 次普通内容为空且模型提出工具调用的主实验决策中，上游完成格式命中 2 次，分别落在两道题。分臂依次是 A 的 0/44、B 的 2/47、C 的 0/13。按独立题仍只计两题。[受影响答复与账本](arm_results.jsonl) · [实际结束条件](engineering_checks.json)",
+    ]
+    out += [
+        "",
+        "## 对已召回原文的限时核查",
+        "",
+        f"核查共 {len(vis)} 篇，覆盖 {len({v['case'] for v in vis})} 道旧题和新题。每个来源均来自标明的原臂真实检索结果。原题回答所需的事实、首窗、已读页和全文后部逐项比较。全文只供审阅者检查。",
+        "",
+        "| 题与来源 | 实际可见范围及与必答字段的关系 | 其他当时可见证据 |",
+        "|---|---|---|",
+    ]
+    for v in vis:
+        out.append(
+            f"| {v['case']} · {v['receipt']} 第 {v['rank']} 位 | {v.get('note', '未核定')} | {v.get('other_visible', '未核定')} |"
+        )
+    out += [
+        "",
+        "全文裁决限于表内抽取的文档。未覆盖的其他返回文档及全部语料保留未知。重复窗口只能说明展示内容相同。[全文定位、页和哈希](visibility_audit.redacted.jsonl) · [机会分母](behavior_counts.csv)",
+    ]
+    local = load_lines("diagnostic_pairs.jsonl")
+    if local:
+        out += [
+            "",
+            "## 两个共同前缀上的局部结果",
+            "",
+            "| 共同前缀 | 系统消息 | 新增搜 / 读 | 结算 USD | 新原刊篇目 | 普通可见终答 |",
+            "|---|---|---:|---:|---|---|",
+        ]
+        for row in local:
+            for arm in row["arms"]:
+                condition = {"B": "无手册", "K": "仅固定骨架", "C": "完整手册"}[
+                    arm["arm"][-1]
+                ]
+                origin = (
+                    "答对"
+                    if arm["visible_only_correct"] is True
+                    else "答错"
+                    if arm["visible_only_correct"] is False
+                    else "未知"
+                )
+                fact = {True: "取得", False: "未取得", None: "未知"}[
+                    arm["new_required_fact"]
+                ]
+                out.append(
+                    f"| {row['source_arm']} 第 {row['before_turn']} 轮前 | {condition} | {arm['search_attempts']} / {arm['read_success']} | {arm['known_usd']:.9f} | {fact} | {origin} |"
+                )
+        out += [
+            "",
+            narrative["diagnosis"],
+            "",
+            "表中只计真实发出的六条续跑。每个状态重新核对系统消息之外的全部历史，每次工具查询均实际执行。[配对与回执](diagnostic_pairs.jsonl) · [接口和工具用量](cost_summary.json)",
+        ]
+    write(REPORT / "qualitative_cases.md", "\n".join(out) + "\n")

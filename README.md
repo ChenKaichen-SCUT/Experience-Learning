@@ -1,5 +1,11 @@
 # FINDER 公开失败调查
 
+## FD5 新开发题的阅读与经验对照
+
+FD5 已完成 6 道新验证题、18 条首次完整尝试。两项主比较各有 5 对同对、1 对未知，观察到的正确率救回和退化均为 0。B 的两条上游兼容评分缺普通可见终答，严格口径下 C−B 为 3 对同对、3 对未知。另在两个同题真实前缀完成 6 条续跑。总费用 US$0.472469754。 [主实验结果](reports/fd5/summary.md) · [真实成败过程](reports/fd5/qualitative_cases.md) · [研究取舍](reports/fd5/research_candidates.md) · [费用](reports/fd5/cost_summary.json)
+
+## FD4 历史结果
+
 **FD4 已封存。** 调查比例题中，仅能搜索的原版答错；开放阅读后，模型自主读到正确调查的正文并有据答对。电视剧题的替代查询找到了摄影师首作的一个真实例子，但两版都未答对剧名。两道成功保护题均保持正确。共 4 组同前缀配对，0 组未知，DeepSeek 新费用 US$0.061043232。[FD4 中文报告](reports/fd4/summary.md) · [四个真实案例](reports/fd4/qualitative_cases.md) · [研究取舍](reports/fd4/next_direction.md) · [协议与复核](reports/fd4/README.md)
 
 ## FD3 历史结果

@@ -253,6 +253,40 @@ class OperationEnvelope(unittest.IsolatedAsyncioTestCase):
         )
         self.assertEqual(len(run.denials), 2)
 
+    async def test_truncated_output_is_unknown_and_never_resampled(self):
+        from common import dump
+        from fd5_score import score
+
+        with tempfile.TemporaryDirectory() as tmp, ExitStack() as ctx:
+            root = Path(tmp)
+            ctx.enter_context(patch("fd5_run.FD", root))
+            ctx.enter_context(patch("fd5_score.FD", root))
+            ctx.enter_context(
+                patch(
+                    "fd5_run.search_schema",
+                    return_value={"type": "function", "function": {"name": "search"}},
+                )
+            )
+            scorer = ctx.enter_context(
+                patch(
+                    "fd5_score.send",
+                    side_effect=AssertionError("Unexpected grader call"),
+                )
+            )
+            r = FirstRun("fixture", "C", None)
+            initial = {
+                "case": "fixture",
+                "arm": "C",
+                "status": "truncated",
+                "final_text": "",
+                "turns": 2,
+            }
+            dump(root / "runs/fixture-C.trajectory.json", initial)
+            self.assertEqual(await r.go(), initial)
+            self.assertIsNone(score("fixture", "C")["correct"])
+            self.assertIsNone(score("fixture", "C")["correct"])
+            scorer.assert_not_called()
+
     async def test_real_tokenizer_preserves_page_boundaries(self):
         from fd4_tools import page_of, reader
 

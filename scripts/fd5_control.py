@@ -74,6 +74,15 @@ def reserve(id, kind, fields, reservation=0, floor=0, setup=False):
     p = read(PROTO / "plan.json")
     arm = fields.get("arm", "")
     account = "local" if arm.startswith("L") else "main"
+    authorization_path = PROTO / "financial_authorization.json"
+    authorized = False
+    if arm in ("L1B", "L1K", "L1C") and authorization_path.exists():
+        auth = read(authorization_path)
+        authorized = (
+            auth["actor_case"] == fields.get("case")
+            and arm in auth["states"][0]["order"]
+            and clock() >= epoch(auth["frozen_utc"])
+        )
     ph = "calibration" if fields["purpose"] == "calibration" else account
     with transaction() as db:
         if remaining(setup, account) <= 0:
@@ -109,8 +118,10 @@ def reserve(id, kind, fields, reservation=0, floor=0, setup=False):
             ),
             D(0),
         )
-        if kind == "http" and exposure + D(str(reservation)) + D(str(floor)) > D(
-            str(p["budget_usd"])
+        if (
+            kind == "http"
+            and not authorized
+            and exposure + D(str(reservation)) + D(str(floor)) > D(str(p["budget_usd"]))
         ):
             raise RuntimeError("Cost cap or closing reserve")
         phase_used = sum(
@@ -127,8 +138,11 @@ def reserve(id, kind, fields, reservation=0, floor=0, setup=False):
             ),
             D(0),
         )
-        if kind == "http" and phase_used + D(str(reservation)) + D(str(floor)) > D(
-            str(p["phase_caps"][account])
+        if (
+            kind == "http"
+            and not authorized
+            and phase_used + D(str(reservation)) + D(str(floor))
+            > D(str(p["phase_caps"][account]))
         ):
             raise RuntimeError("Phase cost cap or closing reserve")
         record = {
@@ -143,6 +157,11 @@ def reserve(id, kind, fields, reservation=0, floor=0, setup=False):
             "known_cost_usd": None,
             "prior_exposure_usd": float(exposure),
             "closing_reserve_usd": float(floor),
+            **(
+                {"financial_authorization": "protocol/fd5/financial_authorization.json"}
+                if authorized
+                else {}
+            ),
             **fields,
         }
         db.execute("INSERT INTO attempts VALUES(?,?,?)", (id, kind, json.dumps(record)))

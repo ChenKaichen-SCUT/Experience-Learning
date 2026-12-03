@@ -1,0 +1,170 @@
+{
+  "basis": "First answer only. Strictly supported and partially disambiguated rescues reported separately. A novel page fact is an observation, not a controlled ablation.",
+  "by_arm": {
+    "A": {
+      "actor_usd": 0.109915386,
+      "all_graded_usd_per_correct": 0.022017787,
+      "correct": 5,
+      "grading_usd": 0.00017355,
+      "known_usd": 0.110088936,
+      "known_usd_on_correct_tasks": 0.061852482,
+      "mean_usd_among_correct_tasks": 0.012370496,
+      "planned": 6,
+      "read_proposals": 0,
+      "scorable": 6,
+      "searches": 103,
+      "started": 6,
+      "status": {
+        "budget_final": 1,
+        "completed": 5
+      },
+      "successful_reads": 0,
+      "support": {
+        "correct_partial_disambiguation": 4,
+        "incorrect_unsupported": 1,
+        "supported_correct": 1
+      },
+      "unknown": 0
+    },
+    "B": {
+      "actor_usd": 0.15962676,
+      "all_graded_usd_per_correct": 0.017259089,
+      "correct": 5,
+      "grading_usd": 0.0006279,
+      "known_usd": 0.16025466,
+      "known_usd_on_correct_tasks": 0.086295444,
+      "mean_usd_among_correct_tasks": 0.017259089,
+      "planned": 6,
+      "read_proposals": 7,
+      "scorable": 5,
+      "searches": 129,
+      "started": 6,
+      "status": {
+        "budget_final": 1,
+        "completed": 4,
+        "truncated": 1
+      },
+      "successful_reads": 7,
+      "support": {
+        "correct_partial_disambiguation": 3,
+        "supported_correct": 2,
+        "unknown": 1
+      },
+      "unknown": 1
+    },
+    "C": {
+      "actor_usd": 0.08822709,
+      "all_graded_usd_per_correct": 0.011827427,
+      "correct": 5,
+      "grading_usd": 0.0002205,
+      "known_usd": 0.08844759,
+      "known_usd_on_correct_tasks": 0.059137134,
+      "mean_usd_among_correct_tasks": 0.011827427,
+      "planned": 6,
+      "read_proposals": 5,
+      "scorable": 5,
+      "searches": 67,
+      "started": 6,
+      "status": {
+        "completed": 5,
+        "truncated": 1
+      },
+      "successful_reads": 5,
+      "support": {
+        "correct_partial_disambiguation": 3,
+        "supported_correct": 2,
+        "unknown": 1
+      },
+      "unknown": 1
+    }
+  },
+  "comparisons": {
+    "C-A": {
+      "both_correct": 5,
+      "both_wrong": 0,
+      "conservative_net_interval": [
+        -1,
+        1
+      ],
+      "cost_pair_denominator": 5,
+      "mean_paired_actor_cost_difference_usd": -0.00058717,
+      "mean_paired_total_cost_difference_usd": -0.00054307,
+      "net": 0,
+      "partial_rescues": 0,
+      "planned": 6,
+      "regressed": 0,
+      "rescued": 0,
+      "rescues_with_novel_fact_from_read": 0,
+      "scorable_pairs": 5,
+      "supported_rescues": 0,
+      "unknown": 1
+    },
+    "C-B": {
+      "both_correct": 5,
+      "both_wrong": 0,
+      "conservative_net_interval": [
+        -1,
+        1
+      ],
+      "cost_pair_denominator": 5,
+      "mean_paired_actor_cost_difference_usd": -0.005350182,
+      "mean_paired_total_cost_difference_usd": -0.005431662,
+      "net": 0,
+      "partial_rescues": 0,
+      "planned": 6,
+      "regressed": 0,
+      "rescued": 0,
+      "rescues_with_novel_fact_from_read": 0,
+      "scorable_pairs": 5,
+      "supported_rescues": 0,
+      "unknown": 1
+    }
+  },
+  "complete_scored_triplets": 5,
+  "reasoning_fallback_arms": [
+    "F04-B",
+    "F05-B"
+  ],
+  "visible_only_sensitivity": {
+    "C-A": {
+      "both_correct": 5,
+      "both_wrong": 0,
+      "conservative_net_interval": [
+        -1,
+        1
+      ],
+      "cost_pair_denominator": 5,
+      "mean_paired_actor_cost_difference_usd": -0.00058717,
+      "mean_paired_total_cost_difference_usd": -0.00054307,
+      "net": 0,
+      "partial_rescues": 0,
+      "planned": 6,
+      "regressed": 0,
+      "rescued": 0,
+      "rescues_with_novel_fact_from_read": 0,
+      "scorable_pairs": 5,
+      "supported_rescues": 0,
+      "unknown": 1
+    },
+    "C-B": {
+      "both_correct": 3,
+      "both_wrong": 0,
+      "conservative_net_interval": [
+        -3,
+        3
+      ],
+      "cost_pair_denominator": 3,
+      "mean_paired_actor_cost_difference_usd": -0.009956224,
+      "mean_paired_total_cost_difference_usd": -0.009979974,
+      "net": 0,
+      "partial_rescues": 0,
+      "planned": 6,
+      "regressed": 0,
+      "rescued": 0,
+      "rescues_with_novel_fact_from_read": 0,
+      "scorable_pairs": 3,
+      "supported_rescues": 0,
+      "unknown": 3
+    }
+  }
+}

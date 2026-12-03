@@ -1,0 +1,285 @@
+{
+  "budget_usd": 1.5,
+  "by_account": {
+    "local": {
+      "completion_tokens": 6381,
+      "exposure_usd": 0.113570934,
+      "http_attempts": 18,
+      "http_seconds": 91.425,
+      "known_usd": 0.113570934,
+      "prompt_cache_hit_tokens": 739328,
+      "prompt_cache_miss_tokens": 716829,
+      "prompt_tokens": 1456157,
+      "reasoning_tokens_included": 3790,
+      "total_tokens": 1462538,
+      "unsettled_attempts": 0,
+      "unsettled_reserved_usd": 0
+    },
+    "main": {
+      "completion_tokens": 293106,
+      "exposure_usd": 0.35889882,
+      "http_attempts": 157,
+      "http_seconds": 1643.253,
+      "known_usd": 0.35889882,
+      "prompt_cache_hit_tokens": 6410240,
+      "prompt_cache_miss_tokens": 1092030,
+      "prompt_tokens": 7502270,
+      "reasoning_tokens_included": 271769,
+      "total_tokens": 7795376,
+      "unsettled_attempts": 0,
+      "unsettled_reserved_usd": 0
+    }
+  },
+  "by_model_fingerprint": {
+    "bc19ba97cbe016479903222bb1578db6": 175
+  },
+  "by_purpose": {
+    "actor": {
+      "completion_tokens": 291575,
+      "exposure_usd": 0.369604176,
+      "http_attempts": 161,
+      "http_seconds": 1669.665,
+      "known_usd": 0.369604176,
+      "prompt_cache_hit_tokens": 7028992,
+      "prompt_cache_miss_tokens": 1157148,
+      "prompt_tokens": 8186140,
+      "reasoning_tokens_included": 269497,
+      "total_tokens": 8477715,
+      "unsettled_attempts": 0,
+      "unsettled_reserved_usd": 0
+    },
+    "calibration": {
+      "completion_tokens": 0,
+      "exposure_usd": 0,
+      "http_attempts": 0,
+      "http_seconds": 0,
+      "known_usd": 0,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 0,
+      "prompt_tokens": 0,
+      "reasoning_tokens_included": 0,
+      "total_tokens": 0,
+      "unsettled_attempts": 0,
+      "unsettled_reserved_usd": 0
+    },
+    "format": {
+      "completion_tokens": 94,
+      "exposure_usd": 0.000107634,
+      "http_attempts": 2,
+      "http_seconds": 1.444,
+      "known_usd": 0.000107634,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 339,
+      "prompt_tokens": 467,
+      "reasoning_tokens_included": 48,
+      "total_tokens": 561,
+      "unsettled_attempts": 0,
+      "unsettled_reserved_usd": 0
+    },
+    "judge": {
+      "completion_tokens": 753,
+      "exposure_usd": 0.00102195,
+      "http_attempts": 4,
+      "http_seconds": 5.906,
+      "known_usd": 0.00102195,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3801,
+      "prompt_tokens": 3801,
+      "reasoning_tokens_included": 477,
+      "total_tokens": 4554,
+      "unsettled_attempts": 0,
+      "unsettled_reserved_usd": 0
+    },
+    "terminal": {
+      "completion_tokens": 7065,
+      "exposure_usd": 0.101735994,
+      "http_attempts": 8,
+      "http_seconds": 57.663,
+      "known_usd": 0.101735994,
+      "prompt_cache_hit_tokens": 120448,
+      "prompt_cache_miss_tokens": 647571,
+      "prompt_tokens": 768019,
+      "reasoning_tokens_included": 5537,
+      "total_tokens": 775084,
+      "unsettled_attempts": 0,
+      "unsettled_reserved_usd": 0
+    }
+  },
+  "completion_tokens": 299487,
+  "elapsed_minutes": {
+    "first_main_request": 6.173,
+    "ledger_closed": 95.737,
+    "local_end": 94.771,
+    "main_end": 70.806,
+    "main_review_sealed": 83.545,
+    "preflight_done": 2.415,
+    "sample_frozen": 3.348,
+    "service_end": 95.745,
+    "start": 0.0
+  },
+  "exposure_usd": 0.472469754,
+  "fee_change": {
+    "after_new_authorization": {
+      "completion_tokens": 2553,
+      "exposure_usd": 0.070002564,
+      "http_attempts": 9,
+      "http_seconds": 50.496,
+      "known_usd": 0.070002564,
+      "prompt_cache_hit_tokens": 521088,
+      "prompt_cache_miss_tokens": 446050,
+      "prompt_tokens": 967138,
+      "reasoning_tokens_included": 1234,
+      "total_tokens": 969691,
+      "unsettled_attempts": 0,
+      "unsettled_reserved_usd": 0
+    },
+    "authorization": "protocol/fd5/financial_authorization.json",
+    "scope": "Previously undisbursed original local state only",
+    "under_initial_monetary_policy": {
+      "completion_tokens": 296934,
+      "exposure_usd": 0.40246719,
+      "http_attempts": 166,
+      "http_seconds": 1684.182,
+      "known_usd": 0.40246719,
+      "prompt_cache_hit_tokens": 6628480,
+      "prompt_cache_miss_tokens": 1362809,
+      "prompt_tokens": 7991289,
+      "reasoning_tokens_included": 274325,
+      "total_tokens": 8288223,
+      "unsettled_attempts": 0,
+      "unsettled_reserved_usd": 0
+    }
+  },
+  "fee_source": "DeepSeek returned usage x frozen public tariff. No provider invoice or exchange conversion.",
+  "group_admissions": {
+    "F01.admission": {
+      "forecast": {
+        "http": 30,
+        "seconds": 600,
+        "tools": 35,
+        "usd": 0.18
+      },
+      "remaining": {
+        "http": 658,
+        "seconds": 4729.6873071193695,
+        "tools": 599,
+        "usd": 1.139892366
+      },
+      "stop": [],
+      "utc": "2026-12-03T13:51:53.312726+00:00"
+    },
+    "F02.admission": {
+      "forecast": {
+        "http": 48.3,
+        "seconds": 860.8257953882216,
+        "tools": 100.05,
+        "usd": 0.18
+      },
+      "remaining": {
+        "http": 616,
+        "seconds": 3981.1401274204254,
+        "tools": 512,
+        "usd": 1.0668877079999999
+      },
+      "stop": [],
+      "utc": "2026-12-03T14:04:21.859918+00:00"
+    },
+    "F03.admission": {
+      "forecast": {
+        "http": 30,
+        "seconds": 600,
+        "tools": 57.49999999999999,
+        "usd": 0.18
+      },
+      "remaining": {
+        "http": 607,
+        "seconds": 3859.2699007987976,
+        "tools": 499,
+        "usd": 1.056580548
+      },
+      "stop": [],
+      "utc": "2026-12-03T14:06:23.730134+00:00"
+    },
+    "F04.admission": {
+      "forecast": {
+        "http": 39.099999999999994,
+        "seconds": 860.8257953882216,
+        "tools": 94.3,
+        "usd": 0.18
+      },
+      "remaining": {
+        "http": 573,
+        "seconds": 2428.6029999256134,
+        "tools": 417,
+        "usd": 0.905074422
+      },
+      "stop": [],
+      "utc": "2026-12-03T14:30:14.397043+00:00"
+    },
+    "F05.admission": {
+      "forecast": {
+        "http": 43.699999999999996,
+        "seconds": 1141.3461798369883,
+        "tools": 97.175,
+        "usd": 0.18
+      },
+      "remaining": {
+        "http": 528,
+        "seconds": 1192.1934370994568,
+        "tools": 322,
+        "usd": 0.8043477539999999
+      },
+      "stop": [],
+      "utc": "2026-12-03T14:50:50.806600+00:00"
+    },
+    "F06.admission": {
+      "forecast": {
+        "http": 39.099999999999994,
+        "seconds": 860.8257953882216,
+        "tools": 94.3,
+        "usd": 0.18
+      },
+      "remaining": {
+        "http": 516,
+        "seconds": 1004.4557437896729,
+        "tools": 302,
+        "usd": 0.7934859839999999
+      },
+      "stop": [],
+      "utc": "2026-12-03T14:53:58.544293+00:00"
+    }
+  },
+  "http_attempts": 175,
+  "http_seconds": 1734.678,
+  "known_usd": 0.472469754,
+  "main_stop": {
+    "stop": [
+      "fixed_queue_exhausted"
+    ],
+    "utc": "2026-12-03T14:56:31.358691+00:00"
+  },
+  "milestones_utc": {
+    "first_main_request": "2026-12-03T13:51:53.391417+00:00",
+    "ledger_closed": "2026-12-03T15:21:27.236366+00:00",
+    "local_end": "2026-12-03T15:20:29.244171+00:00",
+    "main_end": "2026-12-03T14:56:31.358691+00:00",
+    "main_review_sealed": "2026-12-03T15:09:15.711572+00:00",
+    "preflight_done": "2026-12-03T13:48:07.891294+00:00",
+    "sample_frozen": "2026-12-03T13:49:03.906653+00:00",
+    "service_end": "2026-12-03T15:21:27.670213+00:00",
+    "start": "2026-12-03T13:45:43+00:00"
+  },
+  "page_token_basis": "Qwen tokenizer; later appearances count the same page separately in each subsequent actor/close request, never a separately invoiced USD amount.",
+  "pricing_reference": "protocol/fd5/price_snapshot.json",
+  "prompt_cache_hit_tokens": 7149568,
+  "prompt_cache_miss_tokens": 1808859,
+  "prompt_tokens": 8958427,
+  "reasoning_tokens_included": 275559,
+  "tools": {
+    "read": 12,
+    "search": 324
+  },
+  "total_tokens": 9257914,
+  "unsettled_attempts": 0,
+  "unsettled_reserved_usd": 0
+}

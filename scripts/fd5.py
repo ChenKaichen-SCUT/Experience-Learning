@@ -13,6 +13,10 @@ from fd5_paths import FD, ROOT, P, epoch, iso, now
 def seal():
     for name in ("main_end", "diagnostic_end"):
         read(FD / "system" / (name + ".json"))
+    if (P / "diagnostic_amendment.json").exists():
+        read(FD / "system/diagnostic_second_end.json")
+    if (P / "financial_authorization.json").exists():
+        read(FD / "system/diagnostic_authorized_end.json")
     path = FD / "system/closed.json"
     if not path.exists():
         dump(
@@ -109,7 +113,7 @@ def main():
 
         asyncio.run(run())
     elif args.command == "report":
-        from fd5_report import generate, render_summary
+        from fd5_report import generate, render_cases, render_summary
 
         generate()
         from fd5_diagnose import publish
@@ -118,6 +122,7 @@ def main():
         narrative = FD / "analysis/narrative.json"
         if narrative.is_file():
             render_summary(read(narrative))
+            render_cases(read(narrative))
     elif args.command == "seal":
         seal()
     else:

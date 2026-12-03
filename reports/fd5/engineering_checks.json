@@ -1,0 +1,75 @@
+{
+  "actual_local_states": 2,
+  "actual_page_source_comparison": true,
+  "all_wires_retained_privately": true,
+  "authenticated_local_histories": 6,
+  "authenticated_primary_histories": 18,
+  "checkpoint_injection_disabled": true,
+  "deployed_patches": {
+    "fd2_checkpoint.patch": "cf158aa74a04db7a1cee7b292920ccacd3d141887bb58e504a01c0c48f2194c8",
+    "fd2_environment.patch": "c9e2f1763487cf4ce638beb858f89320651c4a71aa876ad6a5ca4e1af1536a93"
+  },
+  "empty_initial_histories_verified": true,
+  "exposure_usd": 0.472469754,
+  "main_deadline_utc": "2026-12-03T15:10:43+00:00",
+  "offline_unit_tests_passed": 9,
+  "previous_stage_hashes": {
+    "fd2": {
+      "logical_attempts": 136,
+      "tool_returns": 76,
+      "wire_files": 118
+    },
+    "fd3": {
+      "logical_attempts": 286,
+      "tool_returns": 170,
+      "wire_files": 230
+    },
+    "fd4": {
+      "logical_attempts": 89,
+      "tool_returns": 46,
+      "wire_files": 86
+    }
+  },
+  "private_http_and_tools": 511,
+  "protected_answers_used_only_in_isolated_grading_and_posthoc_review": true,
+  "provider_matches_fd4": true,
+  "queue_stop": {
+    "stop": [
+      "fixed_queue_exhausted"
+    ],
+    "utc": "2026-12-03T14:56:31.358691+00:00"
+  },
+  "reasoning_fallback_counts": {
+    "A": {
+      "cases": [],
+      "empty_visible_tool_rounds": 44,
+      "matching_upstream_stop_pattern": 0
+    },
+    "B": {
+      "cases": [
+        "F04",
+        "F05"
+      ],
+      "empty_visible_tool_rounds": 47,
+      "matching_upstream_stop_pattern": 2
+    },
+    "C": {
+      "cases": [],
+      "empty_visible_tool_rounds": 13,
+      "matching_upstream_stop_pattern": 0
+    }
+  },
+  "release_verification_utc": "2026-12-03T15:26:55.329162+00:00",
+  "service_stop": {
+    "end_utc": "2026-12-03T15:21:27.670213+00:00",
+    "exit": 1
+  },
+  "unique_requests_and_tool_ids_with_batch_matching": true,
+  "visibility_timing": {
+    "capped_at_seconds": 480,
+    "docs": 12,
+    "elapsed_seconds": 90.559,
+    "selection_sha256": "e23f8de645171ff05d9d55ba130668e415fbd3be6959488b395c50004b2ff92b",
+    "utc": "2026-12-03T15:01:09.528369+00:00"
+  }
+}

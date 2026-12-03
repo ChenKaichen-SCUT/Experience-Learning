@@ -136,6 +136,14 @@ class EvaluationAgent(SearchAgent):
 
 
 def experience(arm):
+    arm = {
+        "L1B": "LB",
+        "L1K": "LK",
+        "L1C": "LC",
+        "L2B": "LB",
+        "L2K": "LK",
+        "L2C": "LC",
+    }.get(arm, arm)
     if arm in ("B", "LB"):
         return ""
     if arm == "LK":

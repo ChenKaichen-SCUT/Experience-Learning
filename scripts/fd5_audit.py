@@ -97,6 +97,37 @@ def freeze_results():
     return seal
 
 
+def answer_origin(run):
+    """Distinguish upstream final_answer from the provider's ordinary visible answer."""
+    if not run.get("final_text"):
+        return {"origin": "no_final_text", "undispatched_final_tool_calls": 0}
+    rid = run["rid"]
+    ident = rid + (
+        "-close" if run["status"] == "budget_final" else f"-t{run['turns']:02d}"
+    )
+    msg = read(FD / "http" / (ident + ".response.json"))["choices"][0]
+    content = msg["message"]
+    text = run["final_text"].strip()
+    n = len(content.get("tool_calls") or [])
+    if text == (content.get("content") or "").strip():
+        origin = "provider_visible_content"
+    elif (
+        not content.get("content")
+        and run["status"] == "completed"
+        and text == (content.get("reasoning_content") or "").strip()
+    ):
+        origin = "upstream_reasoning_fallback"
+    else:
+        raise ValueError("Unexplained source of upstream final answer")
+    return {
+        "origin": origin,
+        "undispatched_final_tool_calls": n,
+        "final_http_id": ident,
+        "final_finish_reason": msg["finish_reason"],
+        "provider_visible_characters": len(content.get("content") or ""),
+    }
+
+
 def observations(case, arm, history=None):
     """Iterate actual snippets and pages in action/rank order without assistant reasoning or answers."""
     base = history or FD
