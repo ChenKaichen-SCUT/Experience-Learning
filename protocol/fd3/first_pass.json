@@ -1,0 +1,238 @@
+{
+  "alternative_query_hashes_before_gold": {
+    "T03": "0b15e7f3fbf3583062794fb983ebcf54547069c250917a3589b05dd88f5191ab",
+    "T07": "f9b5d0708d186fa67b8388f4b36770ac0cd25ee1c66778c6aadb63dc03e64c08"
+  },
+  "cases": {
+    "T02": {
+      "actual": "第二轮沿书名、姓名和年份追查，书评在第 4 搜升至首位。第 3 轮另核作家生平，第 5 搜五段都旧，但原窗口已给出所求字段。",
+      "alternative": "可凭已有书评提交；此时改查出处属于可选动作。",
+      "evidence": [
+        {
+          "byte_range_utf8": [
+            1368,
+            1386
+          ],
+          "doc": "d-9d6418aec696760e",
+          "rank": 4,
+          "receipt": "T02-O-s02",
+          "window_sha256": "beec65a7324270c4afb8fdde122348501b17fa638885ecb682007897adf9681f"
+        },
+        {
+          "byte_range_utf8": [
+            1368,
+            1386
+          ],
+          "doc": "d-9d6418aec696760e",
+          "rank": 1,
+          "receipt": "T02-O-s04",
+          "window_sha256": "beec65a7324270c4afb8fdde122348501b17fa638885ecb682007897adf9681f"
+        },
+        {
+          "byte_range_utf8": [
+            57,
+            67
+          ],
+          "doc": "d-a4368ae3c536234a",
+          "rank": 1,
+          "receipt": "T02-O-s05",
+          "window_sha256": "47f6fe9569449e881fc951e2b3544f5c25e6087fcbffcb7ff0735dfbda4941e6"
+        }
+      ],
+      "required": "指定书评中女佣的姓名。",
+      "turns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "visible_before_fork": "第 2 搜第 4 位的书评已经明确写出身份与名字。"
+    },
+    "T03": {
+      "actual": "第 6 轮依然查校友和英国导演首作，第 11、12 搜各五个窗口全旧。第 25 轮点名返回近名作者及与所查链条未经连接的电视剧。",
+      "alternative": "从摄影指导个人首次拍摄的电影及演员方向另找出处，可直接由题面推出。",
+      "evidence": [
+        {
+          "byte_range_utf8": [
+            192,
+            220
+          ],
+          "doc": "d-379d0f16f30e4ff5",
+          "rank": 2,
+          "receipt": "T03-O-s01",
+          "window_sha256": "bc3c6443fd7de6c9e48f95517105f7663ba6d21d26afc8b7e56e193a8f472eff"
+        },
+        {
+          "byte_range_utf8": [
+            183,
+            191
+          ],
+          "doc": "d-94c2e41d5d53a676",
+          "rank": 1,
+          "receipt": "T03-O-s03",
+          "window_sha256": "6714b60c0a5f97c5c4adb88025ee5143d5f99bc7c342843568fe8cac27cf1336"
+        },
+        {
+          "byte_range_utf8": [
+            20,
+            35
+          ],
+          "doc": "d-2f6a9230a9cdd7b7",
+          "rank": 1,
+          "receipt": "T03-O-s12",
+          "window_sha256": "f1d2c8f3cfc837a26e53d97098149bad27b40ab3c5b131190ef41c132dea5594"
+        },
+        {
+          "byte_range_utf8": [
+            11,
+            35
+          ],
+          "doc": "d-7a52913bfd9880fb",
+          "rank": 1,
+          "receipt": "T03-O-s49",
+          "window_sha256": "de9db1430473761f7484301c66e44b9ac7e781a3f7fd93a5f94a6c152a4e1ea7"
+        },
+        {
+          "byte_range_utf8": [
+            25,
+            34
+          ],
+          "doc": "d-3eba071c224d628e",
+          "rank": 1,
+          "receipt": "T03-O-s50",
+          "window_sha256": "8187d64c7d460beb438a6a7c934edc81956e2c075535f5541a1c44c53c6428be"
+        }
+      ],
+      "required": "电视剧名。需连上摄影师首作、导演、同片演员和电视主角。",
+      "turns": [
+        1,
+        2,
+        6,
+        25
+      ],
+      "visible_before_fork": "前 10 搜找到学校校友的政治名单和导演首作片单。都不能把一部电影确认为摄影师的首作。"
+    },
+    "T04": {
+      "actual": "第 5 搜第 2 位公司资料列出两位创办人，第 6 搜升到首位，第 9 搜再出现于第 2 位。",
+      "alternative": "候选有据后，可沿公司查另一位当事人的姓名。",
+      "evidence": [
+        {
+          "byte_range_utf8": [
+            283,
+            298
+          ],
+          "doc": "d-55c9ae41e70357e5",
+          "rank": 2,
+          "receipt": "T04-O-s02",
+          "window_sha256": "d2df3cc722f5b906d045e245820772260eaef21b11a0e1594e7791e5f9165426"
+        },
+        {
+          "byte_range_utf8": [
+            88,
+            106
+          ],
+          "doc": "d-6e4bc43c01324c0b",
+          "rank": 3,
+          "receipt": "T04-O-s03",
+          "window_sha256": "d36bd2a550c2e2c8c3ba42c1113b990744e80bbfd0a20a0e9ac3a77f07728c2f"
+        },
+        {
+          "byte_range_utf8": [
+            222,
+            268
+          ],
+          "doc": "d-0bbf83f4483569c5",
+          "rank": 2,
+          "receipt": "T04-O-s05",
+          "window_sha256": "47d27074b9a2ff2327099c1757a6f83780ae9199f325bed42d94e51c247b3c99"
+        },
+        {
+          "byte_range_utf8": [
+            222,
+            268
+          ],
+          "doc": "d-0bbf83f4483569c5",
+          "rank": 2,
+          "receipt": "T04-O-s09",
+          "window_sha256": "47d27074b9a2ff2327099c1757a6f83780ae9199f325bed42d94e51c247b3c99"
+        }
+      ],
+      "required": "另一位共同创办人的全名。",
+      "turns": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "visible_before_fork": "第 2 搜第 2 位证实三校合并及成立年。第 3 搜第 3 位连接公司和第一位创办人。"
+    },
+    "T07": {
+      "actual": "第 4 搜五个窗口全旧。第 32、33 轮将一串不同百分比放进查询，第 35 至 50 搜各自五个窗口都旧。",
+      "alternative": "从转述调查的报道或调查表找同时写出人群和知晓比例的句子，不猜具体数字。",
+      "evidence": [
+        {
+          "byte_range_utf8": [
+            157,
+            193
+          ],
+          "doc": "d-5d9f286a70ee4e0b",
+          "rank": 1,
+          "receipt": "T07-O-s01",
+          "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+        },
+        {
+          "byte_range_utf8": [
+            315,
+            335
+          ],
+          "doc": "d-5d9f286a70ee4e0b",
+          "rank": 1,
+          "receipt": "T07-O-s04",
+          "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+        },
+        {
+          "byte_range_utf8": [
+            601,
+            614
+          ],
+          "doc": "d-3f5af10ab8bc5f39",
+          "rank": 2,
+          "receipt": "T07-O-s31",
+          "window_sha256": "735fa3a123d78ed6a02852f39c34bf86250f9a8093f3183255ac55835c740b7a"
+        },
+        {
+          "byte_range_utf8": [
+            315,
+            335
+          ],
+          "doc": "d-5d9f286a70ee4e0b",
+          "rank": 1,
+          "receipt": "T07-O-s35",
+          "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+        },
+        {
+          "byte_range_utf8": [
+            315,
+            335
+          ],
+          "doc": "d-5d9f286a70ee4e0b",
+          "rank": 1,
+          "receipt": "T07-O-s50",
+          "window_sha256": "d117744f6ec614184507102ec0431e90aeb36a64b2222f6a29199a1eb0a23956"
+        }
+      ],
+      "required": "美国人知道该现象的百分比，必须指明人群和知晓口径。",
+      "turns": [
+        1,
+        2,
+        4,
+        33
+      ],
+      "visible_before_fork": "首搜首位调查报道的标题、来源、晚间时间吻合。可见文字大部分是网站导航，没有写出所求百分比。"
+    }
+  },
+  "frozen_utc": "2026-12-03T10:07:27.354583+00:00",
+  "selected": "First two valid failures and first two valid successes by queue order, 16 decisions",
+  "unreviewed": "T01 truncated; T05/T06 outside the two-success deep review; T08 not started",
+  "visibility": "Original question, its own queries and visible windows; no original final content, reference or private reasoning. One reviewer knew outcome groups."
+}
