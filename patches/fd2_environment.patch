@@ -1,0 +1,165 @@
+diff --git a/src/search_ttl/agent/fd2_mcp_output.py b/src/search_ttl/agent/fd2_mcp_output.py
+new file mode 100644
+index 0000000..a6ce4ed
+--- /dev/null
++++ b/src/search_ttl/agent/fd2_mcp_output.py
+@@ -0,0 +1,63 @@
++"""Output helpers copied from the FINDER authors' hiexp.graph at this revision (CC BY 4.0)."""
++import json
++from typing import Any
++
++def _unwrap_mcp_text(raw: Any) -> Any:
++    """Strip MCP's standard TextContent envelope.
++
++    ``langchain-mcp-adapters`` returns raw MCP ``CallToolResult.content``
++    which is a list of ``{"type": "text", "text": "<json or plain>"}``
++    blocks. Concatenate the ``text`` payloads, parse JSON if possible,
++    and return the inner value. If ``raw`` doesn't look like the MCP
++    wrapper, returns it unchanged.
++    """
++    if (
++        isinstance(raw, list)
++        and raw
++        and all(isinstance(b, dict) and b.get("type") == "text" for b in raw)
++    ):
++        joined = "".join(str(b.get("text", "")) for b in raw)
++        try:
++            return json.loads(joined)
++        except json.JSONDecodeError:
++            return joined
++    return raw
++
++def _coerce_tool_output_to_str(raw: Any) -> str:
++    """Best-effort string form of an MCP tool's return value.
++
++    First strips the MCP TextContent envelope so the model sees the
++    actual payload (a JSON list of ``{docid, score, snippet}`` for
++    BCP's ``search`` tool) rather than the wire-format wrapper.
++    """
++    raw = _unwrap_mcp_text(raw)
++    if isinstance(raw, str):
++        return raw
++    try:
++        return json.dumps(raw, ensure_ascii=False, default=str)
++    except Exception:
++        return str(raw)
++
++def _extract_docids(raw: Any) -> list[str]:
++    """Pull a list of docids out of a search-tool result.
++
++    Handles raw list-of-dicts (the MCP server's native return type in
++    ``third_party/BrowseComp-Plus/searcher/tools.py:51-62``),
++    MCP-wrapped TextContent blocks, and JSON-stringified versions.
++    """
++    raw = _unwrap_mcp_text(raw)
++    candidates: list[Any] = []
++    if isinstance(raw, list):
++        candidates = raw
++    elif isinstance(raw, str):
++        try:
++            parsed = json.loads(raw)
++            if isinstance(parsed, list):
++                candidates = parsed
++        except json.JSONDecodeError:
++            return []
++    docids: list[str] = []
++    for item in candidates:
++        if isinstance(item, dict) and "docid" in item:
++            docids.append(str(item["docid"]))
++    return docids
+diff --git a/src/search_ttl/agent/tool_builders.py b/src/search_ttl/agent/tool_builders.py
+index f9fa55c..b6fde0c 100644
+--- a/src/search_ttl/agent/tool_builders.py
++++ b/src/search_ttl/agent/tool_builders.py
+@@ -96,7 +96,7 @@ class MCPToolBuilder(ToolBuilder):
+     def postprocess(self, raw_result: Any) -> ToolPostprocess:
+         # Reuse HiExp's MCP envelope unwrapper / docid extractor so all
+         # three pipelines (HiExp, ACE, TTL) share one MCP contract.
+-        from hiexp.graph import (  # type: ignore[import-not-found]
++        from search_ttl.agent.fd2_mcp_output import (
+             _coerce_tool_output_to_str,
+             _extract_docids,
+             _unwrap_mcp_text,
+diff --git a/third_party/BrowseComp-Plus/searcher/mcp_server.py b/third_party/BrowseComp-Plus/searcher/mcp_server.py
+index 027c0fa..98171b0 100644
+--- a/third_party/BrowseComp-Plus/searcher/mcp_server.py
++++ b/third_party/BrowseComp-Plus/searcher/mcp_server.py
+@@ -149,7 +149,7 @@ def main():
+         if transport == "stdio":
+             mcp.run(transport="stdio")
+         else:
+-            mcp.run(transport=transport, path="/mcp", port=port)
++            mcp.run(transport=transport, path="/mcp", host="127.0.0.1", port=port)
+ 
+     except Exception as e:
+         print("Error", e)
+diff --git a/third_party/BrowseComp-Plus/searcher/searchers/faiss_searcher.py b/third_party/BrowseComp-Plus/searcher/searchers/faiss_searcher.py
+index 97c437c..39f53e5 100644
+--- a/third_party/BrowseComp-Plus/searcher/searchers/faiss_searcher.py
++++ b/third_party/BrowseComp-Plus/searcher/searchers/faiss_searcher.py
+@@ -12,9 +12,8 @@ from typing import Any, Dict, List, Optional
+ import faiss
+ import numpy as np
+ import torch
+-from datasets import load_dataset
+ from tevatron.retriever.arguments import ModelArguments
+-from tevatron.retriever.driver.encode import DenseModel
++from tevatron.retriever.modeling.dense import DenseModel
+ from tevatron.retriever.searcher import FaissFlatSearcher
+ from tqdm import tqdm
+ from transformers import AutoModel, AutoTokenizer
+@@ -180,17 +179,23 @@ class FaissSearcher(BaseSearcher):
+         if attn_impl in ("none", "auto", ""):
+             attn_impl = None
+ 
++        placement = {}
++        if os.environ.get("FD2_OFFLOAD_DIR") and torch.cuda.is_available():
++            placement = {"device_map": "auto", "max_memory": {0: "4600MiB", "cpu": "12GiB"},
++                         "offload_folder": os.environ["FD2_OFFLOAD_DIR"], "low_cpu_mem_usage": True}
+         self.model = DenseModel.load(
+             model_args.model_name_or_path,
+             pooling=model_args.pooling,
+             normalize=model_args.normalize,
+             lora_name_or_path=model_args.lora_name_or_path,
++            **placement,
+             cache_dir=model_args.cache_dir,
+             torch_dtype=torch_dtype,
+             attn_implementation=attn_impl,
+         )
+ 
+-        self.model = self.model.to("cuda" if torch.cuda.is_available() else "cpu")
++        if not placement:
++            self.model = self.model.to("cuda" if torch.cuda.is_available() else "cpu")
+         self.model.eval()
+ 
+         self.tokenizer = AutoTokenizer.from_pretrained(
+@@ -206,6 +211,11 @@ class FaissSearcher(BaseSearcher):
+         logger.info("Model loaded successfully")
+ 
+     def _load_dataset(self) -> None:
++        if os.environ.get("FD2_CORPUS_DIR"):
++            from fd2_store import register_corpus
++            register_corpus(self, os.environ["FD2_CORPUS_DIR"])
++            return
++        from datasets import load_dataset
+         logger.info(f"Loading dataset: {self.args.dataset_name}")
+ 
+         try:
+diff --git a/third_party/BrowseComp-Plus/searcher/tools.py b/third_party/BrowseComp-Plus/searcher/tools.py
+index f946ebe..7ec7683 100644
+--- a/third_party/BrowseComp-Plus/searcher/tools.py
++++ b/third_party/BrowseComp-Plus/searcher/tools.py
+@@ -1,3 +1,4 @@
++import os
+ from typing import Any, Dict, List, Optional
+ 
+ from fastmcp import FastMCP
+@@ -15,7 +16,7 @@ def register_tools(
+ 
+     tokenizer = None
+     if snippet_max_tokens and snippet_max_tokens > 0:
+-        tokenizer = AutoTokenizer.from_pretrained("Qwen/Qwen3-0.6B")
++        tokenizer = AutoTokenizer.from_pretrained(os.environ.get("FD2_SNIPPET_TOKENIZER", "Qwen/Qwen3-0.6B"))
+ 
+     @mcp.tool(
+         name="search",

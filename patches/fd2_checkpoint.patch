@@ -1,0 +1,47 @@
+diff --git a/src/search_ttl/agent/search_agent.py b/src/search_ttl/agent/search_agent.py
+index 5450807..d59acd6 100644
+--- a/src/search_ttl/agent/search_agent.py
++++ b/src/search_ttl/agent/search_agent.py
+@@ -78,6 +78,7 @@ class SearchAgentConfig:
+     # to the search tool is ``Reasoning: ...\n\nQuery: ...``; the
+     # LLM context is unchanged. See ``_run_tools``.
+     reasoning_aware_retrieval: bool = False
++    fd2_checkpoint: str = ""
+ 
+     @classmethod
+     def from_omegaconf(cls, cfg) -> "SearchAgentConfig":
+@@ -140,6 +141,7 @@ class _AgentState:
+     # call). Refreshed every turn; consumed by reasoning-aware
+     # retrieval. "" when the model produced no reasoning this turn.
+     last_reasoning: str = ""
++    last_successful_search_id: str | None = None
+ 
+ 
+ class SearchAgent:
+@@ -232,7 +234,16 @@ class SearchAgent:
+                 break
+ 
+             try:
+-                ai = await self._llm.ainvoke(state.messages)  # type: ignore[union-attr]
++                request_messages = state.messages
++                last = state.messages[-1]
++                if (
++                    self.config.fd2_checkpoint
++                    and last.type == "tool"
++                    and state.last_successful_search_id
++                    and last.tool_call_id == state.last_successful_search_id
++                ):
++                    request_messages = [*request_messages, HumanMessage(content=self.config.fd2_checkpoint)]
++                ai = await self._llm.ainvoke(request_messages)  # type: ignore[union-attr]
+             except Exception as exc:
+                 LOG.warning("LLM error on qid=%s turn=%s: %s", qid, state.turn, exc)
+                 state.status = "error"
+@@ -573,6 +584,8 @@ class SearchAgent:
+             state.messages.append(
+                 ToolMessage(content=pp.tool_str, tool_call_id=tool_call_id)
+             )
++            if name == self.config.mcp_search_tool_name:
++                state.last_successful_search_id = tool_call_id
+ 
+     def _finalise(self, state: _AgentState) -> Trajectory:
+         # Tool-call counts (only one tool in v1, but keep dict-shaped for BCP compat).

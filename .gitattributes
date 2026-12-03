@@ -2,4 +2,5 @@
 docs/FINDER_FAILURE_ANALYSIS_GUIDE.md -text
 docs/FINDER_FD1_SUCCESS_FAILURE_COMPARISON_GUIDE.md -text
 *.png binary
-docs/FINDER_FD2_LIVE_INTERVENTION_GUIDE.md -text
+docs/FINDER_FD2_LIVE_INTERVENTION_GUIDE.md -text whitespace=-blank-at-eol,-blank-at-eof
+patches/fd2_*.patch text eol=lf whitespace=-blank-at-eol,-blank-at-eof
