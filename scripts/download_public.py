@@ -4,6 +4,7 @@ import argparse
 import concurrent.futures
 import hashlib
 import io
+import os
 import subprocess
 import time
 from datetime import datetime, timezone
@@ -53,7 +54,28 @@ def fetch(url, max_bytes, *, region=None):
 
 
 def git(*args):
-    return subprocess.check_output(["git", *args], stderr=subprocess.PIPE)
+    command = ["git", *args]
+    result = subprocess.run(command, capture_output=True, check=False)
+    if result.returncode and ("clone" in args or "fetch" in args):
+        # Git on Windows can have an obsolete route while public HTTPS requests work.
+        # Apply the OS route to this public upstream only, for one retry.
+        proxy = requests.utils.get_environ_proxies(UPSTREAM).get("https")
+        if proxy:
+            env = os.environ.copy()
+            index = int(env.get("GIT_CONFIG_COUNT", "0"))
+            env.update(
+                {
+                    "GIT_CONFIG_COUNT": str(index + 1),
+                    f"GIT_CONFIG_KEY_{index}": "http.https://github.com.proxy",
+                    f"GIT_CONFIG_VALUE_{index}": proxy,
+                }
+            )
+            result = subprocess.run(command, capture_output=True, env=env, check=False)
+    if result.returncode:
+        raise RuntimeError(
+            f"Git could not complete the pinned public checkout (exit {result.returncode})"
+        )
+    return result.stdout
 
 
 def checkout():
