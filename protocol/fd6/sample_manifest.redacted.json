@@ -1,0 +1,110 @@
+{
+  "cases": [
+    {
+      "case": "N01",
+      "max_similarity": 0.31913,
+      "order": [
+        "A",
+        "H",
+        "B",
+        "O",
+        "P",
+        "C"
+      ],
+      "qid_sha256": "93411f44e228b5004bdec50f32b6c646819eebd09ba3fa26511502b23781a617",
+      "question_sha256": "06dba1f9b0bb595943ae85fba8973a86944072409ee393788aab9cf329de2a70",
+      "requested": "both_incorrect",
+      "stratum": "unstratified"
+    },
+    {
+      "case": "N02",
+      "max_similarity": 0.26888,
+      "order": [
+        "C",
+        "O",
+        "A",
+        "H",
+        "B",
+        "P"
+      ],
+      "qid_sha256": "509694b0a010c6431900e71b8210521af57d39ce8e64deb365f0a5c6c9a2ef6d",
+      "question_sha256": "178b3ab9aaab6c6839cdc317e340c8c2276de164b8df420c5e19da11e87e48b0",
+      "requested": "both_incorrect",
+      "stratum": "unstratified"
+    },
+    {
+      "case": "N03",
+      "max_similarity": 0.26333,
+      "order": [
+        "A",
+        "P",
+        "H",
+        "O",
+        "B",
+        "C"
+      ],
+      "qid_sha256": "814fd2e8e45e9a6d3e1f6ff86867aaf2251ccd07f3eed02708fae286192c29e3",
+      "question_sha256": "f5f9e306540e590f6945b6907ee20296b08deb0b9f43c6813f7dc8ba5f91c7b7",
+      "requested": "mixed",
+      "stratum": "unstratified"
+    },
+    {
+      "case": "N04",
+      "max_similarity": 0.40956,
+      "order": [
+        "A",
+        "C",
+        "B",
+        "O",
+        "P",
+        "H"
+      ],
+      "qid_sha256": "b50d427a71ef5f98a1bdd4335b71d381dc6a3e937d899f87b92af24121bb9579",
+      "question_sha256": "7fba4ffe36275623d094aba6f7235eb900f654bb6985a74cd5862c6d4e01cde6",
+      "requested": "both_correct",
+      "stratum": "both_correct"
+    },
+    {
+      "case": "N05",
+      "max_similarity": 0.32558,
+      "order": [
+        "O",
+        "H",
+        "B",
+        "P",
+        "A",
+        "C"
+      ],
+      "qid_sha256": "8acc23987b8960d83c44541f9f0eb46454cea080ea94d916f56fccf033db866f",
+      "question_sha256": "69c56eb2ebaf186a2c61a7f79b62afc74f620e6ec4015c69edc1b621ce66bc6d",
+      "requested": "both_incorrect",
+      "stratum": "unstratified"
+    },
+    {
+      "case": "N06",
+      "max_similarity": 0.33953,
+      "order": [
+        "C",
+        "P",
+        "O",
+        "A",
+        "H",
+        "B"
+      ],
+      "qid_sha256": "f2adeac9190ca809f50201695117e73b723ddab809b7508f72a8a57c667767ea",
+      "question_sha256": "1faee59320eee7f68ee40dd2501cf431dc9e6ed6856e5af99c25ee1f67e1a89f",
+      "requested": "both_incorrect",
+      "stratum": "unstratified"
+    }
+  ],
+  "eligible": {
+    "both_correct": 20,
+    "unknown": 5,
+    "unstratified": 55
+  },
+  "excluded": 20,
+  "excluded_sha256": "df805d6b3079f71f8c0eea522a9de1bedd98b512efed754da9b6c2ac483508fc",
+  "frozen_utc": "2026-12-03T16:49:44.366930+00:00",
+  "new_projection_bytes": 619532,
+  "validation_size": 100
+}
