@@ -3,10 +3,12 @@ import ast
 import copy
 import json
 import re
+import sys
 from common import read
 from fd6_paths import FD,MANUAL,P,digest
 from fd6_runner import EMPTY,experience
 from fd6_sandbox import check_source,execute
+sys.path.append(str(FD/'deps'))
 from jsonschema import Draft7Validator
 
 FIXTURE={"fixture":"Archive entry — sample Ω.\nSecond line: lantern.\nThird line.","other":"Public memo. A different entry."}
