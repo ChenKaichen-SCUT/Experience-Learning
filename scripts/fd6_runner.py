@@ -27,10 +27,11 @@ def tool_schema(tool):
     return {"type":"function","function":{k:tool[k] for k in ("name","description","parameters")}}
 
 def experience(base,assets):
+    base="\n\n".join(x for x in [base,*assets["experience"]] if x)
     for pair in assets["edits"]:
         if pair["old"] in base:
             base=base.replace(pair["old"],pair["new"],1)
-    return "\n\n".join(x for x in [base,*assets["experience"]] if x)
+    return base
 
 def schema_for(base,arm,assets):
     menus=list(base)

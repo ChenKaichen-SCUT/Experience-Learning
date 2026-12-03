@@ -33,6 +33,8 @@ def get_seen(packet):
 
 async def do_check(plan,packet,arm):
     chk=plan.get("check") or {};kind=chk.get("kind","none")
+    if arm=="C" and (not plan.get("predictions") or not plan.get("explanations")):
+        raise ValueError("Predictions and competing explanations must precede observation")
     if kind=="inspect":
         from fd4_tools import reader
         inputs={"events":packet["trajectory"],"task":packet["task"],"schemas":packet["current_tool_schemas"]}
@@ -57,6 +59,10 @@ def contract_fixed(r):
             and len(r["decisions"])>1 and bool(r["final"]))
 
 def improvement(c,g,o,og,kinds):
+    if "T" in kinds:
+        new_calls=[x for x in c["ops"] if x["name"] not in ("search","read_document") and x["ok"]]
+        if not new_calls:
+            return None
     if "W" in kinds and contract_fixed(c) and not contract_fixed(o):
         return "fixed_recorded_dispatch_and_visible_final"
     if g["correct"] is True and g["field"]=="supported":
@@ -127,8 +133,9 @@ async def learn(arm):
             # Only this arm's actual visible outputs, without gold, external analyses or other arms' outcomes.
             if trial:
                 observed["own_visible_final"]=trial["final"]
-                additions=[x for x in trial["ops"] if x["name"] not in ("search","read_document")]
-                observed["own_new_tool_returns"]=[read(FD/"receipts"/(x["id"]+".json"))["text"] for x in additions]
+                own_records=[read(FD/"receipts"/(x["id"]+".json")) for x in trial["ops"]]
+                observed["own_tool_returns"]=[{"name":x["request"]["name"],"args":x["request"]["args"],
+                                               "visible":x["text"]} for x in own_records]
             review=await asyncio.to_thread(reply,ident,arm,case,"review",[*form,user({"own_proposal":prop,"actual_feedback":observed}),user(prompt("review"))])
             accepted=bool(kinds and benefit and guard_ok and review.get("decision")=="retain")
             if accepted: assets=cand
