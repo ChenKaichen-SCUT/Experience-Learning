@@ -17,6 +17,23 @@ from fd6_sandbox import check_source
 
 
 class Contracts(unittest.TestCase):
+    def test_open_tool_requests_are_unscored_even_with_visible_text(self):
+        from fd6_runner import ordinary_terminal
+
+        visible = "Exact Answer: fixture"
+        self.assertEqual(
+            ordinary_terminal(
+                {"content": visible, "tool_calls": [{"id": "pending"}]}, visible
+            ),
+            ("unknown", ""),
+        )
+        self.assertEqual(
+            ordinary_terminal({"content": visible}, visible), ("completed", visible)
+        )
+        self.assertEqual(
+            ordinary_terminal({"content": ""}, "private fallback"), ("unknown", "")
+        )
+
     def test_safe_exception_type_name_in_a_tool(self):
         src = "def run(a,g):\n    try: return g('fixture')\n    except ValueError as e: return type(e).__name__"
         self.assertIsNotNone(check_source(src))

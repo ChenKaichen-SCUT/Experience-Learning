@@ -99,6 +99,17 @@ def ai_message(msg):
     )
 
 
+def ordinary_terminal(msg, upstream):
+    text = msg.get("content") or ""
+    if msg.get("tool_calls"):
+        return "unknown", ""
+    if text.strip() and text.strip() == (upstream or "").strip():
+        return "completed", text
+    if not text.strip() and not upstream:
+        return "abstention", ""
+    return "unknown", ""
+
+
 @lru_cache
 def loop(routed):
     if (
@@ -475,14 +486,7 @@ class Run:
                 status = "budget_final" if final.strip() else "unknown"
             elif raw.status == "completed":
                 msg = self.last_choice["message"]
-                final = msg.get("content") or ""
-                if final.strip() and final.strip() == (upstream or "").strip():
-                    status = "completed"
-                elif not final.strip() and not upstream and not msg.get("tool_calls"):
-                    status = "abstention"
-                else:
-                    final = ""
-                    status = "unknown"
+                status, final = ordinary_terminal(msg, upstream)
         except TransportUnknown as e:
             fault = str(e)
         result = dict(

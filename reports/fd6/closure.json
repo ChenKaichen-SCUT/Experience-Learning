@@ -1,0 +1,14 @@
+{
+  "close": {
+    "reason": "fixed schedule completed",
+    "study": "FD6",
+    "utc": "2026-12-03T19:14:43.369418+00:00"
+  },
+  "last_generation_settlement_utc": "2026-12-03T19:09:14.137549+00:00",
+  "service": {
+    "end_utc": "2026-12-03T19:14:43.546161+00:00",
+    "exit": 1
+  },
+  "service_start_utc": "2026-12-03T16:49:35.707504+00:00",
+  "service_wall_seconds": 8707.839
+}

@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+## FD6 从真实失败中选择改经验、写工具、改流程或保持原状
+
+普通自主改进 B 和诊断驱动改进 C 都写出了实际可用的阅读工具，在一道封存的历史迁移题和一道独立新题上各自取得有据救回。四道独立题共 24 次首答，原版 O 和仅允许改文字的 A 各对 3 道，B、C 各对 4 道。B 共用 59 次工具操作，C 用 84 次。人工阅读器和临时 Python 也能救回同一题。两个旧题和一个新题出现了工具请求尚未分发、普通终答为空的故障，模型没有为此产出流程补丁。全程 805 次 DeepSeek 请求，费用 US$1.653882054。[中文研究报告](reports/fd6/summary.md) · [具体成败过程](reports/fd6/qualitative_cases.md) · [模型生成的资产](reports/fd6/asset_manifest.json) · [费用](reports/fd6/cost_summary.json) · [研究取舍](reports/fd6/next_direction.md) · [执行与复核入口](reports/fd6/README.md)
+
 ## FD5 新开发题的阅读与经验对照
 
 FD5 已完成 6 道新验证题、18 条首次完整尝试。两项主比较各有 5 对同对、1 对未知，观察到的正确率救回和退化均为 0。B 的两条上游兼容评分缺普通可见终答，严格口径下 C−B 为 3 对同对、3 对未知。另在两个同题真实前缀完成 6 条续跑。总费用 US$0.472469754。 [主实验结果](reports/fd5/summary.md) · [真实成败过程](reports/fd5/qualitative_cases.md) · [研究取舍](reports/fd5/research_candidates.md) · [费用](reports/fd5/cost_summary.json)

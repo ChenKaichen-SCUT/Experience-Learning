@@ -1,159 +1,210 @@
 {
-  "completed_stage": "FD5",
-  "fd5": {
-    "known_cost_usd": 0.472469754,
-    "local_states": 2,
-    "manifest": "reports/fd5/manifest.json",
-    "net": {
-      "C-A": 0,
-      "C-B": 0
+  "completed_stage": "FD6",
+  "fd6": {
+    "generated_tools_retained": 3,
+    "historical_learning_cases": 4,
+    "historical_transfer_cases": 3,
+    "known_cost_usd": 1.653882054,
+    "manifest": "reports/fd6/manifest.json",
+    "new_first_answers": 24,
+    "new_outcomes": {
+      "A": {
+        "correct": 3,
+        "incorrect": 1
+      },
+      "B": {
+        "correct": 4
+      },
+      "C": {
+        "correct": 4
+      },
+      "H": {
+        "correct": 3,
+        "incorrect": 1
+      },
+      "O": {
+        "correct": 3,
+        "incorrect": 1
+      },
+      "P": {
+        "correct": 2,
+        "incorrect": 1,
+        "unknown": 1
+      }
     },
-    "planned_first_answers": 18,
-    "queue_stop": [
-      "fixed_queue_exhausted"
-    ],
-    "report": "reports/fd5/summary.md",
-    "scorable_first_answers": 16,
-    "scored_triplets": 5,
-    "sealed_utc": "2026-12-03T15:21:27.236366+00:00",
-    "supported_rescues": {
-      "C-A": 0,
-      "C-B": 0
+    "new_questions": 4,
+    "paired_C_over_B": {
+      "both_correct": 4
     },
-    "unsettled_usd": 0
+    "provider_calls": 805,
+    "report": "reports/fd6/summary.md",
+    "routing_patches_retained": 0,
+    "sealed_utc": "2026-12-03T19:14:43.369418+00:00",
+    "stop_reason": "Fixed FD6 schedule completed, first answers and assets sealed, retrieval service stopped.",
+    "task_tool_operations": 926,
+    "unsettled_usd": 0.0
   },
-  "last_attempted_stage": "FD5",
+  "last_attempted_stage": "FD6",
   "next_stage": null,
   "next_stage_authorized": false,
   "previous_stage": {
-    "completed_stage": "FD4",
-    "fd4": {
-      "actual_pairs": 4,
-      "independent_original_questions": 10,
-      "known_cost_usd": 0.061043232,
-      "manifest": "reports/fd4/manifest.json",
-      "new_full_tasks": 0,
-      "prior_histories": 13,
-      "report": "reports/fd4/summary.md",
-      "research_priority": "Compare the visibility of required facts in independently retrieved documents, using existing trajectories first.",
-      "sealed_utc": "2026-12-03T11:36:48.872696+00:00",
-      "stop_reason": "all eligible fixed and protection pairs run, evidence inspected, grading complete, no next stage authorized",
-      "transitions": {
-        "D1": {
-          "both_correct": 1,
-          "both_wrong": 0,
-          "harmed": 0,
-          "improved": 1,
-          "unknown": 0
-        },
-        "D2": {
-          "both_correct": 1,
-          "both_wrong": 1,
-          "harmed": 0,
-          "improved": 0,
-          "unknown": 0
-        }
+    "completed_stage": "FD5",
+    "fd5": {
+      "known_cost_usd": 0.472469754,
+      "local_states": 2,
+      "manifest": "reports/fd5/manifest.json",
+      "net": {
+        "C-A": 0,
+        "C-B": 0
       },
-      "unknown_pairs": 0,
-      "unsettled_usd": 0.0
+      "planned_first_answers": 18,
+      "queue_stop": [
+        "fixed_queue_exhausted"
+      ],
+      "report": "reports/fd5/summary.md",
+      "scorable_first_answers": 16,
+      "scored_triplets": 5,
+      "sealed_utc": "2026-12-03T15:21:27.236366+00:00",
+      "supported_rescues": {
+        "C-A": 0,
+        "C-B": 0
+      },
+      "unsettled_usd": 0
     },
-    "last_attempted_stage": "FD4",
+    "last_attempted_stage": "FD5",
     "next_stage": null,
     "next_stage_authorized": false,
     "previous_stage": {
-      "completed_stage": "FD2",
-      "fd3": {
-        "attempted_baselines": 7,
-        "first_results": {
-          "correct": 4,
-          "incorrect": 2,
-          "not_started": 1,
-          "unknown": 1
+      "completed_stage": "FD4",
+      "fd4": {
+        "actual_pairs": 4,
+        "independent_original_questions": 10,
+        "known_cost_usd": 0.061043232,
+        "manifest": "reports/fd4/manifest.json",
+        "new_full_tasks": 0,
+        "prior_histories": 13,
+        "report": "reports/fd4/summary.md",
+        "research_priority": "Compare the visibility of required facts in independently retrieved documents, using existing trajectories first.",
+        "sealed_utc": "2026-12-03T11:36:48.872696+00:00",
+        "stop_reason": "all eligible fixed and protection pairs run, evidence inspected, grading complete, no next stage authorized",
+        "transitions": {
+          "D1": {
+            "both_correct": 1,
+            "both_wrong": 0,
+            "harmed": 0,
+            "improved": 1,
+            "unknown": 0
+          },
+          "D2": {
+            "both_correct": 1,
+            "both_wrong": 1,
+            "harmed": 0,
+            "improved": 0,
+            "unknown": 0
+          }
         },
-        "known_cost_usd": 0.330942714,
-        "manifest": "reports/fd3/manifest.json",
-        "mechanism_assessment": "在同一批相关来源反复出现时，能否根据当前可见窗口是否直接给出所求关系，换一个有来源的检索入口或作答。",
-        "report": "reports/fd3/summary.md",
-        "stop_reason": [
-          "reserve_success_and_failure_targets_met",
-          "frozen_plan_exhausted"
-        ],
-        "unsettled_usd": 0.0,
-        "valid_first_answers": 6,
-        "valid_local_pairs": 2
+        "unknown_pairs": 0,
+        "unsettled_usd": 0.0
       },
-      "last_attempted_stage": "FD3",
+      "last_attempted_stage": "FD4",
       "next_stage": null,
       "next_stage_authorized": false,
       "previous_stage": {
         "completed_stage": "FD2",
-        "fd2": {
-          "checkpoint_frozen": true,
-          "evidence": "direct same-prefix retrieval plus small stochastic from-scratch paired development runs",
-          "holds_usd": 0.0,
-          "ledger": "reports/fd2/calls.redacted.jsonl",
-          "local_queries_executed": 4,
-          "manifest": "reports/fd2/manifest.json",
-          "model_cost_usd": 0.143473092,
-          "original_query_source": "FD1 recovered receipts",
-          "planned_pairs": 3,
-          "report": "reports/fd2/summary.md",
-          "retriever_calibrated": true,
-          "scored_pairs": 3,
-          "sealed_utc": "2026-12-03T08:33:58.523180+00:00",
-          "stop_reason": "all_six_frozen_arms_scored",
-          "trajectories": 6,
-          "transitions": {
-            "correct_to_correct": 3,
-            "correct_to_incorrect": 0,
-            "incorrect_to_correct": 0,
-            "incorrect_to_incorrect": 0,
-            "unknown": 0
-          }
+        "fd3": {
+          "attempted_baselines": 7,
+          "first_results": {
+            "correct": 4,
+            "incorrect": 2,
+            "not_started": 1,
+            "unknown": 1
+          },
+          "known_cost_usd": 0.330942714,
+          "manifest": "reports/fd3/manifest.json",
+          "mechanism_assessment": "在同一批相关来源反复出现时，能否根据当前可见窗口是否直接给出所求关系，换一个有来源的检索入口或作答。",
+          "report": "reports/fd3/summary.md",
+          "stop_reason": [
+            "reserve_success_and_failure_targets_met",
+            "frozen_plan_exhausted"
+          ],
+          "unsettled_usd": 0.0,
+          "valid_first_answers": 6,
+          "valid_local_pairs": 2
         },
-        "last_attempted_stage": "FD2",
+        "last_attempted_stage": "FD3",
         "next_stage": null,
         "next_stage_authorized": false,
         "previous_stage": {
-          "completed_stage": "FD1",
-          "cost_usd_by_usage_receipts": 0.011083854,
-          "evidence_levels": {
-            "external_comparison": "L2",
-            "new_finder_action_only": "L1"
+          "completed_stage": "FD2",
+          "fd2": {
+            "checkpoint_frozen": true,
+            "evidence": "direct same-prefix retrieval plus small stochastic from-scratch paired development runs",
+            "holds_usd": 0.0,
+            "ledger": "reports/fd2/calls.redacted.jsonl",
+            "local_queries_executed": 4,
+            "manifest": "reports/fd2/manifest.json",
+            "model_cost_usd": 0.143473092,
+            "original_query_source": "FD1 recovered receipts",
+            "planned_pairs": 3,
+            "report": "reports/fd2/summary.md",
+            "retriever_calibrated": true,
+            "scored_pairs": 3,
+            "sealed_utc": "2026-12-03T08:33:58.523180+00:00",
+            "stop_reason": "all_six_frozen_arms_scored",
+            "trajectories": 6,
+            "transitions": {
+              "correct_to_correct": 3,
+              "correct_to_incorrect": 0,
+              "incorrect_to_correct": 0,
+              "incorrect_to_incorrect": 0,
+              "unknown": 0
+            }
           },
-          "external_complete_traces": 12,
-          "external_qids": 6,
-          "finder_new_complete_tasks": 0,
-          "finder_new_local_decisions": 4,
-          "finder_original_val_full_trajectories": 0,
-          "foreign_prefix": true,
-          "has_actual_finder_decision_evidence": true,
-          "ledger": "reports/fd1/calls.redacted.jsonl",
-          "manifest": "reports/fd1/manifest.json",
+          "last_attempted_stage": "FD2",
           "next_stage": null,
           "next_stage_authorized": false,
           "previous_stage": {
-            "behavior_review_status": "not_estimable_no_trajectory_reasons",
-            "completed_stage": "FD0",
-            "diagnostic_questions_proposed": 1,
-            "evidence_for_failure_mechanisms": "L0",
-            "next_stage": "FD1",
+            "completed_stage": "FD1",
+            "cost_usd_by_usage_receipts": 0.011083854,
+            "evidence_levels": {
+              "external_comparison": "L2",
+              "new_finder_action_only": "L1"
+            },
+            "external_complete_traces": 12,
+            "external_qids": 6,
+            "finder_new_complete_tasks": 0,
+            "finder_new_local_decisions": 4,
+            "finder_original_val_full_trajectories": 0,
+            "foreign_prefix": true,
+            "has_actual_finder_decision_evidence": true,
+            "ledger": "reports/fd1/calls.redacted.jsonl",
+            "manifest": "reports/fd1/manifest.json",
+            "next_stage": null,
             "next_stage_authorized": false,
-            "status": "stopped_after_public_artifact_analysis",
+            "previous_stage": {
+              "behavior_review_status": "not_estimable_no_trajectory_reasons",
+              "completed_stage": "FD0",
+              "diagnostic_questions_proposed": 1,
+              "evidence_for_failure_mechanisms": "L0",
+              "next_stage": "FD1",
+              "next_stage_authorized": false,
+              "status": "stopped_after_public_artifact_analysis",
+              "verified_repairable_mechanisms": 0
+            },
+            "report": "reports/fd1/summary.md",
+            "research_questions_proposed": 2,
+            "status": "stopped_after_success_failure_comparison",
+            "unsettled_usd": 0,
+            "vanilla_same_state_decisions": 4,
             "verified_repairable_mechanisms": 0
           },
-          "report": "reports/fd1/summary.md",
-          "research_questions_proposed": 2,
-          "status": "stopped_after_success_failure_comparison",
-          "unsettled_usd": 0,
-          "vanilla_same_state_decisions": 4,
-          "verified_repairable_mechanisms": 0
+          "status": "stopped_after_FD2"
         },
-        "status": "stopped_after_FD2"
+        "status": "partial"
       },
-      "status": "partial"
+      "status": "complete"
     },
-    "status": "complete"
+    "status": "complete_with_technical_unknowns"
   },
-  "status": "complete_with_technical_unknowns"
+  "status": "completed_and_sealed"
 }

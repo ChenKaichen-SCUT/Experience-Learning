@@ -1,0 +1,9 @@
+{
+  "active_workflows": {
+    "A": false,
+    "B": false,
+    "C": false
+  },
+  "asset_freeze_sha256": "5e62e7aad682d751e9e35c65c345f9ed56dc8f64be86cdb480c6c37464785076",
+  "scope": "Arm-specific model-authored response routing. The shared sandbox adapter is controller code."
+}

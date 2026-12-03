@@ -1,0 +1,176 @@
+{
+  "design": {
+    "all_answer_seal_utc": "2026-12-03T19:07:51.686567+00:00",
+    "all_first_answer_files_sealed_before_group_comparison": true,
+    "all_generation_limits_equal_provider_max": true,
+    "asset_frozen_utc": "2026-12-03T17:39:57.689641+00:00",
+    "authenticated_held_menus_and_systems": 478,
+    "core_answer_seal_utc": "2026-12-03T19:07:28.669254+00:00",
+    "first_generation_utc": "2026-12-03T16:57:25.396793+00:00",
+    "first_held_generation_utc": "2026-12-03T17:40:19.477995+00:00",
+    "max_distinct_paid_proposals_per_source_arm": 2,
+    "new_arm_orders": {
+      "N01": [
+        "A",
+        "H",
+        "B",
+        "O",
+        "P",
+        "C"
+      ],
+      "N02": [
+        "C",
+        "O",
+        "A",
+        "H",
+        "B",
+        "P"
+      ],
+      "N03": [
+        "A",
+        "P",
+        "H",
+        "O",
+        "B",
+        "C"
+      ],
+      "N04": [
+        "A",
+        "C",
+        "B",
+        "O",
+        "P",
+        "H"
+      ]
+    },
+    "proposal_counts": {
+      "F04-A": 1,
+      "F04-B": 1,
+      "F04-C": 1,
+      "T02-A": 1,
+      "T02-B": 1,
+      "T02-C": 1,
+      "T03-A": 1,
+      "T03-B": 1,
+      "T03-C": 2,
+      "T07-A": 1,
+      "T07-B": 2,
+      "T07-C": 1
+    },
+    "provider_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "sample_frozen_utc": "2026-12-03T16:49:44.366930+00:00",
+    "unsettled_reservations": 0
+  },
+  "held_answers_sealed": {
+    "N01-A": "ac13be8ba887ae1c4e3bd4585d69cb94255fa3afff788114a63304d105353ddd",
+    "N01-B": "ecd65e465da6d965a595cd065032281c50567e1ec3cd01286b2bfc6e756a0825",
+    "N01-C": "274ce5f2f157494640a210bedc6974b606a2e475995e45fe32ac0ceee24cd077",
+    "N01-H": "6c4787e63c58017cff51e8cef8a02fa6e5ed897e00a9c9876f008a843a888e89",
+    "N01-O": "b95ade2a90ed3b63fbf2d6984493eaccda71df858489aa04914f6efc37ff8f05",
+    "N01-P": "e9f8432e8758b4a3195bd50224777c9d620b1c2b1d4bd60121166289c5fba60c",
+    "N02-A": "8061b66a6884b81afd6803a41dc6cf081fcaeb02c6619336290b44ba6b11c4bc",
+    "N02-B": "191ee79dd55414ef1f144a03b7d10d258c37be6ee51c5f8b57ae1bfcebf5a7a6",
+    "N02-C": "8235016233e88b106fd8b567882f1bc3a50ca1475019f74a5ebbbf3a69216c0f",
+    "N02-H": "558da774d29ba388dafb54a28abb9e8d8ed4b3e0caac05e8ac5634892a5249cf",
+    "N02-O": "bcfdfbd8094e158a09cbd9a340d77ce9f18de637690a2b933f3118357fa73ab0",
+    "N02-P": "14ede7398c2f6590a12d46ff67f922a02616544b7a3bf41e43c4a980f0621956",
+    "N03-A": "e7f835e3a03d556a561ccbee7559893b65f65268bc3ff02e9367ea5d314cc07e",
+    "N03-B": "2582200888d3b0cf25312f857770fa63129ba4c1a6d3dc4743b452204a630ca8",
+    "N03-C": "6d24aa9c1c515ec5445aa7a414e0178ac4ab7a0d4560a2d6edd9cea56c9f78eb",
+    "N03-H": "04a40ac28313fcd275acc1ff6b9cb5c691474daecee1da3ee5a598b3177fe509",
+    "N03-O": "00345f8d6b22c6a2981c822d866464857798e326fca882401666ca217e1bb3cf",
+    "N03-P": "8c3a1a065a7c067c03dcb1d74f09804f9235e3fe067913e779caa6b7852e0623",
+    "N04-A": "79ce0cf38e41b5ca0d02e372333008eac1260044f3af6d55997e0d7aaeff04f8",
+    "N04-B": "03e46aed31c122d7746c6cdce27bfb57a1fb13e6507fddebb1cfff0c979fcf0b",
+    "N04-C": "6dab0b0439944493e7a8fd4897a9c690bbc5847f22321270e1b29e3716c0a21e",
+    "N04-H": "f30f93041cf649c9ae8d1451e0295d614cd8284761a9ac29ba06853996652b70",
+    "N04-O": "f6ff7e25bfdd07d4d3e0c20027188054a49b99e50f02d6c33a43a5b98ee1c94b",
+    "N04-P": "d64dc98398549c2b1778155b0b4e5f5ffb185fd80d4bda8e39cea35e0fd290bd"
+  },
+  "prior_files": {
+    "fd2": {
+      "count": 220,
+      "sha256": "6e1104c80a443ebc6d0d3271f9c2b7038babad5869db07acd96dea1ed926c2d6"
+    },
+    "fd3": {
+      "count": 457,
+      "sha256": "6e4247a483ba44eea7350c08413f6b669de22b5f6f92e6655db717ab5da03cc2"
+    },
+    "fd4": {
+      "count": 158,
+      "sha256": "ef5846d5e976c52daf821291d8d7c7c579a7eb75ba9429ce188606096e2a1fc9"
+    },
+    "fd5": {
+      "count": 781,
+      "sha256": "273355b5fa89a3ca88bf4c3240039aa2b4a17259332a615db1d70efaf11c7a8a"
+    }
+  },
+  "provider": {
+    "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "model": "deepseek-flash",
+    "usable_tool_calls": 1,
+    "utc": "2026-12-03T16:57:27.397061+00:00"
+  },
+  "public_data_checks": {
+    "frozen_model_files_matched_to_bytes": 9,
+    "private_reasoning_prefixes_checked": 758,
+    "published_input_question_hits": 0,
+    "published_private_prefix_hits": 0,
+    "secret_checked_without_export": true,
+    "verbatim_questions_checked": 13
+  },
+  "receipts": {
+    "calls": 805,
+    "nonempty_generated_spans": 1704,
+    "normal_finals": 54,
+    "ops": 926,
+    "runs": 65,
+    "source_accesses": 69,
+    "true_fixed_responses": 10,
+    "witnesses": 328
+  },
+  "retriever": {
+    "max_score_difference": 0.0,
+    "rank_window_matches": 5,
+    "retriever": {
+      "corpus_rows": 100195,
+      "coverage_equal": true,
+      "cuda": "12.8",
+      "dimension": 4096,
+      "faiss": "1.12.0",
+      "faiss_device": "CPU",
+      "gpu": "NVIDIA GeForce RTX 4060 Ti",
+      "index_rows": 100195,
+      "index_type": "IndexFlatIP",
+      "loaded_utc": "2026-12-03T16:50:02.007977+00:00",
+      "model_dtype": "torch.float16",
+      "model_placement": {
+        "0": 9,
+        "cpu": 30
+      },
+      "torch": "2.9.1+cu128",
+      "unique_document_ids": 100195
+    },
+    "schema_sha256": "8b0d1a8f1d6d812739c87730c4b5b8081651fef60783bdba3c062337d84546bb",
+    "seconds": 9.8216,
+    "time": "2026-12-03T16:53:14.345436+00:00"
+  },
+  "sandbox": {
+    "functional_worker": true,
+    "host_mounts": 0,
+    "image": "sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1",
+    "network_mode": "none",
+    "platform": {
+      "credentials": false,
+      "empty_caps": true,
+      "external_route": false,
+      "host_visible": false,
+      "root_writable": false,
+      "uid": 65534
+    },
+    "unicode": true,
+    "unseen_denied": true
+  },
+  "source_hashes_rechecked": true,
+  "verified_utc": "2026-12-03T19:11:00.565079+00:00"
+}

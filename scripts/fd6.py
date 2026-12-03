@@ -3,6 +3,7 @@
 import argparse
 import asyncio
 import time
+from datetime import datetime
 
 from common import dump, read, write
 from fd6_paths import FD, LEARN, P, R, initialize, live, utc
@@ -106,23 +107,27 @@ def main():
         generate()
     elif stage == "verify":
         from fd6_design import audit as design_checks
+        from fd6_privacy import audit as private_data_check
         from fd6_verify import authenticated
 
         counts = authenticated()
-        dump(
-            R / "engineering_checks.json",
-            {
-                "receipts": counts,
-                "design": design_checks(),
-                "prior_files": read(P / "prior_files.lock.json"),
-                "retriever": read(FD / "system/ready.json"),
-                "provider": read(FD / "system/format.json"),
-                "sandbox": read(FD / "system/sandbox.json"),
-                "source_hashes_rechecked": True,
-                "held_answers_sealed": read(FD / "system/new_first_answers.json"),
-                "verified_utc": utc(),
-            },
-        )
+        checks = {
+            "receipts": counts,
+            "design": design_checks(),
+            "public_data_checks": private_data_check(),
+            "prior_files": read(P / "prior_files.lock.json"),
+            "retriever": read(FD / "system/ready.json"),
+            "provider": read(FD / "system/format.json"),
+            "sandbox": read(FD / "system/sandbox.json"),
+            "source_hashes_rechecked": True,
+            "held_answers_sealed": read(FD / "system/new_first_answers.json"),
+        }
+        path = R / "engineering_checks.json"
+        if (FD / "system/closed.json").exists():
+            original = read(path)
+            assert {k: v for k, v in original.items() if k != "verified_utc"} == checks
+        else:
+            dump(path, {**checks, "verified_utc": utc()})
     else:
         # Descriptive report and release must already exist before closing the paid service.
         for name in (
@@ -146,9 +151,19 @@ def main():
         while not (FD / "system/service_end.json").exists():
             time.sleep(0.5)
         end = read(FD / "system/service_end.json")
+        start = read(FD / "system/server.json")["start_utc"]
+        elapsed = datetime.fromisoformat(end["end_utc"]) - datetime.fromisoformat(start)
         dump(
             R / "closure.json",
-            {"close": read(FD / "system/closed.json"), "service": end},
+            {
+                "close": read(FD / "system/closed.json"),
+                "service": end,
+                "service_start_utc": start,
+                "service_wall_seconds": round(elapsed.total_seconds(), 3),
+                "last_generation_settlement_utc": read(R / "cost_summary.json")[
+                    "last_http"
+                ],
+            },
         )
 
 

@@ -1,6 +1,8 @@
 """Account for inspections and every isolated execution separately from actor tool attempts."""
 
 import json
+import re
+from collections import Counter
 
 from common import jsonl, read, sha
 from fd6_paths import FD, R, digest
@@ -48,6 +50,60 @@ def public_operation(op):
     if "tokens" in rec:
         detail["original_token_range"] = rec["tokens"]
     return {**op, **detail}
+
+
+def new_evidence(runs, operations):
+    """Link authenticated verbatim witnesses to the first actual observation on a fresh task."""
+    per_run = {}
+    for op in operations:
+        per_run.setdefault(op["run"], []).append(op)
+    result = []
+    for r in runs:
+        steps = {i["step"]: i for i in per_run.get(r["run"], [])}
+        shown = {}
+        windows_seen = Counter()
+        for step, op in sorted(steps.items()):
+            for w in op.get("ranked_windows", []):
+                shown.setdefault(w["doc_sha256"], step)
+                windows_seen[w["window_sha256"]] += 1
+        earliest = {}
+        for w in r["witnesses"]:
+            key = w["earliest"]
+            step = int(re.match(r"u(\d+)", key).group(1))
+            op = steps[step]
+            item = {
+                "key": key,
+                "step": step,
+                "operation": op["name"],
+                "implementation": op["implementation"],
+                "quote_sha256": w["quote_sha256"],
+                "first_search_return_of_quoted_doc": shown.get(w["doc_sha256"]),
+            }
+            if w["role"] not in earliest or step < earliest[w["role"]]["step"]:
+                earliest[w["role"]] = item
+        generated = [v for v in steps.values() if v["implementation"] == "generated"]
+        result.append(
+            {
+                "run": r["run"],
+                "case": r["case"],
+                "arm": r["arm"],
+                "outcome": r["outcome"],
+                "field": r["field"],
+                "relations": r["relations"],
+                "first_authenticated_field_quote": earliest.get("field"),
+                "first_supported_field_quote": earliest.get("field")
+                if r["field"] == "supported"
+                else None,
+                "first_authenticated_relation_quote": earliest.get("relation"),
+                "ranked_windows": sum(windows_seen.values()),
+                "distinct_window_texts": len(windows_seen),
+                "distinct_search_docs": len(shown),
+                "most_frequent_identical_window": max(windows_seen.values(), default=0),
+                "generated_calls": len(generated),
+                "generated_outcomes": dict(Counter(v["outcome"] for v in generated)),
+            }
+        )
+    jsonl(R / "new_task_evidence.jsonl", result)
 
 
 def export():

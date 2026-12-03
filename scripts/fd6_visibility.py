@@ -8,6 +8,62 @@ from fd6_paths import FD, R
 from fd6_score import blocks
 
 
+def cross_arm(new, operations):
+    """Compare the exact same correct field quotation across the six actual first attempts."""
+    all_by_case = {}
+    op_by_run = {}
+    for op in operations:
+        op_by_run.setdefault(op["run"], []).append(op)
+    for r in new:
+        sightings = {}
+        for op in sorted(op_by_run.get(r["run"], []), key=lambda v: v["step"]):
+            for rank, window in enumerate(op.get("ranked_windows", []), 1):
+                sightings.setdefault(window["doc_sha256"], []).append(
+                    [op["step"], rank]
+                )
+        obs = blocks(read(FD / "runs" / (r["run"] + ".json")))
+        all_by_case.setdefault(r["case"], []).append((r, obs, sightings))
+
+    exported = []
+    for case, arms in all_by_case.items():
+        quotes = {}
+        for r, obs, _ in arms:
+            if r["correct"] is not True or r["field"] != "supported":
+                continue
+            by_key = {b["key"]: b for b in obs}
+            for w in r["witnesses"]:
+                if w["role"] != "field":
+                    continue
+                lo, hi = w["within"]
+                quote = by_key[w["key"]]["text"][lo:hi]
+                assert sha(quote.encode()) == w["quote_sha256"]
+                key = (w["doc_sha256"], w["quote_sha256"])
+                entry = quotes.setdefault(key, {"quote": quote, "donors": set()})
+                entry["donors"].add(r["arm"])
+        for (doc, quote_hash), entry in sorted(quotes.items()):
+            for r, obs, sightings in arms:
+                source_events = sightings.get(doc, [])
+                hit = next((b for b in obs if entry["quote"] in b["text"]), None)
+                exported.append(
+                    {
+                        "case": case,
+                        "arm": r["arm"],
+                        "run": r["run"],
+                        "donor_arms": sorted(entry["donors"]),
+                        "doc_sha256": doc,
+                        "quote_sha256": quote_hash,
+                        "quote_characters": len(entry["quote"]),
+                        "source_ranked_returns": len(source_events),
+                        "first_source_return_step_rank": source_events[0]
+                        if source_events
+                        else None,
+                        "earliest_verbatim_key": hit["key"] if hit else None,
+                        "earliest_verbatim_kind": hit["kind"] if hit else None,
+                    }
+                )
+    jsonl(R / "new_cross_arm_visibility.jsonl", exported)
+
+
 def normalized(text):
     return " ".join(text.casefold().split())
 

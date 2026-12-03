@@ -221,6 +221,7 @@ def authenticated(partial=False):
             last_msg = message(k + "-close")
         if r["final"]:
             assert last_msg and r["final"] == last_msg.get("content")
+            assert not last_msg.get("tool_calls")
             counts["normal_finals"] += 1
         g = read(FD / "scoring" / (k + ".verified.json"))
         assert g["trajectory_sha256"] == digest(r)

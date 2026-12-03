@@ -201,9 +201,9 @@ def publish_assets():
 
 
 def generate():
-    from fd6_process_report import export, public_operation
+    from fd6_process_report import export, new_evidence, public_operation
     from fd6_score import score
-    from fd6_visibility import audit
+    from fd6_visibility import audit, cross_arm
 
     if not (FD / "system/new_first_answers.json").exists():
         raise RuntimeError("Complete and seal first answers before report generation")
@@ -444,6 +444,8 @@ def generate():
         public_operation(read(p)) for p in sorted((FD / "ops").glob("*.json"))
     ]
     jsonl(R / "tool_calls.redacted.jsonl", operations)
+    new_evidence(new, operations)
+    cross_arm(new, operations)
     phases = {
         k: sums([x for x in all_calls if x["phase"] == k])
         for k in sorted({x["phase"] for x in all_calls})
@@ -486,6 +488,15 @@ def generate():
             )
             for a in "OABCPH"
         },
+        "test_including_grading_by_arm": {
+            stage: {
+                a: sums(
+                    [x for x in all_calls if x.get("arm") == a and account(x) == stage]
+                )
+                for a in enabled
+            }
+            for stage in ("transfer", "new")
+        },
         "task_tools": dict(Counter(x["name"] for x in operations)),
         "diagnostic_checks": dict(Counter(x["check"] for x in attempts)),
         "calibration_searches": 1,
@@ -493,5 +504,31 @@ def generate():
         "last_http": max(x["end_utc"] for x in all_calls),
     }
     costs["diagnostic_operations"] = process_counts
+    import math
+
+    fixed = {
+        a: (costs["by_arm_learning_and_source"][a]["usd_known"] if a in "ABC" else 0)
+        for a in enabled
+    }
+    marginal = {a: groups[a]["actor"]["usd_known"] / len(cases) for a in enabled}
+    payback = {}
+    for a, b in (("B", "O"), ("C", "O"), ("C", "B")):
+        extra = Decimal(str(fixed[a])) - Decimal(str(fixed[b]))
+        saving = Decimal(str(marginal[b])) - Decimal(str(marginal[a]))
+        payback[a + "_over_" + b] = {
+            "extra_development_usd": float(extra),
+            "observed_actor_saving_per_task_usd": float(saving),
+            "tasks_to_cover_positive_extra_cost_at_sample_mean": math.ceil(
+                extra / saving
+            )
+            if extra > 0 and saving > 0
+            else None,
+        }
+    costs["amortization"] = {
+        "new_actor_usd_per_task": marginal,
+        "learning_and_source_checks_usd": fixed,
+        "pair_conditions": payback,
+        "scope": "Observed API use including technical correction. Original and fixed reference interfaces carry zero newly learned-asset costs. Local hardware, engineering labour and quality differences are outside this cash-only calculation.",
+    }
     dump(R / "cost_summary.json", costs)
     return comp, costs

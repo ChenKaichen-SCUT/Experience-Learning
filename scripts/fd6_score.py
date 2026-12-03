@@ -122,6 +122,15 @@ def verdict(run):
                     ],
                     compatible_method="identical_saved_upstream_grade",
                 )
+        if base["compatibility"] is None and run["upstream"]:
+            extracted = evaluation("answer_extract").extract_exact_answer(
+                run["upstream"]
+            )
+            if extracted is not None and norm(extracted) == norm(ref):
+                base.update(
+                    compatibility=True,
+                    compatible_method="local_upstream_field_exact_only",
+                )
         return base
     extract = evaluation("answer_extract").extract_exact_answer(final)
     if extract is not None and norm(extract) == norm(ref):

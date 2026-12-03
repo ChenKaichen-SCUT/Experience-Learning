@@ -6,6 +6,15 @@
 python -I -S scripts/fd6_release.py verify
 ```
 
+| 要核对的问题 | 对应材料 |
+|---|---|
+| 模型能看到什么、能动什么、何时冻结 | [事前计划](../../protocol/fd6/plan.json) · [新题选样](../../protocol/fd6/sample_manifest.redacted.json) · [冻结资产](../../protocol/fd6/asset_freeze.json) |
+| 从真实失败位置改了什么、有没有运行 | [来源修复配对](historical_repair_pairs.jsonl) · [模型候选](diagnosis_attempts.redacted.jsonl) · [候选与保护实测](candidate_tests.redacted.jsonl) · [通用资产](asset_manifest.json) |
+| 在不同旧题和独立新题上能否复用 | [历史迁移](historical_transfer_pairs.jsonl) · [新题逐次首答](new_task_results.jsonl) · [新题最早可追溯引文](new_task_evidence.jsonl) · [同一引文在六组的可见性](new_cross_arm_visibility.jsonl) · [同题配对](comparison_summary.json) |
+| 代价和证据能否复算 | [API 逐次费用](calls.redacted.jsonl) · [工具回执](tool_calls.redacted.jsonl) · [分阶段与分组费用](cost_summary.json) · [运行时长](run_times.jsonl) · [完整性检查](engineering_checks.json) |
+
+新题引文索引按证据评分器选取的引文逐字查找，记录同一引文最早在哪次可见操作出现。语义等价的其他措辞可能更早出现。窗口重复数按同一轨迹中实际返回的文本散列计算。读工具返回的文本还要匹配当次获准访问的原文。API 调用时长可能重叠，检索服务实际起止另见封存回执。[评分协议](../../protocol/fd6/review_rules.md) · [封存回执](closure.json)
+
 真实执行使用 FD2–FD5 已部署的本地资源和私有原件。复核安装环境所需的 Python 包版本见依赖清单。只有执行模型、改进者和隔离评分请求会产生 DeepSeek 费用。原题、原文、账户余额、密钥、推理字段及完整模型消息都保存在本机。普通可见终答正确性与证据支持度分两步判定。
 
 ```powershell
