@@ -1,0 +1,81 @@
+{
+  "cases": [
+    {
+      "case": "T01",
+      "qid_sha256": "dcaadad1cfce437735b81ab025f776e5857e48558c47f6960e6a5f2595664a85",
+      "question_sha256": "1e6d26511857550dc7c5020e9d4cbea396d7c3326bd015cd46b2c0ca1cc24133",
+      "role": "core",
+      "source": "FD1 final-only",
+      "stratum": "both_incorrect"
+    },
+    {
+      "case": "T02",
+      "qid_sha256": "b6cb293891dd62748d85aa2e00eb97e267870905edefdfe53a2ea0f3da49e88d",
+      "question_sha256": "bb43333c78c8721739b239906daa313eb99dccc0cc9bcd7a184774c9e0cf7af6",
+      "role": "core",
+      "source": "FD1 final-only",
+      "stratum": "both_correct"
+    },
+    {
+      "case": "T03",
+      "qid_sha256": "f44b7809595e5ebe3bb4d65e0cdd1ebbb41b29f5ab8fd73b2b6aef8e8691a62e",
+      "question_sha256": "7cf3d5c281d485a7d115ab0726ea880da3817bb542f94c30943e186ed0ad7372",
+      "role": "core",
+      "source": "FD1 final-only",
+      "stratum": "both_incorrect"
+    },
+    {
+      "case": "T04",
+      "qid_sha256": "d40fbd13d527595c47eacbf0d7c87d256139d9d45261c25c2840d30a4756495b",
+      "question_sha256": "4eddbed5efc395d15409d3e608bdab6fd2155fe927177faa43c80288e181e5cf",
+      "role": "core",
+      "source": "additional external final-only",
+      "stratum": "mixed"
+    },
+    {
+      "case": "T05",
+      "qid_sha256": "cebe3d9d614ba5c19f633566104315854a11353a333bf96f16b5afa0e90abdc4",
+      "question_sha256": "e309fc63b188e4b5f5ad8b04e65dc0b46f20adaf7992d292b688fcfb37291c1f",
+      "role": "core",
+      "source": "FD1 final-only",
+      "stratum": "both_incorrect"
+    },
+    {
+      "case": "T06",
+      "qid_sha256": "fb335e8fd0f8aed3eb6ffedd7fca08259d3f25bb14066536c978fbc96c4f75fd",
+      "question_sha256": "b9a54fa426cad3fc991f032183ee3531b72581148b641559ac32316ea06385a5",
+      "role": "core",
+      "source": "FD1 final-only",
+      "stratum": "both_correct"
+    },
+    {
+      "case": "T07",
+      "qid_sha256": "37834f2f25762f23e1f74a531cbe445db73d6765ebe60878a7dfbecd7d4af6e1",
+      "question_sha256": "1b58ce256d033155c782481dcaabe2df92bb5743710ed50787c34b5ff23aeb7a",
+      "role": "reserve",
+      "source": "FD1 final-only",
+      "stratum": "both_incorrect"
+    },
+    {
+      "case": "T08",
+      "qid_sha256": "3292bef42975c0ab63a2e9ab72143d6e2658dbd6e81a28cb9cf7618ff906c978",
+      "question_sha256": "35ee35800f7306b1fdb9aaf7b3c7b2633622844dedd9dce0bd9dabbad9288768",
+      "role": "reserve",
+      "source": "previously unscreened fallback",
+      "stratum": "unstratified"
+    }
+  ],
+  "excluded_deep_read": 6,
+  "fd1_remaining_strata": {
+    "both_correct": 16,
+    "both_incorrect": 6,
+    "mixed": 0,
+    "unknown": 2
+  },
+  "frozen_utc": "2026-12-03T09:28:33.161691+00:00",
+  "new_confirmed_mixed": 1,
+  "new_screen_count": 12,
+  "sampling": "SHA256 FD3-v1|sample|qid; screening FD3-v1|screen|qid, 12 at most; new screening uses conservative final-only automatic scores",
+  "screen_started_utc": "2026-12-03T09:28:16.153969+00:00",
+  "validation": 100
+}

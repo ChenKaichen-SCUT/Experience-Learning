@@ -1,0 +1,55 @@
+{
+  "actor_input": "Official system, original question, own generated messages and real search windows only",
+  "actor_model": "deepseek-flash",
+  "actual_retrieval": {
+    "attention": "sdpa",
+    "bind": "127.0.0.1",
+    "cache": false,
+    "get_document": false,
+    "index_device": "CPU",
+    "mcp_tools": [
+      "search"
+    ],
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "normalize": true,
+    "placement": {
+      "0": 9,
+      "cpu": 30
+    },
+    "pooling": "eos",
+    "precision": "torch.float16",
+    "query_max_length": 8192,
+    "query_prefix": "fixed upstream default",
+    "snippet_tokens": 512,
+    "tokenizer": "Qwen/Qwen3-0.6B",
+    "top_k": 5,
+    "transport": "sse"
+  },
+  "budget_final": "one uniform no-tool close only after local caps",
+  "fd2_base": "ce7bc89c76c2e0d80dc89ab389d057d3d0c00e18",
+  "fd2_checkpoint": "",
+  "first_run_limits": [
+    50,
+    50
+  ],
+  "manual": {
+    "bytes": 37951,
+    "learned_entries": 16,
+    "sha256": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5",
+    "source": "experience/deepseek/finder.md",
+    "stages": [
+      "FIND",
+      "VERIFY",
+      "DECIDE"
+    ]
+  },
+  "max_tokens": 8192,
+  "reasoning_aware_retrieval": false,
+  "reasoning_effort": "low",
+  "scoring": "Original BCP parser, exact whitespace/case or isolated same-model official grader",
+  "target": "",
+  "thinking": "enabled",
+  "top_p": 0.95,
+  "upstream": "SearchAgent.arun",
+  "wire": "FD2 adapter with FD3 accounting and stage clock"
+}

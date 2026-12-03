@@ -1,0 +1,47 @@
+{
+  "C_can_use_unused_A_B_minutes": true,
+  "base": "ce7bc89c76c2e0d80dc89ab389d057d3d0c00e18",
+  "budget_usd": 1.0,
+  "core": 6,
+  "decisions_per_arm": 50,
+  "experiment_cutoff_utc": "2026-12-03T10:49:36+00:00",
+  "final_and_grading_floor_usd": 0.04,
+  "hard_cutoff_utc": "2026-12-03T10:54:36+00:00",
+  "max_tokens": 8192,
+  "model": "deepseek-flash",
+  "model_concurrency": 1,
+  "new_searches_setup": 3,
+  "next_stage_authorized": false,
+  "paid_attempts": 470,
+  "phase_caps": {
+    "A": 0.7,
+    "C": 0.3
+  },
+  "phase_minutes": {
+    "0": 10,
+    "A": 55,
+    "B": 8,
+    "C": 12,
+    "D": 5
+  },
+  "reasoning_effort": "low",
+  "repair_limits": {
+    "extra_searches_per_failed_prefix": 1,
+    "max_failed_qids": 2,
+    "max_success_control": 1,
+    "new_decisions": 4,
+    "new_searches": 4
+  },
+  "reserve": 2,
+  "reserve_rule": "Only if either valid outcome has fewer than two independent tasks after all six core items",
+  "search_attempts": 470,
+  "search_concurrency": 1,
+  "search_per_arm": 50,
+  "setup_charged_to": "A",
+  "setup_deadline_utc": "2026-12-03T09:34:36+00:00",
+  "started_utc": "2026-12-03T09:24:36+00:00",
+  "thinking": {
+    "type": "enabled"
+  },
+  "top_p": 0.95
+}

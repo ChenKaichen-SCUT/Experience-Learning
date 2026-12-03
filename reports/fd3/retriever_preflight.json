@@ -1,0 +1,48 @@
+{
+  "actual_service": {
+    "corpus_rows": 100195,
+    "coverage_equal": true,
+    "cuda": "12.8",
+    "dimension": 4096,
+    "faiss": "1.12.0",
+    "faiss_device": "CPU",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "index_rows": 100195,
+    "index_type": "IndexFlatIP",
+    "loaded_utc": "2026-12-03T09:27:34.419531+00:00",
+    "model_dtype": "torch.float16",
+    "model_placement": {
+      "0": 9,
+      "cpu": 30
+    },
+    "torch": "2.9.1+cu128",
+    "unique_document_ids": 100195
+  },
+  "calibration": [
+    {
+      "docs_sha256": "f98d41db554f7e839d5f6fed41800fd53bd59567f97f7db902091eb0530ba069",
+      "id": "cal-1",
+      "max_score_difference": 0.0,
+      "ranks_equal": true,
+      "windows_equal": true
+    },
+    {
+      "docs_sha256": "4fb43f286afb9f1e8c89693251db3b0a60de25049b6d1f94093ee3e028552ffe",
+      "id": "cal-2",
+      "max_score_difference": 0.0,
+      "ranks_equal": true,
+      "windows_equal": true
+    },
+    {
+      "docs_sha256": "f98d41db554f7e839d5f6fed41800fd53bd59567f97f7db902091eb0530ba069",
+      "id": "cal-3",
+      "max_score_difference": 0.0,
+      "ranks_equal": true,
+      "windows_equal": true
+    }
+  ],
+  "large_files_downloaded": 0,
+  "ready_utc": "2026-12-03T09:29:51.168346+00:00",
+  "reuse": "FD2 official local assets",
+  "schema_sha256": "8b0d1a8f1d6d812739c87730c4b5b8081651fef60783bdba3c062337d84546bb"
+}
