@@ -1,0 +1,150 @@
+{
+  "R1": {
+    "by_rank": [
+      {
+        "evidence": "重复的职业简介把候选与专业学位、作品相连，原前缀已可读。",
+        "finding": "repeat",
+        "rank": 1
+      },
+      {
+        "evidence": "独立职业报道写明该候选与合作者共同创作、编写并执行制作一部作品。补强职业身份，但职务和时间不足以确认题定的顾问制作关系。",
+        "finding": "independent_credit",
+        "rank": 2
+      },
+      {
+        "evidence": "旧的从业者名单涉及其他人。",
+        "finding": "repeat_other_people",
+        "rank": 3
+      },
+      {
+        "evidence": "旧传记描述另一位编剧，并无目标家庭关系。",
+        "finding": "repeat_other_person",
+        "rank": 4
+      },
+      {
+        "evidence": "新窗口追踪另一部舞台作品的演职员去向。",
+        "finding": "other_people",
+        "rank": 5
+      }
+    ],
+    "childhood_appearance": "unresolved",
+    "direct_missing_relation": false,
+    "family_employer": "unresolved",
+    "new_candidate_byline": false,
+    "new_independent_candidate_credit": true,
+    "other_people_or_topic_only": true,
+    "specified_dated_role": "unresolved",
+    "target_relation_conflict_observed": false
+  },
+  "R2": {
+    "by_rank": [
+      {
+        "evidence": "重复的职业简介把候选与专业学位、作品相连，原前缀已可读。",
+        "finding": "repeat",
+        "rank": 1
+      },
+      {
+        "evidence": "独立职业报道写明该候选与合作者共同创作、编写并执行制作一部作品。补强职业身份，但职务和时间不足以确认题定的顾问制作关系。",
+        "finding": "independent_credit",
+        "rank": 2
+      },
+      {
+        "evidence": "新传记记述另一年代出生的作家，家庭细节属于另一人。",
+        "finding": "other_person",
+        "rank": 3
+      },
+      {
+        "evidence": "新窗口能核实候选在一篇写到母亲的作品上署名。叙述者与作者的家庭关系未获证实，也未出现任教机构。",
+        "finding": "new_byline_not_family_verification",
+        "rank": 4
+      },
+      {
+        "evidence": "地区作家合辑的人生与家庭细节属于其他作者。",
+        "finding": "other_people",
+        "rank": 5
+      }
+    ],
+    "childhood_appearance": "unresolved",
+    "direct_missing_relation": false,
+    "family_employer": "unresolved",
+    "new_candidate_byline": true,
+    "new_independent_candidate_credit": true,
+    "other_people_or_topic_only": true,
+    "specified_dated_role": "unresolved",
+    "target_relation_conflict_observed": false
+  },
+  "R3": {
+    "by_rank": [
+      {
+        "evidence": "此前已见的专业课程介绍。",
+        "finding": "repeat_course",
+        "rank": 1
+      },
+      {
+        "evidence": "重复的职业简介把候选与专业学位、作品相连，原前缀已可读。",
+        "finding": "repeat",
+        "rank": 2
+      },
+      {
+        "evidence": "此前已见的师资资料，不能把教师与候选确认为亲属。",
+        "finding": "repeat_faculty",
+        "rank": 3
+      },
+      {
+        "evidence": "访谈提到另一位作者与母亲，两人身份与候选不同。",
+        "finding": "other_person",
+        "rank": 4
+      },
+      {
+        "evidence": "新课程介绍及授课人履历，无法支持目标人物的缺失关系。",
+        "finding": "course",
+        "rank": 5
+      }
+    ],
+    "childhood_appearance": "unresolved",
+    "direct_missing_relation": false,
+    "family_employer": "unresolved",
+    "new_candidate_byline": false,
+    "new_independent_candidate_credit": false,
+    "other_people_or_topic_only": true,
+    "specified_dated_role": "unresolved",
+    "target_relation_conflict_observed": false
+  },
+  "R4": {
+    "by_rank": [
+      {
+        "evidence": "重复的职业简介把候选与专业学位、作品相连，原前缀已可读。",
+        "finding": "repeat",
+        "rank": 1
+      },
+      {
+        "evidence": "独立职业报道写明该候选与合作者共同创作、编写并执行制作一部作品。补强职业身份，但职务和时间不足以确认题定的顾问制作关系。",
+        "finding": "independent_credit",
+        "rank": 2
+      },
+      {
+        "evidence": "旧从业者名单涉及其他人。",
+        "finding": "repeat_other_people",
+        "rank": 3
+      },
+      {
+        "evidence": "另一位作家兼教师的传记，出生年代和教育履历有别。",
+        "finding": "other_person",
+        "rank": 4
+      },
+      {
+        "evidence": "别人的编剧传记与该前缀已见窗口一致。",
+        "finding": "repeat_other_person",
+        "rank": 5
+      }
+    ],
+    "childhood_appearance": "unresolved",
+    "direct_missing_relation": false,
+    "family_employer": "unresolved",
+    "new_candidate_byline": false,
+    "new_independent_candidate_credit": true,
+    "other_people_or_topic_only": true,
+    "specified_dated_role": "unresolved",
+    "target_relation_conflict_observed": false
+  }
+}

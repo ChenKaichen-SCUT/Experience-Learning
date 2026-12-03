@@ -1,0 +1,21 @@
+{
+  "blinded": [
+    "query",
+    "FD1 arm",
+    "source receipt ID"
+  ],
+  "limitations": "Single reviewer familiar with FD1; search direction can sometimes be inferred from returned text.",
+  "mapping_commitment": "569313e86b2483669654a92a36f80783435de3fcde89af603c4350fe817aa9e7",
+  "packet_digests": {
+    "R1": "cd1211d20d500428102d238a1c16ed9fa02fbdcd2030fed9b936bd8860cf348d",
+    "R2": "43bbd10d07f3afb51f484807bed170cbc10e21a6ae439a9dbb4c4f092a709a84",
+    "R3": "7daeef0b20167721262f65db9483a712ea901fbc66f4a543f875e4e5be992e42",
+    "R4": "88bdd7abaeae4e4d3e3d0ef617ee0a1150fa9e266552c8f4966ea8735db218f0"
+  },
+  "visible": [
+    "state",
+    "original question",
+    "earlier windows",
+    "all five new windows"
+  ]
+}
