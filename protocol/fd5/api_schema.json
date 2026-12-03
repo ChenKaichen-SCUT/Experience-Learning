@@ -1,0 +1,9 @@
+{
+  "context": 1000000,
+  "maximum_output": 384000,
+  "requested_output": 16384,
+  "response_sha256": "7edcf03990e10eacc658a9ff1656ae6bb387c7b0592b51c10e2b0cc7f52dea85",
+  "schema_url": "https://api-docs.deepseek.com/api/create-chat-completion/",
+  "tariffs": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157",
+  "verified_utc": "2026-12-03T13:47:01.066230+00:00"
+}

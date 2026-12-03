@@ -1,0 +1,101 @@
+{
+  "cases": [
+    {
+      "case": "F01",
+      "external_final_only_seen": true,
+      "max_normalized_similarity": 0.3364,
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "qid_sha256": "3daebbc6dfd81355f1cc9d9565ab4a4a53bda47f6117529409acc7acb55556bb",
+      "question_sha256": "b18ddc5d2e8a0da9dea06595043a1afea648ed2be6013ae7568dd85f91c110c9",
+      "requested": "both_incorrect",
+      "stratum": "both_incorrect"
+    },
+    {
+      "case": "F02",
+      "external_final_only_seen": true,
+      "max_normalized_similarity": 0.3393,
+      "order": [
+        "B",
+        "C",
+        "A"
+      ],
+      "qid_sha256": "22a2fa7d04248931a8853a7714b86546610afd01b2b1841890e979ba7ba6bcae",
+      "question_sha256": "11fd1ed755f32ae9fc2a3a49e2141951ef851f4e214d99180fdef236b4261856",
+      "requested": "both_correct",
+      "stratum": "both_correct"
+    },
+    {
+      "case": "F03",
+      "external_final_only_seen": false,
+      "max_normalized_similarity": 0.3344,
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "qid_sha256": "db55da3fc3098e9c42311c6013304ff36b19ef73d12ea932054b5ad51df4f49d",
+      "question_sha256": "80ffd718cba51f1a417e16e9f4826d0c4078be3e23cf4cb533ddfdba6f3802b4",
+      "requested": "mixed",
+      "stratum": "unstratified"
+    },
+    {
+      "case": "F04",
+      "external_final_only_seen": true,
+      "max_normalized_similarity": 0.3131,
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "qid_sha256": "766cb53c753baedac5dc782593e04694b3bae3aed057ac2ff98cc1aef6413137",
+      "question_sha256": "ee794e07cfe68d6640a870544d1a1b0a8d7d3ef3460c5ddc0a28c7e788bce061",
+      "requested": "both_incorrect",
+      "stratum": "both_incorrect"
+    },
+    {
+      "case": "F05",
+      "external_final_only_seen": true,
+      "max_normalized_similarity": 0.3019,
+      "order": [
+        "C",
+        "B",
+        "A"
+      ],
+      "qid_sha256": "98964da49d0a98402ed3d2d37b3350cf0aa346f522f8f1feb6b01cd680bc9455",
+      "question_sha256": "ef060bb8da01c96810a6f20e5535f0a4621de4d4ef04df818c0b6c63aacf147c",
+      "requested": "both_correct",
+      "stratum": "both_correct"
+    },
+    {
+      "case": "F06",
+      "external_final_only_seen": false,
+      "max_normalized_similarity": 0.2841,
+      "order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "qid_sha256": "48ce32e8ec7741594c8786e445fbed501f5a735a49522314b8e24878e2544b9e",
+      "question_sha256": "a81a7110beea4aa99c7cdb1122612839d7be9f8c9585dc0584eb1fdc71b4d052",
+      "requested": "mixed",
+      "stratum": "unstratified"
+    }
+  ],
+  "excluded_count": 14,
+  "excluded_set_sha256": "465d204ba73974eb0083ad0462e606b15f7758f0412705bb4ba00baeb3c2db7b",
+  "fallback": "Any missing stratum takes the lowest hash among unclassified unseen validation questions; unknown externally scored items are not failures.",
+  "frozen_utc": "2026-12-03T13:49:03.906653+00:00",
+  "initial_eligible_pools": {
+    "both_correct": 22,
+    "both_incorrect": 2,
+    "unknown": 5,
+    "unstratified": 57
+  },
+  "new_projection_bytes": 295212,
+  "retrieval": "Pinned encrypted ID and QA projections only; no extra screening. Decrypt selected validation records only for actor/scorer. Previous question text used separately for duplicate checks.",
+  "validation_size": 100
+}

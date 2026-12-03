@@ -1,0 +1,69 @@
+{
+  "checkpoint": "",
+  "frozen_utc": "2026-12-03T13:51:02.058316+00:00",
+  "manual_bytes": 37951,
+  "manual_ids": [
+    "F-001",
+    "F-002",
+    "F-003",
+    "F-004",
+    "F-005",
+    "F-007",
+    "F-008",
+    "F-010",
+    "F-011",
+    "F-012",
+    "V-001",
+    "D-001",
+    "D-002",
+    "D-003",
+    "D-004",
+    "D-006"
+  ],
+  "manual_sha256": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5",
+  "new_runs": "SearchAgent.arun with empty history and seen set",
+  "original_retrieval": {
+    "attention": "sdpa",
+    "bind": "127.0.0.1",
+    "cache": false,
+    "get_document": false,
+    "index_device": "CPU",
+    "mcp_tools": [
+      "search"
+    ],
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "normalize": true,
+    "placement": {
+      "0": 9,
+      "cpu": 30
+    },
+    "pooling": "eos",
+    "precision": "torch.float16",
+    "query_max_length": 8192,
+    "query_prefix": "fixed upstream default",
+    "snippet_tokens": 512,
+    "tokenizer": "Qwen/Qwen3-0.6B",
+    "top_k": 5,
+    "transport": "sse"
+  },
+  "provider": {
+    "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "model": "deepseek-flash"
+  },
+  "rate_snapshot": "39f38b8af756f19f1668630623a7a14543692acf0600affd8e3724f6c1b17dd2",
+  "reasoning_aware_retrieval": false,
+  "reminder": "",
+  "render_user": "original bcp",
+  "schemas_sha256": {
+    "A": "efa19773969c7e74fe5392e6be3c71cfda9b89328d5a05a4d08253c1b6c1d777",
+    "B": "07b34a28ce9bc66971587775d9b5ee5678f3fc4a4f86865572c6f000aeacf0bf",
+    "C": "07b34a28ce9bc66971587775d9b5ee5678f3fc4a4f86865572c6f000aeacf0bf"
+  },
+  "system_sha256": {
+    "A": "854cd5f08295a3020f807e75fe99bb887de209707ba745413b40a97d901d03b1",
+    "B": "bce1ceaf4c9d89939ebf1e50047b9076205bca421c1cee2d4e055f6f4fd9a358",
+    "C": "854cd5f08295a3020f807e75fe99bb887de209707ba745413b40a97d901d03b1"
+  },
+  "target": "",
+  "updates": false
+}

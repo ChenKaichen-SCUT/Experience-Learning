@@ -1,0 +1,61 @@
+{
+  "arm_decisions": 50,
+  "arm_orders": [
+    "ABC",
+    "BCA",
+    "CAB",
+    "ACB",
+    "CBA",
+    "BAC"
+  ],
+  "arm_total": 50,
+  "audit_target_utc": "2026-12-03T15:25:43+00:00",
+  "base": "fec472df0915a04d4d314a6b81753fb324c7d836",
+  "budget_usd": 1.5,
+  "concurrency": 1,
+  "context_tokens": 1000000,
+  "eligibility": "Frozen 6 val slots; after exclusions rank by SHA256 FD5-v1|sample|qid. Missing strata take a previously unstratified validation ID first.",
+  "experiment_cutoff_utc": "2026-12-03T15:40:43+00:00",
+  "final_and_grading_floor_usd": {
+    "local": 0.025,
+    "main": 0.06
+  },
+  "format_probe_cap": 2,
+  "freeze_utc": "2026-12-03T13:46:50.043407+00:00",
+  "http_caps": {
+    "local": 36,
+    "main": 660
+  },
+  "local_decisions": 4,
+  "local_rules": "Only after main grades and review freeze; up to 2 states, 3 own continuations per state. No feedback across arms.",
+  "local_total": 4,
+  "main_deadline_utc": "2026-12-03T15:10:43+00:00",
+  "max_tokens": 16384,
+  "model": "deepseek-flash",
+  "phase_caps": {
+    "local": 0.3,
+    "main": 1.2
+  },
+  "publish_deadline_utc": "2026-12-03T15:45:43+00:00",
+  "reading_cap": 8,
+  "reasoning_effort": "low",
+  "setup_deadline_utc": "2026-12-03T13:53:43+00:00",
+  "start_utc": "2026-12-03T13:45:43+00:00",
+  "thinking": {
+    "type": "enabled"
+  },
+  "tool_caps": {
+    "local": 24,
+    "main": 600
+  },
+  "top_p": 0.95,
+  "triplet_admission": {
+    "decision": "Before starting each triplet, time/cost/attempt capacity must cover the greater of the floor and 1.15 times median actual spend/time/tools/HTTP of fully attempted prior triplets. Never inspect outcomes. Stop at time or reservation limit inside an arm. Single technical truncation does not stop the queue.",
+    "min_http": 30,
+    "min_seconds": 600,
+    "min_tools": 35,
+    "min_usd": 0.18,
+    "reserve_close_main_usd": 0.06,
+    "scale_observed_median_triplet": 1.15
+  }
+}

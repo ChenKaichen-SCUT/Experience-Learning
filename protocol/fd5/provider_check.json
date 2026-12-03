@@ -1,0 +1,15 @@
+{
+  "actual_provider": {
+    "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "model": "deepseek-flash"
+  },
+  "fd4_provider": {
+    "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "model": "deepseek-flash"
+  },
+  "gpu_after_service_load": "NVIDIA GeForce RTX 4060 Ti, 8188 MiB, 2304 MiB",
+  "memory_available_bytes": 6441684992,
+  "probe_http": 2,
+  "synthetic_searches_executed": 0,
+  "utc": "2026-12-03T13:48:07.939123+00:00"
+}
