@@ -248,6 +248,26 @@ def export():
                 else None,
             }
     cut = read(FD / "system/report_cut.json")["utc"]
+    pause_file = FD / "system/initial_queue_pause.json"
+    if pause_file.exists():
+        pause = read(pause_file)
+        resume = next(
+            (
+                r["start_utc"]
+                for r in http
+                if r["purpose"] == "actor" and r["start_utc"] > pause["utc"]
+            ),
+            None,
+        )
+        stages_time["item_truncation_queue_pause"] = {
+            "start": pause["utc"],
+            "end": resume,
+            "seconds": round(epoch(resume) - epoch(pause["utc"]), 3)
+            if resume
+            else None,
+            "reason": pause["reason"],
+            "recovery": "same queue, no resampling or additional output budget",
+        }
     if "A" in stages_time:
         st = stages_time["A"]["start"]
         stages_time["0"] = {

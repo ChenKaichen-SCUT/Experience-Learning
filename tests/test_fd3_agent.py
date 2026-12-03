@@ -73,7 +73,7 @@ class AgentTest(unittest.TestCase):
                                     ),
                                 },
                             }
-                            for i in range(3 if force_close else 1)
+                            for i in range(limit + 1 if force_close else 1)
                         ],
                     }
                 else:
@@ -127,6 +127,15 @@ class AgentTest(unittest.TestCase):
         )
         self.assertEqual(len(json.loads(messages[3]["content"])), 5)
         self.assertNotIn("target", calls[0][1])
+
+    def test_original_fifty_search_limit_with_overfull_batch(self):
+        calls, result = self.run_fixture("O", "", 50, True)
+        self.assertEqual(result["searches"], 50)
+        self.assertEqual(sum(e["kind"] == "search" for e in result["events"]), 50)
+        self.assertEqual(result["status"], "budget_final")
+        messages = [m for m in calls[-1][1]["messages"] if m["role"] == "tool"]
+        self.assertEqual(len(messages), 51)
+        self.assertTrue(messages[-1]["content"].startswith("(search budget exhausted"))
 
     def test_multicall_closes_with_every_tool_id(self):
         pairs = [self.run_fixture(a, "", 2, True) for a in ("O", "M")]

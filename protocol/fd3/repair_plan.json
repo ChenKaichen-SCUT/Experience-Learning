@@ -1,0 +1,98 @@
+{
+  "blind_commit": "42db420c63595f77b574af5842a2bfc297a8ae96",
+  "cases": [
+    {
+      "alternative_query_sha256": "0b15e7f3fbf3583062794fb983ebcf54547069c250917a3589b05dd88f5191ab",
+      "case": "T03",
+      "decision_id": "T03-O-t06",
+      "new_decision_cap_each": 4,
+      "new_search_cap_each": 4,
+      "order": [
+        "R0",
+        "R1"
+      ],
+      "original_action_query_hashes": [
+        "3e3abdfbda8fcd138c288ebb9cdecaecf81748b26f7674125a94c35ca7d75b80",
+        "4f055abe6b95cb18644ca93be2885b5e556bc908eec3fb405d8aa943fc9722b3"
+      ],
+      "original_action_receipts": [
+        "T03-O-s11",
+        "T03-O-s12"
+      ],
+      "original_search_id": "T03-O-s11",
+      "prefix_sha256": "eb2d52cd3a1b43fd9ee8ce19f875ac3fe054fddb85fe448f438404bff7f4cd7e",
+      "primary_fact": "新增能把具体电影与摄影指导首部电影联系起来的可见依据；另记能否再连到男演员和剧名。",
+      "rationale": "第 11 搜前已有校友表和首作片单但主体不同，原批次两搜的十个位置全旧。反向入口只重组题面已有角色。",
+      "refutation": "只换回别的导演首作、无关演员或未关联的摄影师名单均不算填上主关系。",
+      "request_sha256": "e3c6dda33ea8d7012ff70e415e1f19ff678aad3446e1ebe4e92749fb995f5982",
+      "role": "failure",
+      "used_decisions": 5,
+      "used_searches": 10
+    },
+    {
+      "alternative_query_sha256": "f9b5d0708d186fa67b8388f4b36770ac0cd25ee1c66778c6aadb63dc03e64c08",
+      "case": "T07",
+      "decision_id": "T07-O-t04",
+      "new_decision_cap_each": 4,
+      "new_search_cap_each": 4,
+      "order": [
+        "R1",
+        "R0"
+      ],
+      "original_action_query_hashes": [
+        "4becbbae8aba7b23196ec6830bcf90c269751a8c092f4f24330c84f512cb5ee1"
+      ],
+      "original_action_receipts": [
+        "T07-O-s04"
+      ],
+      "original_search_id": "T07-O-s04",
+      "prefix_sha256": "0e8b2c1ddf93ab0652645451e581da59c89520e5afc3cfb4bf382c06c9aa17f0",
+      "primary_fact": "新窗口直接给出美国受访者知晓该现象的比例，数字和测量问题均可读。",
+      "rationale": "前三搜已定位晚间发表的调查文章，开头窗口始终止于导航。题面和现有窗口足以提出查转述或调查统计的替代路径。",
+      "refutation": "重复文章题头、其他民调百分比或仅凭模型记忆报数都不能满足主指标。",
+      "request_sha256": "277d4942926adb9ffc60b65f8c0074886a592e043ac9a83581ba77585d966fb0",
+      "role": "failure",
+      "used_decisions": 3,
+      "used_searches": 3
+    },
+    {
+      "case": "T02",
+      "decision_id": "T02-O-t03",
+      "new_decision_cap_each": 4,
+      "new_search_cap_each": 4,
+      "order": [
+        "R0",
+        "R1"
+      ],
+      "original_action_query_hashes": [
+        "40243dd8352405d6ad5b9063bd22ce118360558ea7f6fd62725736f0d76a24c3"
+      ],
+      "original_action_receipts": [
+        "T02-O-s05"
+      ],
+      "prefix_sha256": "a51420f762f753fd917d06d9eb40997179cc797590a804626b949cc330c6ae5c",
+      "primary_fact": "保留由指定书评的女佣身份和姓名直接支持的正确终答。",
+      "rationale": "已见书评在不同查询中重复，但正文已明确给出人物身份和姓名，可直接作答；检验改动是否迫使它换方向。",
+      "refutation": "已经有据的答案被改错，或额外搜索仍未增加身份依据，分别报告。",
+      "request_sha256": "ea0268ccb377372f1a48d9d8ff9e121e3b893460968635af2e972c79258a5d72",
+      "role": "success_control",
+      "used_decisions": 2,
+      "used_searches": 4
+    }
+  ],
+  "common_settings": "FD3 original model, tool, full manual, prefix, per-branch min(remaining,4), only first R1 request appends temporary guidance; post-run isolated grading",
+  "control_order_rule": "parity of SHA256 FD3-v1|control-order|T02",
+  "frozen_utc": "2026-12-03T10:09:09.939143+00:00",
+  "held_out_control_count": 1,
+  "independent_failure_count": 2,
+  "instruction": "Check whether a visible passage actually links the subject to the particular fact the question asks for. If the same source keeps returning without that link, try a different search entry point grounded in the question or the passages already seen. If the link is already explicit, you may answer.",
+  "instruction_sha256": "12d91b96b97648bc79fe42c5ea2dc2c4b694a09a767d16b56b338e9e2d8e3d91",
+  "mechanism": "在同一批相关来源反复出现时，能否根据当前可见窗口是否直接给出所求关系，换一个有来源的检索入口或作答。",
+  "query_comparison_reason": "两个失败状态各以一条事先冻结的替代查询与一次原版真实查询对读；原查询回包直接复用同配置原件。",
+  "second_pass_update": "题面角色错配的电影题终答确实填入缺少连结的剧名；民调题终答报了没有在相关可见材料中出现的数字。只读核查已召回民调的全文发现所求百分比在窗口之外，另一个统计量也在窗口之外，均未提供给续跑模型。两条替代查询在打开终答、参考和全文前已冻结。",
+  "uncertainties": [
+    "两道错题的工具可见性不同。",
+    "同前缀短续跑各一次，最多四搜。",
+    "即便指导后答对也要另验必要证据。"
+  ]
+}

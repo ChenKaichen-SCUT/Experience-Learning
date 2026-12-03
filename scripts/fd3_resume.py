@@ -170,6 +170,15 @@ class BranchAgent(BoundedAgent):
         state.search_count = s
         state.retrieved_docids = list(docs)
         state.last_successful_search_id = msg[-1].tool_call_id
+        # Restore the upstream carried text from the actual prefix; previously emitted
+        # interim text affects its empty-output handling even when retrieval is plain.
+        for message in msg[2:]:
+            if message.type == "ai":
+                if message.content:
+                    state.raw_response = message.content
+                state.last_reasoning = (
+                    message.additional_kwargs.get("reasoning_content") or ""
+                )
 
     async def _async_init(self):
         await super()._async_init()

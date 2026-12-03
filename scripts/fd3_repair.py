@@ -1,6 +1,7 @@
 """Execute only a committed, evidence-selected repair plan. Keep both branches separate."""
 
 import asyncio
+import secrets
 import subprocess
 from decimal import Decimal as D
 
@@ -47,9 +48,51 @@ def open_c():
         now() + 720 + unused, epoch(read(P / "plan.json")["experiment_cutoff_utc"])
     )
     state = {"phase": "C", "start_utc": iso(), "end_utc": iso(end)}
+    dump(FD / "system/B_end.json", {"utc": state["start_utc"]})
     dump(FD / "system/phase.json", state)
     dump(FD / "system/C_started.json", state)
     return plan
+
+
+def blind_queries(item):
+    from common import canonical
+    from fd2_retrieve import visible_docs
+
+    case = item["case"]
+    dest = FD / "review" / (case + ".query_blind.json")
+    if dest.is_file():
+        return
+    source = read(FD / "http" / (item["decision_id"] + ".request.json"))["messages"]
+    known = {
+        sha(d["snippet"].encode())
+        for msg in source
+        if msg["role"] == "tool"
+        for d in visible_docs(msg["content"])
+    }
+    variants = [item["original_search_id"], case + "-single-alt"]
+    secrets.SystemRandom().shuffle(variants)
+    key = {str(i): rid for i, rid in enumerate(variants, 1)}
+    packets = {
+        num: [
+            {
+                "rank": j,
+                "text": d["snippet"],
+                "old": sha(d["snippet"].encode()) in known,
+                "window_sha256": sha(d["snippet"].encode()),
+            }
+            for j, d in enumerate(read(FD / "retrievals" / (rid + ".json"))["docs"], 1)
+        ]
+        for num, rid in key.items()
+    }
+    dump(FD / "prefixes" / (case + ".blind_key.json"), key)
+    dump(
+        dest,
+        {
+            "packets": packets,
+            "mapping_commitment": sha(canonical(key)),
+            "primary_fact": item["primary_fact"],
+        },
+    )
 
 
 async def repair():
@@ -87,6 +130,7 @@ async def repair():
                         case=case,
                         original_receipt=item["original_search_id"],
                     )
+                blind_queries(item)
             # A two-arm forecast precedes either arm. The durable ledger additionally gates every request at peak rates.
             http = [r for r in rows("http") if r["account"] == "C"]
             exp = sum(
@@ -125,9 +169,12 @@ async def repair():
                 done.append(run["rid"])
                 deferred.append((case, arm))
                 if run.get("fault") and "identity" in str(run["fault"]).lower():
+                    reason = "provider_identity_changed"
                     break
+            if reason == "provider_identity_changed":
+                break
         # All available continuations are persisted before isolated grading.
-        for case, arm in deferred:
+        for case, arm in deferred if reason != "provider_identity_changed" else []:
             try:
                 score(case, arm)
             except Exception as err:

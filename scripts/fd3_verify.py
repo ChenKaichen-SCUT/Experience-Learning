@@ -32,7 +32,7 @@ FILES.update(
 )
 FILES.update(
     "protocol/fd3/" + n
-    for n in "plan.json sources.lock.json price_snapshot.json config.redacted.json sample_manifest.redacted.json inspection_rules.md first_pass.json case_reviews.json eligibility.json repair_plan.json".split()
+    for n in "plan.json sources.lock.json price_snapshot.json config.redacted.json sample_manifest.redacted.json inspection_rules.md first_pass.json case_reviews.json eligibility.json repair_plan.json local_findings.json".split()
 )
 FILES.update(
     "reports/fd3/" + n
@@ -230,7 +230,8 @@ def private(files):
     qtexts = []
     searches = rows("search")
     http = rows("http")
-    repair = read(P / "repair_plan.json")
+    repair_path = P / "repair_plan.json"
+    repair = read(repair_path) if repair_path.is_file() else {"cases": []}
     refs = {x["case"]: x for x in repair["cases"]}
     for item in read(FD / "sample_private.json"):
         case = item["case"]
@@ -451,6 +452,31 @@ def private(files):
                 == g["correct"],
                 "Judge result mismatch",
             )
+
+    def check_locators(value):
+        if isinstance(value, list):
+            for item in value:
+                check_locators(item)
+        if isinstance(value, dict):
+            if all(
+                k in value
+                for k in ("receipt", "rank", "window_sha256", "byte_range_utf8")
+            ):
+                raw = sources[value["receipt"]]["docs"][value["rank"] - 1][
+                    "snippet"
+                ].encode()
+                a, b = value["byte_range_utf8"]
+                require(
+                    sha(raw) == value["window_sha256"] and 0 <= a < b <= len(raw),
+                    "Invalid cited visible byte range",
+                )
+                raw[a:b].decode("utf8")
+            for item in value.values():
+                check_locators(item)
+
+    for note in ("first_pass.json", "case_reviews.json", "local_findings.json"):
+        if (P / note).is_file():
+            check_locators(read(P / note))
     key = (ROOT / "api.txt").read_bytes().strip()
     for name, raw in files.items():
         t = raw.decode("utf-8-sig").casefold()
