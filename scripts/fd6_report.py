@@ -136,6 +136,9 @@ def public_run(r, callrows):
             )
         ),
         "failed_operations": sum(not x["ok"] for x in r["ops"]),
+        "primitive_or_page_accesses": sum(x["accesses"] for x in r["ops"]),
+        "verified_source_ranges": sum(x["source_spans"] for x in r["ops"]),
+        "local_tool_seconds": round(sum(x["seconds"] for x in r["ops"]), 3),
         "router_invocations": len(r["routes"]),
         "router_actions": dict(Counter(i["action"] for i in r["routes"])),
         "denied_after_task_cap": len(r["denials"]),
@@ -190,14 +193,16 @@ def publish_assets():
 
 
 def generate():
-    from fd6_process_report import export
+    from fd6_process_report import export, public_operation
     from fd6_score import score
+    from fd6_visibility import audit
 
     if not (FD / "system/new_first_answers.json").exists():
         raise RuntimeError("Complete and seal first answers before report generation")
     for p in sorted((FD / "runs").glob("*.json")):
         if not (FD / "scoring" / (p.stem + ".verified.json")).exists():
             score(read(p))
+    audit()
     process_counts = export()
     all_calls = rows()
     all_runs = {
@@ -339,6 +344,10 @@ def generate():
                 for i in items
             ),
             "operations": sum(i["operations"] for i in items),
+            "primitive_or_page_accesses": sum(
+                i["primitive_or_page_accesses"] for i in items
+            ),
+            "failed_operations": sum(i["failed_operations"] for i in items),
             "seconds": round(sum(i["seconds"] for i in items), 3),
             "actor": sums(
                 [
@@ -371,7 +380,9 @@ def generate():
         for x in all_calls
     ]
     jsonl(R / "calls.redacted.jsonl", call_export)
-    operations = [read(p) for p in sorted((FD / "ops").glob("*.json"))]
+    operations = [
+        public_operation(read(p)) for p in sorted((FD / "ops").glob("*.json"))
+    ]
     jsonl(R / "tool_calls.redacted.jsonl", operations)
     phases = {
         k: sums([x for x in all_calls if x["phase"] == k])
