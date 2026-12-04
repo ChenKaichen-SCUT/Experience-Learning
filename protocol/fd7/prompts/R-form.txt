@@ -1,0 +1,10 @@
+{
+  "event_id": "observed event reference or null",
+  "observed": "observable fact",
+  "desired": "observable behavior to test",
+  "alternatives": ["plausible competing explanation"],
+  "hypothesis": "why this component might affect the behavior",
+  "scope": "fixed_input | future_generation | neither",
+  "effect_test": {"interface":"replay | source_tool | fresh_task | other", "target":"...", "prediction":"...", "refuter":"..."},
+  "changes": {"experience":"", "edits":[], "tools":[], "remove_tools":[], "workflow":null}
+}
