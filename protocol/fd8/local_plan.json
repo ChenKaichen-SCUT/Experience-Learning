@@ -1,0 +1,29 @@
+{
+  "cases": [
+    "F03",
+    "N01",
+    "T02",
+    "T05",
+    "T03",
+    "F02"
+  ],
+  "categories": {
+    "F03": "hidden_required",
+    "N01": "hidden_required",
+    "T02": "visible_required",
+    "T05": "hidden_required",
+    "T03": "partial_only",
+    "F02": "visible_required"
+  },
+  "arms": [
+    "H",
+    "G-B",
+    "G-D",
+    "G-R"
+  ],
+  "operations": 6,
+  "decisions": 6,
+  "no_new_search": true,
+  "bundle_trigger": "First hash-ranked failed natural invocation/feedback with same-tool blind non-oracle field coverage, plus a same-tool success; rerun each +-original frozen tool experience, max four.",
+  "utc": "2026-12-04T16:22:25.783798+00:00"
+}

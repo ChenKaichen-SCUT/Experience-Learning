@@ -1,0 +1,159 @@
+{
+  "phases": {
+    "local": {
+      "invocations": 1,
+      "wall_s": 180.865,
+      "peaks": {
+        "api": 4
+      },
+      "api_active_union_s": 176.47,
+      "api_slot_events": 106,
+      "search_active_s": 0,
+      "search_slot_events": 0,
+      "api_search_overlap_s": 0,
+      "grade_active_union_s": 0,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null
+    },
+    "grade-local": {
+      "invocations": 1,
+      "wall_s": 102.336,
+      "peaks": {
+        "grade": 2,
+        "api": 2
+      },
+      "api_active_union_s": 101.756,
+      "api_slot_events": 33,
+      "search_active_s": 0,
+      "search_slot_events": 0,
+      "api_search_overlap_s": 0,
+      "grade_active_union_s": 102.328,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null
+    },
+    "bundle": {
+      "invocations": 1,
+      "wall_s": 0.021,
+      "peaks": {},
+      "api_active_union_s": 0,
+      "api_slot_events": 0,
+      "search_active_s": 0,
+      "search_slot_events": 0,
+      "api_search_overlap_s": 0,
+      "grade_active_union_s": 0,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null
+    },
+    "grade-bundle": {
+      "invocations": 1,
+      "wall_s": 0.003,
+      "peaks": {},
+      "api_active_union_s": 0,
+      "api_slot_events": 0,
+      "search_active_s": 0,
+      "search_slot_events": 0,
+      "api_search_overlap_s": 0,
+      "grade_active_union_s": 0,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null
+    },
+    "core": {
+      "invocations": 1,
+      "wall_s": 6284.615,
+      "peaks": {
+        "search": 1,
+        "api": 4
+      },
+      "api_active_union_s": 2538.968,
+      "api_slot_events": 575,
+      "search_active_s": 5823.746,
+      "search_slot_events": 787,
+      "api_search_overlap_s": 2127.811,
+      "grade_active_union_s": 0,
+      "search_queue_p50_s": 14.8315,
+      "search_queue_p95_s": 22.2264
+    },
+    "gate": {
+      "invocations": 1,
+      "wall_s": 59.861,
+      "peaks": {
+        "grade": 2,
+        "api": 2
+      },
+      "api_active_union_s": 56.113,
+      "api_slot_events": 14,
+      "search_active_s": 0,
+      "search_slot_events": 0,
+      "api_search_overlap_s": 0,
+      "grade_active_union_s": 59.852,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null
+    },
+    "reserve": {
+      "invocations": 1,
+      "wall_s": 3388.671,
+      "peaks": {
+        "api": 4,
+        "search": 1
+      },
+      "api_active_union_s": 922.112,
+      "api_slot_events": 285,
+      "search_active_s": 3254.902,
+      "search_slot_events": 435,
+      "api_search_overlap_s": 843.138,
+      "grade_active_union_s": 0,
+      "search_queue_p50_s": 12.6761,
+      "search_queue_p95_s": 22.3936
+    },
+    "grade-core": {
+      "invocations": 1,
+      "wall_s": 187.982,
+      "peaks": {
+        "grade": 2,
+        "api": 2
+      },
+      "api_active_union_s": 187.247,
+      "api_slot_events": 42,
+      "search_active_s": 0,
+      "search_slot_events": 0,
+      "api_search_overlap_s": 0,
+      "grade_active_union_s": 187.972,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null
+    },
+    "grade-reserve": {
+      "invocations": 1,
+      "wall_s": 107.512,
+      "peaks": {
+        "grade": 2,
+        "api": 2
+      },
+      "api_active_union_s": 106.051,
+      "api_slot_events": 31,
+      "search_active_s": 0,
+      "search_slot_events": 0,
+      "api_search_overlap_s": 0,
+      "grade_active_union_s": 107.507,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null
+    }
+  },
+  "plan_freeze_to_last_provider_s": 10746.294,
+  "first_to_last_provider_s": 10352.585,
+  "phase_wall_union_s": 10311.864,
+  "model_peak": 4,
+  "search_peak": 1,
+  "grader_peak": 2,
+  "search_queue_p50_s": 14.6538,
+  "search_queue_p95_s": 22.2402,
+  "api_search_overlap_s": 2970.949,
+  "api_active_union_s": 4088.718,
+  "provider_seconds_summed_across_requests": 5430.828,
+  "search_active_s": 9078.648,
+  "search_slot_events": 1222,
+  "offline_native_tool_seconds_summed": 189.22,
+  "sum_native_read_seconds": 76.028,
+  "completed_fresh_branches_per_actor_phase_hour": 22.33,
+  "paid_serial_counterfactual": "not measured",
+  "clock": "API/search/grade event intervals are measured in coordinator monotonic time; start-to-end wall includes phase transitions. No summed request time claimed as wall."
+}

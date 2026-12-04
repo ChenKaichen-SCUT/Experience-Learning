@@ -1,0 +1,650 @@
+{
+  "V01": {
+    "intent_sha256": "a7e9c72187fc95739a898072594f6c433baabc3918e778d1d023bec3c37613da",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          89,
+          105
+        ],
+        "sha256": "8fcfa39bc1a763b9214768e22d6e9dd1d3a2346ad0db82bc2b8bb6cd35e949d1"
+      },
+      {
+        "from": "question",
+        "chars": [
+          271,
+          290
+        ],
+        "sha256": "fe72b980ecd21dd13d8e9e4c9ebb686e8ac647202e2abbb6c363b4778b4515e4"
+      },
+      {
+        "from": "question",
+        "chars": [
+          124,
+          133
+        ],
+        "sha256": "17c1532ca6cff8f6a3a8200028af6c2580bf37f39e10cb0966e8a573e3b24a1f"
+      }
+    ],
+    "documents": [
+      "224bd029e3a56854b44aba93975104bff771db9196b2ec793a7acbf2f072df15"
+    ]
+  },
+  "V03": {
+    "intent_sha256": "fb0ec35619d56531a24da7f0f6518a792ae957d0b6e4f490d8c511c7a3a110f0",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          390,
+          394
+        ],
+        "sha256": "35319a420294ee17f6cf3eacb765440aeb5927027c49090f7a492c94d8224a63"
+      },
+      {
+        "from": "question",
+        "chars": [
+          661,
+          668
+        ],
+        "sha256": "2ef44e6786f5d1754aea81e010387dd4025c3f3d97a170069ab1ee6e31b5aaf5"
+      },
+      {
+        "from": "question",
+        "chars": [
+          339,
+          346
+        ],
+        "sha256": "0fcd568a5cb9bdb4677b69354b11ee415af8f784519cff3da49a26f84eaee7f2"
+      }
+    ],
+    "documents": [
+      "a4a818269d8b3fc7dd0a011cde5764b24a8e1fc3494911e1cbc1b0a54162d233"
+    ]
+  },
+  "V04": {
+    "intent_sha256": "2c9abc2dfbdf24e20ef1e91388189d81272b576eccc6644d74c6b7c4a74c038f",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          120,
+          128
+        ],
+        "sha256": "1ca7aaa322fbe8cd8619d8815b681f67b675dc7fbe826660444301fc591a9579"
+      },
+      {
+        "from": "question",
+        "chars": [
+          162,
+          175
+        ],
+        "sha256": "40d7d0d44f6d9bf628cddb64b3d5d8bc5b9503757767c13e3ab4be41efd787aa"
+      },
+      {
+        "from": "question",
+        "chars": [
+          31,
+          40
+        ],
+        "sha256": "b04e5ea201bb040cae53f693f6a38a3e00b62da6039ca248fecd59b7fc842894"
+      }
+    ],
+    "documents": [
+      "567ffeaf1ed277dc92153ad6324038aaad707450515437fdb5cad357cff9b1fd"
+    ]
+  },
+  "T01": {
+    "intent_sha256": "5ba07ec713c54ac56d695bdc6d8b7ed8c62af370a2fb6181aca58a788b2846bf",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          12,
+          20
+        ],
+        "sha256": "8c7f09bed53eb99faaf8ae1c9e496a3474f8574528755d58f1f394d9bb39d62d"
+      },
+      {
+        "from": "question",
+        "chars": [
+          83,
+          95
+        ],
+        "sha256": "4f654f6396e90d4d483d630e43874dd983cb715cc7c349ee368fb5af26a3ec97"
+      },
+      {
+        "from": "question",
+        "chars": [
+          194,
+          204
+        ],
+        "sha256": "d5e67d37d86ad8737a0a6dd21d345a813cccf271144d90614ebb2be39e900fc8"
+      }
+    ],
+    "documents": [
+      "6201c3dbd6226102b3356d6bfd0f47669f5d3d91949cf823aa1774b6629b136e"
+    ]
+  },
+  "T02": {
+    "intent_sha256": "7591910396ffd51545f33b78e0cf7f0f99297a2a960083762a6619c0541261d1",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          460,
+          464
+        ],
+        "sha256": "773106703bdaada919e4866eba845ff5f6eb90d623e2a9dca7fc5b30fe5bc341"
+      },
+      {
+        "from": "question",
+        "chars": [
+          506,
+          512
+        ],
+        "sha256": "c97ace4c8fef2cee8fa0f3c9f52aab18dbd4f42438afe362ffb8f75ce4c04b84"
+      },
+      {
+        "from": "question",
+        "chars": [
+          398,
+          405
+        ],
+        "sha256": "c3a64834115b092efd4249d0d48d9b7019caf4e0c6043dea1f3d47b3d93d58f3"
+      }
+    ],
+    "documents": [
+      "e0bee252b5f7970587daa7ce2594ee363c91afacb8733726bd4b8c21aabc59eb",
+      "bc86ec3b28a2bf8fee5e15bbb1900ee594273dfeaf9188c7bec2934a739f6285"
+    ]
+  },
+  "T03": {
+    "intent_sha256": "fd7c40bcca08558b5753db0080dccc4025f7a8652a802cdf056873e9ec40d1fb",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          203,
+          221
+        ],
+        "sha256": "e021517621280dfd4e3d30efaeca24b90047034f976a3aba238b85b5769c0a63"
+      },
+      {
+        "from": "question",
+        "chars": [
+          41,
+          51
+        ],
+        "sha256": "1781d1246678c4786c3d67ca8c31373321ad6510e722e43d86bfe7e05d484b3f"
+      },
+      {
+        "from": "question",
+        "chars": [
+          148,
+          163
+        ],
+        "sha256": "579dd52d6c694616836d55fa89ad99a5374e2d705ce547a84d5b34c76f92683c"
+      }
+    ],
+    "documents": [
+      "222519c53ec81f5500e3919bc94f6ef88843c0cf8f0a1ffb58fb20f51682b939",
+      "890451207c2a8007b8d1de45d7d0d97a573580ecba6543a0bdada29f570628f5"
+    ]
+  },
+  "T04": {
+    "intent_sha256": "bfcb6ace7523ad64a92b424a8915df4b3c9a76e8a55cacd2fcc6961ea83f0413",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          154,
+          164
+        ],
+        "sha256": "b7b853598fcc9595a977e24b8fa123e164d52f46634307c6fe6fc7b88193d379"
+      },
+      {
+        "from": "question",
+        "chars": [
+          2,
+          9
+        ],
+        "sha256": "110599ccb008c6746985524be4ba99ff588fed6bc5c4d65d2a15b6a92eda16a7"
+      },
+      {
+        "from": "question",
+        "chars": [
+          358,
+          366
+        ],
+        "sha256": "7bcde334bfa6108f0f9d3ce6aba0020c71400e89e7760332bc9f6218c2346e2c"
+      }
+    ],
+    "documents": [
+      "6d722a3183ecbe8bc53beb7391223d45beee1287a38e56c5349dc545adafbb95"
+    ]
+  },
+  "T05": {
+    "intent_sha256": "ab36999361411e7f133bf9085943d730c629868e5dd7a22f148d7b284283f451",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          712,
+          719
+        ],
+        "sha256": "33fbcd8470eae125a265eb3f4375137f38ea4dc42f75ac09594bfe1a1c951af6"
+      },
+      {
+        "from": "question",
+        "chars": [
+          652,
+          658
+        ],
+        "sha256": "d64debd942d7dc26a851231583b1721f43ea936fa41932b6dad7556e5f8cd24a"
+      },
+      {
+        "from": "question",
+        "chars": [
+          379,
+          388
+        ],
+        "sha256": "02540942346fdfbf21a94f8b823af2ae315f20cb71721c2cc6e205097d560840"
+      }
+    ],
+    "documents": [
+      "0a0f79e8ad63ded944aff758467a5e64c466b1759f4a0550af88436057777adb"
+    ]
+  },
+  "T06": {
+    "intent_sha256": "1028eaed7896b6fcf8ffb7e69223ae40b4b7a6ed0024d05bdfe3ef5b8c20f28f",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          145,
+          153
+        ],
+        "sha256": "cc8321d6375c494d043fdd0260f21bc0ec51dacc9f6abb7f909cdcd3041b78bf"
+      },
+      {
+        "from": "question",
+        "chars": [
+          378,
+          394
+        ],
+        "sha256": "5035d33803a599596eca6113df76467ca1d7de7f97de3eea5713f8181992eacb"
+      },
+      {
+        "from": "question",
+        "chars": [
+          299,
+          307
+        ],
+        "sha256": "b77e03c668b898d943e1b786c96df5da5622a19789fb1d6b62bed2f9df5490d5"
+      }
+    ],
+    "documents": [
+      "8e2185b3e56f12203c5f5e9be67cff5a490795810c7ee7eb4397818d922f92e4"
+    ]
+  },
+  "T07": {
+    "intent_sha256": "b953792eac82328854689f399c839cfc34db4909e93564f30d91c7b1a6ca52fa",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          433,
+          445
+        ],
+        "sha256": "c1f222029fdcd9e26a7626cfa572a83e104a6552ab2fe6dedbc9ad919188a8fd"
+      },
+      {
+        "from": "question",
+        "chars": [
+          548,
+          558
+        ],
+        "sha256": "8975c9b4ea061e5476c799fb8d73c74d29cf079720ecc4b921f1dc47776f4d17"
+      },
+      {
+        "from": "question",
+        "chars": [
+          562,
+          571
+        ],
+        "sha256": "031dde3d72ad5d44a6eedab2b0a72578122679184eaa4a5084a3fc1cff25fcd2"
+      }
+    ],
+    "documents": [
+      "c93b889edafa13123fabfabdb8fc7579b65b7efabd6d0bfd5500f76c909b688b",
+      "d2580b1a81fe476e394751a03439ec6fac60c5efb1100b58f4815ea12ab739e2"
+    ]
+  },
+  "F01": {
+    "intent_sha256": "f8046d517d5fe677f98f180a7eb58cb5731f92a3be5038ab0a13016e4dce4172",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          390,
+          396
+        ],
+        "sha256": "845e91831319e89c4d656bdb80c278ac09a7230d61e5dfd2e1b1fbb436ac8917"
+      },
+      {
+        "from": "question",
+        "chars": [
+          460,
+          477
+        ],
+        "sha256": "2a7e6742d4baebe8062356f3a91a21e66e90a273d69842cfe8f32a3f25136639"
+      },
+      {
+        "from": "question",
+        "chars": [
+          290,
+          294
+        ],
+        "sha256": "d0ab864a17dbd8a07dda05a58ac74d4894b7effa8e1c5152d71adf8b1fcc24d9"
+      }
+    ],
+    "documents": [
+      "428d9fa00a7d3f733a3f12ae80e90716c54bf574ad01fe765e6f9c875bccbf03"
+    ]
+  },
+  "F02": {
+    "intent_sha256": "dd6fd92b9c95928d71b04340e2283e11b795567a2b2f5a7cee061f61e4d5a5fe",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          568,
+          577
+        ],
+        "sha256": "462b641b205469ea29a796f63cc6f048213bf7b46d3627526f811a850fbe8035"
+      },
+      {
+        "from": "question",
+        "chars": [
+          6,
+          12
+        ],
+        "sha256": "2863229379aa76de93620451ec65b270760a0b41971bad0d1c74f340f1cb4786"
+      },
+      {
+        "from": "question",
+        "chars": [
+          388,
+          395
+        ],
+        "sha256": "3ec7e6111cd62b68099dc623aea2cf3c69038529ce07617bfb3c143f2fe9e103"
+      }
+    ],
+    "documents": [
+      "3b7413d01e993af4dff2a7b162a4419d00e901f08a5632ee998ac565d79727e3",
+      "08fbe660bbe054a1e2769de93df1676ec1f637f68db15eaf91973dd2e72bf949"
+    ]
+  },
+  "F03": {
+    "intent_sha256": "a6870b8cdfd0f0369019ff94e7c68db42265c553999563b567bfd2aa1156ebd0",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          614,
+          626
+        ],
+        "sha256": "f3783dcc19e9b6617b74998cbca3d1dabba4f04a48baab39d39975416dede204"
+      },
+      {
+        "from": "question",
+        "chars": [
+          566,
+          580
+        ],
+        "sha256": "5fca5f0c3f7f3eda6daf7c85a34d21e4f5d13fc0fa3188472d69269da6082756"
+      },
+      {
+        "from": "question",
+        "chars": [
+          476,
+          495
+        ],
+        "sha256": "f4029b9a8ecbf39eab96277dba86076ca13dfa45aa2055297f758c5a53eaf910"
+      }
+    ],
+    "documents": [
+      "94d55dccceed5b57f2b3cff0a42107821036122741d6539bc53a9c7709e0ef71",
+      "eee494eda027d72c436553fa8464d10dc830b4a1a8f2272dccb2662f7f17f1d1"
+    ]
+  },
+  "F04": {
+    "intent_sha256": "ebca6284bd2ec19f7821a5082c1dff58378861e484a886f5bdae5deb4a1e5584",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          588,
+          594
+        ],
+        "sha256": "815fbec040e347c18722eb2547fb73f896e263a43b43db9eb390cd3b764a7ece"
+      },
+      {
+        "from": "question",
+        "chars": [
+          65,
+          76
+        ],
+        "sha256": "4721819b2bf3e332787f1f24ae4ac77237e6cae3df24427ee3a7acdcd808fe23"
+      },
+      {
+        "from": "question",
+        "chars": [
+          308,
+          321
+        ],
+        "sha256": "e5e88b0370b8548d31574a8211639483e21152a0183d3bd0983de6d9c34ea7f5"
+      }
+    ],
+    "documents": [
+      "7060ad95de825c0a2cf322090269b21421eed095cbb234cbe088431145f57142"
+    ]
+  },
+  "F05": {
+    "intent_sha256": "9c7c53abd3de6f778dd879f7bcda8909fbc35c55d10a6a6fe81f71517f161bb9",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          540,
+          555
+        ],
+        "sha256": "18dec0e1a7ab831c50b1fbad7b1aee4ecbb47a75f5aa444f8eece33f401b7a28"
+      },
+      {
+        "from": "question",
+        "chars": [
+          101,
+          111
+        ],
+        "sha256": "adba6c0ec8a8d89efb03de642427a09302fa4f7474989ecf33fd545a30d2ff5b"
+      },
+      {
+        "from": "question",
+        "chars": [
+          192,
+          195
+        ],
+        "sha256": "c7a4a8cb4d42e07517044d9026bd94316b9c6b0b8a3947c1f07a6ce9436cae7d"
+      }
+    ],
+    "documents": [
+      "6eaf3a91c091f8b4300e032fc000e4cd443fb23d6a437eea442998a59ebf94ef"
+    ]
+  },
+  "F06": {
+    "intent_sha256": "3bc712ebaa9c12807e1181b69a775aab0bd04d9b6f65fc6e66dbe8372ec0a989",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          463,
+          476
+        ],
+        "sha256": "a33ba161ede2742593aa605806aab8947a5059456f45a8fe3871a870bc352faa"
+      },
+      {
+        "from": "question",
+        "chars": [
+          421,
+          426
+        ],
+        "sha256": "d6e21286621a8586f7e54720ab5a39c93acc2f4b8fba7a16ec1c24d69a08c613"
+      },
+      {
+        "from": "question",
+        "chars": [
+          583,
+          602
+        ],
+        "sha256": "1f41cb6c66d88c037625040c83619b0d3da39488991a2abc7330bdd66d906cfc"
+      }
+    ],
+    "documents": [
+      "7d8003d2750d9a5b9130d308270620246437b50594c7c79836b2d5af39a63743",
+      "4d72f91e1fcc89335f9586bad2c4465e420ec16f76fe635147dc2891cbf0aa52"
+    ]
+  },
+  "N01": {
+    "intent_sha256": "5c14af8f222723a6bb92c04f63429b94cb83452009b8b70b0baf0983c3e47c13",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          453,
+          463
+        ],
+        "sha256": "d3bdb4c150a3ebcab55603d3dd726260f9b6a8b53f143aae934027b50772426c"
+      },
+      {
+        "from": "question",
+        "chars": [
+          401,
+          407
+        ],
+        "sha256": "cf0622ef2a661cd2f11b0b644e40e4e00eb962918424a8c8ba53842fdf290235"
+      },
+      {
+        "from": "question",
+        "chars": [
+          389,
+          392
+        ],
+        "sha256": "013f54400c82da08037759ada907a8b864e97de81c088a182062c4b5622fd2ab"
+      }
+    ],
+    "documents": [
+      "8acac0efc3687e0e62d62158d0722734560718e322d67ffeb55fbd2b0f6ace27",
+      "dc15ca5d5067e8302169a4d5ba5dc6b2a019a697dbe4114d497394639e53bbdf"
+    ]
+  },
+  "N02": {
+    "intent_sha256": "65789b339e1865cfeb67dbd41105a6f7d59d98528d1f1ffe2fd7eeca4c905a41",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          698,
+          709
+        ],
+        "sha256": "4970314a683019f678cf4391d95081d07b83bb1a98cecda1573f08774914e8e6"
+      },
+      {
+        "from": "question",
+        "chars": [
+          550,
+          557
+        ],
+        "sha256": "8bbae3d5ff44cc81c43e376744493f6d515b558df33f62bd26c679dd6bc6bc6e"
+      },
+      {
+        "from": "question",
+        "chars": [
+          600,
+          604
+        ],
+        "sha256": "4b168d88dc872a7753c2bc35b36a2d4249487af55baf78f247f38cae2fe962da"
+      }
+    ],
+    "documents": [
+      "af7e916d230583058c935232dccf78d8198970613cde9fe62b1440c48412e1c7"
+    ]
+  },
+  "N03": {
+    "intent_sha256": "66f2b671dfde8386e53197520c3bcdd5eadad74f206e59a212d752195d8f4059",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          40,
+          49
+        ],
+        "sha256": "f2e40fc1edb72ee9ed58fd7076934ed03eefc0116b9d90b32c0bcf381b2e788f"
+      },
+      {
+        "from": "question",
+        "chars": [
+          516,
+          526
+        ],
+        "sha256": "492f0278e5832fed6f9d79b544f464e0b6e6f7cc8742b4a51c471e6352053aec"
+      },
+      {
+        "from": "question",
+        "chars": [
+          253,
+          262
+        ],
+        "sha256": "2dbb3e9cd101a6773f8e1a3eb64e81253b911a5ef09c6d480f6c8cdcfb107c3e"
+      }
+    ],
+    "documents": [
+      "ff53e168f28a92c71d0d30894ace1c94a6bd1f9982a4d4af18e0aa14c7b7b193",
+      "4ff0229d1ad50d0bec8ada4ad3771788ddaf30d9464d1954d9c424c0b5d5f22e"
+    ]
+  },
+  "N04": {
+    "intent_sha256": "086fdd4c4427d70ea86416b54169e745b00a2094a704c758e92e2926b4fccdd1",
+    "clues": [
+      {
+        "from": "question",
+        "chars": [
+          415,
+          419
+        ],
+        "sha256": "a892fec0a7ca63b4b442f3e126bec5825870993f5188062d019ef70348fb12a3"
+      },
+      {
+        "from": "question",
+        "chars": [
+          202,
+          210
+        ],
+        "sha256": "3888cb1475411bbfc0aee7b4453840175d1e7661a2318b82bb0324e7ffce4750"
+      },
+      {
+        "from": "question",
+        "chars": [
+          306,
+          318
+        ],
+        "sha256": "0ec5846a63a50319ef10d8f5a6a03189bbababfa07d9656dfa6c6dcea5eea236"
+      }
+    ],
+    "documents": [
+      "24391d3047d0aabf2cd51634b9013c34521204f0c8720b606e2a63d12ea916f5"
+    ]
+  }
+}

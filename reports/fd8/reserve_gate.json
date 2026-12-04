@@ -1,0 +1,66 @@
+{
+  "open": true,
+  "input_arms": [
+    "O"
+  ],
+  "rows": [
+    {
+      "case": "U01",
+      "status": "already_visible",
+      "correct": true,
+      "source": "certified_O_window"
+    },
+    {
+      "case": "U02",
+      "status": "unknown",
+      "correct": false,
+      "seen_docs": 87,
+      "reason": "no_certifiable_literal_candidate"
+    },
+    {
+      "case": "U03",
+      "status": "already_visible",
+      "correct": true,
+      "source": "certified_O_window"
+    },
+    {
+      "case": "U04",
+      "status": "unknown",
+      "correct": false,
+      "seen_docs": 68,
+      "reviewed_candidate_spans": 2
+    },
+    {
+      "case": "U05",
+      "status": "already_visible",
+      "correct": true,
+      "source": "certified_O_window"
+    },
+    {
+      "case": "U06",
+      "status": "already_visible",
+      "correct": true,
+      "source": "certified_O_window"
+    },
+    {
+      "case": "U07",
+      "status": "hidden",
+      "correct": false,
+      "seen_docs": 85,
+      "reviewed_candidate_spans": 2,
+      "doc_sha256": "ddf51ca263ae7941bbcc68695e1aae6bc91f8627780ae32aab2310e6509b35f2",
+      "source_chars": [
+        2888,
+        2978
+      ],
+      "quote_sha256": "72c0076c16af1e4d4265c56539434276ad5f168cf47cbef8abab827fc67bd7f8"
+    },
+    {
+      "case": "U08",
+      "status": "already_visible",
+      "correct": true,
+      "source": "certified_O_window"
+    }
+  ],
+  "utc": "2026-12-04T18:19:54.905798+00:00"
+}

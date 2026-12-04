@@ -1,0 +1,230 @@
+{
+  "V01": {
+    "primary_docs": [
+      "224bd029e3a56854b44aba93975104bff771db9196b2ec793a7acbf2f072df15"
+    ],
+    "review_docs": [
+      "224bd029e3a56854b44aba93975104bff771db9196b2ec793a7acbf2f072df15",
+      "d6f55ba55fef1d6ae2b19ab6300f93c2dbaeea57ccedf079f22584c75bd0fb2d",
+      "a3d8fe2c8188fcd8e3bcaab9f7a4e304f85e38b53c2df6e19a3d8854a9ea3d59"
+    ],
+    "prior_anchor_used": false
+  },
+  "V03": {
+    "primary_docs": [
+      "a4a818269d8b3fc7dd0a011cde5764b24a8e1fc3494911e1cbc1b0a54162d233"
+    ],
+    "review_docs": [
+      "a4a818269d8b3fc7dd0a011cde5764b24a8e1fc3494911e1cbc1b0a54162d233",
+      "37163d78a671ca35f3759c91a565b83795d50751f047c06b8b1b922dc13f39c4",
+      "3a7ce625b5fa4f2d68855941278084d1573bd8b5f335c29c8eb9e0ba7709c672"
+    ],
+    "prior_anchor_used": false
+  },
+  "V04": {
+    "primary_docs": [
+      "567ffeaf1ed277dc92153ad6324038aaad707450515437fdb5cad357cff9b1fd"
+    ],
+    "review_docs": [
+      "567ffeaf1ed277dc92153ad6324038aaad707450515437fdb5cad357cff9b1fd",
+      "222d3d0ef5ab65a0df7dbdc4782974b53e59568d37014054b297db94b72001a2",
+      "99f846b2db475c941571568e1f061c24b508d1d8ce8b222f37372d7e382a18a6"
+    ],
+    "prior_anchor_used": false
+  },
+  "T01": {
+    "primary_docs": [
+      "6201c3dbd6226102b3356d6bfd0f47669f5d3d91949cf823aa1774b6629b136e"
+    ],
+    "review_docs": [
+      "6201c3dbd6226102b3356d6bfd0f47669f5d3d91949cf823aa1774b6629b136e",
+      "e99c11f39ff71e86e972cb5c1656e8f87260975d4a87385543043b5ee909b37c",
+      "611f68a93822eb9b101b887a4aa1195c7e1fa4c19160d97ed3690091dd8fbdc6"
+    ],
+    "prior_anchor_used": false
+  },
+  "T02": {
+    "primary_docs": [
+      "e0bee252b5f7970587daa7ce2594ee363c91afacb8733726bd4b8c21aabc59eb",
+      "bc86ec3b28a2bf8fee5e15bbb1900ee594273dfeaf9188c7bec2934a739f6285"
+    ],
+    "review_docs": [
+      "e0bee252b5f7970587daa7ce2594ee363c91afacb8733726bd4b8c21aabc59eb",
+      "bc86ec3b28a2bf8fee5e15bbb1900ee594273dfeaf9188c7bec2934a739f6285",
+      "0c0d1ddaebc1b97f99ba3cf0d0ab92d745dc0cf4462d875c199fdecabce11308"
+    ],
+    "prior_anchor_used": true
+  },
+  "T03": {
+    "primary_docs": [
+      "222519c53ec81f5500e3919bc94f6ef88843c0cf8f0a1ffb58fb20f51682b939",
+      "890451207c2a8007b8d1de45d7d0d97a573580ecba6543a0bdada29f570628f5"
+    ],
+    "review_docs": [
+      "222519c53ec81f5500e3919bc94f6ef88843c0cf8f0a1ffb58fb20f51682b939",
+      "890451207c2a8007b8d1de45d7d0d97a573580ecba6543a0bdada29f570628f5",
+      "8be83acdd327eb792bb7a0760360476cc1d8b7584d0794cfb603d7f2195a1db0"
+    ],
+    "prior_anchor_used": false
+  },
+  "T04": {
+    "primary_docs": [
+      "6d722a3183ecbe8bc53beb7391223d45beee1287a38e56c5349dc545adafbb95"
+    ],
+    "review_docs": [
+      "6d722a3183ecbe8bc53beb7391223d45beee1287a38e56c5349dc545adafbb95",
+      "1efe28cbcea6aa151a6f3a9981b2ff0675450f7ee4ffbb25e43146a39a385356",
+      "d8846f5dba65beee64e54b5e7ae29e864dc46ed3089eb4cd0e2d52b844170339"
+    ],
+    "prior_anchor_used": false
+  },
+  "T05": {
+    "primary_docs": [
+      "0a0f79e8ad63ded944aff758467a5e64c466b1759f4a0550af88436057777adb"
+    ],
+    "review_docs": [
+      "0a0f79e8ad63ded944aff758467a5e64c466b1759f4a0550af88436057777adb",
+      "d68df0109e7c1c8b4ccd34bba797c123a2cff0e9148a1ecb601e8dafecd01db8",
+      "5ace94ad26eb014ed9591cc0e4a73fa5b1fcafb5daa8276ff7134fbca305ca52"
+    ],
+    "prior_anchor_used": false
+  },
+  "T06": {
+    "primary_docs": [
+      "8e2185b3e56f12203c5f5e9be67cff5a490795810c7ee7eb4397818d922f92e4"
+    ],
+    "review_docs": [
+      "8e2185b3e56f12203c5f5e9be67cff5a490795810c7ee7eb4397818d922f92e4",
+      "9afdb5e816405dc1ed037f4cfd6794af55b5f040877e4c5cb6c585440969aba5",
+      "5e663f2878570810cfc07b685eb4689372dc8fe1a9ee7744f94e6d6e57392961"
+    ],
+    "prior_anchor_used": false
+  },
+  "T07": {
+    "primary_docs": [
+      "c93b889edafa13123fabfabdb8fc7579b65b7efabd6d0bfd5500f76c909b688b",
+      "d2580b1a81fe476e394751a03439ec6fac60c5efb1100b58f4815ea12ab739e2"
+    ],
+    "review_docs": [
+      "c93b889edafa13123fabfabdb8fc7579b65b7efabd6d0bfd5500f76c909b688b",
+      "d2580b1a81fe476e394751a03439ec6fac60c5efb1100b58f4815ea12ab739e2",
+      "bf972b9b0fe342772a2a3b286ff3e76bbc30c3ee2f15785a4d3d46086bc29ffc"
+    ],
+    "prior_anchor_used": true
+  },
+  "F01": {
+    "primary_docs": [
+      "428d9fa00a7d3f733a3f12ae80e90716c54bf574ad01fe765e6f9c875bccbf03"
+    ],
+    "review_docs": [
+      "428d9fa00a7d3f733a3f12ae80e90716c54bf574ad01fe765e6f9c875bccbf03",
+      "5d03afa842f817610852d3df2a4bc6b13446bfbc018b528dbbaba14e21dd868e",
+      "aa2060326a90e0dd85b587a8ed18778987164215736ffc34a221d42615512d15"
+    ],
+    "prior_anchor_used": false
+  },
+  "F02": {
+    "primary_docs": [
+      "3b7413d01e993af4dff2a7b162a4419d00e901f08a5632ee998ac565d79727e3",
+      "08fbe660bbe054a1e2769de93df1676ec1f637f68db15eaf91973dd2e72bf949"
+    ],
+    "review_docs": [
+      "3b7413d01e993af4dff2a7b162a4419d00e901f08a5632ee998ac565d79727e3",
+      "08fbe660bbe054a1e2769de93df1676ec1f637f68db15eaf91973dd2e72bf949",
+      "87945c7597fd6aa97c37dc18b5c77070c0db850bae7a80524a7992b055666e5a"
+    ],
+    "prior_anchor_used": true
+  },
+  "F03": {
+    "primary_docs": [
+      "94d55dccceed5b57f2b3cff0a42107821036122741d6539bc53a9c7709e0ef71",
+      "eee494eda027d72c436553fa8464d10dc830b4a1a8f2272dccb2662f7f17f1d1"
+    ],
+    "review_docs": [
+      "94d55dccceed5b57f2b3cff0a42107821036122741d6539bc53a9c7709e0ef71",
+      "eee494eda027d72c436553fa8464d10dc830b4a1a8f2272dccb2662f7f17f1d1",
+      "aa60985e083b48c0763e23a260b68ea73ea58b539c9e52986caa77545e2952d1"
+    ],
+    "prior_anchor_used": true
+  },
+  "F04": {
+    "primary_docs": [
+      "7060ad95de825c0a2cf322090269b21421eed095cbb234cbe088431145f57142"
+    ],
+    "review_docs": [
+      "7060ad95de825c0a2cf322090269b21421eed095cbb234cbe088431145f57142",
+      "6f623c356974962ae0331adaebdbd8ccf99d562999ba08494ee4621804df83ef",
+      "d49e6180a8fa03c2dbab0d256d3a5da9645fa66517abafce251938b918a5aff0"
+    ],
+    "prior_anchor_used": false
+  },
+  "F05": {
+    "primary_docs": [
+      "6eaf3a91c091f8b4300e032fc000e4cd443fb23d6a437eea442998a59ebf94ef"
+    ],
+    "review_docs": [
+      "6eaf3a91c091f8b4300e032fc000e4cd443fb23d6a437eea442998a59ebf94ef",
+      "7f0adc4a1fe9fbc2051fed3fcf0cd8e7d63ec5fb2b9c951f65a4595924cca98e",
+      "f2c8aff5a89ffea82a9ba838bf8c64a1184eefd07e9f67fb72fb1ed9bd33fc74"
+    ],
+    "prior_anchor_used": false
+  },
+  "F06": {
+    "primary_docs": [
+      "7d8003d2750d9a5b9130d308270620246437b50594c7c79836b2d5af39a63743",
+      "4d72f91e1fcc89335f9586bad2c4465e420ec16f76fe635147dc2891cbf0aa52"
+    ],
+    "review_docs": [
+      "7d8003d2750d9a5b9130d308270620246437b50594c7c79836b2d5af39a63743",
+      "4d72f91e1fcc89335f9586bad2c4465e420ec16f76fe635147dc2891cbf0aa52",
+      "7244c34c9830c85aeb9e4e40bc7a1c2b1480f78266c57a634adae754bdeba95e"
+    ],
+    "prior_anchor_used": true
+  },
+  "N01": {
+    "primary_docs": [
+      "8acac0efc3687e0e62d62158d0722734560718e322d67ffeb55fbd2b0f6ace27",
+      "dc15ca5d5067e8302169a4d5ba5dc6b2a019a697dbe4114d497394639e53bbdf"
+    ],
+    "review_docs": [
+      "8acac0efc3687e0e62d62158d0722734560718e322d67ffeb55fbd2b0f6ace27",
+      "dc15ca5d5067e8302169a4d5ba5dc6b2a019a697dbe4114d497394639e53bbdf",
+      "79644cfb913c55da71fb7bd7b73c0f37094eae8f60a2b8b929ceb34d499ee5cf"
+    ],
+    "prior_anchor_used": true
+  },
+  "N02": {
+    "primary_docs": [
+      "af7e916d230583058c935232dccf78d8198970613cde9fe62b1440c48412e1c7"
+    ],
+    "review_docs": [
+      "af7e916d230583058c935232dccf78d8198970613cde9fe62b1440c48412e1c7",
+      "3a68072546b9ecc8c40a5f43340959565cf1b4bdf4edf543b64414e0d7cb54b8",
+      "85dce5a50cbbc98f6e957066d4c43edadff29546fa0e4adcd1a311b59c4f8bfe"
+    ],
+    "prior_anchor_used": false
+  },
+  "N03": {
+    "primary_docs": [
+      "ff53e168f28a92c71d0d30894ace1c94a6bd1f9982a4d4af18e0aa14c7b7b193",
+      "4ff0229d1ad50d0bec8ada4ad3771788ddaf30d9464d1954d9c424c0b5d5f22e"
+    ],
+    "review_docs": [
+      "ff53e168f28a92c71d0d30894ace1c94a6bd1f9982a4d4af18e0aa14c7b7b193",
+      "4ff0229d1ad50d0bec8ada4ad3771788ddaf30d9464d1954d9c424c0b5d5f22e",
+      "216ea7023ae9b7d87da6c3acc7909b472920596bc0db3fd4a6dd36c20f40477a"
+    ],
+    "prior_anchor_used": false
+  },
+  "N04": {
+    "primary_docs": [
+      "24391d3047d0aabf2cd51634b9013c34521204f0c8720b606e2a63d12ea916f5"
+    ],
+    "review_docs": [
+      "24391d3047d0aabf2cd51634b9013c34521204f0c8720b606e2a63d12ea916f5",
+      "b105504854be1ff755b8d6ba29557ed6039f09d68a529743bbfee8d61b787e2d",
+      "00afd5694ac5441696a9cd40ba8a45b6c561c9582a9f60662e045c6de7dbbede"
+    ],
+    "prior_anchor_used": false
+  }
+}

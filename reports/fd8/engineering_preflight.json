@@ -1,0 +1,83 @@
+{
+  "base": "9bbf19ef257aeae3743d6ccd3c426b8c0199e2b9",
+  "resource_count": 29,
+  "manual_bytes": 37951,
+  "frozen_asset_implementations": 6,
+  "provider": {
+    "model": "deepseek-flash",
+    "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "json": true,
+    "roundtrip": true,
+    "utc": "2026-12-04T16:29:00.781727+00:00"
+  },
+  "common_router_guards": 24,
+  "guards_equal_reference": true,
+  "old_framework_unit_tests": 12,
+  "post_collection_offline_regression": {
+    "passed": [
+      "test_arm_registration_and_same_batch_denials",
+      "test_seen_permissions_regex_unicode_and_ipc",
+      "test_archived_replay_and_blind_barrier",
+      "test_budgets_and_equal_payload_only_offline",
+      "test_common_router_and_matched_ids",
+      "test_frozen_assets_and_distinct_same_name_tools",
+      "test_selection_scope_and_order",
+      "test_an_echoed_keyword_is_not_source_evidence",
+      "test_o_only_gate_with_unknowns",
+      "test_scorability_and_preregistered_denominators",
+      "test_small_paired_interval_includes_uncertainty_when_all_tied",
+      "test_union_does_not_double_count_parallel_time"
+    ],
+    "count": 12,
+    "scope": "seven FD8 native/engineering guards and five offline analysis checks",
+    "paid_calls": 0
+  },
+  "historical_release_recheck": {
+    "fd5": {
+      "commit": "40b23489898e03b6df59c29984cdb2f028b59454",
+      "public_blobs_checked": 59
+    },
+    "fd6": {
+      "commit": "3a2d311e118311deb076f0d84986830ec26018c5",
+      "public_blobs_checked": 86
+    },
+    "fd7": {
+      "commit": "c0742bb6e326976e1e8b40cc70e7d954ea0f67d9",
+      "public_blobs_checked": 113
+    }
+  },
+  "fd8_before_generation_tests": {
+    "passed": true,
+    "tests": 7,
+    "seconds": 5.908,
+    "paid_requests": 0
+  },
+  "sandbox": {
+    "platform": {
+      "uid": 65534,
+      "external_route": false,
+      "root_read_only": true,
+      "no_capabilities": true,
+      "secret_present": false,
+      "host_mount_present": false
+    },
+    "image": "sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1",
+    "seen_read": true,
+    "unseen_denied": true,
+    "host_mounts": 0
+  },
+  "scalar_calibration": {
+    "schema": "8b0d1a8f1d6d812739c87730c4b5b8081651fef60783bdba3c062337d84546bb",
+    "matches": 5,
+    "max_score_difference": 0.0,
+    "wire_sha256": "1d42bd7d1e7b2c20041ab15da78958c267440176c3a565aca13f2db76fcb9e2a",
+    "batch": 1
+  },
+  "actor_engine": {
+    "fd8_runner.py": "0417da2bfa609241b933238008c1f25c3d4599c5012187cff87ca9a845436afd",
+    "fd8.py": "a6bc8054690313afe1f07b54b9609e4ac52f5cb0d51ed28f7d86138929b1b39e",
+    "fd8_common.py": "8b0669f2111ca92554c27047bdf809a501c09e0fed6fe3e6a3912888136a4abf",
+    "overlay": "ab6e0a224601ab434ed72231933b11d4f76149b10299b6035f400522c5fae975"
+  },
+  "frozen_bases": "9bbf19ef257aeae3743d6ccd3c426b8c0199e2b9"
+}

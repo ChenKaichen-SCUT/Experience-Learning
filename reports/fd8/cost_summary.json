@@ -1,0 +1,285 @@
+{
+  "total": {
+    "requests": 1086,
+    "settled_ok": 1086,
+    "statuses": {
+      "ok": 1086
+    },
+    "usd_interval": [
+      1.851422706,
+      1.851422706
+    ],
+    "usage": {
+      "prompt_tokens": 54892031,
+      "completion_tokens": 1032819,
+      "total_tokens": 55924850,
+      "prompt_cache_hit_tokens": 47633152,
+      "prompt_cache_miss_tokens": 7258879
+    },
+    "same_band_charges": {
+      "cost_usd": 1.851422706,
+      "cost_cny": 12.34281804
+    }
+  },
+  "by_study_phase": {
+    "preflight": {
+      "requests": 2,
+      "settled_ok": 2,
+      "statuses": {
+        "ok": 2
+      },
+      "usd_interval": [
+        0.000116484,
+        0.000116484
+      ],
+      "usage": {
+        "prompt_tokens": 490,
+        "completion_tokens": 103,
+        "total_tokens": 593,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 362
+      },
+      "same_band_charges": {
+        "cost_usd": 0.000116484,
+        "cost_cny": 0.00077656
+      }
+    },
+    "local": {
+      "requests": 137,
+      "settled_ok": 137,
+      "statuses": {
+        "ok": 137
+      },
+      "usd_interval": [
+        0.15760776,
+        0.15760776
+      ],
+      "usage": {
+        "prompt_tokens": 2681644,
+        "completion_tokens": 101555,
+        "total_tokens": 2783199,
+        "prompt_cache_hit_tokens": 2078720,
+        "prompt_cache_miss_tokens": 602924
+      },
+      "same_band_charges": {
+        "cost_usd": 0.15760776,
+        "cost_cny": 1.0507184
+      }
+    },
+    "core": {
+      "requests": 629,
+      "settled_ok": 629,
+      "statuses": {
+        "ok": 629
+      },
+      "usd_interval": [
+        1.142358966,
+        1.142358966
+      ],
+      "usage": {
+        "prompt_tokens": 35740709,
+        "completion_tokens": 693475,
+        "total_tokens": 36434184,
+        "prompt_cache_hit_tokens": 31529472,
+        "prompt_cache_miss_tokens": 4211237
+      },
+      "same_band_charges": {
+        "cost_usd": 1.142358966,
+        "cost_cny": 7.61572644
+      }
+    },
+    "reserve_gate": {
+      "requests": 2,
+      "settled_ok": 2,
+      "statuses": {
+        "ok": 2
+      },
+      "usd_interval": [
+        0.01422885,
+        0.01422885
+      ],
+      "usage": {
+        "prompt_tokens": 79359,
+        "completion_tokens": 3875,
+        "total_tokens": 83234,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 79359
+      },
+      "same_band_charges": {
+        "cost_usd": 0.01422885,
+        "cost_cny": 0.094859
+      }
+    },
+    "reserve": {
+      "requests": 316,
+      "settled_ok": 316,
+      "statuses": {
+        "ok": 316
+      },
+      "usd_interval": [
+        0.537110646,
+        0.537110646
+      ],
+      "usage": {
+        "prompt_tokens": 16389829,
+        "completion_tokens": 233811,
+        "total_tokens": 16623640,
+        "prompt_cache_hit_tokens": 14024832,
+        "prompt_cache_miss_tokens": 2364997
+      },
+      "same_band_charges": {
+        "cost_usd": 0.537110646,
+        "cost_cny": 3.58073764
+      }
+    }
+  },
+  "by_role": {
+    "format": {
+      "requests": 2,
+      "settled_ok": 2,
+      "statuses": {
+        "ok": 2
+      },
+      "usd_interval": [
+        0.000116484,
+        0.000116484
+      ],
+      "usage": {
+        "prompt_tokens": 490,
+        "completion_tokens": 103,
+        "total_tokens": 593,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 362
+      },
+      "same_band_charges": {
+        "cost_usd": 0.000116484,
+        "cost_cny": 0.00077656
+      }
+    },
+    "actor": {
+      "requests": 939,
+      "settled_ok": 939,
+      "statuses": {
+        "ok": 939
+      },
+      "usd_interval": [
+        1.187484216,
+        1.187484216
+      ],
+      "usage": {
+        "prompt_tokens": 50989732,
+        "completion_tokens": 772940,
+        "total_tokens": 51762672,
+        "prompt_cache_hit_tokens": 47107072,
+        "prompt_cache_miss_tokens": 3882660
+      },
+      "same_band_charges": {
+        "cost_usd": 1.187484216,
+        "cost_cny": 7.91656144
+      }
+    },
+    "terminal": {
+      "requests": 25,
+      "settled_ok": 25,
+      "statuses": {
+        "ok": 25
+      },
+      "usd_interval": [
+        0.297323016,
+        0.297323016
+      ],
+      "usage": {
+        "prompt_tokens": 2052516,
+        "completion_tokens": 66266,
+        "total_tokens": 2118782,
+        "prompt_cache_hit_tokens": 342272,
+        "prompt_cache_miss_tokens": 1710244
+      },
+      "same_band_charges": {
+        "cost_usd": 0.297323016,
+        "cost_cny": 1.98215344
+      }
+    },
+    "support": {
+      "requests": 84,
+      "settled_ok": 84,
+      "statuses": {
+        "ok": 84
+      },
+      "usd_interval": [
+        0.34570719,
+        0.34570719
+      ],
+      "usage": {
+        "prompt_tokens": 1746069,
+        "completion_tokens": 184663,
+        "total_tokens": 1930732,
+        "prompt_cache_hit_tokens": 183680,
+        "prompt_cache_miss_tokens": 1562389
+      },
+      "same_band_charges": {
+        "cost_usd": 0.34570719,
+        "cost_cny": 2.3047146
+      }
+    },
+    "grade": {
+      "requests": 34,
+      "settled_ok": 34,
+      "statuses": {
+        "ok": 34
+      },
+      "usd_interval": [
+        0.00656295,
+        0.00656295
+      ],
+      "usage": {
+        "prompt_tokens": 23865,
+        "completion_tokens": 4972,
+        "total_tokens": 28837,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 23865
+      },
+      "same_band_charges": {
+        "cost_usd": 0.00656295,
+        "cost_cny": 0.043753
+      }
+    },
+    "gate_review": {
+      "requests": 2,
+      "settled_ok": 2,
+      "statuses": {
+        "ok": 2
+      },
+      "usd_interval": [
+        0.01422885,
+        0.01422885
+      ],
+      "usage": {
+        "prompt_tokens": 79359,
+        "completion_tokens": 3875,
+        "total_tokens": 83234,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 79359
+      },
+      "same_band_charges": {
+        "cost_usd": 0.01422885,
+        "cost_cny": 0.094859
+      }
+    }
+  },
+  "explicit_technical_retries": {
+    "requests": 0,
+    "settled_ok": 0,
+    "statuses": {},
+    "usd_interval": [
+      0.0,
+      0.0
+    ],
+    "usage": {},
+    "same_band_charges": {}
+  },
+  "offline_new_paid_requests": 0,
+  "prior_provider_tokens_billed_in_fd8": 0,
+  "unsettled_ids": [],
+  "provider_id_count": 1086
+}

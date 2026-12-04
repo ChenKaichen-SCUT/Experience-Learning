@@ -1,0 +1,20 @@
+{
+  "runs": 84,
+  "actor_request_prefixes": 939,
+  "actual_menus": 939,
+  "pending_tool_batches": 880,
+  "matched_replies_in_next_actual_requests": 1419,
+  "validated_tool_receipts": 1413,
+  "successful_formal_searches": 1221,
+  "same_batch_seen_snapshot": true,
+  "answer_sources": "ordinary visible content only",
+  "historical_results_regraded": false,
+  "model_peak": 4,
+  "search_peak": 1,
+  "shared_ledger_count": 1,
+  "settled_receipts_checked": 1086,
+  "unknown_delivery": [],
+  "live_technical_retries": 0,
+  "old_public_file_verification": "Compared stage archives against their pinned Git objects; only the shared project state moves.",
+  "case_privacy": "Only hashes and short researcher descriptions are public."
+}

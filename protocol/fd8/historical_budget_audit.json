@@ -1,0 +1,145 @@
+{
+  "original": {
+    "V01": {
+      "stage": "fd2",
+      "original_operation_cap": 12,
+      "original_decision_cap": 12,
+      "original_remaining_operations": 11,
+      "original_remaining_decisions": 11
+    },
+    "V03": {
+      "stage": "fd2",
+      "original_operation_cap": 12,
+      "original_decision_cap": 12,
+      "original_remaining_operations": 10,
+      "original_remaining_decisions": 11
+    },
+    "V04": {
+      "stage": "fd2",
+      "original_operation_cap": 12,
+      "original_decision_cap": 12,
+      "original_remaining_operations": 11,
+      "original_remaining_decisions": 11
+    },
+    "T01": {
+      "stage": "fd3",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 48,
+      "original_remaining_decisions": 49
+    },
+    "T02": {
+      "stage": "fd3",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 46,
+      "original_remaining_decisions": 48
+    },
+    "T03": {
+      "stage": "fd3",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 40,
+      "original_remaining_decisions": 45
+    },
+    "T04": {
+      "stage": "fd3",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 48,
+      "original_remaining_decisions": 49
+    },
+    "T05": {
+      "stage": "fd3",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 48,
+      "original_remaining_decisions": 49
+    },
+    "T06": {
+      "stage": "fd3",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 49,
+      "original_remaining_decisions": 49
+    },
+    "T07": {
+      "stage": "fd3",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 47,
+      "original_remaining_decisions": 47
+    },
+    "F01": {
+      "stage": "fd5",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 48,
+      "original_remaining_decisions": 49
+    },
+    "F02": {
+      "stage": "fd5",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 48,
+      "original_remaining_decisions": 49
+    },
+    "F03": {
+      "stage": "fd5",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 49,
+      "original_remaining_decisions": 49
+    },
+    "F04": {
+      "stage": "fd5",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 49,
+      "original_remaining_decisions": 49
+    },
+    "F05": {
+      "stage": "fd5",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 49,
+      "original_remaining_decisions": 49
+    },
+    "F06": {
+      "stage": "fd5",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 48,
+      "original_remaining_decisions": 49
+    },
+    "N01": {
+      "stage": "fd6",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 46,
+      "original_remaining_decisions": 48
+    },
+    "N02": {
+      "stage": "fd6",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 49,
+      "original_remaining_decisions": 49
+    },
+    "N03": {
+      "stage": "fd6",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 48,
+      "original_remaining_decisions": 49
+    },
+    "N04": {
+      "stage": "fd6",
+      "original_operation_cap": 50,
+      "original_decision_cap": 50,
+      "original_remaining_operations": 48,
+      "original_remaining_decisions": 49
+    }
+  },
+  "legacy_label": "remaining_operations and remaining_decisions in the sealed FD8 history.lock use the FD8 50-operation reference. For the three offline-only FD2 rows use these original stage limits. No FD2 row entered the paid local queue."
+}

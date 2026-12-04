@@ -1,0 +1,17 @@
+{
+  "return_hashes_checked": 719,
+  "field_content_and_wire_position_checks": {
+    "field_spans": 231,
+    "field_spans_4096": 231,
+    "field_spans_1024": 231
+  },
+  "disagreements": [],
+  "excluded_metadata": [
+    "echoed terms and queries",
+    "docid",
+    "offsets",
+    "lengths",
+    "formatted headers",
+    "error feedback"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "relation": 445,
+    "source_window": 342,
+    "read_content_checks": 182,
+    "field": 79
+  },
+  "source_content_disagreements": []
+}

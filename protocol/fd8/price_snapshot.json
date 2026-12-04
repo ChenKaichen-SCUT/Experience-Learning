@@ -1,0 +1,34 @@
+{
+  "docs": {
+    "usd": {
+      "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "sha256": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157"
+    },
+    "cny": {
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "sha256": "16bfd0e0bba2faa72b305d156bfc707a7a4676d67f104d57b4930940c75fb689"
+    },
+    "api": {
+      "url": "https://api-docs.deepseek.com/api/create-chat-completion/",
+      "sha256": "7edcf03990e10eacc658a9ff1656ae6bb387c7b0592b51c10e2b0cc7f52dea85"
+    }
+  },
+  "offpeak_per_million": {
+    "USD": [
+      0.003,
+      0.15,
+      0.6
+    ],
+    "CNY": [
+      0.02,
+      1,
+      4
+    ]
+  },
+  "peak_multiplier": 2,
+  "peak_UTC": "weekday 01-04 or 06-10 excluding PRC holidays",
+  "context": 1048576,
+  "maximum_output": 393216,
+  "model": "deepseek-flash",
+  "utc": "2026-12-04T16:18:40.241145+00:00"
+}

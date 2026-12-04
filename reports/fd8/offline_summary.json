@@ -1,0 +1,71 @@
+{
+  "questions": 20,
+  "instances": 28,
+  "original_docs_reviewed": 60,
+  "main_distribution": {
+    "ambiguous/unknown": 11,
+    "visible_required": 3,
+    "partial_only": 1,
+    "hidden_required": 4,
+    "not_in_selected_docs": 1
+  },
+  "non_source_hidden_questions": [
+    "T05",
+    "F03",
+    "N01"
+  ],
+  "covered": {
+    "H": {
+      "hit1": 2,
+      "hit2": 3,
+      "hit4": 3,
+      "hit4_4096": 3,
+      "hit4_1024": 2
+    },
+    "G-B": {
+      "hit1": 1,
+      "hit2": 2,
+      "hit4": 2,
+      "hit4_4096": 2,
+      "hit4_1024": 2
+    },
+    "G-D": {
+      "hit1": 1,
+      "hit2": 2,
+      "hit4": 2,
+      "hit4_4096": 2,
+      "hit4_1024": 2
+    },
+    "G-R": {
+      "hit1": 3,
+      "hit2": 3,
+      "hit4": 3,
+      "hit4_4096": 2,
+      "hit4_1024": 2
+    },
+    "6-read": {
+      "hit1": 2,
+      "hit2": 2,
+      "hit4": 2,
+      "hit4_4096": 2,
+      "hit4_1024": 2
+    },
+    "6-inspect": {
+      "hit1": 2,
+      "hit2": 2,
+      "hit4": 2,
+      "hit4_4096": 2,
+      "hit4_1024": 2
+    },
+    "6-open": {
+      "hit1": 2,
+      "hit2": 2,
+      "hit4": 2,
+      "hit4_4096": 2,
+      "hit4_1024": 2
+    }
+  },
+  "original_replayed": 17,
+  "native_calls": 719,
+  "new_model_requests": 0
+}

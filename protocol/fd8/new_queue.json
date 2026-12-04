@@ -1,0 +1,393 @@
+{
+  "validation": 100,
+  "selection": "ascending SHA256(FD8-v1|val|+qid); previous selection/reservation and screened external finals excluded; normalized SequenceMatcher >=0.85 excluded",
+  "cases": [
+    {
+      "case": "U01",
+      "cohort": "core",
+      "qid_sha256": "83eaf4dc5e19bcbeb23801e2c3e08c4a89cc82d0a42a903767f9c938d1deac4f",
+      "question_sha256": "5cf97628da0f24ec604b426c1f75d392cf7a18edc02157f8e9d57a67a3623232",
+      "order": [
+        "O",
+        "H",
+        "G-B",
+        "G-D",
+        "G-R"
+      ],
+      "max_similarity": 0.295858,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U02",
+      "cohort": "core",
+      "qid_sha256": "9cfd3c755be26b4e1645918e2a64a26e3d851ede421e0b257f783b443bc443d1",
+      "question_sha256": "9a4da21f0ae68e3bebb38de337119b4b42a87476e1a9bcd70963a3e8ea6d6bf9",
+      "order": [
+        "H",
+        "G-B",
+        "G-D",
+        "G-R",
+        "O"
+      ],
+      "max_similarity": 0.352459,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U03",
+      "cohort": "core",
+      "qid_sha256": "03a3d955b8799a90f1ff5a39479fde8e618f8ca3282d5b187186f2cf361abd32",
+      "question_sha256": "dcec3f36e4eb39c85673b2edff6175ff6b71a9484653ef1c12e0e746aa77200d",
+      "order": [
+        "G-B",
+        "G-D",
+        "G-R",
+        "O",
+        "H"
+      ],
+      "max_similarity": 0.332727,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U04",
+      "cohort": "core",
+      "qid_sha256": "a512db2741cd20693e4b16f19891e72b9ff12cead72761fc5e92d2aaf34740c1",
+      "question_sha256": "d648538b4b1aaba899210b2804ee6308274dea08b5dbd34adedfb3ec53e29b22",
+      "order": [
+        "G-D",
+        "G-R",
+        "O",
+        "H",
+        "G-B"
+      ],
+      "max_similarity": 0.341505,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U05",
+      "cohort": "core",
+      "qid_sha256": "8de143c7e8ffc2a50d4910226e43210686863274cb0435990149fdecb0163dd8",
+      "question_sha256": "d5e00a0e1fe9306daec8ad80d307ff04f00fb7f344e9fee2d50e20bba00d8530",
+      "order": [
+        "G-R",
+        "O",
+        "H",
+        "G-B",
+        "G-D"
+      ],
+      "max_similarity": 0.305506,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U06",
+      "cohort": "core",
+      "qid_sha256": "cef5838d118dccd9de488f16a934cf10a82303577b62888b7ff6f84114827e58",
+      "question_sha256": "bdd30dea7d4aeefd35ac3cd16e9e498b57fdfebd398bb8d05feb7215860a3cd8",
+      "order": [
+        "O",
+        "H",
+        "G-B",
+        "G-D",
+        "G-R"
+      ],
+      "max_similarity": 0.321182,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U07",
+      "cohort": "core",
+      "qid_sha256": "8f97d9164b8fa131f0361abbe49fe706d3abfd77663ed7939ee20d361a0c6a67",
+      "question_sha256": "63ebc9601f1984248b05d8d4a9ad7333d6fe988cf0d541f6a30539022ee8a42f",
+      "order": [
+        "H",
+        "G-B",
+        "G-D",
+        "G-R",
+        "O"
+      ],
+      "max_similarity": 0.365819,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U08",
+      "cohort": "core",
+      "qid_sha256": "1c00e16c0db1f129d7b8b87fad27646fdfc393600d20182fa7eb94682601b913",
+      "question_sha256": "a2abee0403e1d5a3e35bd94ecb9206ce775eb1b7d8ae6de3d611bcbfbede6495",
+      "order": [
+        "G-B",
+        "G-D",
+        "G-R",
+        "O",
+        "H"
+      ],
+      "max_similarity": 0.372093,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U09",
+      "cohort": "reserve",
+      "qid_sha256": "48b361d46638bfa4eee090c158a750a69c7beec3a62e703e2801125551b1b157",
+      "question_sha256": "61ad3b8c49590b28f6bba6e0adc882c9554e67dffb2ada1bc47a1fd95a3904bc",
+      "order": [
+        "G-D",
+        "G-R",
+        "O",
+        "H",
+        "G-B"
+      ],
+      "max_similarity": 0.328205,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U10",
+      "cohort": "reserve",
+      "qid_sha256": "49d180ecf56132819571bf39d9b7b342522a2ac6d23c1418d3338251bfe469c8",
+      "question_sha256": "2766112eaa4a7a6992a2e9cb757c03080cd1b9711c374a27df4284e71416e4f5",
+      "order": [
+        "G-R",
+        "O",
+        "H",
+        "G-B",
+        "G-D"
+      ],
+      "max_similarity": 0.331606,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U11",
+      "cohort": "reserve",
+      "qid_sha256": "e66f404f78b6875bb24ff40d80d21b78418607abff2e68d3084f75de4a239095",
+      "question_sha256": "0182262733a958c427ec1e50dadb87a27ea406a6b230be043a7db5f4270c2ef0",
+      "order": [
+        "O",
+        "H",
+        "G-B",
+        "G-D",
+        "G-R"
+      ],
+      "max_similarity": 0.344828,
+      "prior_known_exposure": "none_in_logged_studies"
+    },
+    {
+      "case": "U12",
+      "cohort": "reserve",
+      "qid_sha256": "5627b4a8f9efbd8fbdadaf4177824186f8c734f320935c88e926bc027af6c50f",
+      "question_sha256": "4307c6cc1c2078c262d245f2c1d6ef5a600369e93a0f892e9c49407ba7c68a8e",
+      "order": [
+        "H",
+        "G-B",
+        "G-D",
+        "G-R",
+        "O"
+      ],
+      "max_similarity": 0.330651,
+      "prior_known_exposure": "none_in_logged_studies"
+    }
+  ],
+  "exclusions": {
+    "2c8b871e52d4e5f5db5ff84a82a45327e20df77edef961c4b6fa0e9c3d97ce5b": [
+      "external_screen"
+    ],
+    "37834f2f25762f23e1f74a531cbe445db73d6765ebe60878a7dfbecd7d4af6e1": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "340ab11db8d1a7435cb4b4a0492a9eee7b8e388e3e4a1714bcd3b69df3d8f1e1": [
+      "external_screen"
+    ],
+    "9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3": [
+      "reserved_or_previously_selected"
+    ],
+    "af6b495dd2d7c1174d63ec26b36a86cf4bebe478260becafd815b81cdce71b0f": [
+      "external_screen"
+    ],
+    "998bae6a40b82ac12dd182fbb3bd6bbbc49809216aa316afdda461dbb0a8e5df": [
+      "reserved_or_previously_selected"
+    ],
+    "efec9aaf21433bf806e7681de337cac7dbecfbf17b22ad3bcdfe5e46e564f32f": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "369b906a75d372193bbe4afb088078fa9e5eefc3778b6ff2398c811223d245ac": [
+      "external_screen"
+    ],
+    "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918": [
+      "external_screen",
+      "reserved_or_previously_selected"
+    ],
+    "22a2fa7d04248931a8853a7714b86546610afd01b2b1841890e979ba7ba6bcae": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "788181d3e6c41241e68b21d3b3826e3d2c4800ba621dff4e8b0f1bae3be798a9": [
+      "external_screen"
+    ],
+    "f2adeac9190ca809f50201695117e73b723ddab809b7508f72a8a57c667767ea": [
+      "reserved_or_previously_selected"
+    ],
+    "bc52dd634277c4a34a2d6210994a9a5e2ab6d33bb4a3a8963410e00ca6c15a02": [
+      "external_screen"
+    ],
+    "01d54579da446ae1e75cda808cd188438834fa6249b151269db0f9123c9ddc61": [
+      "external_screen"
+    ],
+    "7b69759630f869f2723875f873935fed29d2d12b10ef763c1c33b8e0004cb405": [
+      "external_screen"
+    ],
+    "52f11620e397f867b7d9f19e48caeb64658356a6b5d17138c00dd9feaf5d7ad6": [
+      "external_screen"
+    ],
+    "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b": [
+      "reserved_or_previously_selected"
+    ],
+    "093434a3ee9e0a010bb2c2aae06c2614dd24894062a1caf26718a01e175569b8": [
+      "external_screen"
+    ],
+    "766cb53c753baedac5dc782593e04694b3bae3aed057ac2ff98cc1aef6413137": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "ea5b27556fbb134def2c2fbf944d9cdda3dbdb6b10473a1aec59f6f170c4ca3a": [
+      "external_screen",
+      "reserved_or_previously_selected"
+    ],
+    "8acc23987b8960d83c44541f9f0eb46454cea080ea94d916f56fccf033db866f": [
+      "reserved_or_previously_selected"
+    ],
+    "f1607c19a0f910ca1b8dce18843bc34e46a533c87e3524ea75798949f7a352d5": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "2af4dd48399a5cf64c23fc7933e11aaf6171d80001b4b1377498ae6056b1acbf": [
+      "external_screen"
+    ],
+    "99a0b871c9047c4f5555fcf062e0623174bae38746fece6efdf032d80fb2221a": [
+      "external_screen"
+    ],
+    "dcaadad1cfce437735b81ab025f776e5857e48558c47f6960e6a5f2595664a85": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "afcf8bc077e68eb94dfe783205f32cabdeead61fd32ff5710947b6111ff2ff77": [
+      "external_screen"
+    ],
+    "db55da3fc3098e9c42311c6013304ff36b19ef73d12ea932054b5ad51df4f49d": [
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "814fd2e8e45e9a6d3e1f6ff86867aaf2251ccd07f3eed02708fae286192c29e3": [
+      "reserved_or_previously_selected"
+    ],
+    "2d1007980f49215311f7f1012e84f99b801eb5daeca04dedea3ada41cc45353b": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "ea415bf50eb65ade427d8d80222df4627e28cd9a418f830bfd9b81d4149bb2ab": [
+      "external_screen"
+    ],
+    "b6cb293891dd62748d85aa2e00eb97e267870905edefdfe53a2ea0f3da49e88d": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "3a8f6d79cd434dc10588606993976b7b2bc038ff4a2481e857ac0168fc29a683": [
+      "external_screen"
+    ],
+    "48ce32e8ec7741594c8786e445fbed501f5a735a49522314b8e24878e2544b9e": [
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "bd3a797ba948938978965781bd341bc0fc7711ed00e513b9c63a61cf3d916562": [
+      "external_screen"
+    ],
+    "d359f8b537f1888bc71fe20b3d79eae6674be7aca9b645b0279c7015f6ff19fd": [
+      "external_screen"
+    ],
+    "d40fbd13d527595c47eacbf0d7c87d256139d9d45261c25c2840d30a4756495b": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "9a35532c7499c19daeacafc961657409c7280ce59d7ae1a3606dd638ac3d99ec": [
+      "external_screen"
+    ],
+    "2099a9b5f777e242d1f9e19d27e232cc71e2fa7964fc988a319fce5671ca7f73": [
+      "external_screen",
+      "reserved_or_previously_selected"
+    ],
+    "8ef532f440c91b5dfa24570e53d6bded96c4064a45e6d18a61c5e08b172b9814": [
+      "external_screen",
+      "reserved_or_previously_selected"
+    ],
+    "cebe3d9d614ba5c19f633566104315854a11353a333bf96f16b5afa0e90abdc4": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "99ee50221221864d50c60baea6f14d8ac2e235cc6e78be6088cd40cc97fca394": [
+      "reserved_or_previously_selected"
+    ],
+    "509694b0a010c6431900e71b8210521af57d39ce8e64deb365f0a5c6c9a2ef6d": [
+      "reserved_or_previously_selected"
+    ],
+    "42c6024940120036d7a0103375d5b8e5072589f6d0f9a1a8e7f6eb6a17358675": [
+      "external_screen"
+    ],
+    "3daebbc6dfd81355f1cc9d9565ab4a4a53bda47f6117529409acc7acb55556bb": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "93411f44e228b5004bdec50f32b6c646819eebd09ba3fa26511502b23781a617": [
+      "reserved_or_previously_selected"
+    ],
+    "93c3755d0c9030cd90f0e6eae6870a8497730f89b7fd0cf231adef048d2b524d": [
+      "external_screen"
+    ],
+    "f44b7809595e5ebe3bb4d65e0cdd1ebbb41b29f5ab8fd73b2b6aef8e8691a62e": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "be4b2f45069c180ef309521f6770146920df18e69165c577dc7ff8e5a7c34465": [
+      "external_screen"
+    ],
+    "953815689985e39a762284426cd5884050ea56b7001aa332b18d44d8df0ba478": [
+      "reserved_or_previously_selected"
+    ],
+    "b50d427a71ef5f98a1bdd4335b71d381dc6a3e937d899f87b92af24121bb9579": [
+      "external_screen",
+      "reserved_or_previously_selected"
+    ],
+    "7e07ae1a0cd3da38f7e619aacacec577992e62944683b47726c201890e98d2a3": [
+      "external_screen"
+    ],
+    "fb335e8fd0f8aed3eb6ffedd7fca08259d3f25bb14066536c978fbc96c4f75fd": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "98964da49d0a98402ed3d2d37b3350cf0aa346f522f8f1feb6b01cd680bc9455": [
+      "external_screen",
+      "previous_question",
+      "reserved_or_previously_selected"
+    ],
+    "c0d2d188feaa1562d9a1ca041b28896773ad5cf55793d9c056a2ece46eb3667a": [
+      "external_screen"
+    ],
+    "3292bef42975c0ab63a2e9ab72143d6e2658dbd6e81a28cb9cf7618ff906c978": [
+      "previous_question",
+      "reserved_or_previously_selected"
+    ]
+  },
+  "reserve_trigger": "all four if eight core O scores have <=1 known failures OR <2 independently confirmed O hidden-field opportunities; unknown separately",
+  "order_rule": "balanced cyclic rotation in hashed question order",
+  "strict_new": true,
+  "utc": "2026-12-04T16:18:41.370774+00:00"
+}

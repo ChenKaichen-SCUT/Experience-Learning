@@ -1,0 +1,18 @@
+{
+  "by_stage": {
+    "fd2": 6,
+    "fd3": 13,
+    "fd4": 8,
+    "fd5": 27,
+    "fd6": 65,
+    "fd7": 46
+  },
+  "distinct_question_ids": 20,
+  "fd1_external_separate": {
+    "included_in_FINDER_denominator": false,
+    "independent_questions": 6,
+    "source": "reports/fd1/cases.redacted.jsonl",
+    "trajectories": 12
+  },
+  "observed_runs": 165
+}

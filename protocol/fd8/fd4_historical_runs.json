@@ -1,0 +1,50 @@
+[
+  {
+    "case": "T02",
+    "run": "T02-R",
+    "sha256": "aa8fedd90d9bd16ae9b0a57e741fcb5bc395f0263a559143fcf03d98bae2fe51",
+    "status": "completed"
+  },
+  {
+    "case": "T02",
+    "run": "T02-S",
+    "sha256": "48c054f3979194dc6000110fc2a2d4efdcdb9793a16ba76b319f9bba512d3cd8",
+    "status": "completed"
+  },
+  {
+    "case": "T03",
+    "run": "T03-Q0",
+    "sha256": "f4545522ccd284e4ce1c7b64b9340246f5b36935f4ff043d8afab4dc0a14c864",
+    "status": "budget_final"
+  },
+  {
+    "case": "T03",
+    "run": "T03-Q1",
+    "sha256": "46e791eaa78f0317b277866e77e88dbb81c8164a6923a92d2dfd29865bcd8bc4",
+    "status": "budget_final"
+  },
+  {
+    "case": "T07",
+    "run": "T07-R",
+    "sha256": "f6b7988479f016d220606115adee3dfd361d72bd84719c0efa064d88b13d2e33",
+    "status": "completed"
+  },
+  {
+    "case": "T07",
+    "run": "T07-S",
+    "sha256": "947f734eae7b8876864c7f6375632541ac31e1b95c5d955633274ea701d44fb8",
+    "status": "budget_final"
+  },
+  {
+    "case": "V01",
+    "run": "V01-Q0",
+    "sha256": "19d6791cb15119afba82f46dcacc1c7c1bf276cee2d96cb1326e4e6e135b5007",
+    "status": "budget_final"
+  },
+  {
+    "case": "V01",
+    "run": "V01-Q1",
+    "sha256": "f427fec5a226ad49cd9e29aa76982df90a1325b9b71cc9f76ceb921894e8ef4f",
+    "status": "budget_final"
+  }
+]

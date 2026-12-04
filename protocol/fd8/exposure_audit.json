@@ -1,0 +1,10 @@
+{
+  "validation_ids_verified": 100,
+  "new_ids_in_official_validation": 12,
+  "earlier_excluded": 55,
+  "fd7_reserved_ids_excluded": 6,
+  "fd7_reserved_with_previously_available_question_for_text_comparison": 1,
+  "dedup_scope": "Against available prior questions, prior screened encrypted validation cached for the exclusion set and earlier FD8 slots. FD7 reserved items without previously materialized question text received ID exclusion only. No reserved question was newly opened for this check.",
+  "primary_actor_access_to_qid_or_gold": false,
+  "test_questions_decrypted": 0
+}

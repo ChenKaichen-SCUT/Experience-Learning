@@ -1,0 +1,9 @@
+{
+  "choices_sha256": "3403db732b91dce24513785c8958dc3164710fbecd20804809cf1193997f7d2e",
+  "oracle_sha256": "0a9cc80bea955797e095297df3face46a711be610db66628c705aca364d4a908",
+  "pass_A_sha256": "50269b94d01d830a2b8d80b58c8b00bc62b047284599b33fa0484ebdc5f9aa9c",
+  "source_documents_checked": 60,
+  "public_sha256": "e6c61abea1199a49a2bad955c33265dc79dc2b9491269340b99f8fcddac786c7",
+  "known_anchors_unblinded": true,
+  "utc": "2026-12-04T16:22:25.776107+00:00"
+}
