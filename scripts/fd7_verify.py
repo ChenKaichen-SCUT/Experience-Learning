@@ -259,6 +259,61 @@ def verify():
     from fd7_paths import R
     from fd7_replay import normal_ok
 
+    from fd6_setup import resources
+    from fd7_paths import VENDOR, SOURCE, MANUAL, BASE, ROOT
+    import subprocess
+
+    source_lock = read(P / "sources.lock.json")
+    current = resources()
+    assert all(current[k] == source_lock[k] for k in current)
+    assert (
+        sha(MANUAL.read_bytes()) == source_lock["manual_sha256"]
+        and sha(SOURCE.read_bytes()) == source_lock["deployed_search_agent_sha256"]
+    )
+    assert (
+        sha(
+            subprocess.check_output(
+                [
+                    "git",
+                    "-C",
+                    str(VENDOR),
+                    "show",
+                    "HEAD:src/search_ttl/agent/search_agent.py",
+                ]
+            )
+        )
+        == source_lock["upstream_agent_sha256"]
+    )
+    assert (
+        subprocess.check_output(
+            [
+                "git",
+                "diff",
+                BASE,
+                "--",
+                "scripts/fd6*.py",
+                "tests/test_fd6*.py",
+                "reports/fd6",
+                "protocol/fd6",
+            ],
+            cwd=ROOT,
+        )
+        == b""
+    )
+    recovery = (
+        read(FD / "system/reader_startup_recovery.json")
+        if (FD / "system/reader_startup_recovery.json").is_file()
+        else None
+    )
+    if recovery:
+        bills = {c["id"]: c for c in rows()}
+        for ident, hashes in recovery["completed_paid_responses"].items():
+            b = bills[ident]
+            assert (
+                b["status"] == "ok"
+                and [b["request_sha256"], b["response_sha256"]] == hashes
+                and ident + "-technical" not in bills
+            )
     totals = authenticated()
     checks = isolation(rows())
     events = read(FD / "replays/calibration.json")
@@ -285,6 +340,7 @@ def verify():
     )
     data = {
         "wire_and_source": totals,
+        "reader_startup_recovery": recovery,
         "isolation_and_freeze": checks,
         "real_normal_event_inputs": len(protected),
         "synthetic_inputs": sum(x["partition"] == "synthetic" for x in original),
@@ -293,6 +349,13 @@ def verify():
         "sandbox": read(FD / "system/sandbox.json"),
         "format": read(FD / "system/format.json"),
         "retriever_calibration": read(FD / "system/ready.json"),
+        "pinned_source_rehashed": {
+            "files": len(current["resources"]),
+            "bytes": current["total_bytes"],
+            "upstream": source_lock["upstream_agent_sha256"],
+            "deployed_agent": source_lock["deployed_search_agent_sha256"],
+            "manual": source_lock["manual_sha256"],
+        },
         "historical_digests_reverified": read(P / "prior.lock.json"),
         "independent_cases_frozen_before_calls": read(
             P / "sample_manifest.redacted.json"

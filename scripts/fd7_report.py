@@ -93,11 +93,14 @@ def historical_compat(c):
     b = begin(c)
     m = b["fixed"]["choices"][0]["message"]
     assert not (m.get("content") or "").strip() and m["tool_calls"]
-    if c == "F05":
+    if c in ("F04", "F05"):
         from fd6_cases import verified
 
-        assert digest(verified("fd5", "F05-B-t05", "response")) == digest(b["fixed"])
-        return read(LOCAL / "fd5/scoring/F05-B.judgment.json")["correct"]
+        turn = {"F04": 17, "F05": 5}[c]
+        assert digest(verified("fd5", f"{c}-B-t{turn:02d}", "response")) == digest(
+            b["fixed"]
+        )
+        return read(LOCAL / "fd5/scoring" / (c + "-B.judgment.json"))["correct"]
     assert digest(wire6("new-N02-P-d36", "response")) == digest(b["fixed"])
     return read(PRIOR / "scoring/new-N02-P.verified.json")["compatibility"]
 
@@ -302,6 +305,13 @@ def replay_events():
                 "batch_complete",
             )
         }
+        if (
+            v["series"] == "calibration"
+            and v["arm"] == "O"
+            and v["id"] in ("F04", "F05", "N02")
+        ):
+            v["ordinary_correct"] = None
+            v["original_historical_grade"] = historical_compat(v["id"])
     jsonl(R / "replay_events.redacted.jsonl", data)
     return data
 
@@ -317,6 +327,43 @@ def generate():
     def stage(c):
         return runs.get(c.get("run"), {}).get("phase", c["phase"])
 
+    source_rows = []
+    for case in ("T07", "T02"):
+        ref = read(FD / "frozen" / ("baseline-" + case + ".json"))
+        source_rows.append(
+            {
+                "case": case,
+                "arm": "O",
+                "phase": "matched_baseline",
+                **public_trial(ref, calls),
+            }
+        )
+    for run_id, r in sorted(runs.items()):
+        if r["phase"] not in (
+            "source",
+            "protection",
+            "future_control",
+            "future_candidate",
+        ):
+            continue
+        g = read(FD / "scoring" / (run_id + ".verified.json"))
+        ref = {
+            "stage": "fd7",
+            "run": run_id,
+            "case": r["case"],
+            "arm": r["arm"],
+            "trajectory_sha256": digest(r),
+            "grade_sha256": digest(g),
+        }
+        source_rows.append(
+            {
+                "case": r["case"],
+                "arm": r["arm"],
+                "phase": r["phase"],
+                **public_trial(ref, calls),
+            }
+        )
+    jsonl(R / "source_runs.redacted.jsonl", source_rows)
     aligned = align(calls)
     publish()
     ev = replay_events()
@@ -337,6 +384,15 @@ def generate():
     all_stages = sorted(set(map(stage, calls)))
     cost = {
         "total": accounting(calls),
+        "technical_recovery_calls": len(
+            [r for r in calls if r["id"].endswith("-technical")]
+        ),
+        "technical_recovery_accounting": accounting(
+            [r for r in calls if r["id"].endswith("-technical")]
+        ),
+        "response_finish_counts": dict(
+            Counter(r["finish"] for r in calls if r["status"] == "ok")
+        ),
         "by_http_phase": {
             k: accounting([c for c in calls if c["phase"] == k])
             for k in sorted({c["phase"] for c in calls})

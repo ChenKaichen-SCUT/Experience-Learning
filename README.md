@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+## FD7 诊断与修复一致性验证
+
+三条历史回复都因过早结束而漏发搜索。人工参考保住正常路径，并在两道封存题的真实续跑中恢复了有据的可见正确答案。针对同一个来源反复改进时，普通方法 B、旧显式诊断 D、新一致性方法 R 各有 0、5、2 个候选恢复了来源分发，通过全部保护检查的均为 0 个。三组都写出了真实可用的阅读工具；D 与 R 在两道阅读迁移题上都答对。按事前条件，新题首次执行未启动。FD7 已封存。[中文报告](reports/fd7/summary.md) · [逐案证据](reports/fd7/qualitative_cases.md) · [费用与用量](reports/fd7/cost_summary.json) · [复核入口](reports/fd7/README.md)
+
 ## FD6 从真实失败中选择改经验、写工具、改流程或保持原状
 
 普通自主改进 B 和诊断驱动改进 C 都写出了实际可用的阅读工具，在一道封存的历史迁移题和一道独立新题上各自取得有据救回。四道独立题共 24 次首答，原版 O 和仅允许改文字的 A 各对 3 道，B、C 各对 4 道。B 共用 59 次工具操作，C 用 84 次。人工阅读器和临时 Python 也能救回同一题。两个旧题和一个新题出现了工具请求尚未分发、普通终答为空的故障，模型没有为此产出流程补丁。全程 805 次 DeepSeek 请求，费用 US$1.653882054。[中文研究报告](reports/fd6/summary.md) · [具体成败过程](reports/fd6/qualitative_cases.md) · [模型生成的资产](reports/fd6/asset_manifest.json) · [费用](reports/fd6/cost_summary.json) · [研究取舍](reports/fd6/next_direction.md) · [执行与复核入口](reports/fd6/README.md)

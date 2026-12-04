@@ -1,0 +1,182 @@
+{
+  "format": {
+    "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "json_mode": true,
+    "model": "deepseek-flash",
+    "provider_max_output": 393216,
+    "roundtrip": true,
+    "utc": "2026-12-04T02:41:05.141395+00:00"
+  },
+  "historical_digests_reverified": {
+    "fd2": {
+      "count": 220,
+      "sha256": "6e1104c80a443ebc6d0d3271f9c2b7038babad5869db07acd96dea1ed926c2d6"
+    },
+    "fd3": {
+      "count": 457,
+      "sha256": "6e4247a483ba44eea7350c08413f6b669de22b5f6f92e6655db717ab5da03cc2"
+    },
+    "fd4": {
+      "count": 158,
+      "sha256": "ef5846d5e976c52daf821291d8d7c7c579a7eb75ba9429ce188606096e2a1fc9"
+    },
+    "fd5": {
+      "count": 781,
+      "sha256": "273355b5fa89a3ca88bf4c3240039aa2b4a17259332a615db1d70efaf11c7a8a"
+    },
+    "fd6": {
+      "count": 3811,
+      "sha256": "6867d6ec36f555dcfb2e0a6110ad7bbe88f5ef61cf3c346834a73b128a32f453"
+    }
+  },
+  "independent_cases_frozen_before_calls": [
+    {
+      "case": "V01",
+      "order": [
+        "O",
+        "B",
+        "D",
+        "R"
+      ],
+      "qid_sha256": "953815689985e39a762284426cd5884050ea56b7001aa332b18d44d8df0ba478"
+    },
+    {
+      "case": "V02",
+      "order": [
+        "R",
+        "O",
+        "D",
+        "B"
+      ],
+      "qid_sha256": "2099a9b5f777e242d1f9e19d27e232cc71e2fa7964fc988a319fce5671ca7f73"
+    },
+    {
+      "case": "V03",
+      "order": [
+        "R",
+        "B",
+        "O",
+        "D"
+      ],
+      "qid_sha256": "99ee50221221864d50c60baea6f14d8ac2e235cc6e78be6088cd40cc97fca394"
+    },
+    {
+      "case": "V04",
+      "order": [
+        "B",
+        "O",
+        "D",
+        "R"
+      ],
+      "qid_sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+    },
+    {
+      "case": "V05",
+      "order": [
+        "D",
+        "O",
+        "R",
+        "B"
+      ],
+      "qid_sha256": "9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3"
+    },
+    {
+      "case": "V06",
+      "order": [
+        "R",
+        "O",
+        "B",
+        "D"
+      ],
+      "qid_sha256": "998bae6a40b82ac12dd182fbb3bd6bbbc49809216aa316afdda461dbb0a8e5df"
+    }
+  ],
+  "isolation_and_freeze": {
+    "cold_sessions": 12,
+    "learner_contexts": 75,
+    "pretest_then_observation": 25,
+    "real_followups_of_fixed_batches": 2
+  },
+  "original_stopped_early": 3,
+  "pinned_source_rehashed": {
+    "bytes": 21432452418,
+    "deployed_agent": "abe9eacd02823fcd9d92aecd8d577fc92b15ac4caed0d10a7b7fefa887d75bf1",
+    "files": 29,
+    "manual": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5",
+    "upstream": "da304e4f13fd64c4ad2e16514a39afee41bc4701253eeb922711506bb7913203"
+  },
+  "public_manifest_verifier": "scripts/fd7_release.py",
+  "reader_startup_recovery": {
+    "actions": "Initialize shared tokenizer once on main thread before parallel continuations; reuse all three provider receipts with their original IDs.",
+    "completed_paid_responses": {
+      "transfer-F03-B-d02": [
+        "4ba9b5fe90765bbff04d209c70143acb56f875894474b9767e61848940f02911",
+        "c472d3517a1e2cf0abb8aab79f8ab9c52a3ee2d990ed1c87e9fbb6c8da21c77d"
+      ],
+      "transfer-F03-D-d02": [
+        "6b239d6b21e011a363448e65a1d9437689a38ff28721fb6795b51f74aad6cdc9",
+        "36e0331743aea18dfd8bb64211b5e6083686cefb4223953e30cb78d266932c75"
+      ],
+      "transfer-F03-R-d02": [
+        "ee46637bbf983b05dd1e1acec12431a89ead5df9241523e4e8c714e6946bbed2",
+        "42c112ecef67e3a9bd106e4a2bc02fbac8a2a2fa75bb053b0e5d52c5e02b629e"
+      ]
+    },
+    "completed_tool_ops": 0,
+    "issue": "Concurrent first import of cached local tokenizer in document getter",
+    "utc": "2026-12-04T03:40:33.880658+00:00"
+  },
+  "real_normal_event_inputs": 10,
+  "retriever_calibration": {
+    "max_score_difference": 0.0,
+    "rank_window_matches": 5,
+    "retriever": {
+      "corpus_rows": 100195,
+      "coverage_equal": true,
+      "cuda": "12.8",
+      "dimension": 4096,
+      "faiss": "1.12.0",
+      "faiss_device": "CPU",
+      "gpu": "NVIDIA GeForce RTX 4060 Ti",
+      "index_rows": 100195,
+      "index_type": "IndexFlatIP",
+      "loaded_utc": "2026-12-04T02:39:36.345518+00:00",
+      "model_dtype": "torch.float16",
+      "model_placement": {
+        "0": 9,
+        "cpu": 30
+      },
+      "torch": "2.9.1+cu128",
+      "unique_document_ids": 100195
+    },
+    "schema_sha256": "8b0d1a8f1d6d812739c87730c4b5b8081651fef60783bdba3c062337d84546bb",
+    "seconds": 8.8678,
+    "time": "2026-12-04T02:41:03.012817+00:00"
+  },
+  "same_response_human_reference_pass": 3,
+  "sandbox": {
+    "host_mounts": 0,
+    "image": "sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1",
+    "platform": {
+      "external_route": false,
+      "host_mount_present": false,
+      "no_capabilities": true,
+      "root_read_only": true,
+      "secret_present": false,
+      "uid": 65534
+    },
+    "seen_read": true,
+    "unseen_denied": true
+  },
+  "synthetic_inputs": 11,
+  "wire_and_source": {
+    "calls": 350,
+    "nonempty_generated_spans": 232,
+    "normal_finals": 42,
+    "ops": 246,
+    "runs": 46,
+    "source_accesses": 23,
+    "true_fixed_responses": 2,
+    "witnesses": 284
+  }
+}

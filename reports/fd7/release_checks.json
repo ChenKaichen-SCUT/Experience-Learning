@@ -1,0 +1,29 @@
+{
+  "FD7_private_environment_unit_tests_passed": 9,
+  "canonical_remote_hashes": "reports/fd7/manifest.json",
+  "independent_csv_audit": {
+    "candidate_input_tokens": 19644911,
+    "candidate_output_tokens": 368850,
+    "checked_against": "per-request actual ledger, both USD bounds and grouped acceptance counts",
+    "pandas": "3.0.1",
+    "unique_candidates": 25,
+    "unique_sessions": 12,
+    "uniquely_attributed_candidate_http": 195
+  },
+  "new_actor_inputs_opened": 0,
+  "original_guide_bytes_match": true,
+  "previous_stage_object_matches_base_commit": true,
+  "prior_FD6_unit_tests_passed": 16,
+  "privacy_at_seal": {
+    "all_outgoing_blobs_scanned_at_check": 106,
+    "confirmed_hits": 0,
+    "credential_checked": true,
+    "exact_questions": 8,
+    "private_response_prefixes": 337,
+    "public_files_scanned": 111
+  },
+  "private_actor_inputs_opened": 8,
+  "public_relative_report_links_checked": true,
+  "service_listener_after_seal": 0,
+  "stage_specific_python_files_linted": 28
+}

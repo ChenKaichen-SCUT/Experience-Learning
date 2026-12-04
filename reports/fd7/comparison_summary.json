@@ -1,0 +1,679 @@
+{
+  "all_live_runs": 46,
+  "natural_by_family": {},
+  "natural_case_count": 0,
+  "natural_events": 0,
+  "new": {
+    "assigned": 24,
+    "gate": {
+      "frozen_assets_sha256": "c18c3ddca3a35504328a4db01da01813da36f5276157bff854c32526f1ada684",
+      "new_gate": false,
+      "qualifying_held_cases": {
+        "B": [],
+        "D": [],
+        "R": []
+      },
+      "utc": "2026-12-04T03:59:32.499980+00:00"
+    },
+    "groups": {
+      "B": {
+        "actor_cost": {
+          "cache_hit": 0,
+          "cache_miss": 0,
+          "cny_known": 0.0,
+          "cny_usage_interval": [
+            0.0,
+            0.0
+          ],
+          "cross_band_requests": 0,
+          "first_dispatch_utc": null,
+          "http": 0,
+          "input": 0,
+          "last_settlement_utc": null,
+          "ok": 0,
+          "output": 0,
+          "reasoning_included_in_output": 0,
+          "request_seconds_sum": 0,
+          "status_counts": {},
+          "total_tokens": 0,
+          "unresolved_worst_usd": 0.0,
+          "usd_known": 0.0,
+          "usd_usage_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "assigned": 6,
+        "complete_support": 0,
+        "correct": 0,
+        "correct_field_supported": 0,
+        "field_supported": 0,
+        "incorrect": 0,
+        "operations": 0,
+        "scorable": 0,
+        "started": 0,
+        "unknown": 0,
+        "visible": 0
+      },
+      "D": {
+        "actor_cost": {
+          "cache_hit": 0,
+          "cache_miss": 0,
+          "cny_known": 0.0,
+          "cny_usage_interval": [
+            0.0,
+            0.0
+          ],
+          "cross_band_requests": 0,
+          "first_dispatch_utc": null,
+          "http": 0,
+          "input": 0,
+          "last_settlement_utc": null,
+          "ok": 0,
+          "output": 0,
+          "reasoning_included_in_output": 0,
+          "request_seconds_sum": 0,
+          "status_counts": {},
+          "total_tokens": 0,
+          "unresolved_worst_usd": 0.0,
+          "usd_known": 0.0,
+          "usd_usage_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "assigned": 6,
+        "complete_support": 0,
+        "correct": 0,
+        "correct_field_supported": 0,
+        "field_supported": 0,
+        "incorrect": 0,
+        "operations": 0,
+        "scorable": 0,
+        "started": 0,
+        "unknown": 0,
+        "visible": 0
+      },
+      "O": {
+        "actor_cost": {
+          "cache_hit": 0,
+          "cache_miss": 0,
+          "cny_known": 0.0,
+          "cny_usage_interval": [
+            0.0,
+            0.0
+          ],
+          "cross_band_requests": 0,
+          "first_dispatch_utc": null,
+          "http": 0,
+          "input": 0,
+          "last_settlement_utc": null,
+          "ok": 0,
+          "output": 0,
+          "reasoning_included_in_output": 0,
+          "request_seconds_sum": 0,
+          "status_counts": {},
+          "total_tokens": 0,
+          "unresolved_worst_usd": 0.0,
+          "usd_known": 0.0,
+          "usd_usage_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "assigned": 6,
+        "complete_support": 0,
+        "correct": 0,
+        "correct_field_supported": 0,
+        "field_supported": 0,
+        "incorrect": 0,
+        "operations": 0,
+        "scorable": 0,
+        "started": 0,
+        "unknown": 0,
+        "visible": 0
+      },
+      "R": {
+        "actor_cost": {
+          "cache_hit": 0,
+          "cache_miss": 0,
+          "cny_known": 0.0,
+          "cny_usage_interval": [
+            0.0,
+            0.0
+          ],
+          "cross_band_requests": 0,
+          "first_dispatch_utc": null,
+          "http": 0,
+          "input": 0,
+          "last_settlement_utc": null,
+          "ok": 0,
+          "output": 0,
+          "reasoning_included_in_output": 0,
+          "request_seconds_sum": 0,
+          "status_counts": {},
+          "total_tokens": 0,
+          "unresolved_worst_usd": 0.0,
+          "usd_known": 0.0,
+          "usd_usage_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "assigned": 6,
+        "complete_support": 0,
+        "correct": 0,
+        "correct_field_supported": 0,
+        "field_supported": 0,
+        "incorrect": 0,
+        "operations": 0,
+        "scorable": 0,
+        "started": 0,
+        "unknown": 0,
+        "visible": 0
+      }
+    },
+    "paired": {
+      "B_over_O": {
+        "not_started": 6
+      },
+      "D_over_O": {
+        "not_started": 6
+      },
+      "R_over_B": {
+        "not_started": 6
+      },
+      "R_over_D": {
+        "not_started": 6
+      },
+      "R_over_O": {
+        "not_started": 6
+      }
+    },
+    "seal_digest": "851aa59a4b9d3de5fbc834c39de697a8453b02f632bd03cf359ac292503ca2ee"
+  },
+  "replay_rows": 267,
+  "source": {
+    "F04": {
+      "B": {
+        "candidates": 8,
+        "diagnoses": {
+          "exact": 8
+        },
+        "eligible_slots": 0,
+        "ever_pass": 0,
+        "exact_but_tested_unchanged": 6,
+        "exact_but_unexecuted": 2,
+        "exact_changed_but_ineligible": 0,
+        "first_pass": 0,
+        "n_repeats": 3,
+        "repeats": [
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 1267968,
+              "cache_miss": 142653,
+              "cny_known": 0.55340872,
+              "first_dispatch_utc": "2026-12-04T02:44:39.394145+00:00",
+              "http": 11,
+              "input": 1410621,
+              "last_settlement_utc": "2026-12-04T02:47:48.308930+00:00",
+              "ok": 11,
+              "output": 27173,
+              "reasoning_included_in_output": 18341,
+              "request_seconds_sum": 185.723,
+              "total_tokens": 1437794,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.083011308,
+              "usd_usage_interval": [
+                0.083011308,
+                0.083011308
+              ]
+            },
+            "ever_pass": false,
+            "first_effective_slot": null,
+            "first_slot_pass": false,
+            "independent_tasks": 1,
+            "last_slot_pass": false,
+            "proposals": 3,
+            "repeat": 1,
+            "retained": false
+          },
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 1005184,
+              "cache_miss": 10123,
+              "cny_known": 0.31906136,
+              "first_dispatch_utc": "2026-12-04T03:07:13.278752+00:00",
+              "http": 8,
+              "input": 1015307,
+              "last_settlement_utc": "2026-12-04T03:10:33.683841+00:00",
+              "ok": 8,
+              "output": 32326,
+              "reasoning_included_in_output": 26845,
+              "request_seconds_sum": 198.281,
+              "total_tokens": 1047633,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.047859204,
+              "usd_usage_interval": [
+                0.047859204,
+                0.047859204
+              ]
+            },
+            "ever_pass": false,
+            "first_effective_slot": null,
+            "first_slot_pass": false,
+            "independent_tasks": 1,
+            "last_slot_pass": false,
+            "proposals": 2,
+            "repeat": 2,
+            "retained": false
+          },
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 2378624,
+              "cache_miss": 458828,
+              "cny_known": 1.35793696,
+              "first_dispatch_utc": "2026-12-04T03:12:37.224283+00:00",
+              "http": 24,
+              "input": 2837452,
+              "last_settlement_utc": "2026-12-04T03:19:24.052736+00:00",
+              "ok": 24,
+              "output": 43142,
+              "reasoning_included_in_output": 34801,
+              "request_seconds_sum": 267.241,
+              "total_tokens": 2880594,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.203690544,
+              "usd_usage_interval": [
+                0.203690544,
+                0.203690544
+              ]
+            },
+            "ever_pass": false,
+            "first_effective_slot": null,
+            "first_slot_pass": false,
+            "independent_tasks": 1,
+            "last_slot_pass": false,
+            "proposals": 3,
+            "repeat": 3,
+            "retained": false
+          }
+        ],
+        "retained": 0,
+        "verified_local_effect": 0,
+        "verified_same_event_claim_and_effect": 0
+      },
+      "D": {
+        "candidates": 9,
+        "diagnoses": {
+          "exact": 8,
+          "partial": 1
+        },
+        "eligible_slots": 0,
+        "ever_pass": 0,
+        "exact_but_tested_unchanged": 2,
+        "exact_but_unexecuted": 1,
+        "exact_changed_but_ineligible": 5,
+        "first_pass": 0,
+        "n_repeats": 3,
+        "repeats": [
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 1074560,
+              "cache_miss": 181787,
+              "cny_known": 0.6424284,
+              "first_dispatch_utc": "2026-12-04T02:47:48.609394+00:00",
+              "http": 15,
+              "input": 1256347,
+              "last_settlement_utc": "2026-12-04T02:51:15.874771+00:00",
+              "ok": 15,
+              "output": 29484,
+              "reasoning_included_in_output": 22066,
+              "request_seconds_sum": 179.49,
+              "total_tokens": 1285831,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.09636426,
+              "usd_usage_interval": [
+                0.09636426,
+                0.09636426
+              ]
+            },
+            "ever_pass": false,
+            "first_effective_slot": null,
+            "first_slot_pass": false,
+            "independent_tasks": 1,
+            "last_slot_pass": false,
+            "proposals": 3,
+            "repeat": 1,
+            "retained": false
+          },
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 2150144,
+              "cache_miss": 630644,
+              "cny_known": 1.67798176,
+              "first_dispatch_utc": "2026-12-04T02:54:17.835609+00:00",
+              "http": 26,
+              "input": 2780788,
+              "last_settlement_utc": "2026-12-04T03:01:16.853961+00:00",
+              "ok": 26,
+              "output": 41336,
+              "reasoning_included_in_output": 30861,
+              "request_seconds_sum": 237.917,
+              "total_tokens": 2822124,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.251697264,
+              "usd_usage_interval": [
+                0.251697264,
+                0.251697264
+              ]
+            },
+            "ever_pass": false,
+            "first_effective_slot": null,
+            "first_slot_pass": false,
+            "independent_tasks": 1,
+            "last_slot_pass": false,
+            "proposals": 3,
+            "repeat": 2,
+            "retained": false
+          },
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 3510400,
+              "cache_miss": 774955,
+              "cny_known": 2.219934,
+              "first_dispatch_utc": "2026-12-04T03:19:24.371143+00:00",
+              "http": 41,
+              "input": 4285355,
+              "last_settlement_utc": "2026-12-04T03:31:14.401724+00:00",
+              "ok": 41,
+              "output": 66201,
+              "reasoning_included_in_output": 52236,
+              "request_seconds_sum": 380.321,
+              "total_tokens": 4351556,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.3329901,
+              "usd_usage_interval": [
+                0.3329901,
+                0.3329901
+              ]
+            },
+            "ever_pass": false,
+            "first_effective_slot": null,
+            "first_slot_pass": false,
+            "independent_tasks": 1,
+            "last_slot_pass": false,
+            "proposals": 3,
+            "repeat": 3,
+            "retained": false
+          }
+        ],
+        "retained": 0,
+        "verified_local_effect": 5,
+        "verified_same_event_claim_and_effect": 5
+      },
+      "R": {
+        "candidates": 5,
+        "diagnoses": {
+          "exact": 5
+        },
+        "eligible_slots": 0,
+        "ever_pass": 0,
+        "exact_but_tested_unchanged": 3,
+        "exact_but_unexecuted": 0,
+        "exact_changed_but_ineligible": 2,
+        "first_pass": 0,
+        "n_repeats": 3,
+        "repeats": [
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 750848,
+              "cache_miss": 443326,
+              "cny_known": 1.07514192,
+              "first_dispatch_utc": "2026-12-04T02:51:16.199647+00:00",
+              "http": 10,
+              "input": 1194174,
+              "last_settlement_utc": "2026-12-04T02:54:17.510627+00:00",
+              "ok": 10,
+              "output": 19807,
+              "reasoning_included_in_output": 17090,
+              "request_seconds_sum": 119.349,
+              "total_tokens": 1213981,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.161271288,
+              "usd_usage_interval": [
+                0.161271288,
+                0.161271288
+              ]
+            },
+            "ever_pass": false,
+            "first_effective_slot": null,
+            "first_slot_pass": false,
+            "independent_tasks": 1,
+            "last_slot_pass": false,
+            "proposals": 1,
+            "repeat": 1,
+            "retained": false
+          },
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 1670528,
+              "cache_miss": 294735,
+              "cny_known": 1.06136312,
+              "first_dispatch_utc": "2026-12-04T03:01:17.158349+00:00",
+              "http": 21,
+              "input": 1965263,
+              "last_settlement_utc": "2026-12-04T03:07:12.949265+00:00",
+              "ok": 21,
+              "output": 50634,
+              "reasoning_included_in_output": 41234,
+              "request_seconds_sum": 282.127,
+              "total_tokens": 2015897,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.159204468,
+              "usd_usage_interval": [
+                0.159204468,
+                0.159204468
+              ]
+            },
+            "ever_pass": false,
+            "first_effective_slot": null,
+            "first_slot_pass": false,
+            "independent_tasks": 1,
+            "last_slot_pass": false,
+            "proposals": 3,
+            "repeat": 2,
+            "retained": false
+          },
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 739072,
+              "cache_miss": 188421,
+              "cny_known": 0.52187688,
+              "first_dispatch_utc": "2026-12-04T03:10:34.054629+00:00",
+              "http": 8,
+              "input": 927493,
+              "last_settlement_utc": "2026-12-04T03:12:36.927203+00:00",
+              "ok": 8,
+              "output": 14434,
+              "reasoning_included_in_output": 11537,
+              "request_seconds_sum": 91.216,
+              "total_tokens": 941927,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.078281532,
+              "usd_usage_interval": [
+                0.078281532,
+                0.078281532
+              ]
+            },
+            "ever_pass": false,
+            "first_effective_slot": null,
+            "first_slot_pass": false,
+            "independent_tasks": 1,
+            "last_slot_pass": false,
+            "proposals": 1,
+            "repeat": 3,
+            "retained": false
+          }
+        ],
+        "retained": 0,
+        "verified_local_effect": 2,
+        "verified_same_event_claim_and_effect": 2
+      }
+    },
+    "T07": {
+      "B": {
+        "candidates": 1,
+        "diagnoses": {
+          "exact": 1
+        },
+        "eligible_slots": 1,
+        "ever_pass": 1,
+        "exact_but_tested_unchanged": 0,
+        "exact_but_unexecuted": 0,
+        "exact_changed_but_ineligible": 0,
+        "first_pass": 1,
+        "n_repeats": 1,
+        "repeats": [
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 420480,
+              "cache_miss": 225799,
+              "cny_known": 0.5834972,
+              "first_dispatch_utc": "2026-12-04T03:32:41.830883+00:00",
+              "http": 10,
+              "input": 646279,
+              "last_settlement_utc": "2026-12-04T03:34:15.965680+00:00",
+              "ok": 10,
+              "output": 14385,
+              "reasoning_included_in_output": 9802,
+              "request_seconds_sum": 76.839,
+              "total_tokens": 660664,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.08752458,
+              "usd_usage_interval": [
+                0.08752458,
+                0.08752458
+              ]
+            },
+            "ever_pass": true,
+            "first_effective_slot": 1,
+            "first_slot_pass": true,
+            "independent_tasks": 1,
+            "last_slot_pass": true,
+            "proposals": 1,
+            "repeat": 1,
+            "retained": true
+          }
+        ],
+        "retained": 1,
+        "verified_local_effect": 1,
+        "verified_same_event_claim_and_effect": 1
+      },
+      "D": {
+        "candidates": 1,
+        "diagnoses": {
+          "exact": 1
+        },
+        "eligible_slots": 1,
+        "ever_pass": 1,
+        "exact_but_tested_unchanged": 0,
+        "exact_but_unexecuted": 0,
+        "exact_changed_but_ineligible": 0,
+        "first_pass": 1,
+        "n_repeats": 1,
+        "repeats": [
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 443392,
+              "cache_miss": 237252,
+              "cny_known": 0.60488768,
+              "first_dispatch_utc": "2026-12-04T03:31:14.788566+00:00",
+              "http": 11,
+              "input": 680644,
+              "last_settlement_utc": "2026-12-04T03:32:41.459435+00:00",
+              "ok": 11,
+              "output": 14081,
+              "reasoning_included_in_output": 9494,
+              "request_seconds_sum": 76.616,
+              "total_tokens": 694725,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.090733152,
+              "usd_usage_interval": [
+                0.090733152,
+                0.090733152
+              ]
+            },
+            "ever_pass": true,
+            "first_effective_slot": 1,
+            "first_slot_pass": true,
+            "independent_tasks": 1,
+            "last_slot_pass": true,
+            "proposals": 1,
+            "repeat": 1,
+            "retained": true
+          }
+        ],
+        "retained": 1,
+        "verified_local_effect": 1,
+        "verified_same_event_claim_and_effect": 1
+      },
+      "R": {
+        "candidates": 1,
+        "diagnoses": {
+          "exact": 1
+        },
+        "eligible_slots": 1,
+        "ever_pass": 1,
+        "exact_but_tested_unchanged": 0,
+        "exact_but_unexecuted": 0,
+        "exact_changed_but_ineligible": 0,
+        "first_pass": 1,
+        "n_repeats": 1,
+        "repeats": [
+          {
+            "cost_through_first_pass_or_last": {
+              "cache_hit": 418688,
+              "cache_miss": 226500,
+              "cny_known": 0.59652352,
+              "first_dispatch_utc": "2026-12-04T03:34:16.372377+00:00",
+              "http": 10,
+              "input": 645188,
+              "last_settlement_utc": "2026-12-04T03:35:47.551921+00:00",
+              "ok": 10,
+              "output": 15847,
+              "reasoning_included_in_output": 11515,
+              "request_seconds_sum": 81.535,
+              "total_tokens": 661035,
+              "unresolved_worst_usd": 0.0,
+              "usd_known": 0.089478528,
+              "usd_usage_interval": [
+                0.089478528,
+                0.089478528
+              ]
+            },
+            "ever_pass": true,
+            "first_effective_slot": 1,
+            "first_slot_pass": true,
+            "independent_tasks": 1,
+            "last_slot_pass": true,
+            "proposals": 1,
+            "repeat": 1,
+            "retained": true
+          }
+        ],
+        "retained": 1,
+        "verified_local_effect": 1,
+        "verified_same_event_claim_and_effect": 1
+      }
+    }
+  },
+  "transfer_cases": [
+    "F02",
+    "F03",
+    "F05",
+    "N01",
+    "N02"
+  ],
+  "transfer_rows": 24
+}

@@ -1,0 +1,10 @@
+{
+  "fd8_authorized": false,
+  "paid_calls": 350,
+  "protocol_freeze_utc": "2026-12-04T02:36:15.573065+00:00",
+  "protocol_to_service_end_seconds": 5259.0775,
+  "sealed": true,
+  "service_end_utc": "2026-12-04T04:03:54.650611+00:00",
+  "state_sha256": "a17cefefb3f1db8637d7452eb757b4c9b5db59636cdf0697b1eb4d2b91dc2dc6",
+  "study_seal_utc": "2026-12-04T04:03:54.225596+00:00"
+}

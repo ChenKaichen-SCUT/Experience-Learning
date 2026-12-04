@@ -2,6 +2,7 @@
 
 import asyncio
 from common import read
+from fd4_tools import reader
 from fd6_runner import EMPTY
 from fd7_cases import begin
 from fd7_learn import guard_events
@@ -35,6 +36,8 @@ async def transfer():
     live()
     if (FD / "system/transfer_end.json").exists():
         return
+    # Initialize the shared, local-only tokenizer before any concurrent document getters.
+    reader()
     lock = read(P / "asset_freeze.json")
     guards = {}
     for source in ("F04", "T07"):
@@ -164,6 +167,7 @@ async def evaluate():
             )
         return
     materialize()
+    reader()
     sem = asyncio.Semaphore(4)
 
     async def question(c):

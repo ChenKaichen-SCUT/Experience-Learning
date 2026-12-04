@@ -124,6 +124,54 @@ def audit():
                 None,
             )
             key = match["key"] if match else None
+            reads = []
+            home = PRIOR if ref["stage"] == "fd6" else FD
+            for op in r["ops"]:
+                if op["name"] == "search":
+                    continue
+                rec = read(home / "receipts" / (op["id"] + ".json"))
+                args = rec["request"]["args"]
+                granted = any(
+                    a["allowed"] and digest(a["id"]) == doc
+                    for a in rec.get("accesses", [])
+                )
+                if not granted and digest(args.get("docid")) != doc:
+                    continue
+                if not rec["ok"]:
+                    continue
+                value = json.loads(rec["text"])
+                result = value.get("result", value.get("text"))
+                text = (
+                    result
+                    if isinstance(result, str)
+                    else json.dumps(result, ensure_ascii=False)
+                )
+                focus = [
+                    z["chars"] for z in rec.get("ranges", []) if digest(z["doc"]) == doc
+                ]
+                reads.append(
+                    {
+                        "step": op["step"],
+                        "kind": op["name"],
+                        "arg_keys": sorted(args),
+                        "result_bytes": len(text.encode()),
+                        "result_sha256": sha(text.encode()),
+                        "visible_truncation_marker": "[truncated" in text.casefold(),
+                        "visible_no_matching_line": text.startswith(
+                            "No line of document "
+                        ),
+                        "field_span_in_return": any(
+                            norm(q) in norm(v["text"])
+                            for v in obs
+                            if re.match(
+                                r"^u" + str(op["step"]) + r"(?:$|[-.])", v["key"]
+                            )
+                        ),
+                        "largest_authenticated_end_char": max(
+                            (ab[1] for ab in focus), default=None
+                        ),
+                    }
+                )
             rows.append(
                 {
                     **meta,
@@ -134,6 +182,7 @@ def audit():
                     "source_doc_sha256": doc,
                     "span_sha256": sha(q.encode()),
                     "first_actual_span": key,
+                    "source_reads": reads,
                     "first_kind": match["kind"] if match else None,
                     "already_in_prefix": key.startswith("p") if key else None,
                     "new_exposure": bool(key and key.startswith("u")),

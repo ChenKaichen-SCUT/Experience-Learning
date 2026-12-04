@@ -269,7 +269,7 @@ def align(calls):
                 ),
                 "exact_changed_but_ineligible": sum(
                     t["diagnosis_supported"] == "exact"
-                    and t["local_effect"]
+                    and t["local_effect"] is True
                     and not t["eligible"]
                     for t in g
                 ),

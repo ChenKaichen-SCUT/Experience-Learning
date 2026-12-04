@@ -143,6 +143,11 @@ def verify():
     for record in jsonfile("asset_manifest.json").values():
         for f, h in record["files"].items():
             assert h == sha((ROOT / f).read_bytes())
+    tested = json.loads((ROOT / "assets/fd7/tested_manifest.json").read_bytes())
+    assert set(tested) == {row["id"] for row in attempts}
+    for rec in tested.values():
+        for name, h in rec["files"].items():
+            assert sha((ROOT / name).read_bytes()) == h
     closure = jsonfile("closure.json")
     assert closure["sealed"] and not closure["fd8_authorized"]
     return len(manifest()["files"])

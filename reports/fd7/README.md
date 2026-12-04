@@ -12,7 +12,7 @@
 | 真实检索是否接上原调用，题目是否答对 | [历史逐题逐组配对](transfer_pairs.jsonl)。同一题上的原版 O 是该行的对照。看 `dispatch`、`ordinary_visible`、`correct`、`field` 和 `relations` |
 | 新题是否达到启动门槛 | [事前题单及顺序](../../protocol/fd7/sample_manifest.redacted.json)、[门槛与分母](comparison_summary.json) 和 [全部预定题位](new_task_pairs.jsonl) |
 | 候选看到的事实最早来自哪里 | [历史字段可见性](historical_field_visibility.redacted.jsonl) 和 [真实任务工具回执](tool_calls.redacted.jsonl)。`p` 开头的见证来自恢复前缀，`u` 开头来自恢复后的操作 |
-| 支出和时间是否能对账 | [逐笔 API 用量](calls.redacted.jsonl)、[各阶段费用](cost_summary.json)、[工程核验](engineering_checks.json) 和 [封存时刻](closure.json) |
+| 支出和时间是否能对账 | [逐笔 API 用量](calls.redacted.jsonl)、[各阶段费用](cost_summary.json)、[工程核验](engineering_checks.json)、[发布前复核](release_checks.json) 和 [封存时刻](closure.json) |
 
 `first_correct_visible` 在候选表里记录本次来源实跑得到的普通答复是否正确。固定输入重放到下一决策边界就结束，没有评分的普通答复，该列留空。判断同一响应的修复请看 `actual_effect`。预算拒绝、模型隐含的答案、人工参考、历史原件和独立新样本均有各自的来源标记。
 
