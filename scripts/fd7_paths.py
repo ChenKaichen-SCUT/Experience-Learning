@@ -12,6 +12,8 @@ FAULT = ("F04", "F05", "N02")
 ARMS = ("B", "D", "R")
 
 
+__all__ = ["FD","PRIOR","P","R","BASE","ROOT","LOCAL","MANUAL","SOURCE","VENDOR","OLD","read","sha","digest","immutable","save","configure_env","utc","live","initialize","HIST","FAULT","ARMS"]
+
 def initialize():
     for name in ("cases","scoring","http","receipts","ops","runs","system","offload","hfcache","tmp","reviewer","guards","learning","replays","frozen"):
         (FD / name).mkdir(parents=True, exist_ok=True)
