@@ -93,7 +93,8 @@ def verdict(run):
     case = run["case"]
     final = run["final"]
     rid = run["run"]
-    ref = read(FD / "scoring" / (case + ".gold.json"))["target"]
+    gold_case = "F04" if case=="F04F" else case
+    ref = read(FD / "scoring" / (gold_case + ".gold.json"))["target"]
     base = {
         "run": rid,
         "trajectory_sha256": digest(run),

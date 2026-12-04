@@ -89,9 +89,11 @@ def sources():
     return pub
 
 def get_input(c):
+    if c=="F04F":c="F04"
     return read(FD/"cases"/(c+".input.json"))["question"]
 
 def begin(c):
+    if c=="F04F":return {**begin("F04"),"fixed":None}
     if c in HIST:return read(FD/"cases"/(c+".boundary.json"))
     return {"wire":[{"role":"system","content":render_system_prompt(MANUAL.read_text(encoding="utf8"))},{"role":"user","content":render_user_prompt(get_input(c),template="bcp")}],"schemas":[search_schema(),READ],"used":0,"turns":0,"seen":[],"last":None,"searches":0,"fixed":None}
 

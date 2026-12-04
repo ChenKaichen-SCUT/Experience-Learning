@@ -234,7 +234,7 @@ class Run:
         started = utc()
         tick = time.monotonic()
         manual = (
-            "" if self.case in ("F04", "F05") else MANUAL.read_text(encoding="utf8")
+            "" if self.case in ("F04", "F05","F04F") else MANUAL.read_text(encoding="utf8")
         )
         assert render_system_prompt(manual) == self.base["wire"][0]["content"]
         cfg = SearchAgentConfig(
