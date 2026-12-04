@@ -1,0 +1,288 @@
+{
+  "utc": "2026-12-04T07:05:15.095370+00:00",
+  "pinned_bytes": 67108864,
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "topology": {
+    "board": {
+      "Manufacturer": "ASUSTeK COMPUTER INC.",
+      "Product": "B760M-P"
+    },
+    "slots": [
+      {
+        "SlotDesignation": "PCIEX16(G4)",
+        "CurrentUsage": 4
+      },
+      {
+        "SlotDesignation": "PCIEX1(G4)_1",
+        "CurrentUsage": 5
+      },
+      {
+        "SlotDesignation": "PCIEX1(G4)_2",
+        "CurrentUsage": 5
+      },
+      {
+        "SlotDesignation": "M.2",
+        "CurrentUsage": 4
+      },
+      {
+        "SlotDesignation": "M.2_WIFI",
+        "CurrentUsage": 5
+      }
+    ],
+    "device_path": [
+      {
+        "name": "NVIDIA GeForce RTX 4060 Ti",
+        "DEVPKEY_Device_LocationInfo": "PCI bus 1, device 0, function 0",
+        "DEVPKEY_PciDevice_CurrentLinkSpeed": 4,
+        "DEVPKEY_PciDevice_CurrentLinkWidth": 1,
+        "DEVPKEY_PciDevice_MaxLinkSpeed": 4,
+        "DEVPKEY_PciDevice_MaxLinkWidth": 8
+      },
+      {
+        "name": "PCI Express Root Port",
+        "DEVPKEY_Device_LocationInfo": "PCI bus 0, device 1, function 0"
+      },
+      {
+        "name": "PCI Express Root Complex"
+      }
+    ]
+  },
+  "before_load": [
+    1,
+    1,
+    4,
+    8
+  ],
+  "directions": {
+    "h2d": {
+      "copies_per_block": 16,
+      "seconds_per_block": [
+        0.6683796000434086,
+        0.6683741000015289,
+        0.6694949000375345,
+        0.6722707000444643,
+        0.6687542999861762
+      ],
+      "median_GB_per_second": 1.605584927113284,
+      "link_samples_gen_width_maxgen_maxwidth": [
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ]
+      ]
+    },
+    "d2h": {
+      "copies_per_block": 16,
+      "seconds_per_block": [
+        0.6519677000469528,
+        0.6519531999947503,
+        0.6519996999995783,
+        0.6522769000148401,
+        0.6528746000258252
+      ],
+      "median_GB_per_second": 1.6468440460949514,
+      "link_samples_gen_width_maxgen_maxwidth": [
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ],
+        [
+          4,
+          1,
+          4,
+          8
+        ]
+      ]
+    }
+  }
+}

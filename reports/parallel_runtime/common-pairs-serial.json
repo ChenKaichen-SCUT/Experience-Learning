@@ -1,0 +1,49 @@
+{
+  "mode": "common-pairs",
+  "delay_scale": 0,
+  "session_limit": 1,
+  "api_limit": 1,
+  "wall_seconds": 4.4604,
+  "peak": {
+    "api": 1,
+    "search": 1,
+    "grade": 1
+  },
+  "overlap": {
+    "api_with_search_s": 0.0,
+    "grade_with_different_run_http_s": 0.0
+  },
+  "paid_requests": 0,
+  "charged": 0,
+  "archive_http": 75,
+  "simulated_provider_tokens": 8498856,
+  "verified_operations": 81,
+  "verified_trajectories": {
+    "F04-B3-s2-future-O": "4520b3597a8049569c7afc68e951d250ebd94a92dc273fe51cce4bdff9a32d51",
+    "F04-B3-s2-future": "c4b542034cc21a8f0eb32e846c55a842be34953cc45b74ca1a8bb35b46a03c74",
+    "F04-B3-s3-future-O": "51824b9b6429ed4af33bdf134784f76c828d46d251774ff925d97ce79ada7241",
+    "F04-D2-s1-future": "060829fd6d3704594af33ed86ad4a0b1f5455e5ff8e7e3fef367055f4af81349",
+    "F04-D2-s2-future-O": "0e736d67337be0b9a025bd46c63c600c80d8e0b60039b07ab6ae7b157ef727b3",
+    "F04-D2-s2-future": "8ea10c95d6b97886e25367f932341451a6e7e29027626af4ee47eb3cf7d40fbb",
+    "F04-D3-s1-future-O": "35dc36a44ad0c5e297ee2352325de0f68a9dae5848e357a0b19ed673f2da26fe",
+    "F04-D3-s1-future": "5e3be7c3385507f7d490142d6aad60a78ee8ae7953aa53d9ed7451969f383362",
+    "F04-D3-s2-future-O": "71f1b283b4b7f6179e7cbed2da5285df59d471d57854a968f3504afb6c4322fe",
+    "F04-D3-s2-future": "85aff26d3c63b2b052547b96c8f4f1eec1dad1a2c6d2a0424c17b95c7223b3d0",
+    "F04-D3-s3-future-O": "ee558e914bf82ced1b06c45b1d9ad20888971ed4aa8648b06761037f630032f8",
+    "F04-D3-s3-future": "c151b0db6db3b56e7e9e62e4b6f12b3b5e0d3461e66f06222bd5f765a502b79a",
+    "F04-R1-s1-future-O": "0733e1cfdbddbe3b069def6caeb38c3b6cda33ed6e7cb460223e51c2f4bcf70a",
+    "F04-R2-s1-future-O": "7916c39f3e577fcd377da44737ab0e46ebd985d2acc1aea658a6a3d805ed9092",
+    "F04-R2-s1-future": "0e233967e1d98bd5acfe44a421a1b9572d62628408319488f5b03e301feb821f",
+    "F04-R3-s1-future-O": "208c6df1c0a212f742e8551f8a97a2579bfc85ad47270a90dff187981c76e129"
+  },
+  "session_asset_hashes": {},
+  "ledger_semantics_sha256": "c5bbc90a49ada90b8dce6a4fd8572581b4bf6a02ed8bfa77aaefaef27049cc02",
+  "unobserved_suffixes": {
+    "F04-B3-s3-future": "F04-B3-s3-future-u49",
+    "F04-D2-s1-future-O": "F04-D2-s1-future-O-u45",
+    "F04-R1-s1-future": "F04-R1-s1-future-u45",
+    "F04-R3-s1-future": "F04-R3-s1-future-u45"
+  },
+  "recovery": {},
+  "guards": []
+}

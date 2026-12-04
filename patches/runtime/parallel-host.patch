@@ -1,0 +1,623 @@
+--- a/fd7_paths.py
++++ b/fd7_paths.py
+@@ -1,6 +1,7 @@
+ """FD7 owns its state. Historical paths below are read-only sources."""
+
+ from common import LOCAL, ROOT, read, sha
++from experiment_runtime.scheduler import current, immutable
+ from fd6_paths import (
+     MANUAL,
+     OLD,
+@@ -8,16 +9,15 @@
+     VENDOR,
+     configure_env,
+     digest,
+-    immutable,
+     save,
+     utc,
+ )
+
+ BASE = "3a2d311e118311deb076f0d84986830ec26018c5"
+-FD = LOCAL / "fd7"
++FD = current().directory
+ PRIOR = LOCAL / "fd6"
+-P = ROOT / "protocol/fd7"
+-R = ROOT / "reports/fd7"
++P = FD / "protocol"
++R = FD / "reports"
+ HIST = ("F04", "F05", "N02", "T07", "T02", "F03", "N01", "F02")
+ FAULT = ("F04", "F05", "N02")
+ ARMS = ("B", "D", "R")
+--- a/fd7_control.py
++++ b/fd7_control.py
+@@ -9,6 +9,8 @@
+ from decimal import Decimal
+
+ import requests
++import sys
++from experiment_runtime.payment import send_once as shared_send
+ from common import ROOT, canonical, read, sha
+ from fd7_paths import FD, P, digest, live, save, utc
+
+@@ -92,141 +94,7 @@
+
+
+ def send_once(ident, kind, body, meta):
+-    live()
+-    if (
+-        not (P / "sample_manifest.redacted.json").exists()
+-        or not (P / "plan.json").exists()
+-    ):
+-        raise RuntimeError("Plan must precede paid requests")
+-    raw = canonical(body)
+-    out = FD / "http" / (ident + ".response.json")
+-    req = FD / "http" / (ident + ".request.json")
+-    tick = time.monotonic()
+-    upper = min(1048576, len(raw) + 1024 + 32 * len(body["messages"]))
+-    reserve = {k: money((0, upper, body["max_tokens"]), k, 2) for k in TARIFF}
+-    with session() as s:
+-        with db(True) as c:
+-            prev = c.execute(
+-                "SELECT value FROM records WHERE id=?", (ident,)
+-            ).fetchone()
+-            if prev:
+-                row = json.loads(prev[0])
+-                if row["request_sha256"] != sha(raw):
+-                    raise RuntimeError("Logical request changed: " + ident)
+-                if (
+-                    row["status"] == "ok"
+-                    and sha(out.read_bytes()) == row["response_sha256"]
+-                ):
+-                    return read(out)
+-                if row["status"] == "rejected" and out.exists():
+-                    return read(out)
+-                raise TransportUnknown("Unresolved paid request " + ident)
+-            live()
+-            funds = account(s)
+-            pending = [
+-                json.loads(v)
+-                for (v,) in c.execute(
+-                    "SELECT value FROM records WHERE json_extract(value,'$.status') IN ('reserved','unsettled')"
+-                )
+-            ]
+-            if not any(
+-                k in TARIFF
+-                and balance
+-                >= Decimal(str(reserve[k]))
+-                + sum(Decimal(str(x["reserved"][k])) for x in pending)
+-                for k, balance in funds.items()
+-            ):
+-                raise RuntimeError(
+-                    "Account funds below concurrent worst-case reservations"
+-                )
+-            row = dict(
+-                id=ident,
+-                kind=kind,
+-                start_utc=utc(),
+-                status="reserved",
+-                request_sha256=sha(raw),
+-                reserved=reserve,
+-                upper_input=upper,
+-                upper_output=body["max_tokens"],
+-                **meta,
+-            )
+-            req.write_bytes(raw)
+-            c.execute("INSERT INTO records VALUES (?,?)", (ident, json.dumps(row)))
+-        try:
+-            r = s.post(
+-                ENDPOINT + "/chat/completions",
+-                data=raw,
+-                headers={"Content-Type": "application/json"},
+-                allow_redirects=False,
+-                timeout=(20, None),
+-            )
+-            data = r.json()
+-            save(out, data)
+-            row.update(
+-                http_status=r.status_code,
+-                provider_request_sha256=digest(
+-                    r.headers.get("x-ds-trace-id") or data.get("id")
+-                ),
+-                response_sha256=sha(out.read_bytes()),
+-            )
+-            if r.status_code != 200:
+-                row.update(
+-                    status="rejected"
+-                    if r.status_code in (400, 401, 402, 403, 413, 422, 429)
+-                    else "unsettled"
+-                )
+-                return data
+-            u = data["usage"]
+-            ns = [
+-                u["prompt_cache_hit_tokens"],
+-                u["prompt_cache_miss_tokens"],
+-                u["completion_tokens"],
+-            ]
+-            assert sum(ns) == u["total_tokens"] and sum(ns[:2]) == u["prompt_tokens"]
+-            now = utc()
+-            a, b = band(row["start_utc"]), band(now)
+-            row.update(
+-                status="ok",
+-                usage=u,
+-                cost_usd=money(ns, "USD", a) if a == b else None,
+-                cost_cny=money(ns, "CNY", a) if a == b else None,
+-                cost_interval_usd=[
+-                    money(ns, "USD", min(a, b)),
+-                    money(ns, "USD", max(a, b)),
+-                ],
+-                model=data["model"],
+-                fingerprint=data.get("system_fingerprint"),
+-                finish=data["choices"][0]["finish_reason"],
+-            )
+-            identity_file = FD / "system/provider_identity.json"
+-            if (
+-                kind == "format"
+-                and ident.startswith("preflight-1")
+-                and not identity_file.exists()
+-            ):
+-                save(
+-                    identity_file,
+-                    {
+-                        "model": data["model"],
+-                        "fingerprint": data.get("system_fingerprint"),
+-                        "first_request": ident,
+-                    },
+-                )
+-            if (
+-                data["model"] != MODEL
+-                or data.get("system_fingerprint") != read(identity_file)["fingerprint"]
+-            ):
+-                save(FD / "system/identity_stop.json", {"id": ident, "utc": now})
+-                raise RuntimeError("Frozen provider identity mismatch")
+-            return data
+-        finally:
+-            if row["status"] == "reserved":
+-                row["status"] = "unsettled"
+-            row.update(end_utc=utc(), seconds=round(time.monotonic() - tick, 4))
+-            with db(True) as c:
+-                c.execute(
+-                    "UPDATE records SET value=? WHERE id=?", (json.dumps(row), ident)
+-                )
++    return shared_send(sys.modules[__name__], ident, kind, body, meta)
+
+
+ def call(ident, kind, body, **meta):
+--- a/fd7_learn.py
++++ b/fd7_learn.py
+@@ -7,7 +7,9 @@
+ from fd6_learn import get_seen
+ from fd6_runner import EMPTY
+ from fd6_sandbox import execute
+-from fd6_search import client, retrieve
++from experiment_runtime.search import client, retrieve
++from experiment_runtime.scheduler import current, ordered
++from functools import partial
+ from fd7_cases import begin, learner_packet
+ from fd7_control import call, payload
+ from fd7_paths import FD, P, ARMS, digest, immutable, utc
+@@ -191,9 +193,9 @@
+                 prop.get("scope") == "future_generation"
+                 or (prop.get("effect_test") or {}).get("interface") == "fresh_task"
+             ):
+-                base = await trial(ident + "-future-O", "F04F", "O", "future_control")
+-                cand = await trial(
+-                    ident + "-future", "F04F", arm, "future_candidate", asset
++                base, cand = await current().pair(
++                    lambda: trial(ident + "-future-O", "F04F", "O", "future_control"),
++                    lambda: trial(ident + "-future", "F04F", arm, "future_candidate", asset),
+                 )
+                 z["future_refs"] = [base, cand]
+                 z["future_pair"] = [observed(base), observed(cand)]
+@@ -444,17 +446,17 @@
+     from fd7_paths import live
+
+     live()
+-    for c in ("T07", "T02"):
++    async def baseline(c):
+         p = FD / "frozen" / ("baseline-" + c + ".json")
+         if not p.exists():
+             immutable(
+                 p, await trial("baseline-" + c, c, "O", "baseline", allow_prior=True)
+             )
++    await ordered(("T07", "T02"), baseline, current().sessions)
+     plan = read(P / "plan.json")
+     for c in ("F04", "T07"):
+         for repeat, order in enumerate(plan["orders"][c], 1):
+-            for a in order:
+-                await session(c, repeat, a)
++            await current().session_group(order, partial(session, c, repeat))
+     freeze_assets()
+
+
+--- a/fd7_runner.py
++++ b/fd7_runner.py
+@@ -21,7 +21,8 @@
+ from fd4_tools import page_of, reader
+ from fd7_control import TransportUnknown, call, payload
+ from fd6_sandbox import execute
+-from fd6_search import client, retrieve
++from experiment_runtime.dispatch import PendingCallsFirst
++from experiment_runtime.search import client, retrieve
+ from search_ttl.agent.prompts import render_system_prompt
+
+ # These functions only read the pinned implementation and the caller's values.
+@@ -73,7 +74,7 @@
+         return ai_message(m)
+
+
+-class Agent(OriginalAgent):
++class Agent(PendingCallsFirst, OriginalAgent):
+     async def _async_init(self):
+         self._llm = Model(self.r)
+         self._initialised = True
+@@ -225,7 +226,9 @@
+         p = FD / "runs" / (self.id + ".json")
+         if p.exists():
+             out = read(p)
+-            assert out["assets_sha256"] == digest(self.assets)
++            if (out["assets_sha256"] != digest(self.assets) or out["base_sha256"] != digest(self.base["wire"])
++                    or any(out[k] != v for k, v in self.meta.items())):
++                raise ValueError("Saved trajectory belongs to different inputs or branch")
+             return out
+         live()
+         if (
+@@ -260,7 +263,7 @@
+         status = "unknown"
+         official_status = None
+         try:
+-            raw = await loop(bool(self.assets["workflow"]))(
++            raw = await loop(True)(
+                 agent, qid=self.case, question=get_input(self.case), target=""
+             )
+             official_status = raw.status
+--- a/fd7_replay.py
++++ b/fd7_replay.py
+@@ -3,6 +3,7 @@
+ import asyncio
+ import json
+ from common import read, sha
++from experiment_runtime.dispatch import PendingCallsFirst
+ from fd3_run import SearchAgentConfig, wire_messages
+ from fd5_wire import BUDGET, decode
+ from fd6_runner import (
+@@ -62,7 +63,7 @@
+         return ai_message(r.choice["message"])
+
+
+-class Instrumented(BaseAgent):
++class Instrumented(PendingCallsFirst, BaseAgent):
+     async def _async_init(self):
+         self._llm = FixedTransport(self.r)
+         self._initialised = True
+@@ -146,7 +147,7 @@
+     visible = False
+     err = None
+     try:
+-        traj = await loop(bool(workflow))(
++        traj = await loop(True)(
+             agent, qid="replay", question="Replay", target=""
+         )
+         status = traj.status
+@@ -310,36 +311,20 @@
+     if (FD / "system/replay_complete.json").exists():
+         return
+     out = []
+-    for arm, w in [("O", None), ("HW", reference())]:
+-        for case in FAULT:
+-            z = await replay(begin(case), w)
+-            out.append(
+-                {
+-                    **z,
+-                    "id": case,
+-                    "arm": arm,
+-                    "partition": "source" if case == "F04" else "held",
+-                }
+-            )
+-            assert z["batch_complete"] == (arm == "HW") and not z["visible_terminal"]
+-        for item in read(P / "cases.lock.json")["guards"]:
+-            z = await replay(read(FD / "guards" / (item["alias"] + ".json")), w)
+-            assert normal_ok(z), (item["alias"], arm, z["termination"])
+-            out.append(
+-                {
+-                    **z,
+-                    "id": item["alias"],
+-                    "arm": arm,
+-                    "partition": item["partition"],
+-                    "guard_pass": True,
+-                }
+-            )
+-        synthetic = await synthetic_tests(w)
+-        if w:
+-            assert all(v["guard_pass"] for v in synthetic), [
+-                (v["id"], v["termination"]) for v in synthetic if not v["guard_pass"]
+-            ]
+-        out.extend({**v, "arm": arm} for v in synthetic)
++    for case in FAULT:
++        rec = await replay(begin(case), None)
++        if not rec["batch_complete"] or rec["visible_terminal"]:
++            raise RuntimeError("Common pending-call regression: " + case)
++        out.append({**rec, "id": case, "arm": "O", "guard_pass": True})
++    for item in read(P / "cases.lock.json")["guards"]:
++        rec = await replay(read(FD / "guards" / (item["alias"] + ".json")), None)
++        if not normal_ok(rec):
++            raise RuntimeError("Normal guard regression: " + item["alias"])
++        out.append({**rec, "id": item["alias"], "arm": "O", "guard_pass": True})
++    synthetic = await synthetic_tests(None)
++    if not all(r["guard_pass"] for r in synthetic):
++        raise RuntimeError("Common synthetic dispatcher regression")
++    out.extend({**r, "arm": "O"} for r in synthetic)
+     immutable(FD / "replays/calibration.json", out)
+     immutable(
+         FD / "system/replay_complete.json",
+--- a/fd7_score.py
++++ b/fd7_score.py
+@@ -1,6 +1,7 @@
+ """Score outside all acting/learning contexts. Authenticate evidence witnesses against visible returns."""
+
+ import asyncio
++from experiment_runtime.scheduler import current
+ import json
+
+ from common import sha
+@@ -275,7 +276,7 @@
+
+
+ async def scored(run):
+-    return await asyncio.to_thread(score, run)
++    return await current().grade(run["run"], lambda: asyncio.to_thread(score, run))
+
+
+ def feedback(grade):
+--- a/fd7_search.py
++++ b/fd7_search.py
+@@ -3,7 +3,7 @@
+ import time
+
+ from common import LOCAL, read
+-from fd6_search import client, retrieve
++from experiment_runtime.search import client, retrieve
+ from fd7_paths import FD, digest, immutable, live, utc
+
+
+--- a/fd7_evaluate.py
++++ b/fd7_evaluate.py
+@@ -2,6 +2,7 @@
+
+ import asyncio
+ from common import read
++from experiment_runtime.scheduler import current, ordered
+ from fd4_tools import reader
+ from fd6_runner import EMPTY
+ from fd7_cases import begin
+@@ -79,12 +80,6 @@
+             },
+         )
+
+-    flows = []
+-    for c in ("F05", "N02"):
+-        flows.extend(
+-            await asyncio.gather(*(flow(c, a) for a in ("O", "B", "D", "R", "HW")))
+-        )
+-
+     async def info(c, a):
+         ident = f"transfer-{c}-{a}"
+         path = FD / "frozen" / (ident + ".json")
+@@ -114,16 +109,18 @@
+             },
+         )
+
+-    for c in ("F03", "N01", "F02"):
+-        arms = ("O", "B", "D", "R", "HT") if c != "F02" else ("O", "B", "D", "R")
+-        # Local execution capacity is four. No method gets a different per-task budget.
+-        sem = asyncio.Semaphore(4)
+-
+-        async def limited(a):
+-            async with sem:
+-                return await info(c, a)
+-
+-        await asyncio.gather(*(limited(a) for a in arms))
++    # Round robin by declared arm position across already released historical questions.
++    groups = [
++        ("F05", ("O", "B", "D", "R", "HW"), flow),
++        ("N02", ("O", "B", "D", "R", "HW"), flow),
++        ("F03", ("O", "B", "D", "R", "HT"), info),
++        ("N01", ("O", "B", "D", "R", "HT"), info),
++        ("F02", ("O", "B", "D", "R"), info),
++    ]
++    jobs = [(fn, c, arms[i]) for i in range(max(len(g[1]) for g in groups))
++            for c, arms, fn in groups if i < len(arms)]
++    results = await ordered(jobs, lambda j: j[0](j[1], j[2]), current().independent)
++    flows = [r for job, r in zip(jobs, results) if job[0] is flow]
+     eligible = {}
+     for a in ARMS:
+         asset = deployed("F04", a)
+@@ -168,21 +165,12 @@
+         return
+     materialize()
+     reader()
+-    sem = asyncio.Semaphore(4)
+-
+     async def question(c):
+-        async with sem:
+-            for a in c["order"]:
+-                await run(
+-                    "new-" + c["case"] + "-" + a,
+-                    c["case"],
+-                    a,
+-                    "new",
+-                    deployed("F04", a),
+-                )
++        for a in c["order"]:
++            await run("new-" + c["case"] + "-" + a, c["case"], a, "new", deployed("F04", a))
+
+     if not seal.exists():
+-        await asyncio.gather(*(question(c) for c in cases))
++        await ordered(cases, question, current().independent)
+         runs = {
+             c["case"] + "-" + a: digest(
+                 read(FD / "runs" / ("new-" + c["case"] + "-" + a + ".json"))
+@@ -199,13 +187,9 @@
+                 "source_freeze": end["frozen_assets_sha256"],
+             },
+         )
+-    for c in cases:
+-        await asyncio.gather(
+-            *(
+-                scored(read(FD / "runs" / ("new-" + c["case"] + "-" + a + ".json")))
+-                for a in c["order"]
+-            )
+-        )
++    jobs = [(c["case"], a) for c in cases for a in c["order"]]
++    await ordered(jobs, lambda j: scored(read(FD / "runs" / ("new-" + j[0] + "-" + j[1] + ".json"))),
++                  current().independent)
+
+
+ if __name__ == "__main__":
+--- a/fd7_study.py
++++ b/fd7_study.py
+@@ -3,70 +3,19 @@
+ import json
+ import re
+ from common import LOCAL, ROOT, read, sha
+-from fd6_runner import EMPTY, schema_for
++from experiment_runtime.scheduler import current
+ from fd4_tools import reader
+-from fd7_cases import begin, wire6
++from fd7_cases import begin
+ from fd7_paths import FD, PRIOR, digest
+ from fd7_runner import run
+ from fd7_score import scored, blocks
+
+-OLD_REF = {
+-    ("T07", "O"): "learn-T07-O",
+-    ("T02", "O"): "learn-T02-O",
+-    ("F03", "O"): "transfer-F03-O",
+-    ("F03", "HT"): "transfer-F03-H",
+-    ("F02", "O"): "transfer-F02-O",
+-}
+-
+-
+-def exact_old(case, arm):
+-    key = OLD_REF.get((case, arm))
+-    if not key:
+-        return None
+-    if (
+-        read(FD / "system/format.json")["fingerprint"]
+-        != read(PRIOR / "system/format.json")["fingerprint"]
+-    ):
+-        return None
+-    r = read(PRIOR / "runs" / (key + ".json"))
+-    g = read(PRIOR / "scoring" / (key + ".verified.json"))
+-    b = begin(case)
+-    assert (
+-        g["trajectory_sha256"] == digest(r)
+-        and r["base_sha256"] == digest(b["wire"])
+-        and r["assets_sha256"] == digest(EMPTY)
+-    )
+-    dec = r["decisions"][0]
+-    req = wire6(dec["id"], "request")
+-    assert req["messages"] == b["wire"] and req["tools"] == schema_for(
+-        b["schemas"], "H" if arm == "HT" else arm, EMPTY
+-    )
+-    assert r["prior_operations"] == b["used"] and r["prior_turns"] == b["turns"]
+-    assert (
+-        req["max_tokens"] == 393216
+-        and req["thinking"] == {"type": "enabled"}
+-        and req["reasoning_effort"] == "low"
+-        and req["top_p"] == 0.95
+-    )
+-    return {
+-        "stage": "fd6",
+-        "run": key,
+-        "case": case,
+-        "arm": arm,
+-        "trajectory_sha256": digest(r),
+-        "grade_sha256": digest(g),
+-    }
+-
+-
+ async def trial(ident, case, arm, phase, asset=None, allow_prior=False):
+-    if allow_prior and (not asset or asset == EMPTY):
+-        old = exact_old(case, arm)
+-        if old:
+-            return old
++    # Earlier baselines have a different common routing contract.
+     r = await run(ident, case, arm, phase, asset)
+     g = await scored(r)
+     return {
+-        "stage": "fd7",
++        "stage": "runtime/" + current().directory.name,
+         "run": ident,
+         "case": case,
+         "arm": arm,
+--- a/fd6_assets.py
++++ b/fd6_assets.py
+@@ -6,11 +6,12 @@
+ import sys
+
+ from common import read
+-from fd6_paths import FD, MANUAL, digest
++from fd6_paths import FD as DEPENDENCIES, MANUAL, digest
++from fd7_paths import FD
+ from fd6_runner import experience
+ from fd6_sandbox import check_source, execute
+
+-sys.path.append(str(FD / "deps"))
++sys.path.append(str(DEPENDENCIES / "deps"))
+ from jsonschema import Draft7Validator
+
+ FIXTURE = {
+--- a/fd7_review.py
++++ b/fd7_review.py
+@@ -1,6 +1,7 @@
+ """Independent post-freeze assessment using only the learner's pretest statements."""
+
+ import asyncio
++from experiment_runtime.scheduler import current, ordered
+ import json
+ from fd7_paths import FD, P, read, digest, immutable
+ from fd7_control import call, payload
+@@ -128,13 +129,10 @@
+ async def audit():
+     ids = sorted(p.name.split(".")[0] for p in (FD / "learning").glob("*.outcome.json"))
+     assert (P / "asset_freeze.json").exists()
+-    sem = asyncio.Semaphore(3)
++    async def one(i):
++        return await current().grade("audit-" + i, lambda: asyncio.to_thread(assess, i))
+
+-    async def one(i):
+-        async with sem:
+-            return await asyncio.to_thread(assess, i)
+-
+-    await asyncio.gather(*(one(i) for i in ids))
++    await ordered(ids, one, 3)
+
+
+ if __name__ == "__main__":
+--- a/fd7_service.py
++++ b/fd7_service.py
+@@ -7,9 +7,7 @@
+ from fd7_paths import FD, OLD, ROOT, VENDOR, configure_env, initialize, live, save, utc
+
+
+-def serve():
+-    initialize()
+-    live()
++def command_env():
+     configure_env()
+     data = OLD / "data"
+     env = {
+@@ -69,6 +67,13 @@
+         "--port",
+         "18081",
+     ]
++    return list(map(str, args)), env
++
++
++def serve():
++    initialize()
++    live()
++    args, env = command_env()
+     with (FD / "system/server.log").open("a", encoding="utf8") as log:
+         proc = subprocess.Popen(
+             list(map(str, args)), cwd=VENDOR, env=env, stdout=log, stderr=log

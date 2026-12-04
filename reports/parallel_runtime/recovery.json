@@ -1,0 +1,39 @@
+{
+  "mode": "recovery",
+  "delay_scale": 0,
+  "session_limit": 2,
+  "api_limit": 4,
+  "wall_seconds": 3.5011,
+  "peak": {
+    "api": 1,
+    "search": 1,
+    "grade": 1
+  },
+  "overlap": {
+    "api_with_search_s": 0.0,
+    "grade_with_different_run_http_s": 0.0054
+  },
+  "paid_requests": 0,
+  "charged": 0,
+  "archive_http": 64,
+  "simulated_provider_tokens": 4549906,
+  "verified_operations": 57,
+  "verified_trajectories": {
+    "transfer-F03-R": "a3db961b887e73f4c123943a36b11a1d1dc760abd05af33f12f2873b2dc46062",
+    "transfer-F03-D": "bfdd747718e49f2b218a92b2852c0ce307b663ad528bce31eacfc5bf010fca46",
+    "transfer-F03-B": "f45344273670e4a76495736dfd5ef8319712f1fec8dd513931e1af57d445bdf0"
+  },
+  "session_asset_hashes": {},
+  "ledger_semantics_sha256": "2ad1b47f1156c1a55040c07364bf0c8dd71bb9d43f9ae10eeb86906ebc10c72f",
+  "unobserved_suffixes": {},
+  "recovery": {
+    "interrupted_after_first_provider_reply": [
+      "transfer-F03-B-d02",
+      "transfer-F03-D-d02",
+      "transfer-F03-R-d02"
+    ],
+    "persisted_tool_receipts_before_resume": 1,
+    "duplicate_model_dispatches_after_resume": 0
+  },
+  "guards": []
+}

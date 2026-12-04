@@ -1,0 +1,37 @@
+{
+  "captured_utc": "2026-12-04T04:50:25.5730369Z",
+  "context": "Separate idle snapshot after the unpaid local probe. Load samples are in retriever_probe.json.",
+  "cpu": {
+    "name": "13th Gen Intel(R) Core(TM) i7-13700F",
+    "physical_cores": 16,
+    "logical_processors": 24,
+    "system_load_percent": 9
+  },
+  "memory": {
+    "visible_GiB": 31.82,
+    "available_GiB": 21.14,
+    "dimms": [
+      {
+        "GiB": 16.0,
+        "ConfiguredClockSpeed": 5600
+      },
+      {
+        "GiB": 16.0,
+        "ConfiguredClockSpeed": 5600
+      }
+    ]
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4060 Ti",
+    "driver": "610.88",
+    "total_MiB": 8188,
+    "used_MiB": 1257,
+    "utilization_percent": 1,
+    "link_gen_current": 4,
+    "link_gen_device_max": 4,
+    "link_width_current": 1,
+    "link_width_device_max": 8
+  },
+  "matching_experiment_or_service_python_processes": 0,
+  "listening_18081": 0
+}

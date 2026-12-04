@@ -1,0 +1,38 @@
+{
+  "mode": "transfer",
+  "delay_scale": 0.015,
+  "session_limit": 1,
+  "api_limit": 1,
+  "wall_seconds": 32.0824,
+  "peak": {
+    "api": 1,
+    "search": 1,
+    "grade": 1
+  },
+  "overlap": {
+    "api_with_search_s": 0.0,
+    "grade_with_different_run_http_s": 0.0
+  },
+  "paid_requests": 0,
+  "charged": 0,
+  "archive_http": 116,
+  "simulated_provider_tokens": 7229626,
+  "verified_operations": 123,
+  "verified_trajectories": {
+    "transfer-N01-O": "ff4b2a2eb226ff00f1b861f00c22b2f41a2dccccca82944e3de36d55a5ef0a35",
+    "transfer-F03-B": "f45344273670e4a76495736dfd5ef8319712f1fec8dd513931e1af57d445bdf0",
+    "transfer-N01-B": "ad19c503da6d1d85d856d7176faf63a94fa076d34c1f4d2b4857b7aa46560374",
+    "transfer-F02-B": "4299fae57bb4a353c5043704036cc941dbddf412aa853442eeadaf36bfa47832",
+    "transfer-F03-D": "bfdd747718e49f2b218a92b2852c0ce307b663ad528bce31eacfc5bf010fca46",
+    "transfer-N01-D": "a22c9af742d772aaa83b67df1f2af72305041b4ed28ebcc313d09b74f064f6f3",
+    "transfer-F02-D": "2008e351809e6e2986f53cc21dec5411390dcc42e89bafb441315f52e47eec82",
+    "transfer-F03-R": "a3db961b887e73f4c123943a36b11a1d1dc760abd05af33f12f2873b2dc46062",
+    "transfer-N01-R": "b18661063b244ea1f750d3a03b10492022b40ef1850e9066012379e35b56b015",
+    "transfer-F02-R": "f5dc8f4bee4a30076952a8d5796102e25f5fe39d9da26ac45b7379c924e9c01e"
+  },
+  "session_asset_hashes": {},
+  "ledger_semantics_sha256": "5ba8620204e083d9d950c1627640d7050f91de6de001d51cc66ae90f1c97e335",
+  "unobserved_suffixes": {},
+  "recovery": {},
+  "guards": []
+}

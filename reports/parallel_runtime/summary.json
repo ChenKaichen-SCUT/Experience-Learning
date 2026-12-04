@@ -1,0 +1,129 @@
+{
+  "scenarios": {
+    "pair": {
+      "historical_latency_scale": 1,
+      "serial_s": 106.2798,
+      "parallel_s": 73.9496,
+      "speedup": 1.437,
+      "historical_http": 7,
+      "tool_operations": 7,
+      "matched_trajectories": 2,
+      "matched_session_assets": 0,
+      "historical_tokens": 741487,
+      "compared_ledger_sha256": "7ae442848099bf5336f01779d95b66cfa4249321a5cf43dce40f3dd115fe25d1",
+      "parallel_peak": {
+        "api": 2,
+        "search": 1,
+        "grade": 2
+      }
+    },
+    "cohort": {
+      "historical_latency_scale": 1,
+      "serial_s": 259.6689,
+      "parallel_s": 169.9594,
+      "speedup": 1.528,
+      "historical_http": 31,
+      "tool_operations": 12,
+      "matched_trajectories": 6,
+      "matched_session_assets": 3,
+      "historical_tokens": 2016424,
+      "compared_ledger_sha256": "1ad7c158be7f7a2a7b083d0f302b499d9fac2a98fda00e3ebee56a027877fb0b",
+      "parallel_peak": {
+        "session": 2,
+        "api": 2,
+        "search": 1,
+        "grade": 2
+      }
+    },
+    "learning": {
+      "historical_latency_scale": 0.04,
+      "serial_s": 140.6394,
+      "parallel_s": 78.168,
+      "speedup": 1.799,
+      "historical_http": 195,
+      "tool_operations": 114,
+      "matched_trajectories": 33,
+      "matched_session_assets": 12,
+      "historical_tokens": 20013761,
+      "compared_ledger_sha256": "94739a0671374f2cac5280c26d4ec54af7f5a0c05b3f6858600d4e51d02d2a3d",
+      "parallel_peak": {
+        "session": 2,
+        "api": 3,
+        "search": 1,
+        "grade": 2
+      }
+    },
+    "transfer": {
+      "historical_latency_scale": 0.015,
+      "serial_s": 32.0824,
+      "parallel_s": 21.0019,
+      "speedup": 1.528,
+      "historical_http": 116,
+      "tool_operations": 123,
+      "matched_trajectories": 10,
+      "matched_session_assets": 0,
+      "historical_tokens": 7229626,
+      "compared_ledger_sha256": "5ba8620204e083d9d950c1627640d7050f91de6de001d51cc66ae90f1c97e335",
+      "parallel_peak": {
+        "api": 3,
+        "search": 1,
+        "grade": 2
+      }
+    }
+  },
+  "original_offline_faults": {
+    "F04": [
+      0,
+      3,
+      3
+    ],
+    "F05": [
+      0,
+      2,
+      2
+    ],
+    "N02": [
+      0,
+      1,
+      1
+    ]
+  },
+  "common_pairs_full": 16,
+  "common_pairs_missing_suffix": 4,
+  "tests_passed": 12,
+  "new_paid_requests": 0,
+  "new_api_cost": 0,
+  "files_sha256": {
+    "patches/runtime/parallel-host.patch": "ab6e0a224601ab434ed72231933b11d4f76149b10299b6035f400522c5fae975",
+    "reports/parallel_runtime/cohort-parallel.json": "c7361ef0c8b8c86d20a6f9d59a854806601cfe2a730df91f5b0d287190224695",
+    "reports/parallel_runtime/cohort-serial.json": "65b386f3713f086a9261a2a8cb4b6891f77e415da6160f6f6b23d74db7b23996",
+    "reports/parallel_runtime/common-pairs-serial.json": "4a8d22b863d6cbe1128e6500b99489e13c32df9f179ea101aa99883d8e415e31",
+    "reports/parallel_runtime/common-pairs.json": "4b13b53a295cbda3ce272b2001d259e25f8dd680af075e0d381719a7732b6f47",
+    "reports/parallel_runtime/guards.json": "2843919a7b021cd21bee56076a2160c5a4420a0bceca220905b931f14ab47446",
+    "reports/parallel_runtime/learning-parallel.json": "72f4b40787253b60c64a6bbedd0b42dd3e4b35b13414a6c37679024b035d3791",
+    "reports/parallel_runtime/learning-serial.json": "faf4189bfae31b40325d4456d94d2d912cf1caac1b92f018546451c3a2dc619b",
+    "reports/parallel_runtime/pair-parallel.json": "911bcdb28ac2a93b86c7fe657b430cc322bfde69b78f08ada7756371c44219c6",
+    "reports/parallel_runtime/pair-serial.json": "78f1091edef8e1b84e8ed1d2bef828b1e7ff362fd5dd383b75880ba7b5477b4e",
+    "reports/parallel_runtime/pcie.json": "a038b112eea3f3fb087fff71dc1c1d159b5e0237ca1861f44df701bb12be0222",
+    "reports/parallel_runtime/README.md": "b49d2a37687ac5b2108c72b91009e623da44803edef6f1fedc8844a03470371b",
+    "reports/parallel_runtime/recovery.json": "44ba48d64a76271f5ccd7f43da8e054dd5beab6620fd1952916eeb24c9938082",
+    "reports/parallel_runtime/scalar-mcp.json": "099f5c911413b7dae304f20b909a63ca11f9a7c2bbb71ccf821e44902f0548bb",
+    "reports/parallel_runtime/scheduling-contract.json": "0cdeb98c6fdb190630a6c46c106b2a7ef121f054246f53b955b3e8c5ec7b5eac",
+    "reports/parallel_runtime/transfer-parallel.json": "ccf2cefb9e1e7b945d8f0d851902ef77849deeb84b4501856ae7384966a7593b",
+    "reports/parallel_runtime/transfer-serial.json": "bf8e03a99b80b34c61b355167fcba4617f25ed55b5f89970c6b6278e1c44efb7",
+    "reports/parallel_runtime/unit-tests.json": "b338dcb9c7f0d02646deb971193591758551cee5bd96376c7d700aa6b6b54356",
+    "scripts/check_parallel_gates.py": "d08f437f703e3b6b354b833d70399510f9b23a66f50d7a23e05eab436c3d3bf2",
+    "scripts/check_parallel_search.py": "ae1822f065177c678565a6f38d98a50825010c4dee6eda8bf729d0c550b9fe71",
+    "scripts/experiment_runtime/__init__.py": "d7428754b9f3cc99005e40d06f47ad4a519a159ae05e6665e94633d65ec913d6",
+    "scripts/experiment_runtime/dispatch.py": "02cf12e7b9a5b277cd3d3f40bec088745800221ab80203baecdf0f8ca27674bf",
+    "scripts/experiment_runtime/payment.py": "5100e83614767e75d47b5db546695725b294cf98d39f98c65055a581539e8599",
+    "scripts/experiment_runtime/scheduler.py": "19034d59f9cef3fe5ba8fd27312af5a5b54f8616da71e0a0ce180a627a3f7fc9",
+    "scripts/experiment_runtime/search.py": "cf75c604778b318b01d22433469af3d21c659874201b73f8218b1ed6425362b2",
+    "scripts/experiment_runtime/service.py": "02797dbb80ba5e1e4e74a1fa7fdb04c9c97298c3d22a10f3c8d3d843eca3f4e4",
+    "scripts/parallel_experiment.py": "440db928a76b39c13a27090ea75e2614d9f755e5d9af80140d938e54f54e549c",
+    "scripts/pcie_probe.py": "3e09c4c0d4bce9946ad0f3916e4aaa2c243f38821aa2bb630b7b1d31306418d7",
+    "scripts/verify_parallel_release.py": "dcb538ec9ad978579246fc6e6ba690a858a966cb85983c60ad45d68bf5b66b20",
+    "scripts/verify_parallel_runtime.py": "be51ad543389bd3fce25bf0b12f98340df8285250e4b891e56f69f59e5a10848",
+    "tests/test_parallel_runtime.py": "3027699ea34e095bbc7c19c4ecfcf65d861156577d72efdf5cac90f2af02b37b"
+  }
+}

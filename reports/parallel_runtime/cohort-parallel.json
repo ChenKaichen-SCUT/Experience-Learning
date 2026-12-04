@@ -1,0 +1,38 @@
+{
+  "mode": "cohort",
+  "delay_scale": 1.0,
+  "session_limit": 2,
+  "api_limit": 4,
+  "wall_seconds": 169.9594,
+  "peak": {
+    "session": 2,
+    "api": 2,
+    "search": 1,
+    "grade": 2
+  },
+  "overlap": {
+    "api_with_search_s": 17.6856,
+    "grade_with_different_run_http_s": 23.941
+  },
+  "paid_requests": 0,
+  "charged": 0,
+  "archive_http": 31,
+  "simulated_provider_tokens": 2016424,
+  "verified_operations": 12,
+  "verified_trajectories": {
+    "T07-D1-s1-source": "71d2faa85493f532b83458970bb04410feffb0cac556d98e51fdb6b2094f66cb",
+    "T07-B1-s1-source": "fe02bd49b9a051f8fd5a4a0639cbd55d0f1dfe970ce7dc0b3ca5e224aaf54e32",
+    "T07-D1-s1-protect": "46864433a6c85a3a738bc3fda3617e78c917d76ab83b1ed4cc9572969f6e8df3",
+    "T07-B1-s1-protect": "fe613d0d95441d260850a9c9a3658dfe7537d6d750a16ba1345b0cc329d231d8",
+    "T07-R1-s1-source": "825cdfd897aede3ed3e105778d3fe87e8003ac6cf6480387605a24340041c79f",
+    "T07-R1-s1-protect": "9eed814601eebb4a82ab126d82b647d8af5753fd84df94d81ceb7e9e941b052e"
+  },
+  "session_asset_hashes": {
+    "T07-B1": "14c89a0d7ca20256122b4633cdc372b867eadcfab4d033755121246d5fc35563",
+    "T07-D1": "2faec2eef0f037446870d96a7e33bd45997cc113c0382c574f576f35bd6e7afc",
+    "T07-R1": "9b806c09fdfa057898c14f2876012bafd201522eb622fe9ccae787b695957060"
+  },
+  "ledger_semantics_sha256": "1ad7c158be7f7a2a7b083d0f302b499d9fac2a98fda00e3ebee56a027877fb0b",
+  "unobserved_suffixes": {},
+  "guards": []
+}

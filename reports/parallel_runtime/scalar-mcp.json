@@ -1,0 +1,27 @@
+{
+  "unique_servers": 1,
+  "second_attachment_reused_pid": true,
+  "attached_to_existing": false,
+  "batch_size": 1,
+  "concurrent_clients": 2,
+  "peak_active_scalar_queries": 1,
+  "service_intervals_s": [
+    8.8066,
+    7.3556
+  ],
+  "two_queries_wall_s": 17.0235,
+  "index_rows": 100195,
+  "queries": [
+    {
+      "id": "transfer-N02-HW-u36",
+      "full_wire_sha256": "309447a3b406c2030dec421fc4111b59b311924a97800c8b11a33074dd095213",
+      "fields_sha256": "ad4f6d84a05ae797ff7e99135b05fdb8ca59788f28703f1ad252f1743b184fc1"
+    },
+    {
+      "id": "transfer-N01-O-u10",
+      "full_wire_sha256": "94ad3bd92a3a737ff7e6cbc91996b95c5a94e6228adf08d5585f3a1f7bad0e7b",
+      "fields_sha256": "9efab89cd2858a5433b3856cc7475388234eb4ddf1ad0a7e56cf6c74bb2bafa5"
+    }
+  ],
+  "paid_requests": 0
+}

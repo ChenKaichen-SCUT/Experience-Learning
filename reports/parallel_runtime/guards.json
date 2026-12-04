@@ -1,0 +1,216 @@
+{
+  "mode": "guards",
+  "delay_scale": 0,
+  "session_limit": 2,
+  "api_limit": 4,
+  "wall_seconds": 0.8425,
+  "peak": {},
+  "overlap": {
+    "api_with_search_s": 0.0,
+    "grade_with_different_run_http_s": 0.0
+  },
+  "paid_requests": 0,
+  "charged": 0,
+  "archive_http": 0,
+  "simulated_provider_tokens": 0,
+  "verified_operations": 0,
+  "verified_trajectories": {},
+  "session_asset_hashes": {},
+  "ledger_semantics_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "unobserved_suffixes": {},
+  "recovery": {},
+  "guards": [
+    {
+      "id": "F04",
+      "pending": 3,
+      "old_dispatches": 0,
+      "common_dispatches": 3,
+      "matched": 3,
+      "same_as_reference": true
+    },
+    {
+      "id": "F05",
+      "pending": 2,
+      "old_dispatches": 0,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "N02",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G1",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "G2",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G3",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "G4",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G5",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "J1",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "J2",
+      "pending": 3,
+      "old_dispatches": 3,
+      "common_dispatches": 3,
+      "matched": 3,
+      "same_as_reference": true
+    },
+    {
+      "id": "J3",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "J4",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "J5",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "duplicate_id",
+      "pending": 2,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "bad_name",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "bad_args",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "timeout",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "empty",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "length",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "visible_and_pending",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "zero_budget",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "partial_budget",
+      "pending": 2,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "normal_terminal",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "transport_error",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "inputs": "synthetic scheduling fixtures",
+  "held_jobs": 24,
+  "held_peak": 4,
+  "held_distinct_cases_at_once": 4,
+  "fresh_arm_order": [
+    [
+      "Q1",
+      "B"
+    ],
+    [
+      "Q2",
+      "O"
+    ],
+    [
+      "Q1",
+      "O"
+    ],
+    [
+      "Q2",
+      "B"
+    ]
+  ],
+  "scores_after_full_seal": 4,
+  "closed_gate_starts": 0,
+  "paid_requests": 0
+}

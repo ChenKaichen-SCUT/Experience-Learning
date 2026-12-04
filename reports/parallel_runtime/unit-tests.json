@@ -1,0 +1,19 @@
+{
+  "passed": [
+    "test_parallel_runtime.LedgerTests.test_durable_reply_reconciles_after_restart_once",
+    "test_parallel_runtime.LedgerTests.test_global_four_inflight_from_mixed_roles",
+    "test_parallel_runtime.LedgerTests.test_identity_mismatch_settled_and_stop_receipt",
+    "test_parallel_runtime.LedgerTests.test_one_send_for_concurrent_duplicate_and_unchanged_payload",
+    "test_parallel_runtime.LedgerTests.test_open_unknowns_consume_global_slots",
+    "test_parallel_runtime.LedgerTests.test_orphaned_response_never_triggers_a_paid_request",
+    "test_parallel_runtime.LedgerTests.test_tampered_response_rejected_and_explicit_rejection_cached",
+    "test_parallel_runtime.LedgerTests.test_two_workers_cannot_overwrite_assets_or_cross_studies",
+    "test_parallel_runtime.LedgerTests.test_unacknowledged_disconnect_is_reserved_and_never_reissued",
+    "test_parallel_runtime.OrderingTests.test_common_router_preserves_calls_and_visible_text",
+    "test_parallel_runtime.OrderingTests.test_ordered_siblings_drain_on_failure",
+    "test_parallel_runtime.ProcessRecoveryTests.test_process_death_before_and_after_response_persistence"
+  ],
+  "tests_run": 12,
+  "wall_seconds": 0.7238,
+  "paid_requests": 0
+}
