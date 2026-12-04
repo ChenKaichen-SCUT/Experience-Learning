@@ -1,19 +1,14 @@
 """Resume the deployed upstream loop. Only approved pure router decisions can change its control."""
 
+# ruff: noqa: E402 -- configure the pinned local runtime before importing FINDER
 import asyncio
 import json
-import sys
 import time
-import types
-from functools import lru_cache
 
 from common import read, sha
 from fd7_paths import (
     FD,
-    HIST,
     MANUAL,
-    SOURCE,
-    P,
     configure_env,
     digest,
     immutable,
@@ -22,19 +17,23 @@ from fd7_paths import (
 )
 
 configure_env()
-from fd3_run import SearchAgent, SearchAgentConfig, finish_messages, wire_messages
-from fd4_tools import READ, page_of, reader
-from fd5_http import search_schema
-from fd5_wire import BUDGET, decode
+from fd3_run import SearchAgentConfig, finish_messages, wire_messages
+from fd4_tools import page_of, reader
 from fd7_control import TransportUnknown, call, payload
 from fd6_sandbox import execute
 from fd6_search import client, retrieve
-from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
-from search_ttl.agent.prompts import render_system_prompt, render_user_prompt
-from search_ttl.agent.search_agent import _looks_like_final_answer
+from search_ttl.agent.prompts import render_system_prompt
 
 # These functions only read the pinned implementation and the caller's values.
-from fd6_runner import EMPTY, PYTHON, Agent as OriginalAgent, ai_message, experience, loop, ordinary_terminal, schema_for
+from fd6_runner import (
+    EMPTY,
+    Agent as OriginalAgent,
+    ai_message,
+    experience,
+    loop,
+    ordinary_terminal,
+    schema_for,
+)
 from fd7_cases import begin, get_input
 from fd7_contracts import argument_error, transport_issue
 
@@ -93,7 +92,9 @@ class Run:
         self.used = self.base["used"]
         self.turn = self.base["turns"]
         self.seen = set(self.base["seen"])
-        self.schemas = schema_for(self.base["schemas"], "H" if arm == "HT" else arm, assets)
+        self.schemas = schema_for(
+            self.base["schemas"], "H" if arm == "HT" else arm, assets
+        )
         self.meta = {"run": rid, "case": case, "arm": arm, "phase": phase}
         self.ops = []
         self.decisions = []
@@ -110,7 +111,8 @@ class Run:
             "search"
             if name == "search"
             else "reference_or_inherited_read"
-            if name == "read_document" and (self.arm in ("H","HT") or name in inherited)
+            if name == "read_document"
+            and (self.arm in ("H", "HT") or name in inherited)
             else "transient_python"
             if name == "run_python" and (self.arm == "P" or name in inherited)
             else "generated"
@@ -234,7 +236,9 @@ class Run:
         started = utc()
         tick = time.monotonic()
         manual = (
-            "" if self.case in ("F04", "F05","F04F") else MANUAL.read_text(encoding="utf8")
+            ""
+            if self.case in ("F04", "F05", "F04F")
+            else MANUAL.read_text(encoding="utf8")
         )
         assert render_system_prompt(manual) == self.base["wire"][0]["content"]
         cfg = SearchAgentConfig(
@@ -275,7 +279,11 @@ class Run:
                 )["choices"][0]
                 final = choice["message"].get("content") or ""
                 upstream = final
-                status = "budget_final" if final.strip() and not choice["message"].get("tool_calls") else "unknown"
+                status = (
+                    "budget_final"
+                    if final.strip() and not choice["message"].get("tool_calls")
+                    else "unknown"
+                )
                 if status == "unknown":
                     final = ""
             elif raw.status == "completed":

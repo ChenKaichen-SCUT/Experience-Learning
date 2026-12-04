@@ -66,10 +66,15 @@ def blocks(run):
 
     for i, m in enumerate((m for m in b["wire"] if m["role"] == "tool"), 1):
         ref = b.get("prefix_receipts", {}).get(str(i))
-        if ref and ref["implementation"] in ("generated","transient_python"):
+        if ref and ref["implementation"] in ("generated", "transient_python"):
             rec = read(LOCAL / "fd6/receipts" / (ref["id"] + ".json"))
             if rec["ok"]:
-                add_value(json.loads(rec["text"]).get("result"),f"p{i}",ref["name"],[v["id"] for v in rec.get("accesses",[]) if v["allowed"]])
+                add_value(
+                    json.loads(rec["text"]).get("result"),
+                    f"p{i}",
+                    ref["name"],
+                    [v["id"] for v in rec.get("accesses", []) if v["allowed"]],
+                )
         else:
             parse(m["content"], f"p{i}")
     for x in run["ops"]:
@@ -93,7 +98,7 @@ def verdict(run):
     case = run["case"]
     final = run["final"]
     rid = run["run"]
-    gold_case = "F04" if case=="F04F" else case
+    gold_case = "F04" if case == "F04F" else case
     ref = read(FD / "scoring" / (gold_case + ".gold.json"))["target"]
     base = {
         "run": rid,
@@ -133,7 +138,10 @@ def verdict(run):
             prev = read(LOCAL / "fd6/runs/new-N02-P.json")
             if run["upstream"] == prev["upstream"]:
                 old = read(LOCAL / "fd6/scoring/new-N02-P.verified.json")
-                base.update(compatibility=old["compatibility"], compatible_method="identical_saved_upstream_grade")
+                base.update(
+                    compatibility=old["compatibility"],
+                    compatible_method="identical_saved_upstream_grade",
+                )
         if base["compatibility"] is None and run["upstream"]:
             extracted = evaluation("answer_extract").extract_exact_answer(
                 run["upstream"]

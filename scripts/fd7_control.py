@@ -199,12 +199,22 @@ def send_once(ident, kind, body, meta):
                 finish=data["choices"][0]["finish_reason"],
             )
             identity_file = FD / "system/provider_identity.json"
-            if kind == "format" and ident.startswith("preflight-1") and not identity_file.exists():
-                save(identity_file, {"model": data["model"], "fingerprint": data.get("system_fingerprint"), "first_request": ident})
+            if (
+                kind == "format"
+                and ident.startswith("preflight-1")
+                and not identity_file.exists()
+            ):
+                save(
+                    identity_file,
+                    {
+                        "model": data["model"],
+                        "fingerprint": data.get("system_fingerprint"),
+                        "first_request": ident,
+                    },
+                )
             if (
                 data["model"] != MODEL
-                or data.get("system_fingerprint")
-                != read(identity_file)["fingerprint"]
+                or data.get("system_fingerprint") != read(identity_file)["fingerprint"]
             ):
                 save(FD / "system/identity_stop.json", {"id": ident, "utc": now})
                 raise RuntimeError("Frozen provider identity mismatch")
