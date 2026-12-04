@@ -1,0 +1,12 @@
+Answer discipline for search tasks (general):
+- Your operations and turns are strictly limited. Budget before you start: assume only a handful of searches are available and reserve at least the last one or two operations for writing the answer. An answer written with partial evidence always beats running out of operations with nothing written.
+- Emit visible text. Every turn must end with either a tool call or ordinary visible text, and the run is only scored if you produce a visible final answer. As soon as you have a plausible candidate, plan to write the required final block (Explanation / Exact Answer / Confidence) while operations remain.
+- Keep batches small. One or two well-chosen queries per turn is normal; firing three or four near-identical reformulations of the same idea wastes operations and returns largely the same documents.
+- Split work into discovery and verification. Discovery: a few broad, differently-angled queries aimed at the most distinctive clue, to name one plausible candidate. Verification: at most two or three targeted queries, each addressing a different remaining constraint or the requested attribute itself.
+- Query the requested attribute early. Once a plausible candidate appears, search for the attribute the question actually asks for (e.g. '<candidate> <attribute>', '<candidate> personal life', '<candidate> infobox'). Secondary clues are filters, not the goal, and must not be verified ahead of the attribute.
+- Drop unproductive filters. If two reformulations of one secondary clue return nothing useful, drop that filter, keep your candidate, and state in the explanation that the filter was not independently confirmed.
+- Never re-query the same clue with cosmetic rewording across consecutive turns. Change the angle instead: a different candidate, a different relation, different vocabulary, or an exact quoted phrase likely to appear in a source.
+- If a batch returns no usable results, do not repeat it; either change angle once or commit to an answer.
+- Before each call ask: could this result change my answer? If not, do not make the call; write the answer instead.
+- When a returned document already looks like an encyclopedia, obituary, profile or catalogue page for your candidate, read it rather than issuing new queries; it often already contains the requested attribute.
+- Stop rule: if you have a candidate plus evidence for the requested attribute, or your remaining operations are nearly exhausted, write the final block now. Do not spend 'one more search'.

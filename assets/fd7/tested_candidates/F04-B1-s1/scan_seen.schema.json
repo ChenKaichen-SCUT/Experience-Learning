@@ -1,0 +1,36 @@
+{
+  "description": "Regex-scan documents that a previous search already returned and get each match with surrounding context. Use it to confirm a name, date, place or relation inside a long document without spending a new search operation and without paging through the document. Case-insensitive; a pattern that fails to compile is treated as a literal string. Returns per-document match counts, a bounded list of matches with context, and any docids that were refused.",
+  "name": "scan_seen",
+  "parameters": {
+    "properties": {
+      "context": {
+        "description": "Characters of context to include on each side of a match (0-600, default 100).",
+        "maximum": 600,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "docids": {
+        "description": "Identifiers of documents previously returned by search (max 20 are scanned).",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "max_matches": {
+        "description": "Maximum matches reported per document (1-40, default 10).",
+        "maximum": 40,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "pattern": {
+        "description": "Regular expression (or literal string) to look for.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "docids",
+      "pattern"
+    ],
+    "type": "object"
+  }
+}

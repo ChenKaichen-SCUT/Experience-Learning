@@ -1,0 +1,1 @@
+When a search-result snippet is truncated or ends before the relevant passage, use the document-reading tool to fetch the full text of that previously returned document before committing an answer. Do not infer a quantitative fact from a snippet that does not contain it; prefer the full document text for exact numbers.

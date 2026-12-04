@@ -1,0 +1,35 @@
+{
+  "description": "Inspect the full text of a document already returned by search. Use this when a snippet is truncated or mostly boilerplate, or when you need to locate terms and percentage statements in the document body. Returns term match windows and percent contexts with offsets. Only works for docids previously seen in this task.",
+  "name": "inspect_seen_document",
+  "parameters": {
+    "properties": {
+      "docid": {
+        "description": "Previously returned document id.",
+        "type": "string"
+      },
+      "include_percent_contexts": {
+        "description": "Include windows around percentage or percent statements.",
+        "type": "boolean"
+      },
+      "max_matches": {
+        "description": "Maximum matches to return per category.",
+        "type": "integer"
+      },
+      "terms": {
+        "description": "Optional terms or phrases to locate in the document body.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "window": {
+        "description": "Characters of context before and after each match.",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "docid"
+    ],
+    "type": "object"
+  }
+}

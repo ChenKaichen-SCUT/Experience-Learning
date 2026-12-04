@@ -1,0 +1,8 @@
+{
+  "freeze_sha256": "1df6324bf8c969fd1aabd422e54c3ad466161c6e4c4993311bc0e51de05e253f",
+  "workflow_assets": {
+    "HW": {
+      "patches/fd7/human_reference/routing.py": "12a88d1381f87465c54c3164a804c80c64b7a09fa59fb508e8d29101cca9b1a5"
+    }
+  }
+}

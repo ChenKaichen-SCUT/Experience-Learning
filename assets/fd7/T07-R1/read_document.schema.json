@@ -1,0 +1,26 @@
+{
+  "description": "Return the original full text of a previously returned search document by its docid. Use when a snippet is truncated or lacks the needed passage. Optional start/length allow reading a character range of long documents.",
+  "name": "read_document",
+  "parameters": {
+    "properties": {
+      "docid": {
+        "description": "Document id from a prior search result.",
+        "type": "string"
+      },
+      "length": {
+        "description": "Optional maximum number of characters to return.",
+        "minimum": 0,
+        "type": "integer"
+      },
+      "start": {
+        "description": "Optional zero-based character offset.",
+        "minimum": 0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "docid"
+    ],
+    "type": "object"
+  }
+}

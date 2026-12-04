@@ -1,0 +1,171 @@
+{
+  "F04-B1": {
+    "accepted": null,
+    "arm": "B",
+    "assets_sha256": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+    "deployed": false,
+    "experience_entries": 0,
+    "files": {},
+    "repeat": 1,
+    "source": "F04",
+    "tools": [],
+    "workflow": false
+  },
+  "F04-B2": {
+    "accepted": null,
+    "arm": "B",
+    "assets_sha256": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+    "deployed": false,
+    "experience_entries": 0,
+    "files": {},
+    "repeat": 2,
+    "source": "F04",
+    "tools": [],
+    "workflow": false
+  },
+  "F04-B3": {
+    "accepted": null,
+    "arm": "B",
+    "assets_sha256": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+    "deployed": false,
+    "experience_entries": 0,
+    "files": {},
+    "repeat": 3,
+    "source": "F04",
+    "tools": [],
+    "workflow": false
+  },
+  "F04-D1": {
+    "accepted": null,
+    "arm": "D",
+    "assets_sha256": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+    "deployed": false,
+    "experience_entries": 0,
+    "files": {},
+    "repeat": 1,
+    "source": "F04",
+    "tools": [],
+    "workflow": false
+  },
+  "F04-D2": {
+    "accepted": null,
+    "arm": "D",
+    "assets_sha256": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+    "deployed": false,
+    "experience_entries": 0,
+    "files": {},
+    "repeat": 2,
+    "source": "F04",
+    "tools": [],
+    "workflow": false
+  },
+  "F04-D3": {
+    "accepted": null,
+    "arm": "D",
+    "assets_sha256": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+    "deployed": false,
+    "experience_entries": 0,
+    "files": {},
+    "repeat": 3,
+    "source": "F04",
+    "tools": [],
+    "workflow": false
+  },
+  "F04-R1": {
+    "accepted": null,
+    "arm": "R",
+    "assets_sha256": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+    "deployed": false,
+    "experience_entries": 0,
+    "files": {},
+    "repeat": 1,
+    "source": "F04",
+    "tools": [],
+    "workflow": false
+  },
+  "F04-R2": {
+    "accepted": null,
+    "arm": "R",
+    "assets_sha256": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+    "deployed": false,
+    "experience_entries": 0,
+    "files": {},
+    "repeat": 2,
+    "source": "F04",
+    "tools": [],
+    "workflow": false
+  },
+  "F04-R3": {
+    "accepted": null,
+    "arm": "R",
+    "assets_sha256": "8e0aa6b4fa58d45834db69dab1c04c2f522f470120bd6c5d3600321b8ea91694",
+    "deployed": false,
+    "experience_entries": 0,
+    "files": {},
+    "repeat": 3,
+    "source": "F04",
+    "tools": [],
+    "workflow": false
+  },
+  "HW": {
+    "authorship": "independent human feasibility reference",
+    "files": {
+      "patches/fd7/human_reference/routing.py": "12a88d1381f87465c54c3164a804c80c64b7a09fa59fb508e8d29101cca9b1a5"
+    },
+    "provided_to_learner": false
+  },
+  "T07-B1": {
+    "accepted": "T07-B1-s1",
+    "arm": "B",
+    "assets_sha256": "6e602a728a5af299c21a45d4783b09a8d1cee9214373f27381f1bdb019961300",
+    "deployed": true,
+    "experience_entries": 1,
+    "files": {
+      "assets/fd7/T07-B1/experience-1.md": "362a45163f03c1d67d502371695578aa5774612a3adbc29a546b1a8eb70246c9",
+      "assets/fd7/T07-B1/read_document.py": "ae11f8a4e920e8cabd65a04feaa0bfe0c1b4386b341e1169a1bf47295c9fe2aa",
+      "assets/fd7/T07-B1/read_document.schema.json": "e7a1e2ca89add95fa30ccaaa702d972abcd52755c2ed04058d0017730718e239"
+    },
+    "repeat": 1,
+    "source": "T07",
+    "tools": [
+      "read_document"
+    ],
+    "workflow": false
+  },
+  "T07-D1": {
+    "accepted": "T07-D1-s1",
+    "arm": "D",
+    "assets_sha256": "bbb388b94bf038d1c8506023e47ffc9b3c16a2178e13f0cc10c3368ce5aa5d6f",
+    "deployed": true,
+    "experience_entries": 1,
+    "files": {
+      "assets/fd7/T07-D1/experience-1.md": "1966d2fbb9fb1a62bb5a976ea0baaa5a1d84066504210cf7463caf1d1b98df5e",
+      "assets/fd7/T07-D1/inspect_seen_document.py": "c920ed2797447fc47fa52358f247b49db70e25810b290184cf68218632aea2e4",
+      "assets/fd7/T07-D1/inspect_seen_document.schema.json": "ad2a92ac748d2f691e09ef4f3e0fcef5dea3b6c16a253091f2f95e86a3513d8f"
+    },
+    "repeat": 1,
+    "source": "T07",
+    "tools": [
+      "inspect_seen_document"
+    ],
+    "workflow": false
+  },
+  "T07-R1": {
+    "accepted": "T07-R1-s1",
+    "arm": "R",
+    "assets_sha256": "6bf1f2b97d7a1f85eff14760fed9325bc2ff054206fe7c9656888a0fa110033f",
+    "deployed": true,
+    "experience_entries": 1,
+    "files": {
+      "assets/fd7/T07-R1/experience-1.md": "e3284dd2aaa4a3a2da4d7b85052e7fa7aef97a4c4fe724ebd9ce8ad6c4ee9ef9",
+      "assets/fd7/T07-R1/read_document.py": "4baad1a0f8625def634ebcc757b4ab060912daf95bdef8be31ce03f387fa8b42",
+      "assets/fd7/T07-R1/read_document.schema.json": "244092b4ccb9587dc9a9ec844eeba7b3e7cae014768e4210e86ad11409ae6caa"
+    },
+    "repeat": 1,
+    "source": "T07",
+    "tools": [
+      "read_document"
+    ],
+    "workflow": false
+  }
+}

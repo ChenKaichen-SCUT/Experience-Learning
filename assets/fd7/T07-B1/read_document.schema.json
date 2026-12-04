@@ -1,0 +1,24 @@
+{
+  "description": "Read the full stored text of a document that search has already returned in this task, identified by its docid. Use it when a snippet is truncated and the detail you need (a percentage, date, name, quote) is further down the page. Optionally pass a case-insensitive regular expression `pattern` to get only the lines matching it (with one line of context each); omit `pattern` to read the beginning of the document. Only docids previously returned by search can be read.",
+  "name": "read_document",
+  "parameters": {
+    "properties": {
+      "docid": {
+        "description": "Docid of a document already returned by search in this task.",
+        "type": "string"
+      },
+      "max_chars": {
+        "description": "Optional cap on returned characters (default 6000).",
+        "type": "integer"
+      },
+      "pattern": {
+        "description": "Optional case-insensitive regular expression; returns matching lines with one line of context instead of the document head.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "docid"
+    ],
+    "type": "object"
+  }
+}
