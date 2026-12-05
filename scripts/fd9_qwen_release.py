@@ -107,6 +107,7 @@ def projection_metrics():
 
 def public_calls():
     from fd9_qwen_model import records
+    from fd9_qwen_common import digest
 
     rows = records()
     attempts = []
@@ -141,14 +142,143 @@ def public_calls():
                 hashfile(WORK / "http" / (i + ".response.json")) == v["response_sha256"]
             )
         v["attempts"] = history[i]
+        if not v.get("identity") and v["phase"] == "preflight":
+            match = re.fullmatch(r"qwen-probe-(.+)-[12]", i)
+            launch = (
+                "diagnostic-cpu"
+                if i == "qwen-engineering-cpu-arithmetic"
+                else "profile-" + match[1]
+                if match
+                else None
+            )
+            if launch:
+                files = [
+                    (p, read(p)) for p in (WORK / "system").glob(launch + "-*.json")
+                ]
+                candidates = [
+                    (p, s)
+                    for p, s in files
+                    if digest(s["config"]) == v["config_sha256"]
+                    and s["model_alias"] == v["model"]
+                ]
+                template = {s["template_sha256"] for p, s in candidates}
+                assert candidates and len(template) == 1
+                ins = read(WORK / "system/installation.json")
+                v["deployment_identity_from_launch_receipt"] = {
+                    "weights_sha256": ins["artifacts"][0]["sha256"],
+                    "build": ins["commit"],
+                    "template_sha256": template.pop(),
+                    "launches": [
+                        {"receipt": p.stem, "sha256": hashfile(p)}
+                        for p, _ in candidates
+                    ],
+                }
         # Only receipt metadata, timestamps and aggregate timings leave the local machine.
     return rows
 
 
+def projection_records(slots, calls):
+    sent = {v["id"]: v for v in calls}
+    all_logs = []
+    for row in slots:
+        name = row["run"]
+        refs = []
+        for p in sorted((WORK / "checkpoints").glob(name + "-*.context.json")):
+            ident = p.name.removesuffix(".context.json")
+            assert re.fullmatch(re.escape(name) + r"-(d\d{2}|close)", ident)
+            entry = read(p)
+            response = sent.get(ident, {})
+            ref = {
+                "id": ident,
+                "case": row["case"],
+                "arm": row["arm"],
+                "sent": ident in sent,
+                "response_status": response.get("status"),
+                "finish": response.get("finish"),
+                "original_tokens": entry["original_tokens"],
+                "actual_tokens": entry["actual_tokens"],
+                "applied": entry["applied"],
+                "source_message_digests": [
+                    x["before_sha256"] for x in entry["changes"]
+                ],
+                "context_receipt_sha256": hashfile(p),
+            }
+            refs.append(ref)
+        # A terminal closure follows all numbered ordinary decisions.
+        refs.sort(key=lambda r: (r["id"].endswith("-close"), r["id"]))
+        row["all_context_attempts"] = len(refs)
+        row["projected_actual_requests"] = sum(r["sent"] and r["applied"] for r in refs)
+        row["projected_inputs_that_could_not_be_sent"] = sum(
+            not r["sent"] and r["applied"] for r in refs
+        )
+        row["first_projected_actual_request"] = next(
+            (r["id"] for r in refs if r["sent"] and r["applied"]), None
+        )
+        all_logs.extend(refs)
+    return all_logs
+
+
+def public_operations(slots):
+    from fd9_qwen_common import digest
+
+    out = []
+    for row in slots:
+        if not row["sealed"]:
+            continue
+        run = read(WORK / "runs" / (row["run"] + ".json"))
+        for op in run["ops"]:
+            raw = read(WORK / "receipts" / (op["id"] + ".json"))
+            q = raw["request"]
+            args = q["args"]
+            assert digest(raw) == op["receipt_sha256"]
+            entry = {
+                k: op[k]
+                for k in (
+                    "id",
+                    "run",
+                    "case",
+                    "arm",
+                    "turn",
+                    "step",
+                    "name",
+                    "ok",
+                    "seconds",
+                    "args_sha256",
+                    "call_sha256",
+                    "receipt_sha256",
+                    "visible_sha256",
+                )
+            }
+            entry["visible_before_batch_sha256"] = q["seen_sha256"]
+            if entry["name"] not in ("search", "read_document"):
+                entry["unregistered_name_sha256"] = digest(entry["name"])
+                entry["name"] = "unregistered_tool"
+            if op["name"] == "search":
+                entry["ranks"] = [
+                    {
+                        "rank": j,
+                        "document_sha256": digest(str(d["docid"])),
+                        "window_sha256": hashlib.sha256(
+                            d["snippet"].encode()
+                        ).hexdigest(),
+                    }
+                    for j, d in enumerate(raw.get("docs", []), 1)
+                ]
+            elif op["name"] == "read_document":
+                entry["document_sha256"] = digest(str(args.get("docid", "")))
+                page = args.get("page", 0)
+                entry["page"] = page if type(page) is int else None
+                entry["source_ranges"] = [x["chars"] for x in raw.get("ranges", [])]
+            out.append(entry)
+    return out
+
+
 def runtime(calls):
     roles = defaultdict(list)
+    phases = defaultdict(list)
     for v in calls:
         roles[v["role"]].append(v)
+        phases[v["phase"]].append(v)
     out = {}
     for role, items in roles.items():
         tt = [r.get("timings", {}) for r in items]
@@ -184,6 +314,8 @@ def runtime(calls):
         item = read(f)
         op = read(WORK / "receipts" / (item["id"] + ".json"))
         name = op["request"]["name"]
+        if name not in ("search", "read_document"):
+            name = "unregistered_tool"
         intervals.setdefault(name, []).append((item["start_utc"], item["end_utc"]))
         op_times.setdefault(name, []).append(op["seconds"])
     metrics, servers = projection_metrics()
@@ -201,8 +333,49 @@ def runtime(calls):
         and read(WORK / "receipts" / (t["id"] + ".json"))["request"]["name"] == "search"
     ]
     si = [(x["start_utc"], x["end_utc"]) for x in formal_search]
+    # The model response and first tool start bound ordinary dispatch overhead.
+    # For later calls in one batch the preceding tool end is the matching bound.
+    by_id = {r["id"]: r for r in calls}
+    gaps = defaultdict(list)
+    for p in sorted((WORK / "runs").glob("qwen-V*.json")):
+        rr = read(p)
+        previous = {}
+        for op in rr["ops"]:
+            timing = optional(WORK / "checkpoints" / (op["id"] + ".time.json"))
+            if not timing or not timing["start_utc"]:
+                continue
+            turn = op["turn"]
+            end = previous.get(turn) or by_id.get(rr["run"] + f"-d{turn:02d}", {}).get(
+                "end_utc"
+            )
+            if end:
+                sec = utc_seconds(timing["start_utc"]) - utc_seconds(end)
+                if sec >= 0:
+                    name = (
+                        op["name"]
+                        if op["name"] in ("search", "read_document")
+                        else "unregistered_tool"
+                    )
+                    gaps[name].append(sec)
+            previous[turn] = timing["end_utc"]
     return {
         "roles": out,
+        "request_totals_by_phase": {
+            k: {
+                "requests": len(items),
+                "prompt_tokens": sum(
+                    v.get("usage", {}).get("prompt_tokens", 0) for v in items
+                ),
+                "generated_tokens": sum(
+                    v.get("usage", {}).get("completion_tokens", 0) for v in items
+                ),
+                "services_wall_union_s": interval_union(
+                    [(v["start_utc"], v.get("end_utc")) for v in items]
+                ),
+                "accumulated_response_seconds": sum(v.get("seconds", 0) for v in items),
+            }
+            for k, items in phases.items()
+        },
         "service_loads": servers,
         "phase_wall_and_machine_peaks": metrics,
         "model_request_wall_union_s": interval_union(models),
@@ -230,6 +403,9 @@ def runtime(calls):
             ),
         ),
         "validation_retrieval_queue": "Per-operation duration starts after admission to the common accelerator gate. Model and search intervals describe service work, not separate CUDA kernel counters.",
+        "validation_decision_or_previous_tool_to_tool_start_s": {
+            k: {"sum": sum(v), "distribution": distribution(v)} for k, v in gaps.items()
+        },
         "electricity_kwh": None,
     }
 
@@ -287,12 +463,72 @@ def learning():
                     "kind": "reflection",
                     "stage": s["raw"].get("stage"),
                     "outcome": s["raw"]["status"],
+                    "input_sha256": s["input_sha256"],
+                    "wire_request_sha256": hashfile(
+                        HISTORY / "http" / (v["id"] + ".request.json")
+                    ),
+                    "wire_response_sha256": hashfile(
+                        HISTORY / "http" / (v["id"] + ".response.json")
+                    ),
                     "eligible": s["admit"],
                     "quote_refs": s["verified_witnesses"],
                 }
             )
     local = optional(WORK / "learning/qwen-reflect-S21-r1.json")
     if local:
+        block_proofs = []
+        for f in sorted(
+            (WORK / "checkpoints").glob(local["id"] + "-block*-verified.json")
+        ):
+            check = read(f)
+            ident = f.name.removesuffix("-verified.json")
+            request = read(WORK / "http" / (ident + ".request.json"))
+            packet = json.loads(request["messages"][1]["content"])
+            observed = {
+                o["key"]: o.get("text")
+                for batch in packet["batches"]
+                for event in batch["events"]
+                for o in event.get("observations", [])
+            }
+            counts = Counter()
+            refs = []
+            for accepted, items in (
+                (True, check["accepted"]),
+                (False, check["rejected"]),
+            ):
+                for w in items:
+                    k = w["key"]
+                    q = w["quote"]
+                    if k not in observed:
+                        reason = "key_outside_block"
+                    elif observed[k] is None:
+                        reason = "only_duplicate_reference_visible"
+                    elif len(q.strip()) < 4:
+                        reason = "too_short"
+                    elif q not in observed[k]:
+                        reason = "not_verbatim_at_key"
+                    else:
+                        reason = "verified"
+                    assert (reason == "verified") == accepted
+                    counts[reason] += 1
+                    refs.append(
+                        {
+                            "proposed_key_utf8_sha256": hashlib.sha256(
+                                k.encode()
+                            ).hexdigest(),
+                            "quote_utf8_sha256": hashlib.sha256(q.encode()).hexdigest(),
+                            "role": w["role"],
+                            "decision": reason,
+                        }
+                    )
+            block_proofs.append(
+                {
+                    "id": ident,
+                    "events": check["receipt"]["events"],
+                    "decisions": dict(counts),
+                    "witnesses": refs,
+                }
+            )
         rows.append(
             {
                 "id": local["id"],
@@ -306,6 +542,7 @@ def learning():
                 "input_sha256": local["input_sha256"],
                 "raw_output_sha256": digest(local["raw"]),
                 "coverage": local["coverage"],
+                "block_quote_checks": block_proofs,
             }
         )
     for f in sorted((WORK / "checkpoints").glob("curate-*.json")):
@@ -332,6 +569,21 @@ def learning():
         )
     # Historical verified witnesses have hashes and offsets only; explicitly select public keys.
     for row in rows:
+        if row["authorship"] == "local_Qwen3":
+            row["wire_receipts"] = [
+                {
+                    "id": f.name.removesuffix(".request.json"),
+                    "request_sha256": hashfile(f),
+                    "response_sha256": hashfile(resp)
+                    if (
+                        resp := f.with_name(
+                            f.name.replace(".request.json", ".response.json")
+                        )
+                    ).is_file()
+                    else None,
+                }
+                for f in sorted((WORK / "http").glob(row["id"] + "*.request.json"))
+            ]
         if "quote_refs" in row:
             row["quote_refs"] = [
                 {
@@ -356,6 +608,12 @@ def cases():
     out = []
     for f in sorted((WORK / "reviewer").glob("V*.json")):
         v = read(f)
+        for branch in v["concrete"]:
+            for action in branch.get("ordinary_operations", []):
+                if action["tool"] not in ("search", "read_document"):
+                    action["tool"] = "unregistered_tool"
+                if type(action["read_page"]) is not int:
+                    action["read_page"] = None
         # Only independently joined operation IDs and frozen rule IDs are released from free-text model review.
         out.append(
             {
@@ -402,6 +660,31 @@ def report():
     slots = all_rows()
     comp, pairs = pairing(slots)
     calls = public_calls()
+    projections = projection_records(slots, calls)
+    operations = public_operations(slots)
+    cases_by_arm = {(r["case"], r["arm"]): r for r in slots}
+    supported_swings = []
+    for pair in pairs:
+        if pair["correct"] not in ("rescued", "regressed"):
+            continue
+        arm = pair["left"] if pair["correct"] == "rescued" else pair["right"]
+        successful = cases_by_arm[pair["case"], arm]
+        supported_swings.append(
+            {
+                "case": pair["case"],
+                "left": pair["left"],
+                "right": pair["right"],
+                "direction": pair["correct"],
+                "correct_arm": arm,
+                "correct_arm_field": successful["field"],
+                "correct_arm_relations": successful["relations"],
+                "field_events": [
+                    w["event"]
+                    for w in successful.get("witnesses", [])
+                    if w["role"] == "field"
+                ],
+            }
+        )
     archive = read(WORK / "system/archive-verification.json")
     guard = read(WORK / "system/router-guards-v1.json")
     ready = (WORK / "reviewer/analysis-seal.json").is_file() and all(
@@ -461,6 +744,10 @@ def report():
         "original_source_trajectories": 90,
         "source_reruns": 0,
         "calibration_of_old_labels": optional(WORK / "system/grader-calibration.json"),
+        "unsupported_correct_calibration_supplement": optional(
+            WORK / "system/grader-calibration-unsupported.json"
+        ),
+        "study_phase_handoff": optional(WORK / "system/calibration-phase-handoff.json"),
         "actor_inputs_released": len(list((WORK / "cases").glob("V*.input.json"))),
         "gold_released": len(list((WORK / "scoring").glob("V*.gold.json"))),
         "sealed_first_answers": sum(z["sealed"] for z in slots),
@@ -476,7 +763,18 @@ def report():
             v["id"] for v in calls if not v.get("response_sha256")
         ],
         "wiring_and_tool_recovery": hw["synthetic_upstream_actor"],
+        "local_regressions": optional(WORK / "system/local-regression-suite.json"),
     }
+    if ready:
+        import psutil
+
+        checks["listeners_after_experiment"] = {
+            str(p): sum(
+                s.status == psutil.CONN_LISTEN and s.laddr.port == p
+                for s in psutil.net_connections("tcp")
+            )
+            for p in (18081, 18082)
+        }
     snapshot = digest([snapshot, hw, rt, lr, cq, checks, cost])[:16]
     dest = R if ready else R / "checkpoints" / snapshot
     for name, data in [
@@ -510,6 +808,9 @@ def report():
             ],
         ),
         ("paired_results", pairs),
+        ("supported_swings", supported_swings),
+        ("context_attempts.redacted", projections),
+        ("tool_calls.redacted", operations),
         ("review_cases.redacted", cq),
     ]:
         write_lines(dest / (name + ".jsonl"), data)
@@ -579,6 +880,44 @@ def verify_checkpoint(name):
     )
 
 
+def verify_deployment():
+    """Authenticate installed bytes against the already published official sources without network."""
+    from fd9_qwen_common import LOCAL, MANUAL, digest
+
+    src = ROOT / "protocol/fd9/sources.lock.json"
+    locked = read(src)
+    observed = []
+    for item in locked["resources"]:
+        p = LOCAL / "fd2/data" / item["resource"]
+        assert p.stat().st_size == item["bytes"] and hashfile(p) == item["sha256"], (
+            item["resource"]
+        )
+        observed.append(item)
+    prior = read(WORK / "system/retrieval-sources.json")
+    assert prior["original_lock_sha256"] == hashfile(src)
+    assert prior["resources_sha256"] == digest(observed)
+    assert (
+        prior["bytes"] == sum(z["bytes"] for z in observed)
+        and hashfile(MANUAL) == locked["manual_sha256"]
+    )
+    model = read(P / "model.lock.json")["model"]
+    gguf = LOCAL / "models/qwen3-8b"
+    build = LOCAL / "tools/llama.cpp" / model["tag"]
+    for x in model["artifacts"]:
+        f = (gguf if x["name"].endswith(".gguf") else build) / x["name"]
+        assert x["bytes"] == f.stat().st_size and x["sha256"] == hashfile(f), x["name"]
+    for n, h in model["binaries"].items():
+        assert hashfile(build / n) == h, n
+    assert hashfile(gguf / "LICENSE") == model["license_sha256"]
+    print(
+        "Verified offline deployment",
+        len(observed),
+        "original retrieval artifacts,",
+        len(model["binaries"]),
+        "runtime binaries and the pinned GGUF",
+    )
+
+
 def public_files():
     paths = [
         ROOT / GU,
@@ -604,6 +943,7 @@ def seal():
     verified_freeze()
     assert (R / "README.md").is_file()
     check_raw_scope()
+    privacy_check()
     dump_json(
         R / "manifest.json",
         {
@@ -613,6 +953,113 @@ def seal():
         },
     )
     verify()
+
+
+def privacy_check():
+    """Check the public data and prose against private records after the gold-release barrier."""
+    from fd9_qwen_common import HISTORY
+
+    assert read(WORK / "system/first-answers-sealed.json") and read(
+        WORK / "system/validation-grades.json"
+    )
+    blocked = {
+        "reasoning_content",
+        "exact_quote",
+        "snippet",
+        "quote",
+        "question",
+        "correct_answer",
+        "api_key",
+        "final_answer",
+        "ordinary_final",
+        "request_body",
+        "response_body",
+    }
+
+    def strings(v):
+        if isinstance(v, dict):
+            clash = blocked & set(v)
+            if clash:
+                raise ValueError(
+                    "Private field names in public output: " + str(sorted(clash))
+                )
+            for x in v.values():
+                yield from strings(x)
+        elif isinstance(v, list):
+            for x in v:
+                yield from strings(x)
+        elif isinstance(v, str):
+            yield v
+
+    protected = {}
+    for base in (HISTORY, WORK):
+        for f in (base / "cases").glob("*.input.json"):
+            q = read(f).get("question", "")
+            if len(q.strip()) > 18:
+                protected[q.casefold()] = "question"
+        for f in (base / "scoring").glob("*.gold.json"):
+            ans = read(f).get("target", "")
+            if isinstance(ans, str) and len(ans.strip()) >= 12:
+                protected[ans.casefold()] = "reference"
+    docids = set()
+    bodies = set()
+    for base in (HISTORY, WORK):
+        for f in (base / "receipts").glob("*.json"):
+            op = read(f)
+            chunks = [r["snippet"] for r in op.get("docs", [])]
+            docids.update(str(r["docid"]).casefold() for r in op.get("docs", []))
+            if op.get("request", {}).get("name") == "read_document" and op.get("ok"):
+                payload = json.loads(op["text"])
+                chunks.append(payload["text"])
+                docids.add(str(payload["docid"]).casefold())
+            for raw in chunks:
+                clean = raw.strip().casefold()
+                if len(clean) >= 100:
+                    bodies.add(clean[:100])
+    outfiles = [
+        f
+        for d in (R, A)
+        for f in d.iterdir()
+        if f.is_file()
+        and f.suffix in (".jsonl", ".json", ".md")
+        and f.name not in ("manifest.json", "privacy_check.json")
+    ]
+    for f in outfiles:
+        text = f.read_text(encoding="utf8")
+        assert not re.search(
+            r"\bsk-[A-Za-z0-9_-]{20,}|-----BEGIN [A-Z ]*PRIVATE KEY-----", text
+        ), rel(f)
+        parts = (
+            [text]
+            if f.suffix == ".md"
+            else list(strings(read(f) if f.suffix == ".json" else lines(f)))
+        )
+        content = "\n".join(parts).casefold()
+        for val, kind in protected.items():
+            if val in content:
+                raise ValueError("Private " + kind + " match in " + rel(f))
+        # Whole numeric strings can also be ordinary counters or page offsets.
+        # Use field types for short numeric answers and low-entropy IDs.
+        fields = {v.casefold() for v in parts}
+        if fields & {d for d in docids if len(d) > 9}:
+            raise ValueError("Raw document identity in " + rel(f))
+        # Fixed 100-character windows exclude hashes, table breakpoints and routine metadata.
+        for line in parts:
+            low = line.casefold()
+            if any(low[i : i + 100] in bodies for i in range(len(low) - 99)):
+                raise ValueError("Body excerpt in " + rel(f))
+    dump_json(
+        R / "privacy_check.json",
+        {
+            "public_files_scanned": len(outfiles),
+            "private_question_or_long_reference_strings": len(protected),
+            "distinct_document_prefixes_checked": len(bodies),
+            "sensitive_field_names_checked": sorted(blocked),
+            "key_pattern_matches": 0,
+            "private_text_matches": 0,
+            "short_numeric_references": "Protected by output field schema; ordinary metric values can equal a short numeric answer.",
+        },
+    )
 
 
 def check_raw_scope():
@@ -695,6 +1142,35 @@ def verify():
             and c["planned"] == 24
         )
     assert len(lines(R / "paired_results.jsonl")) == 120
+    supplement = read(P / "calibration_supplement.json")
+    supplemental_grades = read(R / "engineering_checks.json")[
+        "unsupported_correct_calibration_supplement"
+    ]
+    assert len(supplement["original_eight"]) == 8 and supplemental_grades[
+        "registration_sha256"
+    ] == hashfile(P / "calibration_supplement.json")
+    assert (
+        {v["source"] for v in supplemental_grades["rows"]}
+        == set(supplement["supplement"])
+        == {"S28-r1", "S28-r3"}
+    )
+    operations = lines(R / "tool_calls.redacted.jsonl")
+    assert (
+        len(operations)
+        == len({o["id"] for o in operations})
+        == sum(r["operations"] for r in rows)
+    )
+    by_run = defaultdict(list)
+    for o in operations:
+        assert all(
+            re.fullmatch("[0-9a-f]{64}", o[k])
+            for k in ("call_sha256", "args_sha256", "visible_sha256", "receipt_sha256")
+        )
+        by_run[o["run"]].append(o)
+    for r in rows:
+        ops = by_run[r["run"]]
+        assert [o["step"] for o in ops] == list(range(1, r["operations"] + 1))
+        assert all(o["case"] == r["case"] and o["arm"] == r["arm"] for o in ops)
     assert (
         read(R / "engineering_checks.json")["old_FD9_asset_freeze_absent"]
         and not (ROOT / "protocol/fd9/asset_freeze.json").exists()
@@ -716,6 +1192,8 @@ if __name__ == "__main__":
         verify()
     elif len(sys.argv) == 3 and sys.argv[1] == "verify-checkpoint":
         verify_checkpoint(sys.argv[2])
+    elif sys.argv[1:] == ["verify-deployment"]:
+        verify_deployment()
     else:
         raise SystemExit(
             "Use fd9_qwen.py for local research commands, or fd9_qwen_release.py verify for the public release."

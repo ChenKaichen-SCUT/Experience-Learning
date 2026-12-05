@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-05T19:48:21.927143+00:00",
+  "precedes_any_local_calibration_and_validation": true,
+  "original_plan_sha256": "4b9ea4d73d703af194a0ddde65675f9e7100506e5ff8f315cae194780d223287",
+  "original_eight": [
+    "S03-r1",
+    "S10-r1",
+    "S10-r2",
+    "S28-r2",
+    "S02-r1",
+    "S29-r1",
+    "S01-r1",
+    "S18-r1"
+  ],
+  "reason": "The original eight contain no historically correct answer with an unsupported field. Both such records among all 90 frozen source attempts come from S28.",
+  "selection": "Complete previously unrepresented stratum: historical correct=True and field=unsupported. Both examples from the same historical question.",
+  "supplement": {
+    "S28-r1": "b81395abfb48ec29bcad7b598b53d50973ba61794e80841747f8e934a04b158a",
+    "S28-r3": "2122b345e91bad03646a134a21a92235460a48b44925416ddf22b34c79e3b2f2"
+  },
+  "frozen_original_grader_sha256": "b747d065110a663c3050cf28230d9950f56e4f7860090f43760bddaeff6013e3",
+  "supplement_code_sha256": "770a1679953fbfd9c030697872b34973ceb7bf75dd9acecc997197045d8abcaa",
+  "effect_on_actors_and_assets": "None. Use identical local scoring code and retain the original eight as the primary calibration. The two extra old receipts remain a separately reported sensitivity check; no actor reruns or changes to source grades.",
+  "outcome_blinding": "Registered before local calibration, validation question release and validation grading."
+}

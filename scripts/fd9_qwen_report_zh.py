@@ -1,6 +1,6 @@
 """Render public Chinese findings from measured counts and independently verified observation positions."""
 
-from fd9_qwen_common import P, read
+from fd9_qwen_common import CP, ORIGINAL, P, read
 
 
 def fmt(v):
@@ -28,14 +28,19 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
         "",
     ]
     for t in hw["retrieval_candidate_calibrations"]:
+        label = {
+            "original scalar placement": "原检索器放置",
+            "CPU placement candidate": "纯 CPU 候选",
+            "GPU forward with decoder weights stored on host": "解码层权重存于主存、用 GPU 计算的候选",
+        }.get(t["configuration"], t["configuration"])
         out.append(
-            f"- {t['configuration']} 检查了 {len(t['calibrations'])} 条历史查询，完整回包逐字一致 {sum(v['exact_wire'] for v in t['calibrations'])} 条，加载 {fmt(t['load_s'])} 秒，系统显存占用峰值 {t['vram_used_peak_mib']} MiB。"
+            f"- {label}检查了 {len(t['calibrations'])} 条历史查询，完整回包逐字一致 {sum(v['exact_wire'] for v in t['calibrations'])} 条，加载 {fmt(t['load_s'])} 秒，系统显存占用峰值 {t['vram_used_peak_mib']} MiB。"
         )
     if w := hw["longest_probed_window"]:
         out.extend(
             [
                 "",
-                f"单槽配置有 32,768 token。实际长输入 {w['actual_prompt_tokens']:,} token，输出 {w['generated_tokens']} token，末尾标记核对结果为 {w['visible_end_marker']}。该次预填充 {fmt(w['timings'].get('prompt_per_second'))} token/s，生成 {fmt(w['timings'].get('predicted_per_second'))} token/s。",
+                f"单槽配置有 32,768 token。实际长输入 {w['actual_prompt_tokens']:,} token，输出 {w['generated_tokens']} token，末尾标记{'核对通过' if w['visible_end_marker'] else '未通过核对'}。该次预填充 {fmt(w['timings'].get('prompt_per_second'))} token/s，生成 {fmt(w['timings'].get('predicted_per_second'))} token/s。",
             ]
         )
     if x := hw["archived_history_projection"]:
@@ -46,16 +51,49 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
         out.append(
             f"当前放置下，扩到 65,536 token 单是 KV 缓存还需 {x['additional_q8_KV_bytes_only'] / 1024**3:.2f} GiB，当次系统尚可提交 {x['available_system_commit'] / 1024**3:.2f} GiB。正式配置采用已实测的 32,768。"
         )
+    out.append("")
     for v in hw["measured_placements"]:
         rates = [x["timings"].get("predicted_per_second") for x in v.get("calls", [])]
         out.append(
             f"- 放置 {v['label']} 实测生成速度为 {'、'.join(fmt(x) for x in rates)} token/s，系统可用 RAM 最低 {v['ram_available'] / 1024**3:.2f} GiB。"
         )
+    if all(hw["scheduling_controls"]):
+        solo, double = hw["scheduling_controls"]
+        same = sum(
+            v["hash"] == double["calls"][k]["hash"]
+            and v["finish"] == double["calls"][k]["finish"]
+            for k, v in solo["calls"].items()
+        )
+        out.extend(
+            [
+                "",
+                f"相同输入与种子的四个短调度探针，单任务用时 {solo['seconds']:.1f} 秒，双任务用时 {double['seconds']:.1f} 秒。两种次序下普通输出哈希和终止类型均相同的有 {same}/4 个。部分探针触及各自用于计时的 256 token 边界，未用这个上限运行正式请求。单个本地模型槽和检索共用 GPU 闸门。",
+            ]
+        )
     out.extend(["", "## 经验从哪里来", ""])
+    source = read(ORIGINAL / "source_seal.json")
+    historical = read(CP / "milestone.json")
+    distinct = len({p["case"] for p in source["pairs"]})
+    mixed = sum(r["class"] == "mixed" for r in source["rows"])
+    out.extend(
+        [
+            f"历史来源的 {historical['official_source_questions']} 道题各做 3 次，共 {historical['source_correct']} 对、{historical['source_wrong']} 错。{mixed} 道同时出现对与错，按事前条件能组成有字段证据的成败对照的有 {distinct} 道，提供 {len(source['pairs'])} 对。以下是原反思作者提出的行动建议。它们的独立新题价值由后面的对照检验。",
+            "",
+        ]
+    )
+    historical_actions = {
+        "reflect-S10-r2": "候选实体已确定、片段只露出罕见线索时，先读已找到的文档，再考虑改写同一问题。",
+        "reflect-S14-r1": "已核实中间实体的属性，而通用名单没有目标时，改用目标关系和所求字段搜索。",
+        "reflect-S14-r3": "把已核实的区分线索、实体类别和所问字段放进同一查询，然后检查明确写出该字段的文档。",
+        "reflect-S15-r1": "只有角色线索、尚无候选时，列出少量符合条件的具体候选，逐个把名字和硬条件一起检索。",
+        "reflect-S18-r2": "已知中间实体但目标仍不明时，给目标本身的描述留一次查询，再回头核对两者关系。",
+        "reflect-S18-r3": "题面用精确数量或结构来区分候选时，回到能逐项核数的来源，核不出就保留不确定性。",
+    }
     for v in learning:
         if v["kind"] == "reflection":
             out.append(
-                f"- {v['id']} 来自 {'本地 Qwen' if v['authorship'] == 'local_Qwen3' else '历史 DeepSeek'}，阶段 {v.get('stage') or '未指定'}，记录状态 {v['outcome']}，是否进入整理候选为 {v['eligible']}。"
+                f"- {v['id']} 来自 {'本地 Qwen' if v['authorship'] == 'local_Qwen3' else '历史 DeepSeek'}，阶段 {v.get('stage') or '未指定'}，记录状态 {v['outcome']}，{'已进入' if v['eligible'] else '未进入'}整理候选。"
+                + historical_actions.get(v["id"], "")
             )
     freeze = P / "asset_freeze.json"
     if freeze.is_file():
@@ -68,6 +106,13 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
         )
         for key, src in v["provenance"].items():
             out.append(f"- {key} 源于 {', '.join(src)}。")
+        if v["arms"]["K"]["system_sha256"] == v["arms"]["L-T"]["system_sha256"]:
+            out.extend(
+                [
+                    "",
+                    "K 与 L-T 的实际系统提示字节相同。两组的配对差异只反映独立抽样和执行波动，无法估计新增经验的作用。",
+                ]
+            )
     else:
         out.extend(["", "此快照尚未冻结迁移手册。"])
     out.extend(
@@ -83,6 +128,49 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
         out.append(
             f"| {arm} | {z['sealed']}/24 | {z['graded']} | {z['correct']} | {z['wrong']} | {z['unknown_among_graded']} | {z['unscored_or_unrun']} | {z['field_supported']} | {z['supported_correct']} | {z['full_trajectories_with_projection']} |"
         )
+    if any(z["sealed"] for z in g.values()):
+        out.extend(
+            [
+                "",
+                "以下中位数按已封存轨迹计算。输入 token 累加同一题多轮实际请求，每题墙钟从启动计至落盘。",
+                "",
+                "| 组 | 决策轮 | 搜索 | 阅读 | 模型输入 token | 生成 token | 每题分钟 |",
+                "|---|---:|---:|---:|---:|---:|---:|",
+            ]
+        )
+        for arm, z in g.items():
+            stats = z["resources"]
+            wall = stats["seconds"]["median"]
+            out.append(
+                "| "
+                + arm
+                + " | "
+                + " | ".join(
+                    fmt(stats[k]["median"])
+                    for k in (
+                        "turns",
+                        "search",
+                        "read",
+                        "actor_input_tokens",
+                        "actor_output_tokens",
+                    )
+                )
+                + " | "
+                + fmt(wall / 60 if wall is not None else None)
+                + " |"
+            )
+        out.extend(
+            [
+                "",
+                "| 组 | 自然终答 | 预算终答 | 容量终答 | 已封存但无普通终答 | 有投影的实发请求 | 工具错误 |",
+                "|---|---:|---:|---:|---:|---:|---:|",
+            ]
+        )
+        for arm in g:
+            rr = [r for r in slots if r["arm"] == arm and r["sealed"]]
+            out.append(
+                f"| {arm} | {sum(r['status'] == 'completed' for r in rr)} | {sum(r['status'] == 'budget_final' for r in rr)} | {sum(r['status'] == 'context_final' for r in rr)} | {sum(not r['ordinary_terminal'] for r in rr)} | {sum(r['projected_actual_requests'] for r in rr)} | {sum(r['tool_errors'] for r in rr)} |"
+            )
     out.extend(
         [
             "",
@@ -147,22 +235,51 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
         out.append(
             f"主比较中，L-T 相对 K 实际救回 {wins} 道、退化 {losses} 道。可评分的 {sc} 对中，有 {field_wins} 道救回同时取得了本臂可复核的字段证据。仍有 {unknown} 个配对无法确定。L-T 相对 F 的救回和退化分别是 {f['counts']['rescued']} 和 {f['counts']['regressed']} 道。"
         )
+        by = {(v["case"], v["arm"]): v for v in slots}
+        for ref in ("K", "F"):
+            aided = []
+            lost = []
+            for case in sorted({v["case"] for v in slots}):
+                left, right = by[case, "L-T"], by[case, ref]
+                if (
+                    left["correct"] is True
+                    and right["correct"] is False
+                    and left["field"] == "supported"
+                ):
+                    aided.append(case)
+                if (
+                    right["correct"] is True
+                    and left["correct"] is False
+                    and right["field"] == "supported"
+                ):
+                    lost.append(case)
+            out.append(
+                f"相对 {ref}，L-T 的有据救回为 {len(aided)} 道（{'、'.join(aided) or '无'}）。对照组答对且有字段证据、L-T 答错的退化为 {len(lost)} 道（{'、'.join(lost) or '无'}）。"
+            )
         ci = matched["conservative_paired95"]
         if ci:
             out.append(f"主比较的保守 95% 配对差值区间为 {ci[0]:.1%} 至 {ci[1]:.1%}。")
         out.append(
             "逐题精读同时追踪字段首次出现的位置、原文到终答时是否仍然可见、后续行动及对应条目。冻结文本来自异模型历史，没有同前缀干预，单条文字的因果贡献仍无法分离。作者完整手册有不同的学习数据量。"
         )
+        out.append(
+            f"这个数据集能提供真实可对照的搜索路径，但来源端能进入整理的成败对照集中在 {distinct} 道题，独立验证端一题就占 {1 / 24:.1%}。稀少行为适合逐案核对，对小幅正确率变化的判断则受样本量限制。"
+        )
     if cal := checks["calibration_of_old_labels"]:
         out.append(
             f"对 {len(cal)} 条固定历史回执校准本地评分。正误标签与旧评分相同 {sum(v['historical']['correct'] == v['local']['correct'] for v in cal)} 条，字段支持相同 {sum(v['historical']['field'] == v['local']['field'] for v in cal)} 条，关系标签相同 {sum(v['historical']['relations'] == v['local']['relations'] for v in cal)} 条。旧标签也可能有误。"
+        )
+    if supplement := checks.get("unsupported_correct_calibration_supplement"):
+        same = supplement["rows"]
+        out.append(
+            f"另对原 90 条中全部两条「历史答对、字段缺据」回执作盲评补查。两条均属 S28，正误与旧标签一致 {sum(v['historical']['correct'] == v['local']['correct'] for v in same)}/2，字段标签一致 {sum(v['historical']['field'] == v['local']['field'] for v in same)}/2。这两次复核与原八条分别报告。"
         )
     out.extend(
         [
             "",
             "## 运行与费用",
             "",
-            f"本轮本地账本有 {c['unique_requests']:,} 个逻辑请求，收到 {c['received']:,} 个合规响应。输入 {c['prompt_tokens']:,} token，生成 {c['generated_tokens']:,} token。新增远程模型请求 {c['new_remote_model_requests']} 笔，新增远程 API 费用 US${c['new_remote_api_cost_usd']:.2f}。既有 DeepSeek 的 1,658 笔、US$3.35603517 单列。电耗未计量。",
+            f"本轮本地账本有 {c['unique_requests']:,} 个逻辑请求，收到并落盘 {c['received']:,} 个身份相符的服务响应，其中包含输出因长度而结束的回包。输入 {c['prompt_tokens']:,} token，生成 {c['generated_tokens']:,} token。新增远程模型请求 {c['new_remote_model_requests']} 笔，新增远程 API 费用 US${c['new_remote_api_cost_usd']:.2f}。既有 DeepSeek 的 1,658 笔、US$3.35603517 单列。电耗未计量。",
             "",
             f"已有时间戳的本地模型请求墙钟并集为 {rt['model_request_wall_union_s'] / 3600:.2f} 小时。操作累计时间、各角色预填充和生成速度、加载时间及采样内存见 [运行指标](runtime_metrics.json)。",
         ]
@@ -201,7 +318,14 @@ def case_text(cases, slots):
                     if first["rank"] is not None
                     else f"阅读第 {first['page']} 页"
                 )
-                summary += f"已核验证据锚点位于操作 {first['step']} 的{pos}，终答时该引文的可见状态为 {first['visible_on_final']}。"
+                visibility = {
+                    True: "终答时仍能看到这段引文",
+                    False: "终答时已看不到这段引文",
+                    None: "终答时的可见性无法判定",
+                }[first["visible_on_final"]]
+                summary += (
+                    f"已核验证据锚点位于操作 {first['step']} 的{pos}，{visibility}。"
+                )
                 other = side["first_other_retrieval_of_this_field_doc"]
                 summary += (
                     f"另一组的操作 {other} 已经检索到同一文档。"
