@@ -372,7 +372,8 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
             f"已逐字对照 {grading['checked']} 条独立轨迹的证据评审输入与本臂回包。"
             f"{grading['grades_with_unsubmitted_observations']} 条有部分真实观察未送达评审，"
             f"{grading['grades_with_technical_evidence_fault']} 条的证据评审出现技术异常。"
-            "每条首答的正误和字段支持分别报告。[评分覆盖明细](grader_coverage.redacted.jsonl)"
+            f"另有 {grading['grades_with_field_support_downgraded_after_quote_check']} 条的字段被模型判为有据，"
+            "经逐字引文核对后保留为待定。每条首答的正误和字段支持分别报告。[评分覆盖明细](grader_coverage.redacted.jsonl)"
         )
     if cal := checks["calibration_of_old_labels"]:
         out.append(
@@ -399,6 +400,11 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
                           for k in ("field", "relations")]
                 out.append(f"| {cohort} | {case['source']} | {outcome(old['correct'])} → "
                            f"{outcome(local['correct'])} | {fields[0]} | {fields[1]} |")
+        declined = [a.removeprefix("qwen-cal-") for a in checks.get(
+            "old_calibration_field_support_downgraded_after_quote_check", [])]
+        if declined:
+            out.append(f"旧回执中有 {len(declined)} 条的字段被本地模型判为有据，"
+                       f"但没有相应的逐字字段引文通过核验，实际标签为待定（{'、'.join(declined)}）。")
         for name, label in (("original_eight", "原八条"), ("supplement", "两条补查")):
             both = [r for r in checks.get("historical_judge_prompt_replay", [])
                     if r["cohort"] == name and r.get("identical_official_messages")

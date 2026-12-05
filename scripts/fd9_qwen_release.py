@@ -845,6 +845,20 @@ def grading_coverage():
                 if not grade.get("fault"):
                     usable.update(item["key"] for item in body["observations"])
         assert usable <= submitted <= texts.keys()
+        proposed = {}
+        for ending in ("-ev-format.response.json", "-ev.response.json"):
+            output = optional(WORK / "http" / (alias + ending))
+            choices = (output or {}).get("choices", [])
+            if not choices or choices[0].get("finish_reason") != "stop":
+                continue
+            try:
+                value = json.loads(choices[0]["message"].get("content") or "")
+            except ValueError:
+                continue
+            if (isinstance(value, dict) and value.get("field") in ("supported", "unsupported", "uncertain")
+                    and value.get("relations") in ("complete", "partial", "uncertain")):
+                proposed = value
+                break
         coverage.append({
             "id": alias,
             "scope": "old_calibration" if historical else "independent_validation",
@@ -855,6 +869,14 @@ def grading_coverage():
             "whole_observation_request": whole,
             "verified_excerpts_supplied_to_synthesis": quotes_in_synthesis,
             "grader_technical_fault": grade.get("fault"),
+            "last_ordinary_field_verdict": proposed.get("field"),
+            "last_ordinary_relations_verdict": proposed.get("relations"),
+            "field_supported_to_uncertain_after_quote_check": (
+                proposed.get("field") == "supported" and grade["field"] == "uncertain" and not grade.get("fault")
+            ),
+            "relations_complete_to_uncertain_after_quote_check": (
+                proposed.get("relations") == "complete" and grade["relations"] == "uncertain" and not grade.get("fault")
+            ),
             "rejected_witness_candidates_across_grading_steps": grade.get("discarded_quotes"),
             "verified_field_witnesses": sum(w["role"] == "field" for w in grade["witnesses"]),
             "verified_relation_witnesses": sum(w["role"] == "relation" for w in grade["witnesses"]),
@@ -1091,6 +1113,10 @@ def report():
         "unsupported_correct_calibration_supplement": optional(
             WORK / "system/grader-calibration-unsupported.json"
         ),
+        "old_calibration_field_support_downgraded_after_quote_check": [
+            r["id"] for r in judge_coverage if r["scope"] == "old_calibration"
+            and r["field_supported_to_uncertain_after_quote_check"]
+        ],
         "study_phase_handoff": optional(WORK / "system/calibration-phase-handoff.json"),
         "source_coverage_handoff": optional(WORK / "system/source-history-handoff.json"),
         "actor_inputs_released": len(list((WORK / "cases").glob("V*.input.json"))),
@@ -1101,6 +1127,10 @@ def report():
             "checked": sum(r["scope"] == "independent_validation" for r in judge_coverage),
             "grades_with_unsubmitted_observations": sum(
                 r["scope"] == "independent_validation" and r["unsubmitted_observations"] > 0
+                for r in judge_coverage
+            ),
+            "grades_with_field_support_downgraded_after_quote_check": sum(
+                r["scope"] == "independent_validation" and bool(r["field_supported_to_uncertain_after_quote_check"])
                 for r in judge_coverage
             ),
             "grades_with_technical_evidence_fault": sum(
@@ -1145,7 +1175,10 @@ def report():
     for name, data in [
         ("calls.redacted", calls),
         ("learning_receipts.redacted", lr),
-        ("new_task_results", slots),
+        # A short answer can be guessed against its bare hash. The full run receipt
+        # already binds the answer to its private trajectory for authorized replay.
+        ("new_task_results", [{k: v for k, v in row.items() if k != "final_answer_sha256"}
+                              for row in slots]),
         (
             "validation_slots",
             [
@@ -1301,15 +1334,21 @@ def public_files():
 
 def seal():
     assert report() == R, "A checkpoint with pending slots cannot seal the study"
-    from fd9_checkpoint import verify as old_verify
-    from fd9_qwen_common import verified_freeze
+    from fd9_qwen_common import historical, verified_freeze
     from fd9_qwen_protocol import check
 
-    old_verify()
+    original = historical()
+    verify_deployment()
     check()
     verified_freeze()
     assert (R / "README.md").is_file()
-    dump_json(R / "branch_verification.json", check_raw_scope())
+    isolation = check_raw_scope()
+    isolation["original_source_runs_reverified_on_seal"] = len(original["sources"])
+    isolation["original_reviews_reverified_on_seal"] = len(original["reviews"])
+    isolation["original_paid_wires_reverified_on_seal"] = original["historical_bills"]
+    isolation["original_source_import_lock_sha256"] = hashfile(P / "source_import.lock.json")
+    isolation["installed_model_and_retrieval_files_reverified_on_seal"] = True
+    dump_json(R / "branch_verification.json", isolation)
     privacy_check()
     dump_json(
         R / "manifest.json",
@@ -1537,6 +1576,7 @@ def verify():
         (z["case"], z["arm"]) for z in slots
     ] == expected and len(set(expected)) == 96
     assert all(z["started"] and z["sealed"] and z["graded"] for z in rows)
+    assert all("final_answer_sha256" not in z and len(z["run_sha256"]) == 64 for z in rows)
     calls = lines(R / "calls.redacted.jsonl")
     cost = read(R / "cost_summary.json")["local"]
     assert len(calls) == len({c["id"] for c in calls}) == cost["unique_requests"]
@@ -1615,6 +1655,11 @@ def verify():
     branch_check = read(R / "branch_verification.json")
     sealed_at = utc_seconds(branch_check["first_answers_seal_utc"])
     assert branch_check["frozen_runs"] == 96 and branch_check["new_remote_calls"] == 0
+    assert branch_check["original_source_runs_reverified_on_seal"] == 90
+    assert branch_check["original_reviews_reverified_on_seal"] == 13
+    assert branch_check["original_paid_wires_reverified_on_seal"] == 1658
+    assert branch_check["original_source_import_lock_sha256"] == hashfile(P / "source_import.lock.json")
+    assert branch_check["installed_model_and_retrieval_files_reverified_on_seal"]
     assert branch_check["totals"].get("branch_owned_tool_receipts", 0) == len(operations)
     assert branch_check["totals"].get("successful_reads_of_previously_seen_docs", 0) == sum(
         o["name"] == "read_document" and o["ok"] for o in operations
