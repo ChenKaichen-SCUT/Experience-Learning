@@ -1,0 +1,14 @@
+{
+  "tokenizer": "local server full /v1/chat/completions/input_tokens with Qwen Jinja template and actual schemas, /tokenize for plain text",
+  "context_per_slot": 32768,
+  "minimum_generation_space": 2048,
+  "actual_max_tokens": "context minus actual template input minus one boundary token",
+  "automatic_shift": false,
+  "actor_projection": "Full ordinary history first. On actual capacity pressure shorten oldest complete tool batches, never the latest, preserve all source IDs, ranks, pages, tool arguments and paired reply IDs; first 96 Unicode code points of each returned document fragment. Older ordinary assistant text is shortened last. Full original events retained privately.",
+  "physical_failure": "One ordinary no-tool terminal attempt using only legally fitting evidence; otherwise context unknown. Never use hidden thought or silently truncate.",
+  "trace_review": "First count complete original packet. If too long, pair-local exact-text deduplication, chronological whole-batch chunks, all chunks required; only exact corroborated excerpts reach the final local reviewer alongside event index and actual scores.",
+  "grading": "Complete own observations or chronological turn batches; all chunks reviewed, quotes verified on returned text and original source. Final-context visibility recorded separately.",
+  "verified_source_tokens_before": 120366,
+  "verified_source_tokens_after": 24119,
+  "complete_protocol_pairs": true
+}

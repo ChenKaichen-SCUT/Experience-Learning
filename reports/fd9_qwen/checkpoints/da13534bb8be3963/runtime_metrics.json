@@ -1,0 +1,297 @@
+{
+  "roles": {
+    "format": {
+      "calls": 18,
+      "prompt_tokens": 46397,
+      "generated_tokens": 4883,
+      "cache_tokens": 3231,
+      "prefill_seconds": 410.838168,
+      "decode_seconds": 482.033978,
+      "prefill_tokens_per_s": 105.06813476005959,
+      "decode_tokens_per_s": 10.129991292854463,
+      "prompt_lengths": {
+        "n": 18,
+        "min": 20,
+        "median": 706.5,
+        "max": 30207
+      },
+      "stop_reasons": {
+        "stop": 12,
+        "length": 6
+      }
+    },
+    "actor": {
+      "calls": 5,
+      "prompt_tokens": 22478,
+      "generated_tokens": 2244,
+      "cache_tokens": 10512,
+      "prefill_seconds": 100.66047599999999,
+      "decode_seconds": 286.201271,
+      "prefill_tokens_per_s": 118.87486007914369,
+      "decode_tokens_per_s": 7.84063603966315,
+      "prompt_lengths": {
+        "n": 5,
+        "min": 353,
+        "median": 2969,
+        "max": 11469
+      },
+      "stop_reasons": {
+        "tool_calls": 3,
+        "stop": 2
+      }
+    },
+    "reflect": {
+      "calls": 1,
+      "prompt_tokens": 28,
+      "generated_tokens": 369,
+      "cache_tokens": 1,
+      "prefill_seconds": 0.178799,
+      "decode_seconds": 16.831277999999998,
+      "prefill_tokens_per_s": 151.00755597067098,
+      "decode_tokens_per_s": 21.923468913055803,
+      "prompt_lengths": {
+        "n": 1,
+        "min": 28,
+        "median": 28,
+        "max": 28
+      },
+      "stop_reasons": {
+        "stop": 1
+      }
+    },
+    "curate": {
+      "calls": 1,
+      "prompt_tokens": 21,
+      "generated_tokens": 310,
+      "cache_tokens": 3,
+      "prefill_seconds": 0.189884,
+      "decode_seconds": 13.198097,
+      "prefill_tokens_per_s": 94.79471677445177,
+      "decode_tokens_per_s": 23.48823470535184,
+      "prompt_lengths": {
+        "n": 1,
+        "min": 21,
+        "median": 21,
+        "max": 21
+      },
+      "stop_reasons": {
+        "stop": 1
+      }
+    },
+    "support": {
+      "calls": 2,
+      "prompt_tokens": 237,
+      "generated_tokens": 1820,
+      "cache_tokens": 3,
+      "prefill_seconds": 2.1168620000000002,
+      "decode_seconds": 94.347504,
+      "prefill_tokens_per_s": 110.54097999775138,
+      "decode_tokens_per_s": 19.290388434653238,
+      "prompt_lengths": {
+        "n": 2,
+        "min": 29,
+        "median": 118.5,
+        "max": 208
+      },
+      "stop_reasons": {
+        "length": 1,
+        "stop": 1
+      }
+    },
+    "block": {
+      "calls": 1,
+      "prompt_tokens": 17,
+      "generated_tokens": 830,
+      "cache_tokens": 1,
+      "prefill_seconds": 0.132596,
+      "decode_seconds": 40.970651,
+      "prefill_tokens_per_s": 120.66729011433226,
+      "decode_tokens_per_s": 20.258403997534725,
+      "prompt_lengths": {
+        "n": 1,
+        "min": 17,
+        "median": 17,
+        "max": 17
+      },
+      "stop_reasons": {
+        "stop": 1
+      }
+    },
+    "judge": {
+      "calls": 1,
+      "prompt_tokens": 19,
+      "generated_tokens": 689,
+      "cache_tokens": 3,
+      "prefill_seconds": 0.141296,
+      "decode_seconds": 32.90277,
+      "prefill_tokens_per_s": 113.23745895142113,
+      "decode_tokens_per_s": 20.940486165754436,
+      "prompt_lengths": {
+        "n": 1,
+        "min": 19,
+        "median": 19,
+        "max": 19
+      },
+      "stop_reasons": {
+        "stop": 1
+      }
+    },
+    "reflection_chunk": {
+      "calls": 1,
+      "prompt_tokens": 0,
+      "generated_tokens": 0,
+      "cache_tokens": 0,
+      "prefill_seconds": 0.0,
+      "decode_seconds": 0.0,
+      "prefill_tokens_per_s": null,
+      "decode_tokens_per_s": null,
+      "prompt_lengths": {
+        "n": 1,
+        "min": 28978,
+        "median": 28978,
+        "max": 28978
+      },
+      "stop_reasons": {
+        "outstanding": 1
+      }
+    }
+  },
+  "service_loads": [
+    {
+      "receipt": "diagnostic-cpu-1796491898363015100",
+      "load_s": 3.4322709999978542,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    },
+    {
+      "receipt": "profile-gpu-alone-1796491993630594400",
+      "load_s": 3.7417242000228725,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    },
+    {
+      "receipt": "profile-host-weight-shared-1796492412630839900",
+      "load_s": 5.0184949999675155,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    },
+    {
+      "receipt": "profile-shared-a-1796492046528865200",
+      "load_s": 7.43413219996728,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    },
+    {
+      "receipt": "profile-shared-b-1796492170245774700",
+      "load_s": 4.249291100015398,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    },
+    {
+      "receipt": "reflect-remaining-1796494129128965000",
+      "load_s": 3.8493772000074387,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    },
+    {
+      "receipt": "schedule-stable32-1-1796493743245583700",
+      "load_s": 3.8189477000269108,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    },
+    {
+      "receipt": "schedule-stable32-2-1796493868628674500",
+      "load_s": 4.13094960001763,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    },
+    {
+      "receipt": "suite-stable32-1796492578811630000",
+      "load_s": 5.6399738999898545,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    },
+    {
+      "receipt": "suite-stable32-1796493184677077800",
+      "load_s": 5.498652999987826,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    },
+    {
+      "receipt": "wiring-stable32-1796494049258869800",
+      "load_s": 5.719970700039994,
+      "context": [
+        32768
+      ],
+      "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+    }
+  ],
+  "phase_wall_and_machine_peaks": [
+    {
+      "phase": "check-actor",
+      "start_utc": "2026-12-05T18:06:59.807758+00:00",
+      "end_utc": "2026-12-05T18:07:58.945945+00:00",
+      "wall_s": 59.13819540000986,
+      "status": "ended",
+      "samples": 20,
+      "missed_samples": 0,
+      "ram_available": 2633383936,
+      "commit_available": 959209472,
+      "vram_mib": 6239,
+      "swap_used": 2143535104,
+      "child_working_set_sum": 23755800576,
+      "gpu_percent": 99
+    }
+  ],
+  "model_request_wall_union_s": 1481.2437,
+  "model_request_accumulated_s": 1481.1922589001479,
+  "model_queue_seconds": 0.22650929988594726,
+  "completed_tool_seconds": {
+    "search": {
+      "sum": 10.9696,
+      "distribution": {
+        "n": 1,
+        "min": 10.9696,
+        "median": 10.9696,
+        "max": 10.9696
+      },
+      "timed_wall_union_s": 0,
+      "missing_timestamps": 1
+    },
+    "read_document": {
+      "sum": 4.4029,
+      "distribution": {
+        "n": 3,
+        "min": 0.0001,
+        "median": 0.0243,
+        "max": 4.3785
+      },
+      "timed_wall_union_s": 0,
+      "missing_timestamps": 3
+    }
+  },
+  "timed_model_and_search_union_s": 1481.2437,
+  "validation_inference_and_retrieval_service_overlap_s": 0,
+  "validation_retrieval_queue": "Per-operation duration starts after admission to the common accelerator gate. Model and search intervals describe service work, not separate CUDA kernel counters.",
+  "electricity_kwh": null
+}

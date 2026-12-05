@@ -1,0 +1,277 @@
+{
+  "study_complete": false,
+  "old_manifests_at_their_release": {
+    "2": {
+      "revision": "ce7bc89c76c2e0d80dc89ab389d057d3d0c00e18",
+      "files": 54,
+      "mismatches": [],
+      "manifest_sha256": "43fbc6a29192afa6ad99ca01c21f72778afaca287b986b8f82cb137dd41f7256"
+    },
+    "3": {
+      "revision": "100abda21181d2b0bf63d16f61368309cec31f8a",
+      "files": 49,
+      "mismatches": [],
+      "manifest_sha256": "34813293e84ee68455bad93d97630a116115691862228ded547f3e89675da7a4"
+    },
+    "4": {
+      "revision": "fec472df0915a04d4d314a6b81753fb324c7d836",
+      "files": 51,
+      "mismatches": [],
+      "manifest_sha256": "ebfc926882144fe44e596a1ea52ded86dafbacbeb8741e5acd8d5769caa7244e"
+    },
+    "5": {
+      "revision": "40b23489898e03b6df59c29984cdb2f028b59454",
+      "files": 59,
+      "mismatches": [],
+      "manifest_sha256": "ca7b033e4281f5ca958b9c18ebb2230d4a4096d510e7621fcb454ec6fb73c9be"
+    },
+    "6": {
+      "revision": "3a2d311e118311deb076f0d84986830ec26018c5",
+      "files": 86,
+      "mismatches": [],
+      "manifest_sha256": "a2801f157a89d64195ee16d0d1aadce2a5cf9a8f014f3b479167c67dc83ced44"
+    },
+    "7": {
+      "revision": "c0742bb6e326976e1e8b40cc70e7d954ea0f67d9",
+      "files": 113,
+      "mismatches": [],
+      "manifest_sha256": "d07c4911a8f87dfbd9969af03ee73ab7c9a74defa5d4c6498b1dafb0149c6ab8"
+    },
+    "8": {
+      "revision": "2aab5e56aad9312dd8f8a16158c991c02db4695a",
+      "files": 80,
+      "mismatches": [],
+      "manifest_sha256": "e4d5a02f4f6cc3df2af2d775cf332d6bc4b6fb2926964cd5656be7a546332f3b"
+    }
+  },
+  "old_fd9_checkpoint_manifest_sha256": "b2a3cfd86641d305e08f14d12043fbc8c828f0ae4e3af9697655d3af90466db1",
+  "old_fd9_checkpoint_files": 47,
+  "old_FD9_asset_freeze_absent": true,
+  "old_fd9_validation_first_attempts": 0,
+  "public_dispatch_replay": [
+    {
+      "id": "F04",
+      "pending": 3,
+      "old_dispatches": 0,
+      "common_dispatches": 3,
+      "matched": 3,
+      "same_as_reference": true
+    },
+    {
+      "id": "F05",
+      "pending": 2,
+      "old_dispatches": 0,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "N02",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G1",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "G2",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G3",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "G4",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G5",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "J1",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "J2",
+      "pending": 3,
+      "old_dispatches": 3,
+      "common_dispatches": 3,
+      "matched": 3,
+      "same_as_reference": true
+    },
+    {
+      "id": "J3",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "J4",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "J5",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "duplicate_id",
+      "pending": 2,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "bad_name",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "bad_args",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "timeout",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "empty",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "length",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "visible_and_pending",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "zero_budget",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "partial_budget",
+      "pending": 2,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "normal_terminal",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "transport_error",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    }
+  ],
+  "egress_denials": {
+    "external_dns_before_resolution": true,
+    "local_forward_proxy": true,
+    "foreign_http_destination": true,
+    "old_transport": true,
+    "old_account": true,
+    "old_session": true
+  },
+  "source_pairs": 7,
+  "original_source_trajectories": 90,
+  "source_reruns": 0,
+  "calibration_of_old_labels": null,
+  "actor_inputs_released": 0,
+  "gold_released": 0,
+  "sealed_first_answers": 0,
+  "graded": 0,
+  "analysis_seal": null,
+  "local_request_receipt_hashes_checked": 29,
+  "local_attempts_with_recovery": 0,
+  "active_or_unconfirmed": [
+    "qwen-reflect-S21-r1-block01"
+  ],
+  "wiring_and_tool_recovery": {
+    "run": "qwen-wiring-stable32",
+    "ordinary_terminal": true,
+    "status": "completed",
+    "decisions": 1,
+    "matched_reopened_run": true,
+    "extra_generation_calls_on_reopen": 0,
+    "persisted_tools_replayed": 4,
+    "matched_tool_bytes": true
+  }
+}

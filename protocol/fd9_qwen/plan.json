@@ -1,0 +1,468 @@
+{
+  "utc": "2026-12-05T18:08:40.341862+00:00",
+  "study": "FD9-Qwen cross-model textual experience transfer",
+  "previous": "7978d0cb28e6b543c4e4fa1bf50aac6d0f487772",
+  "checkpoint_manifest": "b2a3cfd86641d305e08f14d12043fbc8c828f0ae4e3af9697655d3af90466db1",
+  "source_import_sha256": "6e837cd866666c33eaafa63978452e07200491490b5a7da7e1b09b7037cab16e",
+  "source_actor": "historical DeepSeek",
+  "source_reviews": "seven original compare and six admitted original reflect, no rescoring of the 90",
+  "new_learners": "qwen-reflect-S21-r1 and local Qwen curator, fixed original stage order and edit rules",
+  "model_lock_sha256": "59e74eb351faebef6b83a3f81588b938900d0ac984c450d04dee393547894a36",
+  "context_policy_sha256": "2998989109a8fab86794c7b0bf13f34259e00c68ad966382b0a60a5f37c25c5b",
+  "source_plan_sha256": "208929e0b3765e04d22e6382c6d5919d1d30aee4eb852c8eadb46aa2148a8107",
+  "slots": [
+    {
+      "case": "V01",
+      "arm": "N"
+    },
+    {
+      "case": "V01",
+      "arm": "K"
+    },
+    {
+      "case": "V01",
+      "arm": "F"
+    },
+    {
+      "case": "V01",
+      "arm": "L-T"
+    },
+    {
+      "case": "V02",
+      "arm": "K"
+    },
+    {
+      "case": "V02",
+      "arm": "F"
+    },
+    {
+      "case": "V02",
+      "arm": "L-T"
+    },
+    {
+      "case": "V02",
+      "arm": "N"
+    },
+    {
+      "case": "V03",
+      "arm": "F"
+    },
+    {
+      "case": "V03",
+      "arm": "L-T"
+    },
+    {
+      "case": "V03",
+      "arm": "N"
+    },
+    {
+      "case": "V03",
+      "arm": "K"
+    },
+    {
+      "case": "V04",
+      "arm": "L-T"
+    },
+    {
+      "case": "V04",
+      "arm": "N"
+    },
+    {
+      "case": "V04",
+      "arm": "K"
+    },
+    {
+      "case": "V04",
+      "arm": "F"
+    },
+    {
+      "case": "V05",
+      "arm": "N"
+    },
+    {
+      "case": "V05",
+      "arm": "K"
+    },
+    {
+      "case": "V05",
+      "arm": "F"
+    },
+    {
+      "case": "V05",
+      "arm": "L-T"
+    },
+    {
+      "case": "V06",
+      "arm": "K"
+    },
+    {
+      "case": "V06",
+      "arm": "F"
+    },
+    {
+      "case": "V06",
+      "arm": "L-T"
+    },
+    {
+      "case": "V06",
+      "arm": "N"
+    },
+    {
+      "case": "V07",
+      "arm": "F"
+    },
+    {
+      "case": "V07",
+      "arm": "L-T"
+    },
+    {
+      "case": "V07",
+      "arm": "N"
+    },
+    {
+      "case": "V07",
+      "arm": "K"
+    },
+    {
+      "case": "V08",
+      "arm": "L-T"
+    },
+    {
+      "case": "V08",
+      "arm": "N"
+    },
+    {
+      "case": "V08",
+      "arm": "K"
+    },
+    {
+      "case": "V08",
+      "arm": "F"
+    },
+    {
+      "case": "V09",
+      "arm": "N"
+    },
+    {
+      "case": "V09",
+      "arm": "K"
+    },
+    {
+      "case": "V09",
+      "arm": "F"
+    },
+    {
+      "case": "V09",
+      "arm": "L-T"
+    },
+    {
+      "case": "V10",
+      "arm": "K"
+    },
+    {
+      "case": "V10",
+      "arm": "F"
+    },
+    {
+      "case": "V10",
+      "arm": "L-T"
+    },
+    {
+      "case": "V10",
+      "arm": "N"
+    },
+    {
+      "case": "V11",
+      "arm": "F"
+    },
+    {
+      "case": "V11",
+      "arm": "L-T"
+    },
+    {
+      "case": "V11",
+      "arm": "N"
+    },
+    {
+      "case": "V11",
+      "arm": "K"
+    },
+    {
+      "case": "V12",
+      "arm": "L-T"
+    },
+    {
+      "case": "V12",
+      "arm": "N"
+    },
+    {
+      "case": "V12",
+      "arm": "K"
+    },
+    {
+      "case": "V12",
+      "arm": "F"
+    },
+    {
+      "case": "V13",
+      "arm": "N"
+    },
+    {
+      "case": "V13",
+      "arm": "K"
+    },
+    {
+      "case": "V13",
+      "arm": "F"
+    },
+    {
+      "case": "V13",
+      "arm": "L-T"
+    },
+    {
+      "case": "V14",
+      "arm": "K"
+    },
+    {
+      "case": "V14",
+      "arm": "F"
+    },
+    {
+      "case": "V14",
+      "arm": "L-T"
+    },
+    {
+      "case": "V14",
+      "arm": "N"
+    },
+    {
+      "case": "V15",
+      "arm": "F"
+    },
+    {
+      "case": "V15",
+      "arm": "L-T"
+    },
+    {
+      "case": "V15",
+      "arm": "N"
+    },
+    {
+      "case": "V15",
+      "arm": "K"
+    },
+    {
+      "case": "V16",
+      "arm": "L-T"
+    },
+    {
+      "case": "V16",
+      "arm": "N"
+    },
+    {
+      "case": "V16",
+      "arm": "K"
+    },
+    {
+      "case": "V16",
+      "arm": "F"
+    },
+    {
+      "case": "V17",
+      "arm": "N"
+    },
+    {
+      "case": "V17",
+      "arm": "K"
+    },
+    {
+      "case": "V17",
+      "arm": "F"
+    },
+    {
+      "case": "V17",
+      "arm": "L-T"
+    },
+    {
+      "case": "V18",
+      "arm": "K"
+    },
+    {
+      "case": "V18",
+      "arm": "F"
+    },
+    {
+      "case": "V18",
+      "arm": "L-T"
+    },
+    {
+      "case": "V18",
+      "arm": "N"
+    },
+    {
+      "case": "V19",
+      "arm": "F"
+    },
+    {
+      "case": "V19",
+      "arm": "L-T"
+    },
+    {
+      "case": "V19",
+      "arm": "N"
+    },
+    {
+      "case": "V19",
+      "arm": "K"
+    },
+    {
+      "case": "V20",
+      "arm": "L-T"
+    },
+    {
+      "case": "V20",
+      "arm": "N"
+    },
+    {
+      "case": "V20",
+      "arm": "K"
+    },
+    {
+      "case": "V20",
+      "arm": "F"
+    },
+    {
+      "case": "V21",
+      "arm": "N"
+    },
+    {
+      "case": "V21",
+      "arm": "K"
+    },
+    {
+      "case": "V21",
+      "arm": "F"
+    },
+    {
+      "case": "V21",
+      "arm": "L-T"
+    },
+    {
+      "case": "V22",
+      "arm": "K"
+    },
+    {
+      "case": "V22",
+      "arm": "F"
+    },
+    {
+      "case": "V22",
+      "arm": "L-T"
+    },
+    {
+      "case": "V22",
+      "arm": "N"
+    },
+    {
+      "case": "V23",
+      "arm": "F"
+    },
+    {
+      "case": "V23",
+      "arm": "L-T"
+    },
+    {
+      "case": "V23",
+      "arm": "N"
+    },
+    {
+      "case": "V23",
+      "arm": "K"
+    },
+    {
+      "case": "V24",
+      "arm": "L-T"
+    },
+    {
+      "case": "V24",
+      "arm": "N"
+    },
+    {
+      "case": "V24",
+      "arm": "K"
+    },
+    {
+      "case": "V24",
+      "arm": "F"
+    }
+  ],
+  "primary": "L-T minus K",
+  "comparisons": [
+    [
+      "L-T",
+      "K"
+    ],
+    [
+      "L-T",
+      "F"
+    ],
+    [
+      "F",
+      "K"
+    ],
+    [
+      "K",
+      "N"
+    ],
+    [
+      "L-T",
+      "N"
+    ]
+  ],
+  "frozen_code": {
+    "fd9_qwen.py": "48757b3732ca5f96fbb657df209bd3d4ed317605993d79f659b9b6c30a7e48a0",
+    "fd9_qwen_actor.py": "af0560e349bbcaab765c5236f42dc0ed7855fda1cc462cc22b521f5481bb469c",
+    "fd9_qwen_common.py": "9bfc6898a7270cce78b19b8223986d8ee8430c77af2b073e5903ba33dafb991d",
+    "fd9_qwen_context.py": "6e0337551443b0de7a37ac9feee26653789f279d2de96541d75fa71b471393ad",
+    "fd9_qwen_model.py": "16875421db8ab6d103d8e8c300afd2141c044ec97ceed3692371ca9a8c778b52",
+    "fd9_qwen_retrieval.py": "2408d8c9695935cbda1f47b02440d79855bb113794a88edb78ad18a643dfd5a0",
+    "fd9_qwen_placement.py": "3c501f67f2d6ff3ca74fcb5ba16a8a0359884bd8b3cf2a2b8f95d9426ec20a1e",
+    "fd9_qwen_learn.py": "d5aa82e09214f34c0162cfb08293b8d3e9941c6845fed68d34301533424aeb0a",
+    "fd9_qwen_score.py": "b747d065110a663c3050cf28230d9950f56e4f7860090f43760bddaeff6013e3",
+    "fd9_qwen_schemas.py": "f9fd17091abd0806a9408708e3b8dd9859ee15f7bef23e6662bdd4e3e3bd1afa",
+    "fd9_qwen_protocol.py": "1089f489a302bfc1fb1a7cb3beae962a13b74eb6d764ab5a24b8a9f4a75592a4",
+    "fd9_qwen_analysis.py": "48b2158dee9c253512a945c56076d6a75accd260a8ac85b6acb1858d2e34b06c"
+  },
+  "tool_ops": 50,
+  "decisions": 50,
+  "terminal": 1,
+  "new_remote_requests": 0,
+  "new_remote_api_cost": 0,
+  "original_fee_separate": 3.35603517,
+  "bootstrap_seed": 906,
+  "bootstrap_draws": 10000,
+  "recovery": "Response bytes and metadata committed atomically. One identical-ID recomputation allowed only before durable local receipt. No outcome-based retries.",
+  "json_recovery": "One local format-only correction of a complete malformed response; physical truncation and unrecoverable format errors stay unknown.",
+  "blind_scoring": "Separate final answers seal before gold. Deterministic exact comparison or official BCP prompt to local judge; independent quote-checked field/relations reviewer does not see actor answer or arm.",
+  "calibration": [
+    "S03-r1",
+    "S10-r1",
+    "S10-r2",
+    "S28-r2",
+    "S02-r1",
+    "S29-r1",
+    "S01-r1",
+    "S18-r1"
+  ],
+  "data_release": "Archived encrypted manifest opened by custodian only, original assigned task and arm order. All 96 first answers sealed before validation reference release.",
+  "inspect_cases": "All discordants in L-T/K and L-T/F, plus first four original aliases in each common-correct/common-wrong stratum. Count original field opportunities and terminal projection.",
+  "interpretation": "At least two different field-supported rescues with traceable corresponding behavior are an exploratory transfer signal; no same-prefix causal claim.",
+  "negative_network_probes": {
+    "external_dns_before_resolution": true,
+    "local_forward_proxy": true,
+    "foreign_http_destination": true,
+    "old_transport": true,
+    "old_account": true,
+    "old_session": true
+  }
+}
