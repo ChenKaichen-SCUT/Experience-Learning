@@ -1,0 +1,321 @@
+{
+  "study_complete": false,
+  "old_manifests_at_their_release": {
+    "2": {
+      "revision": "ce7bc89c76c2e0d80dc89ab389d057d3d0c00e18",
+      "files": 54,
+      "mismatches": [],
+      "manifest_sha256": "43fbc6a29192afa6ad99ca01c21f72778afaca287b986b8f82cb137dd41f7256"
+    },
+    "3": {
+      "revision": "100abda21181d2b0bf63d16f61368309cec31f8a",
+      "files": 49,
+      "mismatches": [],
+      "manifest_sha256": "34813293e84ee68455bad93d97630a116115691862228ded547f3e89675da7a4"
+    },
+    "4": {
+      "revision": "fec472df0915a04d4d314a6b81753fb324c7d836",
+      "files": 51,
+      "mismatches": [],
+      "manifest_sha256": "ebfc926882144fe44e596a1ea52ded86dafbacbeb8741e5acd8d5769caa7244e"
+    },
+    "5": {
+      "revision": "40b23489898e03b6df59c29984cdb2f028b59454",
+      "files": 59,
+      "mismatches": [],
+      "manifest_sha256": "ca7b033e4281f5ca958b9c18ebb2230d4a4096d510e7621fcb454ec6fb73c9be"
+    },
+    "6": {
+      "revision": "3a2d311e118311deb076f0d84986830ec26018c5",
+      "files": 86,
+      "mismatches": [],
+      "manifest_sha256": "a2801f157a89d64195ee16d0d1aadce2a5cf9a8f014f3b479167c67dc83ced44"
+    },
+    "7": {
+      "revision": "c0742bb6e326976e1e8b40cc70e7d954ea0f67d9",
+      "files": 113,
+      "mismatches": [],
+      "manifest_sha256": "d07c4911a8f87dfbd9969af03ee73ab7c9a74defa5d4c6498b1dafb0149c6ab8"
+    },
+    "8": {
+      "revision": "2aab5e56aad9312dd8f8a16158c991c02db4695a",
+      "files": 80,
+      "mismatches": [],
+      "manifest_sha256": "e4d5a02f4f6cc3df2af2d775cf332d6bc4b6fb2926964cd5656be7a546332f3b"
+    }
+  },
+  "old_fd9_checkpoint_manifest_sha256": "b2a3cfd86641d305e08f14d12043fbc8c828f0ae4e3af9697655d3af90466db1",
+  "old_fd9_checkpoint_files": 47,
+  "old_FD9_asset_freeze_absent": true,
+  "old_fd9_validation_first_attempts": 0,
+  "public_dispatch_replay": [
+    {
+      "id": "F04",
+      "pending": 3,
+      "old_dispatches": 0,
+      "common_dispatches": 3,
+      "matched": 3,
+      "same_as_reference": true
+    },
+    {
+      "id": "F05",
+      "pending": 2,
+      "old_dispatches": 0,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "N02",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G1",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "G2",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G3",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "G4",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G5",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "J1",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "J2",
+      "pending": 3,
+      "old_dispatches": 3,
+      "common_dispatches": 3,
+      "matched": 3,
+      "same_as_reference": true
+    },
+    {
+      "id": "J3",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "J4",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "J5",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "duplicate_id",
+      "pending": 2,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "bad_name",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "bad_args",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "timeout",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "empty",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "length",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "visible_and_pending",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "zero_budget",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "partial_budget",
+      "pending": 2,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "normal_terminal",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "transport_error",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    }
+  ],
+  "egress_denials": {
+    "external_dns_before_resolution": true,
+    "local_forward_proxy": true,
+    "foreign_http_destination": true,
+    "old_transport": true,
+    "old_account": true,
+    "old_session": true
+  },
+  "operating_system_network_observations": [
+    {
+      "utc": "2026-12-05T21:04:16.793027+00:00",
+      "phase": "source_history_coverage",
+      "processes": 4,
+      "connections": {
+        "loopback_peer": 2,
+        "loopback_listener": 1
+      },
+      "method": "One operating-system socket snapshot of the active source reviewer and its children. Does not cover other instants."
+    }
+  ],
+  "source_pairs": 7,
+  "original_source_trajectories": 90,
+  "source_reruns": 0,
+  "calibration_of_old_labels": null,
+  "unsupported_correct_calibration_supplement": null,
+  "study_phase_handoff": null,
+  "source_coverage_handoff": {
+    "utc": "2026-12-05T20:40:45.443358+00:00",
+    "primary_closed_sha256": "6eb64f52c02e106931322f7f465620bbe0d65e0decb154f3ad37a28d9ee6efec",
+    "primary_usable_coverage": 98,
+    "required_events": 148,
+    "inflight_generation_requests": 0,
+    "curator_released": false,
+    "validation_released": false
+  },
+  "actor_inputs_released": 0,
+  "gold_released": 0,
+  "sealed_first_answers": 0,
+  "graded": 0,
+  "validation_evidence_grading_coverage": {
+    "checked": 0,
+    "grades_with_unsubmitted_observations": 0,
+    "grades_with_technical_evidence_fault": 0
+  },
+  "analysis_seal": null,
+  "local_request_receipt_hashes_checked": 38,
+  "local_attempts_with_recovery": 0,
+  "active_or_unconfirmed": [
+    "qwen-cal-S03-r1-ev"
+  ],
+  "wiring_and_tool_recovery": {
+    "run": "qwen-wiring-stable32",
+    "ordinary_terminal": true,
+    "status": "completed",
+    "decisions": 1,
+    "matched_reopened_run": true,
+    "extra_generation_calls_on_reopen": 0,
+    "persisted_tools_replayed": 4,
+    "matched_tool_bytes": true
+  },
+  "local_regressions": {
+    "utc": "2026-12-05T18:13:51.334797+00:00",
+    "tests": [
+      "test_fd9_qwen.Tests.test_confirmed_context_error_is_not_generated_again",
+      "test_fd9_qwen.Tests.test_disconnected_service_preserves_checkpoint_and_single_recovery",
+      "test_fd9_qwen.Tests.test_hermetic_child_and_providers",
+      "test_fd9_qwen.Tests.test_local_physical_budget",
+      "test_fd9_qwen.Tests.test_local_recovery_and_id_collision",
+      "test_fd9_qwen.Tests.test_private_reasoning_and_incomplete_calls_never_execute",
+      "test_fd9_qwen.Tests.test_projection_keeps_ids_newest_and_fixed_prefix",
+      "test_fd9_qwen.Tests.test_routes_blocked_before_network"
+    ],
+    "successful": 8,
+    "seconds": 1.173370899981819,
+    "test_code_sha256": "8d72dc6960b96753d97157c57aaff17b1433be04789c5840a7c765e261ffa85a"
+  }
+}

@@ -170,14 +170,25 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
                    "此次没有得到可用的结构化末次意见。")
                 + "第五块仍缺少可验证的审阅记录，这项意见不进入手册。"
             )
+            if cite := encoded.get("source_reference_crosscheck"):
+                found = cite["counts"]["found_verbatim_anywhere_in_pair"]
+                side_only = cite["counts"]["side_used_as_event"]
+                total = cite["counts"]["proposed"]
+                case_url = ("" if done else "../../") + "S21_source_review.zh.md"
+                out.append(
+                    f"Qwen 建议把可信候选名和罕见条件放入同一搜索。它交出的 {total} 条引文中，"
+                    f"{side_only} 条在事件栏只写了成败侧别。事后逐字查找，能在这对轨迹中找到 {found} 条。"
+                    f"逐条核验和建议原意见 [S21 反思复核]({case_url})。"
+                )
     freeze = P / "asset_freeze.json"
     if freeze.is_file():
         v = read(freeze)
         book_url = ("../../" if done else "../../../../") + "assets/fd9_qwen/L-T.md"
+        rules_url = ("" if done else "../../") + "learned_rules.zh.md"
         out.extend(
             [
                 "",
-                f"本地整理器经原作者的阶段编辑规则留下 {v['entries']} 条，完整通用文字保存在 [L-T 手册]({book_url})。",
+                f"本地整理器经原作者的阶段编辑规则留下 {v['entries']} 条，完整通用文字见 [L-T 手册]({book_url}) 和[六条内容的中文释义]({rules_url})。",
             ]
         )
         for key, src in v["provenance"].items():

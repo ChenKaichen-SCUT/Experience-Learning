@@ -1,0 +1,61 @@
+{
+  "utc": "2026-12-05T21:23:06.547299+00:00",
+  "learned_sha256": "45d97966dede6053dc2680b7a4071d5bd8a5dd59e86afee5e2869288c321ce19",
+  "source_import_sha256": "6e837cd866666c33eaafa63978452e07200491490b5a7da7e1b09b7037cab16e",
+  "plan_sha256": "4b9ea4d73d703af194a0ddde65675f9e7100506e5ff8f315cae194780d223287",
+  "curator": "local_Qwen3-8B-Q4_K_M",
+  "source_actor": "historical_DeepSeek",
+  "source_compare": "historical_DeepSeek",
+  "reflection_authorship": "six historical DeepSeek and one local Qwen decision",
+  "arms": {
+    "N": {
+      "system_sha256": "bce1ceaf4c9d89939ebf1e50047b9076205bca421c1cee2d4e055f6f4fd9a358",
+      "raw_manual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "manual_tokens": 0,
+      "system_tokens": 42
+    },
+    "K": {
+      "system_sha256": "b1fd14e64a69a80fcc5858b44256664f0067bbb11a7e16f4c863486a3cbe2952",
+      "raw_manual_sha256": "3af537390a5392dc383b4d379f7d0967c01d71ba65602f2db244fdb52ba4281e",
+      "manual_tokens": 342,
+      "system_tokens": 405
+    },
+    "F": {
+      "system_sha256": "854cd5f08295a3020f807e75fe99bb887de209707ba745413b40a97d901d03b1",
+      "raw_manual_sha256": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5",
+      "manual_tokens": 8013,
+      "system_tokens": 8076
+    },
+    "L-T": {
+      "system_sha256": "2bd25f0091b75bb0ee8fd16debd57eeff5272f2e8b20bde29f67adc0d6d2db61",
+      "raw_manual_sha256": "45d97966dede6053dc2680b7a4071d5bd8a5dd59e86afee5e2869288c321ce19",
+      "manual_tokens": 648,
+      "system_tokens": 711
+    }
+  },
+  "entries": 6,
+  "provenance": {
+    "V-001": [
+      "reflect-S10-r2"
+    ],
+    "V-002": [
+      "reflect-S14-r3"
+    ],
+    "V-003": [
+      "reflect-S14-r1"
+    ],
+    "F-001": [
+      "reflect-S15-r1"
+    ],
+    "F-002": [
+      "reflect-S18-r2"
+    ],
+    "D-001": [
+      "reflect-S18-r3"
+    ]
+  },
+  "curator_batch_digests": [
+    "2219fc5c91e3520d4ee4f1400e679c091961348d0cdcc1bde54f7488968bc0f9",
+    "48246c98c2b700e913fa8e50512ab19b0c7c3a5b56a4e728ea5c5d2c0fd1f3eb"
+  ]
+}

@@ -10,6 +10,10 @@
 - 阶段快照保存在 `checkpoints` 子目录，带有当时的已封存题位数。正式首答、评分和案例复核全部完成后，主报告及校验清单写入本目录。快照里的“未运行”和“待评分”均为当时的实际状态。
 - [部署完成时的预检与题位状态](checkpoints/da13534bb8be3963/summary.md) 保留了短输入、长输入、模型和检索共存、工具分发及恢复的真实结果。当时第一个本地反思分块正在执行，验证题面和参考答案仍封闭。
 
+- 本地整理器已冻结六个条目，来源为四道旧学习题。逐条条件、动作及来源见[六条经验的中文释义](learned_rules.zh.md)。另有一份未获准入的本地意见，见 [S21 成败反思](S21_source_review.zh.md)。
+
+- [手册冻结时的真实回执、成本和题位快照](checkpoints/6275ae0a72613c74/summary.md) 已包含本地末次反思、两批整理及六条来源。该时刻首答和新题评分均为 0/96。
+
 ## 复核公开发行
 
 有完整发布清单时，在仓库根目录运行以下命令。两条校验均可使用标准 Python，公开复核不需要取得模型或私有研究数据。
@@ -17,6 +21,7 @@
 ```powershell
 python scripts/fd9_checkpoint.py verify
 python scripts/fd9_qwen_release.py verify-checkpoint da13534bb8be3963
+python scripts/fd9_qwen_release.py verify-checkpoint 6275ae0a72613c74
 python scripts/fd9_qwen_release.py verify
 ```
 

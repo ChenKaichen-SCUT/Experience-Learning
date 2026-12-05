@@ -517,6 +517,48 @@ def preflight():
     }
 
 
+def source_witness_mapping(review):
+    raw = review.get("raw")
+    if not raw:
+        return None
+    events = {}
+    visible = {}
+    for f in sorted((WORK / "http").glob("qwen-reflect-S21-r1-block??.request.json")):
+        packet = json.loads(read(f)["messages"][1]["content"])
+        for batch in packet["batches"]:
+            side = batch["side"]
+            for event in batch["events"]:
+                events[event["id"]] = side
+                for o in event.get("observations", []):
+                    text = o["text"] if "text" in o else visible[o["same_text_as"]][1]
+                    visible[o["key"]] = (side, text)
+
+    counts = Counter()
+    found_by_side = Counter()
+    for item in raw["evidence"]:
+        cited, quote = item["event"], item["exact_quote"]
+        counts["proposed"] += 1
+        counts["side_used_as_event"] += cited in ("correct", "incorrect")
+        candidate_keys = raw["source_event_ids"].get(cited, [])
+        at_listed = any(
+            origin == cited and quote in text
+            and any(k == ref or k.startswith(ref + "-r") for ref in candidate_keys)
+            for k, (origin, text) in visible.items()
+        )
+        counts["found_verbatim_anywhere_in_pair"] += any(quote in text for _, text in visible.values())
+        if at_listed:
+            found_by_side[cited] += 1
+    return {
+        "counts": dict(counts),
+        "separately_listed_event_ids": {
+            side: {"proposed": len(ids), "valid_on_side": sum(events.get(key) == side for key in ids)}
+            for side, ids in raw["source_event_ids"].items()
+        },
+        "found_verbatim_in_separately_listed_same_side_events": dict(found_by_side),
+        "posthoc_lookup_used_for_admission": False,
+    }
+
+
 def learning():
     from fd9_qwen_common import HISTORY, digest
 
@@ -658,6 +700,7 @@ def learning():
             rows[-1][field]["witness_sides"] = dict(Counter(
                 w["side"] for w in closing_review["verified_witnesses"]
             ))
+            rows[-1][field]["source_reference_crosscheck"] = source_witness_mapping(closing_review)
     for f in sorted((WORK / "checkpoints").glob("curate-*.json")):
         v = read(f)
         rows.append(
@@ -680,6 +723,19 @@ def learning():
                 },
             }
         )
+        allowed_sources = set(v["reflection_ids"])
+        safe_reasons = {
+            "validated_by_upstream_ledger", "invalid_provenance", "invalid_content",
+            "invalid stage", "instance_identifier", "source_answer", "verbatim_question",
+            "exact_query", "document_id",
+        }
+        for d in rows[-1]["decisions"]:
+            source_ids = d["sources"]
+            d["sources"] = [i for i in source_ids if i in allowed_sources]
+            d["unknown_source_string_digests"] = [digest(i) for i in source_ids if i not in allowed_sources]
+            if d["reason"] not in safe_reasons:
+                d["original_reason_sha256"] = digest(d["reason"])
+                d["reason"] = "upstream_ledger_rejection"
     # Historical verified witnesses have hashes and offsets only; explicitly select public keys.
     for row in rows:
         if row["authorship"] == "local_Qwen3":
@@ -1055,6 +1111,15 @@ def verify_checkpoint(name):
     c = read(d / "cost_summary.json")["local"]
     assert c["new_remote_model_requests"] == c["new_remote_api_cost_usd"] == 0
     assert len(lines(d / "calls.redacted.jsonl")) == c["unique_requests"]
+    learned = lines(d / "learning_receipts.redacted.jsonl")
+    edits = [r for r in learned if r["kind"] == "curation"]
+    eligible = sum(r["kind"] == "reflection" and r["eligible"] for r in learned)
+    if edits and len(edits) == (eligible + 4) // 5 and (P / "asset_freeze.json").is_file():
+        last = max(edits, key=lambda r: r["step"])
+        freeze = read(P / "asset_freeze.json")
+        assert hashfile(A / "L-T.md") == last["after_sha256"] == freeze["learned_sha256"]
+        assert last["provenance"] == freeze["provenance"]
+        assert hashfile(P / "plan.json") == freeze["plan_sha256"]
     print(
         "Verified local migration checkpoint",
         name,

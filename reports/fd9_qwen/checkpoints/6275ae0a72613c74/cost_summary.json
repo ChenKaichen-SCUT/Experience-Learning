@@ -1,0 +1,20 @@
+{
+  "historical_DeepSeek": {
+    "closed_requests": 1658,
+    "prior_usd": 3.35603517,
+    "prior_tokens": 90539998,
+    "source_runs": 90,
+    "validation_first_attempts": 0
+  },
+  "local": {
+    "unique_requests": 39,
+    "received": 38,
+    "prompt_tokens": 266722,
+    "generated_tokens": 30522,
+    "attempts": 39,
+    "new_remote_model_requests": 0,
+    "new_remote_api_cost_usd": 0,
+    "new_cloud_purchases": 0,
+    "electricity_cost": null
+  }
+}

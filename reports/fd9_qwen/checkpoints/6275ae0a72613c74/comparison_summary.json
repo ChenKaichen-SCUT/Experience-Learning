@@ -1,0 +1,629 @@
+{
+  "unit": "24 independent official validation questions; per-question comparisons",
+  "groups": {
+    "N": {
+      "planned": 24,
+      "started": 0,
+      "sealed": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "unknown_among_graded": 0,
+      "unscored_or_unrun": 24,
+      "correct_rate_bounds": [
+        0.0,
+        1.0
+      ],
+      "field_supported": 0,
+      "full_relations": 0,
+      "supported_correct": 0,
+      "full_correct": 0,
+      "full_trajectories_with_projection": 0,
+      "terminal_types": {
+        "not_started": 24
+      },
+      "resources": {
+        "operations": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "turns": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "read": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "search": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "seconds": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "actor_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "actor_output_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "projection_requests": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        }
+      }
+    },
+    "K": {
+      "planned": 24,
+      "started": 0,
+      "sealed": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "unknown_among_graded": 0,
+      "unscored_or_unrun": 24,
+      "correct_rate_bounds": [
+        0.0,
+        1.0
+      ],
+      "field_supported": 0,
+      "full_relations": 0,
+      "supported_correct": 0,
+      "full_correct": 0,
+      "full_trajectories_with_projection": 0,
+      "terminal_types": {
+        "not_started": 24
+      },
+      "resources": {
+        "operations": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "turns": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "read": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "search": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "seconds": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "actor_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "actor_output_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "projection_requests": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        }
+      }
+    },
+    "F": {
+      "planned": 24,
+      "started": 0,
+      "sealed": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "unknown_among_graded": 0,
+      "unscored_or_unrun": 24,
+      "correct_rate_bounds": [
+        0.0,
+        1.0
+      ],
+      "field_supported": 0,
+      "full_relations": 0,
+      "supported_correct": 0,
+      "full_correct": 0,
+      "full_trajectories_with_projection": 0,
+      "terminal_types": {
+        "not_started": 24
+      },
+      "resources": {
+        "operations": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "turns": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "read": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "search": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "seconds": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "actor_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "actor_output_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "projection_requests": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        }
+      }
+    },
+    "L-T": {
+      "planned": 24,
+      "started": 0,
+      "sealed": 0,
+      "graded": 0,
+      "correct": 0,
+      "wrong": 0,
+      "unknown_among_graded": 0,
+      "unscored_or_unrun": 24,
+      "correct_rate_bounds": [
+        0.0,
+        1.0
+      ],
+      "field_supported": 0,
+      "full_relations": 0,
+      "supported_correct": 0,
+      "full_correct": 0,
+      "full_trajectories_with_projection": 0,
+      "terminal_types": {
+        "not_started": 24
+      },
+      "resources": {
+        "operations": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "turns": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "read": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "search": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "seconds": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "actor_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "actor_output_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "projection_requests": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        }
+      }
+    }
+  },
+  "paired": {
+    "L-T minus K": {
+      "correct": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "field": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "relations": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "resources": {}
+    },
+    "L-T minus F": {
+      "correct": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "field": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "relations": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "resources": {}
+    },
+    "F minus K": {
+      "correct": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "field": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "relations": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "resources": {}
+    },
+    "K minus N": {
+      "correct": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "field": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "relations": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "resources": {}
+    },
+    "L-T minus N": {
+      "correct": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "field": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "relations": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 24
+        },
+        "scorable_pairs": 0,
+        "planned": 24,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "resources": {}
+    }
+  },
+  "bootstrap_seed": 906,
+  "bootstrap_draws": 10000
+}
