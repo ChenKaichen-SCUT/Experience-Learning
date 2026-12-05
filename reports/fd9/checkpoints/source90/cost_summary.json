@@ -1,0 +1,352 @@
+{
+  "total": {
+    "requests": 1658,
+    "settled_ok": 1658,
+    "statuses": {
+      "ok": 1658
+    },
+    "usd_interval": [
+      3.35603517,
+      3.35603517
+    ],
+    "usage": {
+      "prompt_tokens": 88774999,
+      "completion_tokens": 1764999,
+      "total_tokens": 90539998,
+      "prompt_cache_hit_tokens": 74960640,
+      "prompt_cache_miss_tokens": 13814359
+    },
+    "same_band_charges": {
+      "cost_usd": 3.35603517,
+      "cost_cny": 22.3735678
+    }
+  },
+  "by_phase": {
+    "preflight": {
+      "requests": 2,
+      "settled_ok": 2,
+      "statuses": {
+        "ok": 2
+      },
+      "usd_interval": [
+        0.000127434,
+        0.000127434
+      ],
+      "usage": {
+        "prompt_tokens": 591,
+        "completion_tokens": 96,
+        "total_tokens": 687,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 463
+      },
+      "same_band_charges": {
+        "cost_usd": 0.000127434,
+        "cost_cny": 0.00084956
+      }
+    },
+    "source-core": {
+      "requests": 1242,
+      "settled_ok": 1242,
+      "statuses": {
+        "ok": 1242
+      },
+      "usd_interval": [
+        2.092662264,
+        2.092662264
+      ],
+      "usage": {
+        "prompt_tokens": 71738116,
+        "completion_tokens": 1306028,
+        "total_tokens": 73044144,
+        "prompt_cache_hit_tokens": 64297088,
+        "prompt_cache_miss_tokens": 7441028
+      },
+      "same_band_charges": {
+        "cost_usd": 2.092662264,
+        "cost_cny": 13.95108176
+      }
+    },
+    "grade-source-core": {
+      "requests": 123,
+      "settled_ok": 123,
+      "statuses": {
+        "ok": 123
+      },
+      "usd_interval": [
+        0.436962318,
+        0.436962318
+      ],
+      "usage": {
+        "prompt_tokens": 2185297,
+        "completion_tokens": 191417,
+        "total_tokens": 2376714,
+        "prompt_cache_hit_tokens": 38656,
+        "prompt_cache_miss_tokens": 2146641
+      },
+      "same_band_charges": {
+        "cost_usd": 0.436962318,
+        "cost_cny": 2.91308212
+      }
+    },
+    "source-reserve": {
+      "requests": 253,
+      "settled_ok": 253,
+      "statuses": {
+        "ok": 253
+      },
+      "usd_interval": [
+        0.309467772,
+        0.309467772
+      ],
+      "usage": {
+        "prompt_tokens": 11403822,
+        "completion_tokens": 165251,
+        "total_tokens": 11569073,
+        "prompt_cache_hit_tokens": 10205824,
+        "prompt_cache_miss_tokens": 1197998
+      },
+      "same_band_charges": {
+        "cost_usd": 0.309467772,
+        "cost_cny": 2.06311848
+      }
+    },
+    "grade-source-reserve": {
+      "requests": 25,
+      "settled_ok": 25,
+      "statuses": {
+        "ok": 25
+      },
+      "usd_interval": [
+        0.091659144,
+        0.091659144
+      ],
+      "usage": {
+        "prompt_tokens": 405324,
+        "completion_tokens": 53504,
+        "total_tokens": 458828,
+        "prompt_cache_hit_tokens": 8448,
+        "prompt_cache_miss_tokens": 396876
+      },
+      "same_band_charges": {
+        "cost_usd": 0.091659144,
+        "cost_cny": 0.61106096
+      }
+    },
+    "learning-compare": {
+      "requests": 7,
+      "settled_ok": 7,
+      "statuses": {
+        "ok": 7
+      },
+      "usd_interval": [
+        0.235005882,
+        0.235005882
+      ],
+      "usage": {
+        "prompt_tokens": 1644987,
+        "completion_tokens": 30543,
+        "total_tokens": 1675530,
+        "prompt_cache_hit_tokens": 204544,
+        "prompt_cache_miss_tokens": 1440443
+      },
+      "same_band_charges": {
+        "cost_usd": 0.235005882,
+        "cost_cny": 1.56670588
+      }
+    },
+    "learning-reflect": {
+      "requests": 6,
+      "settled_ok": 6,
+      "statuses": {
+        "ok": 6
+      },
+      "usd_interval": [
+        0.190150356,
+        0.190150356
+      ],
+      "usage": {
+        "prompt_tokens": 1396862,
+        "completion_tokens": 18160,
+        "total_tokens": 1415022,
+        "prompt_cache_hit_tokens": 205952,
+        "prompt_cache_miss_tokens": 1190910
+      },
+      "same_band_charges": {
+        "cost_usd": 0.190150356,
+        "cost_cny": 1.26766904
+      }
+    }
+  },
+  "by_role": {
+    "format": {
+      "requests": 2,
+      "settled_ok": 2,
+      "statuses": {
+        "ok": 2
+      },
+      "usd_interval": [
+        0.000127434,
+        0.000127434
+      ],
+      "usage": {
+        "prompt_tokens": 591,
+        "completion_tokens": 96,
+        "total_tokens": 687,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 463
+      },
+      "same_band_charges": {
+        "cost_usd": 0.000127434,
+        "cost_cny": 0.00084956
+      }
+    },
+    "actor": {
+      "requests": 1473,
+      "settled_ok": 1473,
+      "statuses": {
+        "ok": 1473
+      },
+      "usd_interval": [
+        1.914003192,
+        1.914003192
+      ],
+      "usage": {
+        "prompt_tokens": 80203844,
+        "completion_tokens": 1390188,
+        "total_tokens": 81594032,
+        "prompt_cache_hit_tokens": 74494464,
+        "prompt_cache_miss_tokens": 5709380
+      },
+      "same_band_charges": {
+        "cost_usd": 1.914003192,
+        "cost_cny": 12.76002128
+      }
+    },
+    "terminal": {
+      "requests": 22,
+      "settled_ok": 22,
+      "statuses": {
+        "ok": 22
+      },
+      "usd_interval": [
+        0.488126844,
+        0.488126844
+      ],
+      "usage": {
+        "prompt_tokens": 2938094,
+        "completion_tokens": 81091,
+        "total_tokens": 3019185,
+        "prompt_cache_hit_tokens": 8448,
+        "prompt_cache_miss_tokens": 2929646
+      },
+      "same_band_charges": {
+        "cost_usd": 0.488126844,
+        "cost_cny": 3.25417896
+      }
+    },
+    "support": {
+      "requests": 90,
+      "settled_ok": 90,
+      "statuses": {
+        "ok": 90
+      },
+      "usd_interval": [
+        0.515058444,
+        0.515058444
+      ],
+      "usage": {
+        "prompt_tokens": 2550354,
+        "completion_tokens": 232320,
+        "total_tokens": 2782674,
+        "prompt_cache_hit_tokens": 46848,
+        "prompt_cache_miss_tokens": 2503506
+      },
+      "same_band_charges": {
+        "cost_usd": 0.515058444,
+        "cost_cny": 3.43372296
+      }
+    },
+    "grade": {
+      "requests": 58,
+      "settled_ok": 58,
+      "statuses": {
+        "ok": 58
+      },
+      "usd_interval": [
+        0.013563018,
+        0.013563018
+      ],
+      "usage": {
+        "prompt_tokens": 40267,
+        "completion_tokens": 12601,
+        "total_tokens": 52868,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 40011
+      },
+      "same_band_charges": {
+        "cost_usd": 0.013563018,
+        "cost_cny": 0.09042012
+      }
+    },
+    "compare": {
+      "requests": 7,
+      "settled_ok": 7,
+      "statuses": {
+        "ok": 7
+      },
+      "usd_interval": [
+        0.235005882,
+        0.235005882
+      ],
+      "usage": {
+        "prompt_tokens": 1644987,
+        "completion_tokens": 30543,
+        "total_tokens": 1675530,
+        "prompt_cache_hit_tokens": 204544,
+        "prompt_cache_miss_tokens": 1440443
+      },
+      "same_band_charges": {
+        "cost_usd": 0.235005882,
+        "cost_cny": 1.56670588
+      }
+    },
+    "reflect": {
+      "requests": 6,
+      "settled_ok": 6,
+      "statuses": {
+        "ok": 6
+      },
+      "usd_interval": [
+        0.190150356,
+        0.190150356
+      ],
+      "usage": {
+        "prompt_tokens": 1396862,
+        "completion_tokens": 18160,
+        "total_tokens": 1415022,
+        "prompt_cache_hit_tokens": 205952,
+        "prompt_cache_miss_tokens": 1190910
+      },
+      "same_band_charges": {
+        "cost_usd": 0.190150356,
+        "cost_cny": 1.26766904
+      }
+    }
+  },
+  "technical_requests": {
+    "requests": 0,
+    "settled_ok": 0,
+    "statuses": {},
+    "usd_interval": [
+      0.0,
+      0.0
+    ],
+    "usage": {},
+    "same_band_charges": {}
+  },
+  "unsettled_ids": [],
+  "unique_provider_ids": 1658,
+  "pricing_sha256": "1155427bee0b8068aa307d97029281cfc4558fc2774fb837a81b271707a3722a",
+  "local_electricity_usd": null,
+  "local_cost_note": "Hardware and electricity were not separately metered. Local search has no DeepSeek charge."
+}

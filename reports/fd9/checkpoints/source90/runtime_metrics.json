@@ -1,0 +1,126 @@
+{
+  "phases": {
+    "preflight": {
+      "invocations": 1,
+      "wall_s": 56.776,
+      "api_active_union_s": 0.865,
+      "api_seconds_summed": 0.865,
+      "api_search_overlap_s": 0,
+      "search_active_union_s": 8.418,
+      "search_queue_p50_s": 0.0,
+      "search_queue_p95_s": 0.0,
+      "peak": {
+        "search": 1,
+        "api": 1
+      }
+    },
+    "collect-core": {
+      "invocations": 2,
+      "wall_s": 13379.571,
+      "api_active_union_s": 5408.48,
+      "api_seconds_summed": 6320.223,
+      "api_search_overlap_s": 5188.85,
+      "search_active_union_s": 13047.279,
+      "search_queue_p50_s": 19.3943,
+      "search_queue_p95_s": 22.2793,
+      "peak": {
+        "api": 4,
+        "search": 1
+      }
+    },
+    "grade-source-core": {
+      "invocations": 1,
+      "wall_s": 481.183,
+      "api_active_union_s": 476.06,
+      "api_seconds_summed": 892.605,
+      "api_search_overlap_s": 0,
+      "search_active_union_s": 0,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null,
+      "peak": {
+        "api": 2
+      }
+    },
+    "source-reserve": {
+      "invocations": 1,
+      "wall_s": 2577.266,
+      "api_active_union_s": 1006.093,
+      "api_seconds_summed": 1180.231,
+      "api_search_overlap_s": 631.337,
+      "search_active_union_s": 2154.529,
+      "search_queue_p50_s": 19.4875,
+      "search_queue_p95_s": 22.1989,
+      "peak": {
+        "api": 3,
+        "search": 1
+      }
+    },
+    "seal-sources": {
+      "invocations": 1,
+      "wall_s": 0.737,
+      "api_active_union_s": 0,
+      "api_seconds_summed": 0,
+      "api_search_overlap_s": 0,
+      "search_active_union_s": 0,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null,
+      "peak": {}
+    },
+    "analyze-sources": {
+      "invocations": 1,
+      "wall_s": 159.118,
+      "api_active_union_s": 154.966,
+      "api_seconds_summed": 154.966,
+      "api_search_overlap_s": 0,
+      "search_active_union_s": 0,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null,
+      "peak": {
+        "api": 1
+      }
+    },
+    "reflect": {
+      "invocations": 1,
+      "wall_s": 100.596,
+      "api_active_union_s": 97.235,
+      "api_seconds_summed": 97.235,
+      "api_search_overlap_s": 0,
+      "search_active_union_s": 0,
+      "search_queue_p50_s": null,
+      "search_queue_p95_s": null,
+      "peak": {
+        "api": 1
+      }
+    }
+  },
+  "model_peak": 4,
+  "search_peak": 1,
+  "max_overlapping_grader_requests": 2,
+  "search_events": 2060,
+  "api_active_union_s": 7143.7,
+  "search_active_union_s": 15210.225,
+  "search_queue_p50_s": 19.4091,
+  "search_queue_p95_s": 22.2712,
+  "api_search_overlap_s": 5820.188,
+  "phase_wall_union_s": 16755.248,
+  "first_to_last_provider_s": 16890.911,
+  "plan_freeze_to_last_provider_s": 16962.998,
+  "provider_seconds_summed_across_requests": 9227.227,
+  "clock": "Union within process-monotonic intervals, absolute actor wall and provider start/end. Sum of API waits is separately labeled.",
+  "funding_wait_events": 52,
+  "funding_wait_unique_ids": 30,
+  "funding_wait_seconds_summed": 479.6285,
+  "branches_reconstructed": [
+    "S18-r3",
+    "S19-r3"
+  ],
+  "unique_single_request_refusals": [
+    "reflect-S21-r1"
+  ],
+  "attributed_search_events": 2059,
+  "calibration_wall_seconds_separate": 8.4247,
+  "unassigned_search_events": 1,
+  "tool_rows": 2211,
+  "read_seconds_summed": 5.333,
+  "search_attribution": "Unique scalar event within 1.5 seconds of original receipt mtime and 0.45 seconds of operation elapsed. Unattributed per-task queue time remains missing. Aggregate queues use all scheduler events directly."
+}

@@ -1,0 +1,546 @@
+{
+  "rows": [
+    {
+      "case": "S01",
+      "cohort": "source-core",
+      "correct": 0,
+      "wrong": 3,
+      "unknown": 0,
+      "supported_correct": 0,
+      "class": "all_wrong",
+      "reference": null,
+      "failures": [],
+      "scores": {
+        "S01-r1": "77f359931483fb3d44a9d06772ce50bc6c4e8a608ad49282808383a55de0c8f6",
+        "S01-r2": "bb51383d61746562f93d2aaef1c598d7d65aa85e9c5ef460ffc1beaf973d6a80",
+        "S01-r3": "3cf430ed69cdee845926a7141cab3a6ac29c6a3031e2fa883421d0f85cbf9a57"
+      }
+    },
+    {
+      "case": "S02",
+      "cohort": "source-core",
+      "correct": 0,
+      "wrong": 3,
+      "unknown": 0,
+      "supported_correct": 0,
+      "class": "all_wrong",
+      "reference": null,
+      "failures": [],
+      "scores": {
+        "S02-r1": "65cf405189e6a20ab134abf2284b0709a72235494c0c2f18dc36855dbb908aee",
+        "S02-r2": "9ef1e0199b48b965d8186075aba787194df456467fa3cd47743a500971c28e39",
+        "S02-r3": "acd3319c5218079620f8b448756f210f79e33ea261795b055cee32b901a87ce8"
+      }
+    },
+    {
+      "case": "S03",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S03-r1",
+      "failures": [],
+      "scores": {
+        "S03-r1": "f56eae2d6711a5ef8fbd4bc7a73f53fcbeb2dfd5914c9af0f7a4956c63cd21c5",
+        "S03-r2": "8701f2bd1ab754cd2e79c26b8db768a41887ef848be7edbccc7aa4ec72fdd8e2",
+        "S03-r3": "b563150ef737c455e1d0c3674e22d3d073777b9560718a232029fde09e88c988"
+      }
+    },
+    {
+      "case": "S04",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S04-r1",
+      "failures": [],
+      "scores": {
+        "S04-r1": "cc562cc78859774f34fc73445ff87cf654f9ed8cf4baba5aad9a5ab303ecc184",
+        "S04-r2": "f128db7554c504af7e5134c56333fb44330096941c3dd779d56f48693143d2bd",
+        "S04-r3": "9f75a52cc7a0ba7564657e1c2d22e1343993cea6943a12105389401fd7c2d2ac"
+      }
+    },
+    {
+      "case": "S05",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S05-r1",
+      "failures": [],
+      "scores": {
+        "S05-r1": "e7c97b01fccc79896f03761f8a722d3f53beccde5b7886218387984e29482a69",
+        "S05-r2": "9282a485cf95c70fc52d166027cf28867f7708fb2f6b27fab4c7f8cd561e3e71",
+        "S05-r3": "b8b3cfa52a0a6276456a22346bdfd8a5b4910ebc1daa5196b7e1df7f67c15e42"
+      }
+    },
+    {
+      "case": "S06",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S06-r1",
+      "failures": [],
+      "scores": {
+        "S06-r1": "0a03c900d8e53b4e169cd1e1d3c08eace8670a5952370514f18acb16a179b6ae",
+        "S06-r2": "612380c50fb15df56ddcf3a57c1682845f5d01fb6b6ee3cd52343ae382612264",
+        "S06-r3": "4252a3ec1a24c9e47a67ba8be2e90171ee11b1d9db9f068267e6d052bf19f797"
+      }
+    },
+    {
+      "case": "S07",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S07-r3",
+      "failures": [],
+      "scores": {
+        "S07-r1": "45496ae1508ad7bcbe7084a08cb21804b9255fe5ae6bff6f844aa43d1c62d915",
+        "S07-r2": "5c3b8997a7199b581d49468b868ce85219f5efafafba7a79a334ec86a2e39652",
+        "S07-r3": "1c61e10fad95518b314c2f5e292934e8078d08b51e3d87d00b665f10b09adaf8"
+      }
+    },
+    {
+      "case": "S08",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S08-r1",
+      "failures": [],
+      "scores": {
+        "S08-r1": "e889427a34db43dd0fdf24e16edca25b4570bfca7bba58d647b558f74f2b3b63",
+        "S08-r2": "f4073e188291078759e89c7263bf0b9f0357183250de9b59b06765d2b7d064b8",
+        "S08-r3": "2bf9c465fba784798b18a37aebbcf222e65c5943c828f929d93dc9c699510879"
+      }
+    },
+    {
+      "case": "S09",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S09-r1",
+      "failures": [],
+      "scores": {
+        "S09-r1": "e8064507e94c68d0d262a18e676d28ce47c763c5a0d185978a58b39de4326869",
+        "S09-r2": "483a9d24ba898aa5e98f7ed4bf5b3fc07acabac3a23d776e07ee90c2328e945f",
+        "S09-r3": "7d7563a93dad4a5287f9b394dcd9fde1f16a148114d8d444e00f8ae95b7a6de9"
+      }
+    },
+    {
+      "case": "S10",
+      "cohort": "source-core",
+      "correct": 2,
+      "wrong": 1,
+      "unknown": 0,
+      "supported_correct": 2,
+      "class": "mixed",
+      "reference": "S10-r1",
+      "failures": [
+        "S10-r2"
+      ],
+      "scores": {
+        "S10-r1": "d2301dcd9c16d5facba1104f6628b8a63cabb3e779502fc42c43280f9121a1d1",
+        "S10-r2": "796cc89b1f2939c8eee12951cb62f4a46d4aeb4187b42d7171d0130aa1f3321b",
+        "S10-r3": "cc553a7b2be5d68956b8783dc3f2ff74a9054159343951ebb3377c651dfdb855"
+      }
+    },
+    {
+      "case": "S11",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S11-r2",
+      "failures": [],
+      "scores": {
+        "S11-r1": "f13f08d2c6da3e4aca199f2a48e7cc77713126865972dfc4edca6c486151cfa8",
+        "S11-r2": "cb8c36a5b21c5d966ce552c66fd3a02ba19ce6c235e1030471f4fe0b1db9023d",
+        "S11-r3": "f8c6d400754a5286e76c3042ffd13cd996a28036a4d6e0cf0d10671d34e45f38"
+      }
+    },
+    {
+      "case": "S12",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S12-r2",
+      "failures": [],
+      "scores": {
+        "S12-r1": "20c8937b4f5b7403f80accaebe4d9ec53b7cec2d042da1b1eda1e3ce034d8821",
+        "S12-r2": "90340c96823e0d28d2a500d9c172e46d712c246fbd88d4860709f5cd9333f373",
+        "S12-r3": "20e2810397633f2cfca97bdd3a6f8139d4fa4e9e0006cd45ddc7e0ef84e4e32d"
+      }
+    },
+    {
+      "case": "S13",
+      "cohort": "source-core",
+      "correct": 0,
+      "wrong": 3,
+      "unknown": 0,
+      "supported_correct": 0,
+      "class": "all_wrong",
+      "reference": null,
+      "failures": [],
+      "scores": {
+        "S13-r1": "2ec593972234b3304722cd16eaed120015b4ce9d8fc86d71f407e0ef35cd2814",
+        "S13-r2": "290ee296c8ba6c94f44bfde31ca706ac6d07ce4c5dff9ee12b97fda53f7e310c",
+        "S13-r3": "532863e8a0588cbe9926e7b87aa85d837710878c7eb22dae4ddea414ae3ebfbe"
+      }
+    },
+    {
+      "case": "S14",
+      "cohort": "source-core",
+      "correct": 1,
+      "wrong": 2,
+      "unknown": 0,
+      "supported_correct": 1,
+      "class": "mixed",
+      "reference": "S14-r2",
+      "failures": [
+        "S14-r1",
+        "S14-r3"
+      ],
+      "scores": {
+        "S14-r1": "13bd214bdfff8a622101a83a28ad13a8e2d29ebd16d110964dce19e64efd9352",
+        "S14-r2": "28f0f59c4b5e3cbdde34435ef37e9cf4e9ea82c32206c490726992fe07f40cdd",
+        "S14-r3": "9d49f900411835b76b66041d8c1449dc98493f1af00c23c1dfb8707900626c63"
+      }
+    },
+    {
+      "case": "S15",
+      "cohort": "source-core",
+      "correct": 2,
+      "wrong": 1,
+      "unknown": 0,
+      "supported_correct": 2,
+      "class": "mixed",
+      "reference": "S15-r2",
+      "failures": [
+        "S15-r1"
+      ],
+      "scores": {
+        "S15-r1": "959e1e82ca2386cac8c13afd09826da49d1378cc7e98501b24e08f27690381da",
+        "S15-r2": "3df86ec38f6ba164b237114e430a76317714202d955c4e166a2d3e85373dba2e",
+        "S15-r3": "effeaf73756662cef09777bcd9705b3f9de120847b353185cc82524e377ebb7f"
+      }
+    },
+    {
+      "case": "S16",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S16-r2",
+      "failures": [],
+      "scores": {
+        "S16-r1": "9dcebc080fe66a838fa74677dd0b402979a829ead36cfa4ad357794e951d588f",
+        "S16-r2": "a2474eea731134aad5caf2ab09eb849a8aeb396e88020c2414e788bb9e68f20e",
+        "S16-r3": "d8e02a0fb8ec47a069c7696acf5acd03de3cf35dc011f27ddad225062be5908f"
+      }
+    },
+    {
+      "case": "S17",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S17-r1",
+      "failures": [],
+      "scores": {
+        "S17-r1": "78775fc0221f4fbab197339f6d0e0743b23a9471deae11fff884165557c75ce0",
+        "S17-r2": "592f98e0a9dfbfacc830631b471351792572ee2f743124d7b927b609f468d42a",
+        "S17-r3": "bb071d668f18ca0852a3f22cf1be75c3999f066ffb395890568a73aab0b4fe9a"
+      }
+    },
+    {
+      "case": "S18",
+      "cohort": "source-core",
+      "correct": 1,
+      "wrong": 2,
+      "unknown": 0,
+      "supported_correct": 1,
+      "class": "mixed",
+      "reference": "S18-r1",
+      "failures": [
+        "S18-r2",
+        "S18-r3"
+      ],
+      "scores": {
+        "S18-r1": "0cbc99bd0323e5ed303a33fca8da262bca01b6c8b491ad2c83ee051412469b80",
+        "S18-r2": "0c3a6a37f35031d3214df0a6f9e12ebfccb80621a7bd2233d50f236309d43aba",
+        "S18-r3": "1519215f069e145e0e81b36d4480d7e1f6495a8dac540632e2ff20ef5feec7af"
+      }
+    },
+    {
+      "case": "S19",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S19-r1",
+      "failures": [],
+      "scores": {
+        "S19-r1": "19de21f36ee01f1fac0b4ac5e5de50d22914b86e5391d571079da76e75ebc46a",
+        "S19-r2": "a21370a0ae67f55c45fdea279c08d4dce1f9dc7b02642899c1db83a8c7db3c1d",
+        "S19-r3": "3e578809f8644827a2ad94afc3c8830367d564945e34e74ecc13b23af36d8ea8"
+      }
+    },
+    {
+      "case": "S20",
+      "cohort": "source-core",
+      "correct": 0,
+      "wrong": 3,
+      "unknown": 0,
+      "supported_correct": 0,
+      "class": "all_wrong",
+      "reference": null,
+      "failures": [],
+      "scores": {
+        "S20-r1": "48096113a5ab36949806b5f54e37f30cdfdf90d9200defcc3779a823078321fe",
+        "S20-r2": "c6eb9228939c21f537b9e356e1a798aefc62181d0d58331e8d40738fc6bde7c3",
+        "S20-r3": "a67d2aad68e0ef00d276d4b811f317e2fb78aa76ac7b14d08561343c42c0add8"
+      }
+    },
+    {
+      "case": "S21",
+      "cohort": "source-core",
+      "correct": 2,
+      "wrong": 1,
+      "unknown": 0,
+      "supported_correct": 2,
+      "class": "mixed",
+      "reference": "S21-r3",
+      "failures": [
+        "S21-r1"
+      ],
+      "scores": {
+        "S21-r1": "f799aaded5278d833c777d0a441f9fc5a1be4a2e09b559ee9931ce9a4dfb73fa",
+        "S21-r2": "cedca453fb24f63ac16afa387cc05e525f3706134a12a84f32734455852686f2",
+        "S21-r3": "1046a34202f0eb8470d9407c8ae640f1bf5d4ae3166aa30843556746b139c952"
+      }
+    },
+    {
+      "case": "S22",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S22-r3",
+      "failures": [],
+      "scores": {
+        "S22-r1": "7d966427376db6879d4cc2ecf8daeabfa9d4b1b1e131c81861a1e72ad2340805",
+        "S22-r2": "49e26235f1a9b19f753cfde55841d8983a61fe202753737a45b8ff1328c9fcf8",
+        "S22-r3": "d87a0d15cd6cf119f8b4ffe4aa45d73c4a99dd6489eb20514a1664d1a218bbf9"
+      }
+    },
+    {
+      "case": "S23",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S23-r3",
+      "failures": [],
+      "scores": {
+        "S23-r1": "ca47f9ff1d9ce9b3c5bd019206e16278282a4e49c8a9e8e1d740e50d26455cb1",
+        "S23-r2": "dbeba447630f21052b781a3914e8813218293d48ff19a1efcf490b137b42e4ad",
+        "S23-r3": "dc6c17d1534dd8765cad47297b403ee3658400dfc60a58dd58336623de6d3313"
+      }
+    },
+    {
+      "case": "S24",
+      "cohort": "source-core",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S24-r1",
+      "failures": [],
+      "scores": {
+        "S24-r1": "e6e47d64421fcb303654f90cb20b5e648e570b274e6e49defde5db71ef35ff93",
+        "S24-r2": "aed5917f4fc3939a49775e728b916d857d28459658037639b23f85397765d4a9",
+        "S24-r3": "3a94f7a9cd8f50127d1acc118a3f797042922b4b8ec67cddfe870ce1ad40aa41"
+      }
+    },
+    {
+      "case": "S25",
+      "cohort": "source-reserve",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S25-r2",
+      "failures": [],
+      "scores": {
+        "S25-r1": "a18454251fb0653ff31fb1f27804bf7dc0eb6528b05d8ea574543a3f48b1b494",
+        "S25-r2": "5faaa9b97bdb922af0677128b5cc0fc0636c115bf920bf11b8afd5fd933d1b1e",
+        "S25-r3": "6a56ea768397d4f58a4280c89e6fcba4dc8258ccba37f3efc7c64a535604da09"
+      }
+    },
+    {
+      "case": "S26",
+      "cohort": "source-reserve",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S26-r2",
+      "failures": [],
+      "scores": {
+        "S26-r1": "3e65cd844701359f1c91f021cb5e643d2774dcc1d81816aa409b83ad7df2e279",
+        "S26-r2": "3e0206a4ff3523e4b0ed2a92da624162f71f0b6a19197975c1e3ae56cf0001b9",
+        "S26-r3": "dc45d7e2137d8399999bd754daa86184763d73f96437a06343fba78379c108cd"
+      }
+    },
+    {
+      "case": "S27",
+      "cohort": "source-reserve",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S27-r3",
+      "failures": [],
+      "scores": {
+        "S27-r1": "91604a73ac14ad6d8c909eb0e4ad1857b7eccc30d86eb6c1307fc048ab717f17",
+        "S27-r2": "09bba88ebc7f76db580c1319d0b626ff3d4638c8986df2cb8907ddba2ef4d28e",
+        "S27-r3": "362cb61cfb03bea859b9ca4e17c1288300f1e8fadef319d0b2d016d3b5d4e506"
+      }
+    },
+    {
+      "case": "S28",
+      "cohort": "source-reserve",
+      "correct": 2,
+      "wrong": 1,
+      "unknown": 0,
+      "supported_correct": 0,
+      "class": "mixed",
+      "reference": null,
+      "failures": [],
+      "scores": {
+        "S28-r1": "172c3ec79464f4173a007728c3a35cc06f7acd15b6e768e3ba7a6f2a0d00861a",
+        "S28-r2": "24424a94c57ee2b9341b516196607edaef77be738fc1aa1ee88b17a3d2d259f6",
+        "S28-r3": "c46a87996023603552e56834c8b223b99c8af910baa22e762aa972bee02f52b9"
+      }
+    },
+    {
+      "case": "S29",
+      "cohort": "source-reserve",
+      "correct": 0,
+      "wrong": 3,
+      "unknown": 0,
+      "supported_correct": 0,
+      "class": "all_wrong",
+      "reference": null,
+      "failures": [],
+      "scores": {
+        "S29-r1": "996774ea2ae028075389bee5447c998d1427cddb52e4525f274cfbbb07dd6551",
+        "S29-r2": "6954a099160e669bb07f02f295a18261f07edf1849a7fe7bb6bcae338030e2c5",
+        "S29-r3": "d9d5cf528921a97950e83458c9c6d7fe9d6e2a97a2eda76c6909770a2e7114a5"
+      }
+    },
+    {
+      "case": "S30",
+      "cohort": "source-reserve",
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0,
+      "supported_correct": 3,
+      "class": "all_correct",
+      "reference": "S30-r1",
+      "failures": [],
+      "scores": {
+        "S30-r1": "0ac37a088720c2b9547d55dcdf5fef169ad4a6eb9dac82cb4e8c168080dc1e02",
+        "S30-r2": "7844ca521a1e4636596e2704a9d08b95b6d7751d0db2ca0b13f453dac0825aba",
+        "S30-r3": "57aa9ac8cb1e817254c92420b29c8dce80c51c8a020f2bae6fcd5e91b9fd09dd"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "id": "S10-r2",
+      "case": "S10",
+      "success": "S10-r1",
+      "failure": "S10-r2"
+    },
+    {
+      "id": "S14-r1",
+      "case": "S14",
+      "success": "S14-r2",
+      "failure": "S14-r1"
+    },
+    {
+      "id": "S14-r3",
+      "case": "S14",
+      "success": "S14-r2",
+      "failure": "S14-r3"
+    },
+    {
+      "id": "S15-r1",
+      "case": "S15",
+      "success": "S15-r2",
+      "failure": "S15-r1"
+    },
+    {
+      "id": "S18-r2",
+      "case": "S18",
+      "success": "S18-r1",
+      "failure": "S18-r2"
+    },
+    {
+      "id": "S18-r3",
+      "case": "S18",
+      "success": "S18-r1",
+      "failure": "S18-r3"
+    },
+    {
+      "id": "S21-r1",
+      "case": "S21",
+      "success": "S21-r3",
+      "failure": "S21-r1"
+    }
+  ],
+  "trajectory_seals": {
+    "source-core": "94f545daf2aadefa430cd1f544c61200b2c86c8be56cd9b7148d5a1a210ae243",
+    "source-reserve": "4d6bb5ebffcd41026e7b7033ef66b40e646768029fc7f271ed40320cd6480957"
+  },
+  "selection_rule": "field-supported correct, complete relations first, least operations then decisions then rep, versus every scorable incorrect of that question",
+  "utc": "2026-12-05T12:37:03.112312+00:00"
+}

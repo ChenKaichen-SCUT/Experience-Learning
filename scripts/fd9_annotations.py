@@ -15,7 +15,7 @@ def original_addresses():
     return lookup
 
 
-def check_reviews():
+def check_source():
     addresses = original_addresses()
     cases = {r["case"] for r in source_seal()["rows"]}
     themes = read(R / "source_opportunity_coding.json")
@@ -75,6 +75,12 @@ def check_reviews():
         "alternative",
     ]
     table(R / "source_behavior_counts.csv", fields, rows)
+    return rows
+
+
+def check_reviews():
+    rows = check_source()
+    addresses = original_addresses()
     bullets = {r["bullet"]: r for r in array(R / "experience_provenance.jsonl")}
     chosen = {
         (r["case"], r["contrast"]): r

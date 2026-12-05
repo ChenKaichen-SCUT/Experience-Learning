@@ -11,8 +11,8 @@ from fd8_metrics import costs, length, overlap, quantile
 from fd9_common import FD, P, R, digest, filehash, ledger_rows, lock, read, sha
 
 
-def finance():
-    records = ledger_rows()
+def finance(records=None, *, destination=R):
+    records = ledger_rows() if records is None else records
     if any(
         r["status"] in ("reserved", "unsettled", "identity_mismatch") for r in records
     ):
@@ -65,7 +65,7 @@ def finance():
         r["provider_request_sha256"] for r in public if r.get("provider_request_sha256")
     ]
     assert len(provider_ids) == len(set(provider_ids))
-    jsonl(R / "calls.redacted.jsonl", public)
+    jsonl(destination / "calls.redacted.jsonl", public)
     fin = {
         "total": costs(records),
         "by_phase": {k: costs(v) for k, v in groups.items()},
@@ -79,7 +79,7 @@ def finance():
         "local_electricity_usd": None,
         "local_cost_note": "Hardware and electricity were not separately metered. Local search has no DeepSeek charge.",
     }
-    lock(R / "cost_summary.json", fin)
+    lock(destination / "cost_summary.json", fin)
     return records, fin
 
 
@@ -176,7 +176,7 @@ def times(records):
     return out, jobs
 
 
-def tool_metrics(runs, records):
+def tool_metrics(runs, records, *, destination=R):
     tok = reader()[1]
 
     @lru_cache(maxsize=8192)
@@ -357,6 +357,7 @@ def tool_metrics(runs, records):
             "search_attribution": "Unique scalar event within 1.5 seconds of original receipt mtime and 0.45 seconds of operation elapsed. Unattributed per-task queue time remains missing. Aggregate queues use all scheduler events directly.",
         }
     )
-    jsonl(R / "tool_calls.redacted.jsonl", pub)
-    lock(R / "runtime_metrics.json", timing)
+    if destination is not None:
+        jsonl(destination / "tool_calls.redacted.jsonl", pub)
+        lock(destination / "runtime_metrics.json", timing)
     return summary, pub, timing

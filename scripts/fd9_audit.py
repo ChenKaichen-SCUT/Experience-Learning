@@ -5,13 +5,25 @@ import re
 from fd9_common import FD, LOCAL, ROOT, A, P, R, digest, lock, manifest, read, sha
 
 
-def engineering(runs, records, ops):
+def engineering(runs, records, ops, *, only_source=False, destination=R):
     from fd9_common import question, upstream, verified_asset
 
     upstream()
     from search_ttl.agent.prompts import render_user_prompt
 
-    frozen = verified_asset()
+    if only_source:
+        assert all(r["phase"].startswith("source-") for r in runs)
+        frozen = {
+            "arms": {
+                "K": {
+                    "system_sha256": read(P / "config.redacted.json")["system_sha256"][
+                        "K"
+                    ]
+                }
+            }
+        }
+    else:
+        frozen = verified_asset()
     provider = read(FD / "system/provider_identity.json")
     recovery = read(P / "admission_recovery.json")
     initial = records[: recovery["settled_before_resume"]]
@@ -144,7 +156,7 @@ def engineering(runs, records, ops):
     for f in (LOCAL / "parallel_runs/fd8/system/ready.json", FD / "system/ready.json"):
         assert read(f)["rank_window_matches"] == 5
     return lock(
-        R / "engineering_checks.json",
+        destination / "engineering_checks.json",
         {
             "offline_verification": read(FD / "system/old-verifications.json"),
             "previously_settled_cost_receipts_preserved": len(initial),

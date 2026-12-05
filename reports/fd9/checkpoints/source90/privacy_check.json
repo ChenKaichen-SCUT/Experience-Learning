@@ -1,0 +1,8 @@
+{
+  "public_files_examined": 61,
+  "verbatim_question_checks": 30,
+  "sufficiently_long_query_checks": 1966,
+  "specific_answer_checks": 14,
+  "credential_check": "matched locally without recording values",
+  "human_review": "short answers, named entities and paraphrases reviewed separately; automated checks cannot establish absence of all semantic leakage"
+}

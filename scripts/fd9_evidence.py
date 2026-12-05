@@ -87,7 +87,8 @@ def profile(rid):
         "correct": g["correct"],
         "field": g["field"],
         "relations": g["relations"],
-        "first_field": light(f),
+        "first_field": light(f) if g["field"] == "supported" else None,
+        "first_field_quote_candidate": light(f),
         "winning_doc_returned_on_earlier_turn": earlier["id"] if earlier else None,
         "distinct_seen_docs": len({b["doc"] for b in obs}),
         "read_operations": len(reads),
@@ -119,12 +120,12 @@ def profile(rid):
 
 
 def reference_alignment(selected, other):
-    a, _ga, oa, wa, sa = timeline(selected)
+    a, ga, oa, wa, sa = timeline(selected)
     b, gb, ob, _wb, sb = timeline(other)
     assert a["case"] == b["case"]
     e = []
     for w in wa:
-        if w["role"] != "field":
+        if w["role"] != "field" or ga["field"] != "supported":
             continue
         s = first_match(oa, w)
         o = first_match(ob, w)
@@ -227,12 +228,11 @@ def reference_alignment(selected, other):
     }
 
 
-def audit_all(source, new, pairs, comparisons):
-    for tag, rows in (("source", source), ("new", new)):
-        jsonl(
-            R / (tag + "_trajectory_profiles.jsonl"),
-            [profile(r["run"]) for r in rows if r["started"]],
-        )
+def source_audit(source, pairs):
+    jsonl(
+        R / "source_trajectory_profiles.jsonl",
+        [profile(r["run"]) for r in source if r["started"]],
+    )
     mixes = []
     for r in pairs:
         for p in r["pairs"]:
@@ -240,6 +240,15 @@ def audit_all(source, new, pairs, comparisons):
                 {"pair": p["id"], **reference_alignment(p["success"], p["failure"])}
             )
     jsonl(R / "source_contrasts.redacted.jsonl", mixes)
+    return mixes
+
+
+def audit_all(source, new, pairs, comparisons):
+    mixes = source_audit(source, pairs)
+    jsonl(
+        R / "new_trajectory_profiles.jsonl",
+        [profile(r["run"]) for r in new if r["started"]],
+    )
     deep = []
     for comp in ("L-K", "L-F"):
         left, right = comp.split("-")

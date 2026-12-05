@@ -1,0 +1,278 @@
+{
+  "offline_verification": {
+    "fd8_release_verified": true,
+    "parallel_release_verified": true,
+    "parallel_unit_tests": 12,
+    "router_protections": 24,
+    "router_sha256": "d267a3c695396e6e478c2300ec1e47504f231913285a18f7f9ee6c46835a4b64"
+  },
+  "previously_settled_cost_receipts_preserved": 1168,
+  "previously_unsent_ids_settled_once_after_resume": [
+    "S18-r3-d48",
+    "S19-r3-d14"
+  ],
+  "router_regression_receipts": [
+    {
+      "id": "F04",
+      "pending": 3,
+      "old_dispatches": 0,
+      "common_dispatches": 3,
+      "matched": 3,
+      "same_as_reference": true
+    },
+    {
+      "id": "F05",
+      "pending": 2,
+      "old_dispatches": 0,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "N02",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G1",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "G2",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G3",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "G4",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "G5",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "J1",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "J2",
+      "pending": 3,
+      "old_dispatches": 3,
+      "common_dispatches": 3,
+      "matched": 3,
+      "same_as_reference": true
+    },
+    {
+      "id": "J3",
+      "pending": 2,
+      "old_dispatches": 2,
+      "common_dispatches": 2,
+      "matched": 2,
+      "same_as_reference": true
+    },
+    {
+      "id": "J4",
+      "pending": 1,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "J5",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "duplicate_id",
+      "pending": 2,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "bad_name",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "bad_args",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "timeout",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "empty",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "length",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "visible_and_pending",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "zero_budget",
+      "pending": 1,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "partial_budget",
+      "pending": 2,
+      "old_dispatches": 1,
+      "common_dispatches": 1,
+      "matched": 1,
+      "same_as_reference": true
+    },
+    {
+      "id": "normal_terminal",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    },
+    {
+      "id": "transport_error",
+      "pending": 0,
+      "old_dispatches": 0,
+      "common_dispatches": 0,
+      "matched": 0,
+      "same_as_reference": true
+    }
+  ],
+  "input_preflight": {
+    "page0_page1_exact": true,
+    "reference": [
+      "core-U03-H-u09",
+      "core-U03-H-u10"
+    ],
+    "page_receipts": [
+      "87e351a98d0937c4e7e656f7b917a9f25fd9da71b6477b449bbf3a4d041ffc52",
+      "1565e44993f03eeedec5932bfdf4ea350994b54ff3f7cc302ec9d7e03872f9a7"
+    ],
+    "unicode_single_line_pages": 8,
+    "unseen_denied": true,
+    "out_of_range_denied": true,
+    "schema_sha256": "07b34a28ce9bc66971587775d9b5ee5678f3fc4a4f86865572c6f000aeacf0bf",
+    "tokenizer_prewarmed": true,
+    "old_release_checks": {
+      "fd8_release_verified": true,
+      "parallel_release_verified": true,
+      "parallel_unit_tests": 12,
+      "router_protections": 24,
+      "router_sha256": "d267a3c695396e6e478c2300ec1e47504f231913285a18f7f9ee6c46835a4b64"
+    }
+  },
+  "official_retriever": {
+    "time": "2026-12-05T07:59:50.748285+00:00",
+    "seconds": 8.4247,
+    "schema_sha256": "8b0d1a8f1d6d812739c87730c4b5b8081651fef60783bdba3c062337d84546bb",
+    "rank_window_matches": 5,
+    "max_score_difference": 0.0,
+    "retriever": {
+      "loaded_utc": "2026-12-05T07:59:41.344231+00:00",
+      "corpus_rows": 100195,
+      "unique_document_ids": 100195,
+      "index_rows": 100195,
+      "dimension": 4096,
+      "coverage_equal": true,
+      "index_type": "IndexFlatIP",
+      "faiss_device": "CPU",
+      "torch": "2.9.1+cu128",
+      "cuda": "12.8",
+      "faiss": "1.12.0",
+      "gpu": "NVIDIA GeForce RTX 4060 Ti",
+      "model_placement": {
+        "0": 9,
+        "cpu": 30
+      },
+      "model_dtype": "torch.float16"
+    }
+  },
+  "reader_schema_sha256": "07b34a28ce9bc66971587775d9b5ee5678f3fc4a4f86865572c6f000aeacf0bf",
+  "provider_identity": {
+    "model": "deepseek-flash",
+    "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "first_request": "preflight-1"
+  },
+  "preflight_api_calls": [
+    "preflight-1",
+    "preflight-2"
+  ],
+  "preflight_ranked_full_wire_sha256": "1d42bd7d1e7b2c20041ab15da78958c267440176c3a565aca13f2db76fcb9e2a",
+  "original_source_files": 29,
+  "validated_tool_receipts": 2211,
+  "authorized_over_budget_denials": 15,
+  "validated_pristine_first_decisions": 90,
+  "questions_with_identical_official_user_text_across_started_decisions": 30,
+  "validated_ordinary_budget_finals": 22,
+  "technical_final_unknown": 0,
+  "private_answer_or_cross_group_context_in_first_wire": false,
+  "ids_and_response_origins_checked_on_all_actual_wires": true,
+  "base": "2aab5e56aad9312dd8f8a16158c991c02db4695a"
+}

@@ -1,0 +1,9 @@
+{
+  "open": true,
+  "distinct_wrong": 9,
+  "distinct_mixed_supported": 5,
+  "completely_scored_slots": 72,
+  "core_seal_sha256": "94f545daf2aadefa430cd1f544c61200b2c86c8be56cd9b7148d5a1a210ae243",
+  "core_grades_sha256": "7025926cc5bf8c8ccaebc98b153db36f72ff4b9978211077d06d95a5b8801aff",
+  "utc": "2026-12-05T11:54:02.789127+00:00"
+}

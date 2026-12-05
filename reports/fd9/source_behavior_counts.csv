@@ -1,0 +1,5 @@
+theme,opportunity_definition,all_source_questions,verified_opportunity_questions,support_questions,support_cases,failure_without_support_cases,successful_counterexample_cases,confirmed_absent,opportunity_unknown,recurring_at_two_independent_questions,tools_sufficient_for_action,alternative
+候选来源已召回，字段第一次经读页出现,30 题每题三条实际轨迹中，至少一条在早先决策已召回该文档，此后经阅读首次取得核验为支持字段的短引。,30,7,1,S10,S02 S29,S10,23,0,False,True,对同一来源的判断、候选线索强弱及路径采样也不同。其余题只表示没有观察到该轨迹形态。
+在查询里保留目标端的辨别条件,在五道有据成功与可评分失败并存的题中，至少一个错误尝试直到停止都未召回成功轨迹中给出字段的来源。其他题缺少合格的同题对照。,30,4,2,S14 S18,S18,S15 S21,1,25,True,True,这些成功与失败并非同一前缀，含有哪条具体线索以及密集检索的排序也在变化。
+用具体候选名配合题目限制查证,在五道有据成功与可评分失败并存的题中，至少一个错误尝试直到停止都未召回成功轨迹中给出字段的来源。其他题缺少合格的同题对照。,30,4,2,S15 S21,S18,S14,1,25,True,True,候选名有可能源于既有知识或随机猜中，现有记录没有解释该名字如何产生。
+有字段证据，最终答案仍可能不被接受,所有学习题中，至少一条轨迹的隔离评分为字段有据，并且短引可以回定位到原文。,30,26,2,S02 S29,,S23,4,0,True,核对可见表项可行，补全未注明的币种取决于实际证据,分别涉及表项口径与单位歧义。两题都没有同题成功示范，不能归成同一种可学习因果机制。

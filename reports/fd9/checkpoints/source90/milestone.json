@@ -1,0 +1,32 @@
+{
+  "milestone": "FD9 source collection and scoring complete; last source reflection awaiting payment capacity",
+  "as_of_utc": "2026-12-05T12:41:23.772225+00:00",
+  "source_runs": 90,
+  "official_source_questions": 30,
+  "reserve_triggered": true,
+  "source_correct": 67,
+  "source_wrong": 23,
+  "source_unknown": 0,
+  "eligible_source_pairs": 7,
+  "open_reviews_received": 7,
+  "reflections_received": 6,
+  "curator_requests": 0,
+  "learned_asset_frozen_at_checkpoint": false,
+  "validation_first_attempts": 0,
+  "validation_planned_slots": 96,
+  "paid_records": 1658,
+  "outstanding_or_unsettled": 0,
+  "blocked_request": "reflect-S21-r1",
+  "request_sent": false,
+  "charged_for_blocked_request": false,
+  "required_worst_case_reservation": {
+    "USD": 0.7742274,
+    "CNY": 5.161516
+  },
+  "new_questions_or_answers_delivered_to_learning_roles": 0,
+  "validation_gold_released_at_checkpoint": 0,
+  "causal_or_generalization_result_available": false,
+  "reservation_evidence_sha256": "f57947ab8afeedde5ebe3d64a40d59437c2bf6db54a8998f18c2a2f86091b52b",
+  "source_seal_sha256": "1527b8032eb7474a11ba3594b6353edb593b0873e67e8c518a6ea157e8b75612",
+  "study_complete": false
+}

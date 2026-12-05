@@ -50,7 +50,7 @@ def task_matrix(cases, data):
     write(R / "task_matrix.md", "\n".join([*rows, ""]))
 
 
-def trajectory_rows(runs, stats):
+def trajectory_rows(runs, stats, *, source_only=False):
     rows = []
     for r in runs:
         rid = r["run"]
@@ -123,7 +123,10 @@ def trajectory_rows(runs, stats):
                 ),
                 "trajectory_sha256": digest(r),
                 "score_sha256": digest(g),
-                "first_supported_field": first[0]["first"] if first else None,
+                "first_supported_field": first[0]["first"]
+                if first and g["field"] == "supported"
+                else None,
+                "first_quoted_field_candidate": first[0]["first"] if first else None,
                 "witnesses": g["witnesses"],
                 **stats[rid],
             }
@@ -131,6 +134,8 @@ def trajectory_rows(runs, stats):
         rows.append(row)
     opened = {r["run"] for r in rows}
     for m in manifest()["cases"]:
+        if source_only and m["split"] == "validation":
+            continue
         for a in m["order"]:
             rid = m["case"] + "-" + a
             if rid not in opened:
@@ -154,7 +159,8 @@ def trajectory_rows(runs, stats):
     source = [r for r in rows if r["case"].startswith("S")]
     new = [r for r in rows if r["case"].startswith("V")]
     jsonl(R / "source_results.jsonl", source)
-    jsonl(R / "new_task_results.jsonl", new)
+    if not source_only:
+        jsonl(R / "new_task_results.jsonl", new)
     return source, new
 
 

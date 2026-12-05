@@ -1,48 +1,46 @@
 # FD9 强工具基线下的经验可学习性
 
-[中文研究报告](summary.md) · [来源成败对照](source_cases.md) · [新题成败对照](qualitative_cases.md) · [研究取舍](next_direction.md)
+**当前公开的是来源阶段。** 30 道官方学习题各有 3 条实测轨迹及评分，模型完成 7 份开放式对照、6 份正式反思。最终手册待整理，24 道新题的 96 个验证位置均未启动。[中文研究报告](summary.md) · [详细账本与阶段报告](checkpoints/source90/status.md) · [来源案例](source_cases.md)
 
-## 在干净的克隆中复核
+## 从干净克隆复核
 
-在仓库根目录运行 `python scripts/fd9_release.py verify`。这个入口只使用 Python 标准库。它重新核对公开文件的 SHA256、选样排除、预备题门槛、冻结顺序、实际组别和预算、经验来源、按题配对结果、token 与费用加总。公开材料保留匿名事件编号，完整回执留在实验机。
+在仓库根目录执行 `python scripts/fd9_checkpoint.py verify`。只需 Python 标准库。它校验封存文件的 SHA256、来源题与预备题的实际运行、每笔费用及 token 合计，以及 96 个验证位置的真实状态。源文档和完整模型消息保存在实验机，公开事件链保留匿名任务、工具回包、输出和输入前缀的哈希。
 
-文件哈希直接取文件字节。工具可见文本及短引文哈希取 UTF-8 字节。跨轨迹文档标识和结构化事件哈希沿用项目的规范 JSON 序列化，保留键排序和字符串引号。[逐题可读对照表](task_matrix.md)
-
-| 数据 | 可复核内容 |
+| 资料 | 可以复核什么 |
 |---|---|
-| [事前计划](../../protocol/fd9/plan.json)及[选样清单](../../protocol/fd9/sample_manifest.redacted.json) | 官方划分、历史排除、固定队列、三个来源尝试和四组新题顺序 |
-| [来源统计](source_results.jsonl)及[配对选择](source_pair_inventory.jsonl) | 所有来源槽位、逐题成败、有据成功、参考轨迹选择、未开放槽位 |
-| [来源行为](source_behavior_counts.csv)及[逐对回包](source_contrasts.redacted.jsonl) | 独立来源、可比较机会、成功反例、字段第一次可见的位置 |
-| [反思凭据](reflections.redacted.jsonl)、[编辑历史](curator_edits.redacted.jsonl)及[最终溯源](experience_provenance.jsonl) | 两边真实回包哈希、反思纳入或拒绝、作者编辑账本、最终条目来源 |
-| [新题结果](new_task_results.jsonl)、[题级差](paired_results.jsonl)及[统计](comparison_summary.json) | 首答评分、字段和辨别关系、工具数、费用和配对区间 |
-| [新题行为](new_behavior_evidence.redacted.jsonl)及[所有新轨迹摘要](new_trajectory_profiles.jsonl) | 字段所在页或搜索排名、另一组是否实际见过同一来源、同一批次的可见性 |
-| [按次计费](calls.redacted.jsonl)、[工具操作](tool_calls.redacted.jsonl)及[运行时间](runtime_metrics.json) | 单次请求和各组总量、真实排队、API 与检索的时间交集 |
-| [资源锁](../../protocol/fd9/sources.lock.json)、[工程预检](engineering_checks.json)及[发布清单](manifest.json) | 对应的源码、权重、语料、索引、分页和公共分发回归 |
+| [事前计划](../../protocol/fd9/plan.json)、[选题与排除](../../protocol/fd9/sample_manifest.redacted.json)、[预备题门槛](../../protocol/fd9/source_reserve_gate.json) | 预先选取的来源和验证题、同题重复次数、四组顺序、预备题启用依据 |
+| [来源结果](source_results.jsonl)、[配对清单](source_pair_inventory.jsonl)、[轨迹概要](source_trajectory_profiles.jsonl) | 90 条首答、按题聚合、字段和关系、7 个入选配对 |
+| [对照证据](source_contrasts.redacted.jsonl)、[机会计数](source_behavior_counts.csv)、[人工编码](source_opportunity_coding.json) | 同一文档是否真正出现、字段首次可见的位置、成功替代路径及无法判断的题 |
+| [实际反思](checkpoints/source90/learning_receipts.redacted.jsonl)、[证据引用核对](checkpoints/source90/citation_audit.redacted.jsonl) | 模型动作原文摘录、决策阶段、来源配对和严格引用检查 |
+| [费用](checkpoints/source90/cost_summary.json)、[请求明细](checkpoints/source90/calls.redacted.jsonl)、[工具明细](checkpoints/source90/tool_calls.redacted.jsonl)、[时钟](checkpoints/source90/runtime_metrics.json) | 缓存命中、实际用量、账本是否一致、并发重叠与排队 |
+| [验证位置](checkpoints/source90/validation_slots.jsonl)、[工程核验](checkpoints/source90/engineering_checks.json)、[阶段校验清单](checkpoints/source90/manifest.json) | 独立验证 0/96，原始分发修复、消息与工具回包的会话隔离、已封存文件 |
+
+文档与证据位置按哈希对应。工具可见文本和短引文取 UTF-8 字节。跨轨迹文档和结构化事件按项目的规范 JSON 编码后取哈希。
 
 ## 在原部署上执行各阶段
 
-以下命令对应实验实际入口。研究执行需要在原工作区单独保管的语料、索引、匿名 ID 对照、历史回执和已授权的供应商凭证。公开验证无需这些材料。每付费逻辑请求的编号、请求哈希、送达回执和结算共享同一本账。相同输入的确证回包可恢复使用，送达未知的预约保留核对。
+原部署通过下列命令运行各阶段。第七份正式反思尚待额度，其后的命令列出恢复顺序。首先校验旧版结果、分发回归和本地资源，再锁定协议，随后核对真实检索和付费接口，最后才启动来源题。研究执行需要实验机上的语料、索引、匿名 ID 对照、历史回执和已授权的供应商凭证。公开复核只需仓库中的材料。每笔付费逻辑请求的编号、请求哈希、送达回执和结算共用一本账。相同输入的确证回包可恢复使用，送达未知的预约保留核对。
 
 ```powershell
 $py = (Resolve-Path '.local/fd2/env/Scripts/python.exe').Path
 $env:PYTHONPATH = 'scripts;.local/fd2/extras'
 $env:PYTHONUTF8 = '1'
-& $py -m unittest discover -s tests -p test_fd9.py -v
+& $py -m unittest discover -s tests -p 'test_fd9*.py' -v
 & $py scripts/fd9.py freeze-plan
 & $py scripts/fd9.py preflight
-& $py scripts/fd9.py collect-core
-& $py scripts/fd9.py grade-source-core
-& $py scripts/fd9.py source-reserve
-& $py scripts/fd9.py seal-sources
-& $py scripts/fd9.py analyze-sources
-& $py scripts/fd9.py reflect
-& $py scripts/fd9.py curate
-& $py scripts/fd9.py freeze-assets
-& $py scripts/fd9.py evaluate
-& $py scripts/fd9.py grade-new
-& $py scripts/fd9.py analyze-new
-& $py scripts/fd9.py report
-& $py scripts/fd9.py seal
+& $py scripts/fd9_admission.py collect-core
+& $py scripts/fd9_admission.py grade-source-core
+& $py scripts/fd9_admission.py source-reserve
+& $py scripts/fd9_admission.py seal-sources
+& $py scripts/fd9_admission.py analyze-sources
+& $py scripts/fd9_admission.py reflect
+& $py scripts/fd9_admission.py curate
+& $py scripts/fd9_admission.py freeze-assets
+& $py scripts/fd9_admission.py evaluate
+& $py scripts/fd9_admission.py grade-new
+& $py scripts/fd9_admission.py analyze-new
+& $py scripts/fd9_admission.py report
+& $py scripts/fd9_admission.py seal
 ```
 
 来源每题三个独立会话均从 K 开始。验证四组唯一的计划差异是初始系统消息里的手册。演员私有历史与已见文档集合按会话分开。新题的明文输入在 L 冻结后才发给演员，评分参考在对应阶段全部普通终答封存后才解锁。检索使用单一标量服务，每次编码一条查询。遇到预订上限或未知付费状态时，入口保留已完成回执。[执行代码](../../scripts/fd9.py) · [演员适配](../../scripts/fd9_actor.py) · [评分规则](../../protocol/fd9/score_rules.md)

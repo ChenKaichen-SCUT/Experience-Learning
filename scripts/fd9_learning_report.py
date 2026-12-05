@@ -3,14 +3,29 @@
 from collections import Counter
 
 from common import jsonl, write
-from fd9_common import FD, A, R, digest, filehash, read, source_seal, upstream
+from fd9_common import (
+    FD,
+    A,
+    R,
+    digest,
+    filehash,
+    ledger_rows,
+    read,
+    source_seal,
+    upstream,
+)
 
 
 def learning_tables():
+    from fd9_citations import audit
+
+    audit()
     reflections = []
     edits = []
     prov = []
     checkpoints = []
+    batches = []
+    request_ids = {r["id"] for r in ledger_rows()}
     states = {}
     for kind in ("compare", "reflect"):
         hashes = read(FD / "system" / (kind + "-seal.json"))
@@ -27,6 +42,14 @@ def learning_tables():
                     "success_run": r["pair"]["success"],
                     "failure_run": r["pair"]["failure"],
                     "input_sha256": r["input_sha256"],
+                    "fee_receipts": sorted(
+                        request_ids.intersection((ident, ident + "-technical"))
+                    ),
+                    "model_verification_label": raw.get("verification")
+                    if raw.get("verification")
+                    in ("observed_only", "executed_check", "not_verified")
+                    else None,
+                    "additional_verification_actions_executed": 0,
                     "output_sha256": digest(raw),
                     "private_record_sha256": h,
                     "admitted": r["admit"],
@@ -64,6 +87,25 @@ def learning_tables():
     for p in sorted((FD / "checkpoints").glob("batch-*.json")):
         cp = read(p)
         checkpoints.append(digest(cp))
+        proposal = read(FD / "learning" / f"curate-{cp['step']:03}.json")
+        paid_id = f"curate-b{cp['step']:03}"
+        batches.append(
+            {
+                "batch": cp["step"],
+                "reflection_ids": cp["reflection_ids"],
+                "checkpoint_sha256": digest(cp),
+                "before_sha256": cp["before_sha256"],
+                "after_sha256": cp["after_sha256"],
+                "input_sha256": proposal["input_sha256"],
+                "model_output_sha256": digest(proposal["raw"]),
+                "fee_receipts": sorted(
+                    request_ids.intersection((paid_id, paid_id + "-technical"))
+                ),
+                "proposed_records": len(cp["decisions"]),
+                "accepted_edits": len(cp["native_ops"]),
+                "no_change": cp["before_sha256"] == cp["after_sha256"],
+            }
+        )
         assert not any(
             ident not in states or not states[ident]["admit"]
             for ident in cp["reflection_ids"]
@@ -122,6 +164,7 @@ def learning_tables():
             edits.append(row)
         assert next(native, None) is None
     jsonl(R / "curator_edits.redacted.jsonl", edits)
+    jsonl(R / "curator_batches.jsonl", batches)
     upstream()
     from search_ttl.experience.staged_playbook import StagedPlaybook
 
