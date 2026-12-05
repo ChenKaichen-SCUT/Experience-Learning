@@ -11,7 +11,14 @@ def main():
     registration = read(P / "calibration_supplement.json")
     assert filehash(P / "plan.json") == registration["original_plan_sha256"]
     base = [sys.executable, "-u", str(ROOT / "scripts/fd9_qwen.py")]
-    for phase in ("reflect-remaining", "curate", "freeze-assets", "grade-calibration"):
+    subprocess.run([*base, "reflect-remaining"], cwd=ROOT, check=True)
+    followthrough = P / "source_coverage_followthrough.json"
+    if followthrough.is_file():
+        coverage = ROOT / "scripts/fd9_qwen_history_coverage.py"
+        assert filehash(coverage) == read(followthrough)["local_block_runner_sha256"]
+        for program in (coverage, ROOT / "scripts/fd9_qwen_source_closing.py"):
+            subprocess.run([sys.executable, "-u", str(program)], cwd=ROOT, check=True)
+    for phase in ("curate", "freeze-assets", "grade-calibration"):
         subprocess.run([*base, phase], cwd=ROOT, check=True)
     supplement = WORK / "system/grader-calibration-unsupported.json"
     if not supplement.is_file():

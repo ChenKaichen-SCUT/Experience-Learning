@@ -46,6 +46,8 @@ $env:PYTHONUTF8 = '1'
 
 本研究机已做完上述配置和预检。一个协调器按固定顺序完成剩余反思、经验整理、资产冻结、旧回执评分校准、新题首答、独立评分和配对复核。原八条旧回执缺少“答对但字段没有证据”的样本。独立题面尚未释放时，补充登记了原 90 条中全部两条符合该条件的旧回执，两条均来自 S28。补查仍使用同一评分程序，单列于原八条之外。[补充登记](../../protocol/fd9_qwen/calibration_supplement.json)
 
+S21 的原始反思输入实测为 272,321 个本地 token，按原顺序分为六块。第五块用尽上下文剩余的全部 5,430 个生成 token，主流程以未知封存了该反思。整理器启动前，协调器在所有请求已落盘的边界接管，补交原循环尚未提交的第六块。末次综合保留缺失块标记，本对的文字不进入手册。此项处理与原主流程分别留有回执。[补全登记](../../protocol/fd9_qwen/source_coverage_followthrough.json)
+
 首答全部封存后才解密验证答案。每个本地逻辑 ID 与输入字节绑定，已持久化的应答直接复用。传输中断且没有持久化结果时，只允许相同 ID 和相同输入重算一次。日常恢复使用以下命令。
 
 ```powershell
@@ -55,4 +57,4 @@ $env:PYTHONUTF8 = '1'
 & $py scripts/fd9_qwen_release.py verify
 ```
 
-需要逐阶段复核时使用 `reflect-remaining`、`curate`、`freeze-assets`、`grade-calibration`、`evaluate`、`grade-new` 和 `analyze`。第四阶段后先运行 `fd9_qwen_calibration_supplement.py run` 再进入第五阶段。在全部评分前运行 `report` 只会在独立子目录产生阶段快照。完整发布才可运行 `seal`。同一研究工作区同时运行一个协调器。安装文件校验、进程启动及同机复现仍需要相应的硬件、磁盘和原有私有数据。
+需要逐阶段复核时使用 `reflect-remaining`、`curate`、`freeze-assets`、`grade-calibration`、`evaluate`、`grade-new` 和 `analyze`。若原 S21 循环因某块输出不完整而提前结束，在整理前依次运行 `fd9_qwen_history_coverage.py` 和 `fd9_qwen_source_closing.py`。第四阶段后先运行 `fd9_qwen_calibration_supplement.py run` 再进入第五阶段。在全部评分前运行 `report` 只会在独立子目录产生阶段快照。完整发布才可运行 `seal`。同一研究工作区同时运行一个协调器。安装文件校验、进程启动及同机复现仍需要相应的硬件、磁盘和原有私有数据。

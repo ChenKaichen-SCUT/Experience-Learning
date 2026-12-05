@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-12-05T20:41:31.854712+00:00",
+  "original_plan_sha256": "4b9ea4d73d703af194a0ddde65675f9e7100506e5ff8f315cae194780d223287",
+  "primary_sha256": "6eb64f52c02e106931322f7f465620bbe0d65e0decb154f3ad37a28d9ee6efec",
+  "primary_status": "unknown",
+  "primary_counters": {
+    "usable_events": 98,
+    "planned_events": 148,
+    "planned_blocks": 6
+  },
+  "trigger": "Original block 05 closed at length before the chronological block loop reached block 06. No curator or validation request had been made.",
+  "remaining_block_policy": "Send only never-submitted blocks under identical IDs, complete contents, schema, configuration and physical output budget. Preserve every prior response and do not retry block 05. Report all events attempted and usable evidence separately.",
+  "final_source_review": "With all block outcomes recorded, count the complete event index, exact validated block quotations, existing comparison and real outcomes under the local template. If it fits, make one original-prompt closing review with the missing block labelled. Preserve ordinary output and source checks separately. No rule may enter curation from this technically incomplete pair. If it cannot fit, record the measured capacity and unknown.",
+  "scope": "source-only follow-through before curation and release of validation questions",
+  "local_block_runner_sha256": "37a85f538b5d23fcdc936e61316ff2c5eb8b198c58e75adb354242248cd01972"
+}

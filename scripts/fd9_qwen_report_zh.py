@@ -27,6 +27,18 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
         f"{m['processor']['Name'].strip()}，可用物理内存总量 {m['physical_installed_bytes'] / 1024**3:.2f} GiB，检查开始时 E 盘可用 {m['disk']['E']['free'] / 1024**3:.1f} GiB。显卡为 {m['gpu']['name']}，专用显存 {m['gpu']['memory.total']} MiB。生成使用官方 Qwen3-8B-Q4_K_M，推理服务和原检索器均监听本机回环地址。",
         "",
     ]
+    ins = hw["downloaded_artifacts"]
+    if selection := hw["selection"]:
+        cfg = selection["config"]
+        out.extend(
+            [
+                f"正式运行使用 llama.cpp {ins['tag']}，生成模型有 {cfg['layers']} 层放到 GPU，"
+                f"KV 缓存采用 {cfg['kv']}，保留 {cfg['slots']} 个模型槽。"
+                "检索仍使用原 FP16 权重，解码层权重存于主存并在 GPU 上计算，单次编码一条查询。"
+                f"生成模型文件 {ins['artifacts'][0]['bytes']:,} 字节，来自 Qwen 官方修订 {ins['revision'][:12]}，文件哈希和程序版本均已核验。",
+                "",
+            ]
+        )
     for t in hw["retrieval_candidate_calibrations"]:
         label = {
             "original scalar placement": "原检索器放置",
@@ -95,13 +107,52 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
                 f"- {v['id']} 来自 {'本地 Qwen' if v['authorship'] == 'local_Qwen3' else '历史 DeepSeek'}，阶段 {v.get('stage') or '未指定'}，记录状态 {v['outcome']}，{'已进入' if v['eligible'] else '未进入'}整理候选。"
                 + historical_actions.get(v["id"], "")
             )
+    local_reflection = next((v for v in learning if v["kind"] == "reflection"
+                             and v["authorship"] == "local_Qwen3"), None)
+    if local_reflection:
+        obs = local_reflection["coverage"]
+        pieces = obs.get("blocks", [])
+        if pieces:
+            accepted = sum(z["verified"] for z in pieces)
+            rejected = sum(z["discarded"] for z in pieces)
+            out.extend([
+                "",
+                f"S21 的原始反思输入用本地模板计为 {obs['full_local_template_tokens']:,} token。"
+                f"按时间顺序审阅了 {len(pieces)}/{obs['planned_blocks']} 块，"
+                f"覆盖真实事件 {obs['covered']}/{obs['source_events']} 个。"
+                f"本地审阅提出的引文中，{accepted} 条能在指定位置逐字找到，{rejected} 条未通过。"
+                "只有通过的引文可进入最终反思。",
+            ])
+        if supplement := local_reflection.get("coverage_followthrough"):
+            failed = [str(i) for i, row in enumerate(supplement["rows"], 1)
+                      if row["state"].endswith("unusable")]
+            out.append(
+                f"保留已结束的响应后，余下各块也按原顺序实发，总计 {supplement['events_submitted']}/"
+                f"{supplement['all_source_events']} 个事件进入了本地模型。有完整可核验块记录的事件为 "
+                f"{supplement['events_in_usable_blocks']} 个。未获得可用结构化结果的块为第 "
+                f"{'、'.join(failed)} 块。这一对的正式反思保留未知。"
+            )
+        if close := local_reflection.get("closing_source_review"):
+            if close["submitted"]:
+                out.append(
+                    f"保留全事件索引及核过的 {close['quotes_presented']} 条引文后，"
+                    f"末次综合占 {close['input_tokens']:,} 个输入 token，模型返回 {close['model_status']}。"
+                    "该项审阅单列，未向整理器提供文字。"
+                )
+            else:
+                out.append(
+                    f"包含全事件索引及 {close['quotes_presented']} 条已核引文的综合输入实测 "
+                    f"{close['input_tokens']:,} token，单槽 {close['slot_tokens']:,} token，"
+                    f"结构化输出至少预留 {close['minimum_output_space']:,} token。按冻结规则记录为未知。"
+                )
     freeze = P / "asset_freeze.json"
     if freeze.is_file():
         v = read(freeze)
+        book_url = ("../../" if done else "../../../../") + "assets/fd9_qwen/L-T.md"
         out.extend(
             [
                 "",
-                f"本地整理器经原作者的阶段编辑规则留下 {v['entries']} 条，完整通用文字保存在 [L-T 手册](../../assets/fd9_qwen/L-T.md)。",
+                f"本地整理器经原作者的阶段编辑规则留下 {v['entries']} 条，完整通用文字保存在 [L-T 手册]({book_url})。",
             ]
         )
         for key, src in v["provenance"].items():
@@ -328,9 +379,9 @@ def case_text(cases, slots):
                 )
                 other = side["first_other_retrieval_of_this_field_doc"]
                 summary += (
-                    f"另一组的操作 {other} 已经检索到同一文档。"
+                    f"另一组在操作 {other} 返回的结果中，也有本组至少一条已核验字段引文所在的文档。"
                     if other is not None
-                    else "另一组的已保存搜索结果没有该字段文档。"
+                    else "另一组的已保存搜索结果未返回本组已核验字段引文所在的文档。"
                 )
                 after = [
                     op["tool"]

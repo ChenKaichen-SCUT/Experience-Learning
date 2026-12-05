@@ -8,6 +8,7 @@ import sys
 from collections import Counter, defaultdict
 from contextlib import closing
 from datetime import datetime
+from itertools import groupby
 from pathlib import Path
 from statistics import median
 
@@ -74,6 +75,41 @@ def distribution(values):
 def projection_metrics():
     system = WORK / "system"
     measurements = [read(f) for f in sorted(system.glob("telemetry-*.json"))]
+    for path in sorted(system.glob("telemetry-*.jsonl")):
+        if path.with_suffix(".json").is_file():
+            continue
+        # A checkpoint handoff or an interruption can precede the monitor's final write.
+        # Keep the observed interval separate from complete phase wall times.
+        first = last = None
+        peaks = {}
+        count = 0
+        with path.open("rb") as samples:
+            for line in samples:
+                if not line.endswith(b"\n"):
+                    break
+                sample = json.loads(line)
+                first = first or sample["utc"]
+                last = sample["utc"]
+                for key in (
+                    "ram_available", "commit_available", "vram_mib", "swap_used",
+                    "child_working_set_sum", "gpu_percent",
+                ):
+                    agg = min if key in ("ram_available", "commit_available") else max
+                    peaks[key] = agg(sample[key], peaks.get(key, sample[key]))
+                count += 1
+        if count:
+            phase = path.stem.removeprefix("telemetry-").rsplit("-", 1)[0]
+            measurements.append({
+                "phase": phase,
+                "status": "samples_only",
+                "wall_s": None,
+                "first_observation_utc": first,
+                "last_observation_utc": last,
+                "observed_wall_lower_bound_s": utc_seconds(last) - utc_seconds(first),
+                "samples": count,
+                "missed_samples": None,
+                **peaks,
+            })
     servers = []
     for f in sorted(system.glob("*.json")):
         if f.name.startswith(
@@ -84,9 +120,12 @@ def projection_metrics():
                 "schedule-",
                 "wiring-",
                 "reflect-remaining-",
+                "source-history-coverage-",
+                "source-closing-",
                 "curate-",
                 "freeze-assets-",
                 "grade-calibration-",
+                "grade-unsupported-calibration-",
                 "evaluate-",
                 "grade-new-",
                 "analyze-",
@@ -278,7 +317,14 @@ def runtime(calls):
     phases = defaultdict(list)
     for v in calls:
         roles[v["role"]].append(v)
-        phases[v["phase"]].append(v)
+        phase = v["phase"]
+        if v["id"].startswith("qwen-cal-"):
+            phase = (
+                "historical_calibration_supplement"
+                if v["id"].startswith(("qwen-cal-S28-r1-", "qwen-cal-S28-r3-"))
+                else "historical_calibration_core"
+            )
+        phases[phase].append(v)
     out = {}
     for role, items in roles.items():
         tt = [r.get("timings", {}) for r in items]
@@ -477,11 +523,14 @@ def learning():
     local = optional(WORK / "learning/qwen-reflect-S21-r1.json")
     if local:
         block_proofs = []
-        for f in sorted(
-            (WORK / "checkpoints").glob(local["id"] + "-block*-verified.json")
-        ):
+        directory = WORK / "checkpoints"
+        verified_blocks = sorted([
+            *directory.glob(local["id"] + "-block*-verified.json"),
+            *directory.glob(local["id"] + "-block*-coverage-only.json"),
+        ])
+        for f in verified_blocks:
             check = read(f)
-            ident = f.name.removesuffix("-verified.json")
+            ident = f.name.removesuffix("-verified.json").removesuffix("-coverage-only.json")
             request = read(WORK / "http" / (ident + ".request.json"))
             packet = json.loads(request["messages"][1]["content"])
             observed = {
@@ -524,7 +573,8 @@ def learning():
             block_proofs.append(
                 {
                     "id": ident,
-                    "events": check["receipt"]["events"],
+                    "events": sum(len(batch["events"]) for batch in packet["batches"]),
+                    "scope": "coverage_only" if f.name.endswith("-coverage-only.json") else "primary",
                     "decisions": dict(counts),
                     "witnesses": refs,
                 }
@@ -545,6 +595,20 @@ def learning():
                 "block_quote_checks": block_proofs,
             }
         )
+        rows[-1]["coverage_followthrough"] = optional(WORK / "system/source-history-coverage.json")
+        if closing_review := optional(WORK / "learning/S21-coverage-closing.json"):
+            rows[-1]["closing_source_review"] = {
+                k: closing_review[k] for k in (
+                    "id", "primary_reflection_sha256", "source_coverage_sha256",
+                    "closing_input_sha256", "input_tokens", "slot_tokens",
+                    "minimum_output_space", "quotes_presented", "eligible", "submitted",
+                    "wire_request_sha256", "ordinary_response_sha256", "model_status",
+                    "quoted_in_visible_block_record", "technical", "candidate_text_risks",
+                ) if k in closing_review
+            }
+            rows[-1]["closing_source_review"]["witness_sides"] = dict(Counter(
+                w["side"] for w in closing_review["verified_witnesses"]
+            ))
     for f in sorted((WORK / "checkpoints").glob("curate-*.json")):
         v = read(f)
         rows.append(
@@ -748,6 +812,7 @@ def report():
             WORK / "system/grader-calibration-unsupported.json"
         ),
         "study_phase_handoff": optional(WORK / "system/calibration-phase-handoff.json"),
+        "source_coverage_handoff": optional(WORK / "system/source-history-handoff.json"),
         "actor_inputs_released": len(list((WORK / "cases").glob("V*.input.json"))),
         "gold_released": len(list((WORK / "scoring").glob("V*.gold.json"))),
         "sealed_first_answers": sum(z["sealed"] for z in slots),
@@ -942,7 +1007,7 @@ def seal():
     check()
     verified_freeze()
     assert (R / "README.md").is_file()
-    check_raw_scope()
+    dump_json(R / "branch_verification.json", check_raw_scope())
     privacy_check()
     dump_json(
         R / "manifest.json",
@@ -1063,28 +1128,89 @@ def privacy_check():
 
 
 def check_raw_scope():
-    from fd9_qwen_common import ARMS, filehash, slots
+    from fd9_qwen_common import ARMS, digest, filehash, slots
     from fd9_qwen_model import records
 
     manifest = read(WORK / "system/first-answers-sealed.json")
+    frozen = read(P / "asset_freeze.json")
+    model = read(P / "model.lock.json")
+    calls = records()
     assert set(manifest["runs"]) == {f"qwen-{z['case']}-{z['arm']}" for z in slots()}
     assert all(
         filehash(WORK / "runs" / (i + ".json")) == h
         for i, h in manifest["runs"].items()
     )
-    for s in slots():
-        i = f"qwen-{s['case']}-{s['arm']}"
-        r = read(WORK / "runs" / (i + ".json"))
-        assert r["turns"] <= 50 and r["operations"] <= 50
-        assert r["case"] == s["case"] and r["arm"] == s["arm"] in ARMS
+    assert all(v.get("status") for v in calls)
+    boundary = utc_seconds(manifest["utc"])
+    actor_calls = defaultdict(list)
+    stage_counts = Counter()
+    for v in calls:
+        if v["phase"] == "validation":
+            assert v["role"] in ("actor", "terminal")
+            run, suffix = v["id"].rsplit("-", 1)
+            assert run in manifest["runs"] and re.fullmatch(r"d[0-9]+|close", suffix)
+            assert utc_seconds(v["end_utc"]) <= boundary
+            actor_calls[run].append(v)
+        if v["phase"] in ("grading", "analysis"):
+            assert utc_seconds(v["start_utc"]) >= boundary
+            stage_counts[v["phase"]] += 1
+    totals = Counter()
+    user_messages = defaultdict(set)
+    case_arms_with_wire = defaultdict(set)
+    for slot in slots():
+        case, arm = slot["case"], slot["arm"]
+        run = f"qwen-{case}-{arm}"
+        r = read(WORK / "runs" / (run + ".json"))
+        assert r["case"] == case and r["arm"] == arm in ARMS
+        assert r["turns"] <= 50 and r["operations"] == len(r["ops"]) <= 50
+        assert r["system_sha256"] == frozen["arms"][arm]["system_sha256"]
+        assert r["config_sha256"] == digest(model["config"])
+        for rec in actor_calls[run]:
+            wire = read(WORK / "http" / (rec["id"] + ".request.json"))
+            messages = wire["messages"]
+            assert digest(messages[:2]) == r["base_sha256"]
+            assert [m["role"] for m in messages[:2]] == ["system", "user"]
+            assert hashlib.sha256(messages[0]["content"].encode()).hexdigest() == r["system_sha256"]
+            user_messages[case].add(digest(messages[1]))
+            case_arms_with_wire[case].add(arm)
+            log = read(WORK / "checkpoints" / (rec["id"] + ".context.json"))
+            assert digest(messages) == log["projected_sha256"]
+            if rec["role"] == "actor":
+                assert digest(wire["tools"]) == r["schemas_sha256"]
+            else:
+                assert not wire.get("tools")
+            totals["actor_or_terminal_wires"] += 1
+        seen = set()
+        turn = -1
         for op in r["ops"]:
-            v = read(WORK / "receipts" / (op["id"] + ".json"))
-            assert (
-                op["run"] == i
-                and hashlib.sha256(v["text"].encode()).hexdigest()
-                == op["visible_sha256"]
-            )
-    assert all(v.get("status") for v in records())
+            raw = read(WORK / "receipts" / (op["id"] + ".json"))
+            req = raw["request"]
+            assert op["run"] == run and op["case"] == case and op["arm"] == arm
+            assert digest(raw) == op["receipt_sha256"]
+            assert hashlib.sha256(raw["text"].encode()).hexdigest() == op["visible_sha256"]
+            if turn != op["turn"]:
+                assert op["turn"] > turn
+                turn = op["turn"]
+                already_visible = frozenset(seen)
+            assert digest(sorted(already_visible)) == req["seen_sha256"]
+            if op["name"] == "search" and op["ok"]:
+                seen.update(str(d["docid"]) for d in raw["docs"])
+            if op["name"] == "read_document" and op["ok"]:
+                assert req["args"]["docid"] in already_visible
+                totals["successful_reads_of_previously_seen_docs"] += 1
+            totals["branch_owned_tool_receipts"] += 1
+    assert all(len(v) == 1 for v in user_messages.values())
+    return {
+        "frozen_runs": len(manifest["runs"]),
+        "questions_with_identical_user_message_across_all_four_arms": sum(
+            arms == set(ARMS) for arms in case_arms_with_wire.values()
+        ),
+        "actor_branches_with_recorded_requests": sum(bool(v) for v in actor_calls.values()),
+        "first_answers_seal_utc": manifest["utc"],
+        "grading_and_analysis_requests_after_first_answer_seal": dict(stage_counts),
+        "totals": dict(totals),
+        "new_remote_calls": sum(v["remote_requests"] for v in calls),
+    }
 
 
 def verify():
@@ -1171,6 +1297,30 @@ def verify():
         ops = by_run[r["run"]]
         assert [o["step"] for o in ops] == list(range(1, r["operations"] + 1))
         assert all(o["case"] == r["case"] and o["arm"] == r["arm"] for o in ops)
+        seen = set()
+        for _, segment in groupby(ops, key=lambda o: o["turn"]):
+            batch = list(segment)
+            assert all(
+                o["document_sha256"] in seen
+                for o in batch
+                if o["name"] == "read_document" and o["ok"]
+            )
+            seen.update(
+                d["document_sha256"]
+                for o in batch if o["name"] == "search" and o["ok"]
+                for d in o["ranks"]
+            )
+    branch_check = read(R / "branch_verification.json")
+    sealed_at = utc_seconds(branch_check["first_answers_seal_utc"])
+    assert branch_check["frozen_runs"] == 96 and branch_check["new_remote_calls"] == 0
+    assert branch_check["totals"].get("branch_owned_tool_receipts", 0) == len(operations)
+    assert branch_check["totals"].get("successful_reads_of_previously_seen_docs", 0) == sum(
+        o["name"] == "read_document" and o["ok"] for o in operations
+    )
+    actor_calls = [c for c in calls if c["phase"] == "validation"]
+    assert branch_check["totals"]["actor_or_terminal_wires"] == len(actor_calls)
+    assert all(utc_seconds(c["end_utc"]) <= sealed_at for c in actor_calls)
+    assert all(utc_seconds(c["start_utc"]) >= sealed_at for c in calls if c["phase"] in ("grading", "analysis"))
     assert (
         read(R / "engineering_checks.json")["old_FD9_asset_freeze_absent"]
         and not (ROOT / "protocol/fd9/asset_freeze.json").exists()
