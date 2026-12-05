@@ -343,6 +343,20 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
             out.append(
                 f"相对 {ref}，L-T 的有据救回为 {len(aided)} 道（{'、'.join(aided) or '无'}）。对照组答对且有字段证据、L-T 答错的退化为 {len(lost)} 道（{'、'.join(lost) or '无'}）。"
             )
+        named = [(v["case"], sorted({rule for x in v["links"] for rule in x["frozen_rules"]}))
+                 for v in checks.get("supported_primary_rescues_with_local_review_links", []) if v["links"]]
+        if named:
+            names = "，".join(case + "（" + "、".join(bullets) + "）" for case, bullets in named)
+            out.append(
+                f"在有字段证据的主比较救回中，本地配对审阅同时列出真实 L-T 工具步骤和手册条目的有 "
+                f"{len(named)} 道，分别为 {names}。具体动作和对照见[逐例复核](qualitative_cases.md)。"
+            )
+        if len(named) < 2:
+            out.append("按事前条件，有据救回且能关联实发步骤与条目的独立题不足两道。"
+                       "现有逐例回执不足以确认达到了事前约定的探索信号。")
+        else:
+            out.append("至少两道独立题具备有据救回以及可查的步骤和条目编号。"
+                       "这给出了可逐例研究的线索。模型引用条目和事件，仍不能单独证明该条经验导致了救回。")
         ci = matched["conservative_paired95"]
         if ci:
             out.append(f"主比较的保守 95% 配对差值区间为 {ci[0]:.1%} 至 {ci[1]:.1%}。")
@@ -369,6 +383,22 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
         out.append(
             f"另对原 90 条中全部两条「历史答对、字段缺据」回执作盲评补查。两条均属 S28，正误与旧标签一致 {sum(v['historical']['correct'] == v['local']['correct'] for v in same)}/2，字段标签一致 {sum(v['historical']['field'] == v['local']['field'] for v in same)}/2。这两次复核与原八条分别报告。"
         )
+    if checks["calibration_of_old_labels"]:
+        out.extend(["", "### 旧回执逐条校准", "",
+                    "| 组别 | 来源 | 正误（旧 → 本地） | 字段（旧 → 本地） | 关系（旧 → 本地） |",
+                    "|---|---|---|---|---|"])
+        cohorts = [("原八条", checks["calibration_of_old_labels"])]
+        if additional := checks.get("unsupported_correct_calibration_supplement"):
+            cohorts.append(("两条补查", additional["rows"]))
+        terms = {"supported": "有据", "unsupported": "缺据", "uncertain": "待定",
+                 "complete": "齐全", "partial": "部分"}
+        for cohort, cases in cohorts:
+            for case in cases:
+                old, local = case["historical"], case["local"]
+                fields = [f"{terms.get(old[k], old[k])} → {terms.get(local[k], local[k])}"
+                          for k in ("field", "relations")]
+                out.append(f"| {cohort} | {case['source']} | {outcome(old['correct'])} → "
+                           f"{outcome(local['correct'])} | {fields[0]} | {fields[1]} |")
     out.extend(
         [
             "",
@@ -385,7 +415,17 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
             f"{span['wall_s'] / 3600:.2f} 小时，其中模型请求占用 {span['model_service_wall_union_s'] / 3600:.2f} 小时。"
             "这个区间包括工具执行、阶段切换和等待，排除了前面的部署预检。"
         )
-    if not done:
+    if done:
+        ordinary = sum(r["ordinary_terminal"] for r in slots)
+        supported = sum(r["correct"] is True and r["field"] == "supported" for r in slots)
+        projected = sum(r["full_trajectories_with_projection"] for r in g.values())
+        out.extend(["", "## 本机可承担的研究", "",
+                    f"四组共封存 96 条首答，其中有普通终答的 {ordinary} 条，答对且有已核字段引文的 "
+                    f"{supported} 条，实际用过旧消息投影的 {projected} 条。"
+                    "本机能够承担已验证的搜索、读页、整理和逐题复核。"
+                    "长轨迹的可用范围受单槽容量、实际生成速度和裁判引用准确性影响。"
+                    "后续在这种硬件上研究经验迁移，应把每个判断追溯到已见原文，并单列技术未知及实际墙钟。"])
+    else:
         out.append("各阶段的本地校验和原子回执保留了恢复位置。")
     return "\n".join(out) + "\n"
 

@@ -66,4 +66,6 @@ S21 的原始反思输入实测为 272,321 个本地 token，按原顺序分为�
 & $py scripts/fd9_qwen_release.py verify
 ```
 
+完整发布可运行 `scripts/fd9_qwen_publish.py`。它核对 96 个首答、96 份评分和成败配对封存，运行脱敏检查，仅提交发布清单内的文件，并从 GitHub 新建的本地对象库回读验证。研究进程只连接回环服务，上传步骤单独使用 Git。
+
 需要逐阶段复核时使用 `reflect-remaining`、`curate`、`freeze-assets`、`grade-calibration`、`evaluate`、`grade-new` 和 `analyze`。若原 S21 循环因某块输出不完整而提前结束，在整理前依次运行 `fd9_qwen_history_coverage.py` 和 `fd9_qwen_source_closing.py`。第四阶段后先运行 `fd9_qwen_calibration_supplement.py run` 再进入第五阶段。在全部评分前运行 `report` 只会在独立子目录产生阶段快照。完整发布才可运行 `seal`。同一研究工作区同时运行一个协调器。安装文件校验、进程启动及同机复现仍需要相应的硬件、磁盘和原有私有数据。

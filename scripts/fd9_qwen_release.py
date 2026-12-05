@@ -821,6 +821,9 @@ def grading_coverage():
             "whole_observation_request": whole,
             "verified_excerpts_supplied_to_synthesis": quotes_in_synthesis,
             "grader_technical_fault": grade.get("fault"),
+            "rejected_witness_candidates_across_grading_steps": grade.get("discarded_quotes"),
+            "verified_field_witnesses": sum(w["role"] == "field" for w in grade["witnesses"]),
+            "verified_relation_witnesses": sum(w["role"] == "relation" for w in grade["witnesses"]),
             "field": grade["field"],
             "relations": grade["relations"],
         })
@@ -988,6 +991,21 @@ def report():
     rt = runtime(calls)
     lr = learning()
     cq = cases()
+    reviewed_rules = []
+    for case in cq:
+        if case["left"] != "L-T" or case["right"] != "K" or case["outcome"] != "rescued":
+            continue
+        left = cases_by_arm[case["case"], "L-T"]
+        if left["field"] != "supported":
+            continue
+        branch = next(side for side in case["branches"] if side["arm"] == "L-T")
+        own = {op["event"] for op in branch["ordinary_operations"]}
+        links = [
+            {"local_events": [e for e in ref["events"] if e in own],
+             "frozen_rules": ref["frozen_rule_ids"]}
+            for ref in case["verified_refs"] if ref["frozen_rule_ids"] and any(e in own for e in ref["events"])
+        ]
+        reviewed_rules.append({"case": case["case"], "links": links})
     original = read(ROOT / "reports/fd9/checkpoints/source90/milestone.json")
     cost = {
         "historical_DeepSeek": {
@@ -1055,6 +1073,7 @@ def report():
                 for r in judge_coverage
             ),
         },
+        "supported_primary_rescues_with_local_review_links": reviewed_rules,
         "analysis_seal": optional(WORK / "reviewer/analysis-seal.json"),
         "local_request_receipt_hashes_checked": sum(
             bool(v.get("response_sha256")) for v in calls
