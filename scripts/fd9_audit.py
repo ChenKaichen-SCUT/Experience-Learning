@@ -13,6 +13,17 @@ def engineering(runs, records, ops):
 
     frozen = verified_asset()
     provider = read(FD / "system/provider_identity.json")
+    recovery = read(P / "admission_recovery.json")
+    initial = records[: recovery["settled_before_resume"]]
+    assert (
+        digest([(x["id"], x["request_sha256"], x["response_sha256"]) for x in initial])
+        == recovery["prior_request_receipt_digest"]
+    )
+    assert all(
+        not any(x["id"] == ident for x in initial)
+        and sum(x["id"] == ident and x["status"] == "ok" for x in records) == 1
+        for ident in recovery["original_unsent"]
+    )
     disp = 0
     deny = 0
     first = 0
@@ -136,6 +147,10 @@ def engineering(runs, records, ops):
         R / "engineering_checks.json",
         {
             "offline_verification": read(FD / "system/old-verifications.json"),
+            "previously_settled_cost_receipts_preserved": len(initial),
+            "previously_unsent_ids_settled_once_after_resume": recovery[
+                "original_unsent"
+            ],
             "router_regression_receipts": read(FD / "system/router-guards.json")[
                 "guards"
             ],

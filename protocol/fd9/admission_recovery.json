@@ -1,0 +1,18 @@
+{
+  "original_plan_sha256": "208929e0b3765e04d22e6382c6d5919d1d30aee4eb852c8eadb46aa2148a8107",
+  "admission_code_sha256": "caeb72330bb348186e1472c5c2e649c1346ff94144ad18f430873b5cdbeda220",
+  "test_sha256": "4c44c933fcd868962b8783782de8f15a82477ec2ed4b76a15641be7b4987c69e",
+  "unit_regressions_passed": 3,
+  "original_unsent": [
+    "S18-r3-d48",
+    "S19-r3-d14"
+  ],
+  "completed_actor_files_before_resume": 66,
+  "settled_before_resume": 1168,
+  "unsettled_before_resume": 0,
+  "prior_request_receipt_digest": "5e57671193477c2cf635853cf8f7e327e6b31b75697b58a3cb59155bfc0a7121",
+  "closed_to_grades": true,
+  "verified_individual_reservation_possible": true,
+  "recovery": "On the exact original pre-dispatch funding refusal, verify no reservation, request or provider receipt exists for that ID, wait for a competing paid request to settle, then re-enter the original sender with identical bytes and original four-slot ceiling. Halt when one unchanged request cannot be reserved or any dispatch is ambiguous. No actor, manual, model, tools, queue, tariff, task budgets or samples changed.",
+  "utc": "2026-12-05T11:34:26.602510+00:00"
+}

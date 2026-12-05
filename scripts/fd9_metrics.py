@@ -292,7 +292,22 @@ def tool_metrics(runs, records):
                         seen_responses[key] = tokens(m["content"])
                     cumulative += seen_responses[key]
         assert len(r["ops"]) == r["operations"] <= 50 and r["turns"] <= 50
+        first_attempt = min([r["start_utc"], *(x["start_utc"] for x in actor)])
+        resumed = first_attempt < r["start_utc"]
+        wall = (
+            (
+                datetime.fromisoformat(r["end_utc"])
+                - datetime.fromisoformat(first_attempt)
+            ).total_seconds()
+            if resumed
+            else r["seconds"]
+        )
         summary[rid] = {
+            "engine_invocation_start_utc": r["start_utc"],
+            "engine_invocation_seconds": r["seconds"],
+            "start_utc": first_attempt,
+            "seconds": round(wall, 4),
+            "resumed_from_exact_receipts": resumed,
             "search_payload_tokens": amount["search_payload_tokens"],
             "read_payload_tokens": amount["read_document_payload_tokens"],
             "tool_errors": amount["tool_errors"],
@@ -318,8 +333,18 @@ def tool_metrics(runs, records):
             "grading": costs([x for x in paired if x["kind"] in ("grade", "support")]),
             "actor_and_grading": costs(paired),
         }
+    waits = [read(p) for p in (FD / "system/admission-events").glob("*.json")]
     timing.update(
         {
+            "funding_wait_events": len(waits),
+            "funding_wait_unique_ids": len({x["id"] for x in waits}),
+            "funding_wait_seconds_summed": round(sum(x["seconds"] for x in waits), 4),
+            "branches_reconstructed": sorted(
+                k for k, s in summary.items() if s["resumed_from_exact_receipts"]
+            ),
+            "unique_single_request_refusals": sorted(
+                {x["id"] for x in waits if x["reason"] == "single_unavailable"}
+            ),
             "attributed_search_events": claimed,
             "calibration_wall_seconds_separate": read(FD / "system/ready.json")[
                 "seconds"
