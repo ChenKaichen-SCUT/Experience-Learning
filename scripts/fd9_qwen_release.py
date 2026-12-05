@@ -404,8 +404,30 @@ def runtime(calls):
                     )
                     gaps[name].append(sec)
             previous[turn] = timing["end_utc"]
+    def closed_span(items):
+        closed = [v for v in items if v.get("start_utc") and v.get("end_utc")]
+        if not closed:
+            return None
+        first = min(closed, key=lambda v: utc_seconds(v["start_utc"]))["start_utc"]
+        last = max(closed, key=lambda v: utc_seconds(v["end_utc"]))["end_utc"]
+        return {
+            "start_utc": first,
+            "end_utc": last,
+            "wall_s": round(utc_seconds(last) - utc_seconds(first), 4),
+            "model_service_wall_union_s": interval_union(
+                (v["start_utc"], v["end_utc"]) for v in closed
+            ),
+            "closed_requests": len(closed),
+        }
+
+    formal = [v for v in calls if v["phase"] in ("learning", "validation", "grading", "analysis")
+              or v["id"].startswith("qwen-cal-")]
     return {
         "roles": out,
+        "first_to_latest_completed_formal_request": closed_span(formal),
+        "first_to_latest_completed_validation_actor_request": closed_span(
+            v for v in calls if v["phase"] == "validation"
+        ),
         "request_totals_by_phase": {
             k: {
                 "requests": len(items),
@@ -595,18 +617,45 @@ def learning():
                 "block_quote_checks": block_proofs,
             }
         )
+        incomplete = []
+        for path in sorted((WORK / "http").glob(local["id"] + "-block*.response.json")):
+            raw = read(path)
+            choices = raw.get("choices", [])
+            if not choices or choices[0].get("finish_reason") != "length":
+                continue
+            text = choices[0]["message"].get("content") or ""
+            try:
+                json.loads(text)
+                offset = None
+            except json.JSONDecodeError as exc:
+                offset = exc.pos
+            incomplete.append({
+                "id": path.name.removesuffix(".response.json"),
+                "ordinary_chars": len(text),
+                "finish_reason": "length",
+                "parse_error_char_offset": offset,
+                "private_response_sha256": hashfile(path),
+            })
+        rows[-1]["length_terminated_blocks"] = incomplete
         rows[-1]["coverage_followthrough"] = optional(WORK / "system/source-history-coverage.json")
-        if closing_review := optional(WORK / "learning/S21-coverage-closing.json"):
-            rows[-1]["closing_source_review"] = {
+        for field, filename in (
+            ("closing_source_review", "S21-coverage-closing.json"),
+            ("lossless_source_review", "S21-lossless-closing.json"),
+        ):
+            closing_review = optional(WORK / "learning" / filename)
+            if not closing_review:
+                continue
+            rows[-1][field] = {
                 k: closing_review[k] for k in (
                     "id", "primary_reflection_sha256", "source_coverage_sha256",
                     "closing_input_sha256", "input_tokens", "slot_tokens",
                     "minimum_output_space", "quotes_presented", "eligible", "submitted",
                     "wire_request_sha256", "ordinary_response_sha256", "model_status",
                     "quoted_in_visible_block_record", "technical", "candidate_text_risks",
+                    "lossless_index",
                 ) if k in closing_review
             }
-            rows[-1]["closing_source_review"]["witness_sides"] = dict(Counter(
+            rows[-1][field]["witness_sides"] = dict(Counter(
                 w["side"] for w in closing_review["verified_witnesses"]
             ))
     for f in sorted((WORK / "checkpoints").glob("curate-*.json")):
@@ -668,6 +717,60 @@ def learning():
     return rows
 
 
+def grading_coverage():
+    from fd9_qwen_common import HISTORY
+    from fd9_qwen_score import observations
+
+    coverage = []
+    for f in sorted((WORK / "scoring").glob("qwen-*.verified.json")):
+        alias = f.name.removesuffix(".verified.json")
+        historical = alias.startswith("qwen-cal-S")
+        if not historical and not alias.startswith("qwen-V"):
+            continue
+        root = HISTORY if historical else WORK
+        run = alias.removeprefix("qwen-cal-") if historical else alias
+        grade = read(f)
+        obs = observations(read(root / "runs" / (run + ".json")), root)
+        texts = {o["key"]: o["text"] for o in obs}
+        submitted, usable = set(), set()
+        for part in grade["chunks"]:
+            usable.update(part["seen_keys"])
+        whole = False
+        quotes_in_synthesis = 0
+        for req in sorted((WORK / "http").glob(alias + "-ev*.request.json")):
+            suffix = req.name.removeprefix(alias + "-ev").removesuffix(".request.json")
+            if not re.fullmatch(r"[0-9]*", suffix):
+                continue
+            body = json.loads(read(req)["messages"][1]["content"])
+            if "scope" in body:
+                for item in body["observations"]:
+                    assert item["text"] in texts[item["key"]]
+                    quotes_in_synthesis += 1
+                continue
+            for item in body["observations"]:
+                assert item["text"] == texts[item["key"]]
+                submitted.add(item["key"])
+            if not suffix:
+                whole = True
+                if not grade.get("fault"):
+                    usable.update(item["key"] for item in body["observations"])
+        assert usable <= submitted <= texts.keys()
+        coverage.append({
+            "id": alias,
+            "scope": "old_calibration" if historical else "independent_validation",
+            "unique_actor_observations": len(texts),
+            "submitted_verbatim": len(submitted),
+            "observations_in_usable_grading_blocks": len(usable),
+            "unsubmitted_observations": len(texts) - len(submitted),
+            "whole_observation_request": whole,
+            "verified_excerpts_supplied_to_synthesis": quotes_in_synthesis,
+            "grader_technical_fault": grade.get("fault"),
+            "field": grade["field"],
+            "relations": grade["relations"],
+        })
+    return coverage
+
+
 def cases():
     out = []
     for f in sorted((WORK / "reviewer").glob("V*.json")):
@@ -726,6 +829,7 @@ def report():
     calls = public_calls()
     projections = projection_records(slots, calls)
     operations = public_operations(slots)
+    judge_coverage = grading_coverage()
     cases_by_arm = {(r["case"], r["arm"]): r for r in slots}
     supported_swings = []
     for pair in pairs:
@@ -804,6 +908,9 @@ def report():
         "egress_denials": (optional(P / "plan.json") or {}).get(
             "negative_network_probes"
         ),
+        "operating_system_network_observations": [
+            read(path) for path in sorted((WORK / "system").glob("network-observation-*.json"))
+        ],
         "source_pairs": 7,
         "original_source_trajectories": 90,
         "source_reruns": 0,
@@ -817,6 +924,17 @@ def report():
         "gold_released": len(list((WORK / "scoring").glob("V*.gold.json"))),
         "sealed_first_answers": sum(z["sealed"] for z in slots),
         "graded": sum(z["graded"] for z in slots),
+        "validation_evidence_grading_coverage": {
+            "checked": sum(r["scope"] == "independent_validation" for r in judge_coverage),
+            "grades_with_unsubmitted_observations": sum(
+                r["scope"] == "independent_validation" and r["unsubmitted_observations"] > 0
+                for r in judge_coverage
+            ),
+            "grades_with_technical_evidence_fault": sum(
+                r["scope"] == "independent_validation" and bool(r["grader_technical_fault"])
+                for r in judge_coverage
+            ),
+        },
         "analysis_seal": optional(WORK / "reviewer/analysis-seal.json"),
         "local_request_receipt_hashes_checked": sum(
             bool(v.get("response_sha256")) for v in calls
@@ -877,6 +995,7 @@ def report():
         ("context_attempts.redacted", projections),
         ("tool_calls.redacted", operations),
         ("review_cases.redacted", cq),
+        ("grader_coverage.redacted", judge_coverage),
     ]:
         write_lines(dest / (name + ".jsonl"), data)
     publish_bytes(

@@ -48,6 +48,20 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
         out.append(
             f"- {label}检查了 {len(t['calibrations'])} 条历史查询，完整回包逐字一致 {sum(v['exact_wire'] for v in t['calibrations'])} 条，加载 {fmt(t['load_s'])} 秒，系统显存占用峰值 {t['vram_used_peak_mib']} MiB。"
         )
+    boundaries, pages = hw["hard_boundary_retrievals"], hw["original_pages"]
+    if boundaries and pages:
+        out.extend([
+            "",
+            f"另测两条历史边界查询，完整检索回包逐字一致 {sum(r['exact'] for r in boundaries)}/{len(boundaries)}。"
+            f"原分页器的两个页回包逐字一致 {sum(r['exact_wire'] for r in pages)}/{len(pages)}。",
+        ])
+    native = hw["native_tools_and_schemas"]
+    if native and native["passed"]:
+        out.append(
+            f"本地接口实测中，Qwen 在 {len(native['steps'])} 轮内发起搜索、读取已见文档的第 0 和第 1 页，随后正常终答。"
+            f"工具调用 ID 均对上了回包，读取未见文档的请求被拒绝。反思、整理、证据、分块和判分的预检通过 "
+            f"{sum(native['role_schema'].values())}/{len(native['role_schema'])} 种输出格式。"
+        )
     if w := hw["longest_probed_window"]:
         out.extend(
             [
@@ -145,6 +159,17 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
                     f"{close['input_tokens']:,} token，单槽 {close['slot_tokens']:,} token，"
                     f"结构化输出至少预留 {close['minimum_output_space']:,} token。按冻结规则记录为未知。"
                 )
+        if encoded := local_reflection.get("lossless_source_review"):
+            receipt = encoded["lossless_index"]
+            out.append(
+                f"用可逆的编号表示重复调用与文档位置后，重建的 {receipt['matched_events']} 个事件"
+                f"和 {receipt['matched_observation_positions']} 个观察位置逐项一致。"
+                f"同一份综合材料占 {encoded['input_tokens']:,} 个本地 token。"
+                + (f"Qwen 实际提交了末次意见，模型状态为 {encoded['model_status']}。"
+                   if encoded["submitted"] and encoded.get("ordinary_response_sha256") else
+                   "此次没有得到可用的结构化末次意见。")
+                + "第五块仍缺少可验证的审阅记录，这项意见不进入手册。"
+            )
     freeze = P / "asset_freeze.json"
     if freeze.is_file():
         v = read(freeze)
@@ -225,7 +250,7 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
     out.extend(
         [
             "",
-            "N 没有手册，K 只有固定阶段指导，F 是作者完整手册，L-T 是固定指导加上本轮冻结的经验。每道题独立构成一对观察。表中有据要求存在可回查到本臂工具回包及原语料的字段引文。",
+            "N 没有手册，K 只有固定阶段指导，F 是作者完整手册，L-T 是固定指导加上本轮冻结的经验。四组都使用相同的搜索、分页阅读和执行修复。每题每组只做一次，种子由各自的逻辑请求编号固定，配对差异会包含采样波动。表中有据要求存在可回查到本臂工具回包及原语料的字段引文。",
             "",
             "| 组间比较 | 救回 | 退化 | 都对 | 都错 | 未知配对 | 可评分对 | 差值在计划 24 题上的上下界 |",
             "|---|---:|---:|---:|---:|---:|---:|---|",
@@ -316,6 +341,14 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
         out.append(
             f"这个数据集能提供真实可对照的搜索路径，但来源端能进入整理的成败对照集中在 {distinct} 道题，独立验证端一题就占 {1 / 24:.1%}。稀少行为适合逐案核对，对小幅正确率变化的判断则受样本量限制。"
         )
+    grading = checks.get("validation_evidence_grading_coverage", {})
+    if grading.get("checked"):
+        out.append(
+            f"已逐字对照 {grading['checked']} 条独立轨迹的证据评审输入与本臂回包。"
+            f"{grading['grades_with_unsubmitted_observations']} 条有部分真实观察未送达评审，"
+            f"{grading['grades_with_technical_evidence_fault']} 条的证据评审出现技术异常。"
+            "每条首答的正误和字段支持分别报告。[评分覆盖明细](grader_coverage.redacted.jsonl)"
+        )
     if cal := checks["calibration_of_old_labels"]:
         out.append(
             f"对 {len(cal)} 条固定历史回执校准本地评分。正误标签与旧评分相同 {sum(v['historical']['correct'] == v['local']['correct'] for v in cal)} 条，字段支持相同 {sum(v['historical']['field'] == v['local']['field'] for v in cal)} 条，关系标签相同 {sum(v['historical']['relations'] == v['local']['relations'] for v in cal)} 条。旧标签也可能有误。"
@@ -335,6 +368,12 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
             f"已有时间戳的本地模型请求墙钟并集为 {rt['model_request_wall_union_s'] / 3600:.2f} 小时。操作累计时间、各角色预填充和生成速度、加载时间及采样内存见 [运行指标](runtime_metrics.json)。",
         ]
     )
+    if span := rt.get("first_to_latest_completed_formal_request"):
+        out.append(
+            f"从第一笔已完成的正式请求开始，到最近一笔正式回执落盘，实际经过 "
+            f"{span['wall_s'] / 3600:.2f} 小时，其中模型请求占用 {span['model_service_wall_union_s'] / 3600:.2f} 小时。"
+            "这个区间包括工具执行、阶段切换和等待，排除了前面的部署预检。"
+        )
     if not done:
         out.append("各阶段的本地校验和原子回执保留了恢复位置。")
     return "\n".join(out) + "\n"

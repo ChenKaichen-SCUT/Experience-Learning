@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-05T21:08:16.072973+00:00",
+  "purpose": "One lossless representation of the complete index for the requested final local source opinion. The prior canonical count and unknown primary remain frozen. No answer or curator request had been generated.",
+  "canonical_attempt_sha256": "723e3c2a419ef0e3f1b627a139a3e2eabce313f304cf9352c1cdacc9e384c3f6",
+  "canonical_template_tokens": 36350,
+  "roundtrip_sha256": "5d9df8be4d1aef43cfd3e882ea542e13642030cf55933fadbdbad00f0c675eb8",
+  "matched_events": 148,
+  "matched_observation_positions": 437,
+  "codec_sha256": "130c91641eef114a67181206c331f540848c5cfabf9b4ba60c2760e64306500f",
+  "driver_sha256": "d4c4f892471706f50f7a47b5ca41f3bb1c5bc7a599384ce45b3511bb62864dc3",
+  "changes": "Only reversible index representation and JSON whitespace. All original events, call IDs and arguments, hashes, duplicated observation positions, all verified quotes, open comparison and feedback are retained. The same original prompt, local model, schema, settings and 32k physical rule apply.",
+  "outcome_rule": "One previously unsent closing opinion when it fits; preserve unknown and ineligible for curation regardless of the opinion. Retain measured unsendable status if still beyond capacity.",
+  "validation_question_releases": 0,
+  "curator_model_requests_before_registration": 0
+}

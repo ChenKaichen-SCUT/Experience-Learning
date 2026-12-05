@@ -26,7 +26,7 @@ python scripts/fd9_qwen_release.py verify
 
 ```powershell
 $py = (Resolve-Path '.local/fd2/env/Scripts/python.exe').Path
-$env:PYTHONPATH = 'scripts;.local/fd2/extras'
+$env:PYTHONPATH = 'scripts;.local/fd2/extras;.local/fd6/deps'
 $env:PYTHONUTF8 = '1'
 & $py scripts/fd9_qwen.py inspect-hardware
 & $py scripts/fd9_qwen.py install-local
@@ -47,6 +47,8 @@ $env:PYTHONUTF8 = '1'
 本研究机已做完上述配置和预检。一个协调器按固定顺序完成剩余反思、经验整理、资产冻结、旧回执评分校准、新题首答、独立评分和配对复核。原八条旧回执缺少“答对但字段没有证据”的样本。独立题面尚未释放时，补充登记了原 90 条中全部两条符合该条件的旧回执，两条均来自 S28。补查仍使用同一评分程序，单列于原八条之外。[补充登记](../../protocol/fd9_qwen/calibration_supplement.json)
 
 S21 的原始反思输入实测为 272,321 个本地 token，按原顺序分为六块。第五块用尽上下文剩余的全部 5,430 个生成 token，主流程以未知封存了该反思。整理器启动前，协调器在所有请求已落盘的边界接管，补交原循环尚未提交的第六块。末次综合保留缺失块标记，本对的文字不进入手册。此项处理与原主流程分别留有回执。[补全登记](../../protocol/fd9_qwen/source_coverage_followthrough.json)
+
+带全索引的首次综合输入实测 36,350 token。来源题仍在封存阶段时，又校验了等价的无损表示。它只为重复调用和重复位置建立编号，能还原全部 148 个事件和 437 个观察位置。该表示可用于获取一次本地末次意见，主反思资格仍为未知。协调器使用已部署的 FD6 依赖目录加载 JSON Schema 校验器。[无损表示登记](../../protocol/fd9_qwen/source_index_encoding.json)
 
 首答全部封存后才解密验证答案。每个本地逻辑 ID 与输入字节绑定，已持久化的应答直接复用。传输中断且没有持久化结果时，只允许相同 ID 和相同输入重算一次。日常恢复使用以下命令。
 
