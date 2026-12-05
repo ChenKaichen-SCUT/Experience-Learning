@@ -399,6 +399,16 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
                           for k in ("field", "relations")]
                 out.append(f"| {cohort} | {case['source']} | {outcome(old['correct'])} → "
                            f"{outcome(local['correct'])} | {fields[0]} | {fields[1]} |")
+        for name, label in (("original_eight", "原八条"), ("supplement", "两条补查")):
+            both = [r for r in checks.get("historical_judge_prompt_replay", [])
+                    if r["cohort"] == name and r.get("identical_official_messages")
+                    and all(r.get("ordinary_parse_success", [])) and "identical_normalized_extraction" in r]
+            if both:
+                changed = [r["source"] for r in both if r["historical_correct"] != r["local_correct"]]
+                diff = sum(not r["identical_normalized_extraction"] for r in both)
+                out.append(f"{label}中，两个模型都实际判分、官方提示完全相同且都返回可解析结果的有 "
+                           f"{len(both)} 条。其中 {diff} 条抽出的答案文字经规范化后仍不同，"
+                           f"{len(changed)} 条的正误标签不同（{'、'.join(changed) or '无'}）。")
     out.extend(
         [
             "",

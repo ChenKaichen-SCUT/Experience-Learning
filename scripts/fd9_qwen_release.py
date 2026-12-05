@@ -773,6 +773,40 @@ def learning():
     return rows
 
 
+def historical_judges():
+    from fd2_upstream import evaluation
+    from fd5_score import norm
+    from fd9_qwen_common import HISTORY, digest
+    from fd9_qwen_score import CALIBRATION
+
+    judge = evaluation("judge")
+    out = []
+    for f in sorted((WORK / "scoring").glob("qwen-cal-S*.verified.json")):
+        case = f.name.removeprefix("qwen-cal-").removesuffix(".verified.json")
+        old = read(HISTORY / "scoring" / (case + ".verified.json"))
+        local = read(f)
+        item = {"source": case, "cohort": "original_eight" if case in CALIBRATION else "supplement",
+                "historical_method": old["method"], "local_method": local["method"],
+                "historical_correct": old["correct"], "local_correct": local["correct"]}
+        a, b = HISTORY / "http" / ("grade-" + case), WORK / "http" / ("qwen-cal-" + case + "-judge")
+        reqs = [x.with_suffix(".request.json") for x in (a, b)]
+        responses = [x.with_suffix(".response.json") for x in (a, b)]
+        if all(x.is_file() for x in [*reqs, *responses]):
+            prompts = [read(x)["messages"] for x in reqs]
+            item["identical_official_messages"] = prompts[0] == prompts[1]
+            item["prompt_message_hashes"] = [digest(v) for v in prompts]
+            choices = [read(x).get("choices", []) for x in responses]
+            if all(x and x[0].get("message") for x in choices):
+                parsed = [judge.parse_judge_response(x[0]["message"].get("content") or "") for x in choices]
+                extracted = [norm(v.get("extracted_final_answer") or "") for v in parsed]
+                item["ordinary_parse_success"] = [not v["parse_error"] for v in parsed]
+                item["finish_reasons"] = [x[0]["finish_reason"] for x in choices]
+                item["identical_normalized_extraction"] = extracted[0] == extracted[1]
+                item["raw_response_sha256s"] = [hashfile(path) for path in responses]
+        out.append(item)
+    return out
+
+
 def grading_coverage():
     from fd9_qwen_common import HISTORY
     from fd9_qwen_score import observations
@@ -1053,6 +1087,7 @@ def report():
         "original_source_trajectories": 90,
         "source_reruns": 0,
         "calibration_of_old_labels": optional(WORK / "system/grader-calibration.json"),
+        "historical_judge_prompt_replay": historical_judges(),
         "unsupported_correct_calibration_supplement": optional(
             WORK / "system/grader-calibration-unsupported.json"
         ),
