@@ -1,0 +1,59 @@
+{
+  "base": "2aab5e56aad9312dd8f8a16158c991c02db4695a",
+  "inputs": {
+    "sample_manifest.redacted.json": "24bb9807f35e4385b3107f0daaba57af93ea30fa2774a0c7786f4ca80972f948",
+    "exposure_audit.json": "ad5283645dc5066b24015da3b477d11dbd2ce1a259919b6fb8f0eacae587bf1b",
+    "sources.lock.json": "a6477fb802114f41e8c92253da184d0ddb94af861f454cbd7915111786796d53",
+    "prices.json": "1155427bee0b8068aa307d97029281cfc4558fc2774fb837a81b271707a3722a",
+    "config.redacted.json": "c36bd35d6ce684504755f82da09bddc536d4907013775071d96e8b1b9b4819de",
+    "learning_rules.md": "7f4682b69e07cc19d512f65e604110fb4ad74d269491ddff318ada7ca1db7a97",
+    "score_rules.md": "682644ef95da2da98c7b19eac85afb27d6711aed6c96a036ac3f8dde29d9c3eb",
+    "prompts/compare.txt": "998ca174015e29084dfd564f65615b488917017061407af411dde4fc41d8032d",
+    "prompts/reflect.txt": "6d59a3720bdf679395149fd4bebd9aebd491bbfb7357da83f82754869b0190a9",
+    "prompts/curate.txt": "f133b74812c4a0491c4b899a82ac3f7b3304ddb537b183c2f2e52d0491a4fb70",
+    "prompts/support.txt": "eba2bc21bd1202556e33432c7934305a40e992bbcca68c97665e4546d6aa191c"
+  },
+  "code": {
+    "fd9_protocol.py": "7a549ffe11aec8ce36f9cd6c541580fa7f3209c19dc43e3169093c4d4f317b49",
+    "fd9_sample.py": "eced5c7fafb88f71a0458fd0c711f9e8466b225c9c48e62701b2a37dad73d1c9",
+    "fd9_common.py": "8cb5e8f4c3013b09c83773292408b789364afd87024a67ae0b237ab2d4c14aa9",
+    "fd9_actor.py": "4fb738a729f3ee54faf20dcdac751b82c76c25ccc21c15362a36a4aaf4001390",
+    "fd9_score.py": "df3cf1725402955b4f3833734a0432c56e9f16f5c4957357f5f16ba84507bf86",
+    "fd9_learn.py": "caeb1c6ebb62034ac5cd35bb0699ad01a088bd3fef0c93a9f74bba442b2d4da4",
+    "fd9.py": "6e38f0c136d53da2049e1cf07d49695e8d286cfedb5230a3852813a4e6308863"
+  },
+  "source_core": 24,
+  "rollouts": 3,
+  "source_reserve": 6,
+  "trigger": "distinct scorable failed problems < 8 OR independently field-supported mixed problems < 6",
+  "validation": 24,
+  "arms": [
+    "N",
+    "K",
+    "F",
+    "L"
+  ],
+  "operations": 50,
+  "decisions": 50,
+  "terminal": 1,
+  "shared_api": 4,
+  "branches": 4,
+  "independent_learning_sessions": 2,
+  "graders": 2,
+  "retrievers": 1,
+  "batch": 1,
+  "primary": "L-K",
+  "strong_baseline": "L-F",
+  "other_pairs": [
+    "F-K",
+    "K-N",
+    "L-N"
+  ],
+  "bootstrap_seed": 906,
+  "bootstrap_draws": 10000,
+  "reflector": "one independent grounded proposal per eligible failed rollout; a separate open contrast review precedes all reflections",
+  "curator_batch": 5,
+  "collection_retry": "no answer-dependent retry. On ambiguous send keep reservation and stop. Confirmed physical failure is unknown.",
+  "close_after": "FD9",
+  "utc": "2026-12-05T07:58:40.138724+00:00"
+}

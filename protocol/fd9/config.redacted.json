@@ -1,0 +1,38 @@
+{
+  "K_sha256": "3af537390a5392dc383b4d379f7d0967c01d71ba65602f2db244fdb52ba4281e",
+  "F_sha256": "9a807b3d9f3a0e52d40c28d3f55b7532692df6603e0d2654e0acced848215bc5",
+  "F_bytes": 37951,
+  "F_stage_counts": {
+    "FIND": 10,
+    "VERIFY": 1,
+    "DECIDE": 5
+  },
+  "stage_preambles_sha256": "86ee660a81a2dd99a5ee6d158b7ff95f3e7da207bd2b4c736e0b45c6ca6a06f2",
+  "original_empty_markers": true,
+  "system_sha256": {
+    "N": "bce1ceaf4c9d89939ebf1e50047b9076205bca421c1cee2d4e055f6f4fd9a358",
+    "K": "b1fd14e64a69a80fcc5858b44256664f0067bbb11a7e16f4c863486a3cbe2952",
+    "F": "854cd5f08295a3020f807e75fe99bb887de209707ba745413b40a97d901d03b1"
+  },
+  "schema_sha256": "07b34a28ce9bc66971587775d9b5ee5678f3fc4a4f86865572c6f000aeacf0bf",
+  "curator_yaml": {
+    "conservativeness": {
+      "max_add_per_step": 5,
+      "max_modify_per_step": 5,
+      "max_delete_per_step": 5,
+      "max_total_edits_per_step": 12
+    },
+    "char_budget": 32000,
+    "reject_if_over_budget_ratio": 1.2,
+    "max_bullets_per_section": 16
+  },
+  "actor": {
+    "model": "deepseek-flash",
+    "top_p": 0.95,
+    "reasoning_effort": "low",
+    "thinking": "enabled",
+    "max_tokens": 393216
+  },
+  "manual_allocation": "K on source; N/K/F/L on validation",
+  "learning_model": "same frozen paid deployment via shared ledger"
+}

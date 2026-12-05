@@ -1,0 +1,4 @@
+# Preserve the exact pre-registered Windows source bytes used in FD9.
+fd9_protocol.py -text whitespace=cr-at-eol
+fd9_score.py -text whitespace=cr-at-eol
+fd9_learn.py -text whitespace=cr-at-eol

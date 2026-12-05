@@ -1,0 +1,737 @@
+{
+  "cases": [
+    {
+      "case": "S01",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "54006483f014c53f76d879c033e5589a76e0080d8ced5d818d777344eb78656f",
+      "question_sha256": "8a7fc2d1e3e9c82413db793d0cd7baa20636ac5c005f2b0802c058d077981e11",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.33617
+    },
+    {
+      "case": "S02",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "1b3c33580f2e2094cbde0bfd58f8008ee6e29c06643ca310222045c82fe0ab0e",
+      "question_sha256": "cec97d334e6cbf08002151a28515f634202e82101ea1864d566c46d71c4db8c3",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.299435
+    },
+    {
+      "case": "S03",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "9e6a72557ada15d02001f024f43f06edc4a31437e0e1bb3eeac36ca2d0c4fda7",
+      "question_sha256": "1dfa8e8eebd09e979f22d9713558bc18e9be48a96bd254d80897a6bcd3332bc8",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.302899
+    },
+    {
+      "case": "S04",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "4a30a219a9d7663fdd35c0a5df49c8d55018f13a0c53e10dd8efe8f7e4cc5d89",
+      "question_sha256": "b79240b15f6de3dced5520fad8645701ecd618c5a9ca006bc1d6aea633625440",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.363064
+    },
+    {
+      "case": "S05",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "bc57590a33fe355e174396df60ac503f8e99763776307dcd8b9ce8dfe3c47a2a",
+      "question_sha256": "6445997dd64a1f0df6b453eeeef5868eacc7ac0801f1401c0b42456d69b027f1",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.35415
+    },
+    {
+      "case": "S06",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "6ea2fdb3399f4d2e806beb01e9a3371bd622bed6a409acf3151818d738c370ec",
+      "question_sha256": "2c90f76175fbc772ee10314b10e96d3a8fef552cd7a650c80467139ce0429bf2",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.395176
+    },
+    {
+      "case": "S07",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763",
+      "question_sha256": "0b451aee4ef79954b528a6723decfda8bec679e22606e7f4fbfa9edac2f20301",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.344045
+    },
+    {
+      "case": "S08",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "3c2308b1bc64683e5aed4111841da5bc3b3295b01a852f1dc4e68510f79dd37f",
+      "question_sha256": "319e46f6cc069d62d498fcde230490e534f9569c377c120056537a6996c21550",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.332278
+    },
+    {
+      "case": "S09",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "1e5ee5e58c8f490ae68e7e91b1575ebefc2bf6c211f302a553ff0c4925e85321",
+      "question_sha256": "08b0da844c2b700a47c3a56c5d15b910170ac4b6d10fc8a6edd899b53cedb893",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.325221
+    },
+    {
+      "case": "S10",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "ad8fa913d25b3970c6efa8ca504da8ba670ce2a9cf012d399b71924deb483d3f",
+      "question_sha256": "b15b2ad3c27d3a2fc0fdee96f237fb3b03017969e7cfc32bd8acb9c64d5e102e",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.340989
+    },
+    {
+      "case": "S11",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "793733573a1dfd14a2e889a11b2ad7b6981de29df813863b528dc1ae99416eeb",
+      "question_sha256": "9eb6b33d9a7ffa20fbd3f8a4f1b7b88af8557632d8e6df425ea8fe30d7381ac8",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.346445
+    },
+    {
+      "case": "S12",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "68f10bf021d7734e071e07bbf561aa0f1bfc7974f266f71311b9177b177d39d1",
+      "question_sha256": "5edff7fb6771be7bbf996a3e0facc8b192bc2c4779550c44caa2773aa6ddecc6",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.361538
+    },
+    {
+      "case": "S13",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "b4944c6ff08dc6f43da2e9c824669b7d927dd1fa976fadc7b456881f51bf5ccc",
+      "question_sha256": "45cafd3a9bd46cdf980a8b36f916fa4fd8246efbb737343db5a3dd5fafc9cbbb",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.340216
+    },
+    {
+      "case": "S14",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "5c3e9040008c91509e2d28e5308034b677d4e2cc0b386863d4883bdb747eba1c",
+      "question_sha256": "d4197a53e94ccc437874b45fdeb54e70397ee63d017641f5d2411b303c6fcb98",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.34965
+    },
+    {
+      "case": "S15",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "e0f05da93a0f5a86a3be5fc0e301606513c9f7e59dac2357348aa0f2f47db984",
+      "question_sha256": "a0017579ec8a381cddd46b4f1c30a0f5e46faabb9d12b31cd3aab147e5ca9d13",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.351551
+    },
+    {
+      "case": "S16",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "5092c37bcbc9f0fb33cb0f9cab7aa5ae94ed0f1219773c380b143b7c1224d01b",
+      "question_sha256": "3b290d6d46ff547b0d38fd98229b2f20f7d6473c8e91e42a9c0d297dcd89a620",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.315606
+    },
+    {
+      "case": "S17",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "0604cd3138feed202ef293e062da2f4720f77a05d25ee036a7a01c9cfcdd1f0a",
+      "question_sha256": "f7a9bb1010fd7465326592aa07bd7dd821cdc22160b113749c8a1cfd4799c920",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.363636
+    },
+    {
+      "case": "S18",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "c75d3f1f5bcd6914d0331ce5ec17c0db8f2070a2d4285f8e3ff11c6ca19168ff",
+      "question_sha256": "6abfe0b45bfef70bfbb1f599b5a848580b24b19b1ca4c6b02823787346955fcb",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.313395
+    },
+    {
+      "case": "S19",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "0e12831a7047f759733b21f028525039607350b1b1b4fe904595427e72ea0d9b",
+      "question_sha256": "89e157d2fc08865fc9f655f8b380225e97bf1f14ebf74da4a41188b75a543829",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.316005
+    },
+    {
+      "case": "S20",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "e1bb74a7794720edf4935a8813538e8113491318168b1fa61a0ac3528e7b0440",
+      "question_sha256": "bd3aa149b6d184fe385eb9a30e8d73bc3dce7716ed527819013842dfd3402867",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.364934
+    },
+    {
+      "case": "S21",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "0f8ef3377b30fc47f96b48247f463a726a802f62f3faa03d56403751d2f66c67",
+      "question_sha256": "5a27414927b273e3572da105023a02879673ff4e8d7dd12c3dd73d342e47e6e3",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.336283
+    },
+    {
+      "case": "S22",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "8f1f64db81c40ea10e1e9080c9ae60a7acb8925968c431ee16784dea9841c66f",
+      "question_sha256": "42ebee10e5d8ed10744d50caf27dd846bf7784429a0c1e9395931b98093352c2",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.321188
+    },
+    {
+      "case": "S23",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "52f14fc33ef45dd80ac2626077948f44d8d211d5f24bf9db333c9403968e634a",
+      "question_sha256": "daecface2842fec887b250efcd5d63ea094a4dfd87617fad9cc3c5276d164b8b",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.327607
+    },
+    {
+      "case": "S24",
+      "split": "learn",
+      "cohort": "source-core",
+      "qid_sha256": "9aaf689fbcdfe9f64a071f9cbe28ae44193fa218e72af24456f44bed64583b4d",
+      "question_sha256": "ea20fb055b95d2de2696ecc9a91aa46a9acba6232ffb59af21fc17270471fc79",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.349914
+    },
+    {
+      "case": "S25",
+      "split": "learn",
+      "cohort": "source-reserve",
+      "qid_sha256": "ca0cec7f60085f0289aaea5cbfbdd84ad2ba05148de121075dab1c636682a566",
+      "question_sha256": "0dd09606a3bc229affe69e97db6c1767737655a52f4c8eb8d85cffeb33c46914",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.368024
+    },
+    {
+      "case": "S26",
+      "split": "learn",
+      "cohort": "source-reserve",
+      "qid_sha256": "f8b7291025863577c250b562e8aa0d7a70387bc67029915cd5c2dfda40a9e055",
+      "question_sha256": "6eacc48e3723aee8be13e782ec64a28ee34d2b63ad4ef12470585801ceccc707",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.33366
+    },
+    {
+      "case": "S27",
+      "split": "learn",
+      "cohort": "source-reserve",
+      "qid_sha256": "c18a8ad752fb7e649161dcabed2d1fb96fa38265866c1e8d123ba292aa23f1de",
+      "question_sha256": "55d215448d22d1474a0c4900206e2a72eb853619eee3217ef669818d62b91481",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.336842
+    },
+    {
+      "case": "S28",
+      "split": "learn",
+      "cohort": "source-reserve",
+      "qid_sha256": "f1250af9005fb93c6bc8ea65860a4079e4f90b38d8c258af498bf8cb5e9e84df",
+      "question_sha256": "c753a2704d4f35675205690c52b1c7f493f1fc81df292f9937636b1cd81ae953",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.367725
+    },
+    {
+      "case": "S29",
+      "split": "learn",
+      "cohort": "source-reserve",
+      "qid_sha256": "b7768fbb1847758d75c3ee28c3e2391e70c6ee29f7ce19847822bd5a7381ac67",
+      "question_sha256": "4bc186d7336d9d5b57b8bb12b047e775865e7ea402b536598e85ca3fa9b80845",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.324215
+    },
+    {
+      "case": "S30",
+      "split": "learn",
+      "cohort": "source-reserve",
+      "qid_sha256": "73c2e083e4e933fc3ba76abc2bd6aea80c838c172e7db94ea473c9be4e07b2d7",
+      "question_sha256": "486d4b2758f29264beb7a7216bffb07b27a2145cc2a8369d31931db6e33c7b4d",
+      "order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "max_previous_similarity": 0.338462
+    },
+    {
+      "case": "V01",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "e078af3026edb42cc26b32784baa142a79970078f7ac58f8c7b74115f4f7fb60",
+      "question_sha256": "d22047ff6597ade985297b0ec8ad88aa4c3f48a0a9fa097cb93bae0f2b461b90",
+      "order": [
+        "N",
+        "K",
+        "F",
+        "L"
+      ],
+      "max_previous_similarity": 0.391408
+    },
+    {
+      "case": "V02",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "67eab6db6703cdf9acf656bbb09640fcde2ff197786adbd9ae9c14936fc8d159",
+      "question_sha256": "bfc92f2d30e2f3ddee656050b8d6b925f872761ce8e13773160444149b208943",
+      "order": [
+        "K",
+        "F",
+        "L",
+        "N"
+      ],
+      "max_previous_similarity": 0.34907
+    },
+    {
+      "case": "V03",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "b98880883fd8d975260f1807fa46a5156fcc4cc82bf6d657a417d8bb4e42cd55",
+      "question_sha256": "b394b57d16a50688ebcc928bfff6875bc2b4f1bb585b963f949726a03c133f43",
+      "order": [
+        "F",
+        "L",
+        "N",
+        "K"
+      ],
+      "max_previous_similarity": 0.476965
+    },
+    {
+      "case": "V04",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "b7c7470e59e2a2df1bfd0a4705488ee6fe0c5c125de15cccdfab0e00d6c03dc0",
+      "question_sha256": "5863dda8e88c953e4412887cedfe967eb6f6b9bff37fa74d82b48a243c889d3c",
+      "order": [
+        "L",
+        "N",
+        "K",
+        "F"
+      ],
+      "max_previous_similarity": 0.309973
+    },
+    {
+      "case": "V05",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "1a1cf797fabe7f95836fabeca626907c77b3e6c9aff7c2290b396a238c69362e",
+      "question_sha256": "48208b86743bebdc96b9872ab1e5b813f8f127eefaae2a9e7762bca30189777b",
+      "order": [
+        "N",
+        "K",
+        "F",
+        "L"
+      ],
+      "max_previous_similarity": 0.342561
+    },
+    {
+      "case": "V06",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "25b7c81e770034aeda70db74af0fb638beca992d2a535641e6313f38b9665016",
+      "question_sha256": "58a6b53228b08dd737f38f32881efaf2729d531bf19ce0683578caeb4a0121f3",
+      "order": [
+        "K",
+        "F",
+        "L",
+        "N"
+      ],
+      "max_previous_similarity": 0.355307
+    },
+    {
+      "case": "V07",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "c78961d3d782d8a85d9344eedae027f43ce6b9fd35c8f355861a39e0d0ddecc5",
+      "question_sha256": "2bf92b950831c5d3d91f0c737e5303964268bc385ccdf91d380cbbdfee933970",
+      "order": [
+        "F",
+        "L",
+        "N",
+        "K"
+      ],
+      "max_previous_similarity": 0.334257
+    },
+    {
+      "case": "V08",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "759b87b87ba0c0c701d14eb2e6e31560929e93591537818856d079634ee1bb68",
+      "question_sha256": "acc01857e1fa25a615dfafe93adce532d72224a6d728c92a513bb7425c73d737",
+      "order": [
+        "L",
+        "N",
+        "K",
+        "F"
+      ],
+      "max_previous_similarity": 0.273482
+    },
+    {
+      "case": "V09",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "e888a676e1926d0c08b5f11fb9116df58b62604b05846f39f8d6fc4dd0ba31f1",
+      "question_sha256": "4c71344d2e383305e99901894c78f86f93994124fec276b4e427c5ed76588e6d",
+      "order": [
+        "N",
+        "K",
+        "F",
+        "L"
+      ],
+      "max_previous_similarity": 0.380866
+    },
+    {
+      "case": "V10",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "8c9a013ab70c0434313e3e881c310b9ff24aff1075255ceede3f2c239c231623",
+      "question_sha256": "486a404140e931ec7e84c19212bd8cbd5146c5e0d66210f704c8926feac2a4d1",
+      "order": [
+        "K",
+        "F",
+        "L",
+        "N"
+      ],
+      "max_previous_similarity": 0.389381
+    },
+    {
+      "case": "V11",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "a440868cf4311953cb45c7ded9360009e1bb77775b6395a3e13aa9ef831794b1",
+      "question_sha256": "be1ab3943cfe568f8dfd6fcafe7d6818cc416256a7f00de88bbacb38372acd0a",
+      "order": [
+        "F",
+        "L",
+        "N",
+        "K"
+      ],
+      "max_previous_similarity": 0.347725
+    },
+    {
+      "case": "V12",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "c49b60838c5c6ddf34806b6b3f56b51516842cb1cead54a903f55d9c6d73c76d",
+      "question_sha256": "2fb170c3b3d82b8dbcf7b99feb65f3b45085479d7bd78fa1f6baa70c07765b97",
+      "order": [
+        "L",
+        "N",
+        "K",
+        "F"
+      ],
+      "max_previous_similarity": 0.328725
+    },
+    {
+      "case": "V13",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "6db44caad5c968a5ec334024daa615d29998fa79f82797cc12141871d0ffbd7b",
+      "question_sha256": "159146fdacdb53eb1be480744cc5737a902040afed5d97299031ae2f6cd1c874",
+      "order": [
+        "N",
+        "K",
+        "F",
+        "L"
+      ],
+      "max_previous_similarity": 0.390325
+    },
+    {
+      "case": "V14",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "f64f410744d9470ffe2d6b9ee6f042cdffcc42a745d2568146e8782ea828ff48",
+      "question_sha256": "a7209fa7aea40a97a3a2c7f7331bd84c2fbb6ee0bd4622ca8399ccffa99ba160",
+      "order": [
+        "K",
+        "F",
+        "L",
+        "N"
+      ],
+      "max_previous_similarity": 0.328173
+    },
+    {
+      "case": "V15",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "7688b6ef52555962d008fff894223582c484517cea7da49ee67800adc7fc8866",
+      "question_sha256": "2dad42e69e1bcdbe4a02f91e60ddaaff134c9f642e4470efae34ace88cff2642",
+      "order": [
+        "F",
+        "L",
+        "N",
+        "K"
+      ],
+      "max_previous_similarity": 0.365248
+    },
+    {
+      "case": "V16",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "97623535a9ed79620c0c749a7c0a785de0f8a895807195daf2b0e58893db160e",
+      "question_sha256": "c6a91e855194a4df90238238d5c31ce2411af0afa312268daf98c9c091a9ad78",
+      "order": [
+        "L",
+        "N",
+        "K",
+        "F"
+      ],
+      "max_previous_similarity": 0.312665
+    },
+    {
+      "case": "V17",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+      "question_sha256": "14622021ec77a31396ce2ac106be5fcd0a2a8d76ff82aad4b87f7182f963ab58",
+      "order": [
+        "N",
+        "K",
+        "F",
+        "L"
+      ],
+      "max_previous_similarity": 0.337637
+    },
+    {
+      "case": "V18",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "a6c2a2325dfd588f202a240a06ccb2b037854e7097a303fc8991ecc15501528c",
+      "question_sha256": "e64c5ec42e7243f8c9d2ad6653da289b2257f9b37a00620be9069df201395641",
+      "order": [
+        "K",
+        "F",
+        "L",
+        "N"
+      ],
+      "max_previous_similarity": 0.45288
+    },
+    {
+      "case": "V19",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "33eb7e4ae43f9873d9c84c0f07b055946b24a71ca27daa60acbbf95b44c7c5e0",
+      "question_sha256": "76aed9207e981e0f25496bf6dba9462a22578ce02eb3537395f566c274e8265f",
+      "order": [
+        "F",
+        "L",
+        "N",
+        "K"
+      ],
+      "max_previous_similarity": 0.357688
+    },
+    {
+      "case": "V20",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "ca153fc499ffc25f1118ad5e58ff242584f3b3a285d4d9428615325613633e3e",
+      "question_sha256": "c5cb73855e95abf73ef283c20704c5213468b89d3d775707206d0311ac221697",
+      "order": [
+        "L",
+        "N",
+        "K",
+        "F"
+      ],
+      "max_previous_similarity": 0.323591
+    },
+    {
+      "case": "V21",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "61dbec1d67afe651537e012d2327f6b469780e41565e50e39498f8336fd38cc8",
+      "question_sha256": "c1b25cb4fbe393e45d2c4f63d32093024e280044e795fac903f88861e9b428b0",
+      "order": [
+        "N",
+        "K",
+        "F",
+        "L"
+      ],
+      "max_previous_similarity": 0.3495
+    },
+    {
+      "case": "V22",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "a367613375c7fcd7402955ec5143e208948604a13765c1805450f350ba570d3d",
+      "question_sha256": "6b0b49d2d6ce55b145f164d8e8d445d3631d78c7639bb0a00f10fed7201bb351",
+      "order": [
+        "K",
+        "F",
+        "L",
+        "N"
+      ],
+      "max_previous_similarity": 0.365027
+    },
+    {
+      "case": "V23",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "27e1615212f3c6ea846ed6c412df1361ce97f006ee20bb5aa2483a3b61d5cadd",
+      "question_sha256": "444bcbfae0d18216e0ab4d9110944adb24072a6ff24606faff100b8b96258db3",
+      "order": [
+        "F",
+        "L",
+        "N",
+        "K"
+      ],
+      "max_previous_similarity": 0.346639
+    },
+    {
+      "case": "V24",
+      "split": "validation",
+      "cohort": "validation",
+      "qid_sha256": "a435270b90e9b7091c77f478df0b8f78dddd32079b75698b8de902061f74efaf",
+      "question_sha256": "c7805444babb61ae64282e2f5b807aa158c6ee509d0bf8e0303c297fcc84b290",
+      "order": [
+        "L",
+        "N",
+        "K",
+        "F"
+      ],
+      "max_previous_similarity": 0.340369
+    }
+  ],
+  "source_salt": "FD9-v1|learn|",
+  "validation_salt": "FD9-v1|validation|",
+  "source_core": 24,
+  "source_reserve": 6,
+  "validation_planned": 24,
+  "withheld_validation_questions": 9,
+  "utc": "2026-12-05T07:46:28.227628+00:00"
+}

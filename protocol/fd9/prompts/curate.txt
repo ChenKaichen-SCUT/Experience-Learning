@@ -1,0 +1,12 @@
+Consolidate only the supplied grounded training reflections into the existing
+FIND/VERIFY/DECIDE playbook. Preserve the fixed stage preambles. Use the
+standard ADD/MODIFY/DELETE operations and cite the source reflection IDs for
+every change. Keep a lesson conditional, actionable with the existing search
+and read tools, and usable for a different question. Preserve exceptions and
+counterexamples; merge duplicates rather than adding more text. Skip uncertain
+or unsupported insights; an empty update is acceptable. Do not add general
+advice merely to fill a stage. Do not use training answers, source IDs, actual
+names, titles, exact queries, concrete dates/numbers unique to a question,
+validation data or knowledge of any new-task result in retained text. Do not
+claim that a rule improved a future task. Finalize the resulting playbook.
+You are the author of the manual. Return a JSON object with edits, each with op (ADD, MODIFY, DELETE), stage (for ADD), id (for MODIFY or DELETE), content (for ADD or MODIFY), reason, and sources (one or more supplied reflection IDs). For each retained rule give its applicability, action, and exception in plain English. An empty edits array is valid. IDs and provenance belong only in sources, not in content.
