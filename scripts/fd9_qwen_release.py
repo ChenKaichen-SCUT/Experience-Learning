@@ -827,11 +827,75 @@ def grading_coverage():
     return coverage
 
 
+def other_branch_field_position(case, own_arm, other_arm, first):
+    from fd9_qwen_common import digest
+    from fd9_qwen_context import visible_parts
+    from fd9_qwen_score import observations
+
+    if not first:
+        return None
+    assert (WORK / "system/validation-grades.json").is_file()
+    own = read(WORK / "scoring" / f"qwen-{case}-{own_arm}.verified.json")
+    witness = next(w for w in own["witnesses"] if w["role"] == "field"
+                   and w["event"] == first["event"] and w["quote_sha256"] == first["quote_sha256"]
+                   and w["doc_sha256"] == first["doc_sha256"])
+    quote = witness["quote"]
+    run = read(WORK / "runs" / f"qwen-{case}-{other_arm}.json")
+    seen = observations(run, WORK)
+    same_doc = [o for o in seen if digest(o["doc"]) == first["doc_sha256"]]
+
+    def position(rows):
+        if not rows:
+            return None
+        return {k: rows[0][k] for k in ("event", "step", "turn", "rank", "page")}
+
+    read_position = None
+    for op in run["ops"]:
+        if op["name"] != "read_document" or not op["ok"]:
+            continue
+        args = read(WORK / "receipts" / (op["id"] + ".json"))["request"]["args"]
+        if digest(str(args["docid"])) == first["doc_sha256"]:
+            read_position = {"event": op["id"], "step": op["step"], "turn": op["turn"],
+                             "rank": None, "page": args.get("page", 0)}
+            break
+    visible = None
+    if run["final"].strip() and run["decisions"]:
+        final_id = run["decisions"][-1]["id"]
+        msgs = read(WORK / "http" / (final_id + ".request.json"))["messages"]
+        visible = False
+        for msg in msgs:
+            if msg["role"] != "tool":
+                continue
+            content = msg["content"]
+            candidates = [(str(doc), text) for _, doc, _, text in visible_parts(content)]
+            try:
+                compressed = json.loads(content)
+            except ValueError:
+                compressed = None
+            if isinstance(compressed, dict) and compressed.get("history_projection"):
+                candidates.extend((str(v["docid"]), v["verbatim_prefix"]) for v in compressed["items"])
+            if any(digest(doc) == first["doc_sha256"] and quote in text for doc, text in candidates):
+                visible = True
+                break
+    return {
+        "other_arm": other_arm,
+        "first_search_returning_same_doc": position([o for o in same_doc if o["rank"] is not None]),
+        "first_read_of_same_doc": read_position,
+        "first_same_doc_observation_with_exact_quote": position([o for o in same_doc if quote in o["text"]]),
+        "exact_quote_visible_in_other_final_from_same_doc": visible,
+        "other_observed_exact_quote_in_any_doc": any(quote in o["text"] for o in seen),
+    }
+
+
 def cases():
     out = []
     for f in sorted((WORK / "reviewer").glob("V*.json")):
         v = read(f)
         for branch in v["concrete"]:
+            other_arm = v["right"] if branch["arm"] == v["left"] else v["left"]
+            branch["same_field_in_other_arm"] = other_branch_field_position(
+                v["case"], branch["arm"], other_arm, branch["first_field"]
+            )
             for action in branch.get("ordinary_operations", []):
                 if action["tool"] not in ("search", "read_document"):
                     action["tool"] = "unregistered_tool"

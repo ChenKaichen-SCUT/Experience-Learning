@@ -427,12 +427,21 @@ def case_text(cases, slots):
                 summary += (
                     f"已核验证据锚点位于操作 {first['step']} 的{pos}，{visibility}。"
                 )
-                other = side["first_other_retrieval_of_this_field_doc"]
-                summary += (
-                    f"另一组在操作 {other} 返回的结果中，也有本组至少一条已核验字段引文所在的文档。"
-                    if other is not None
-                    else "另一组的已保存搜索结果未返回本组已核验字段引文所在的文档。"
-                )
+                counterpart = side["same_field_in_other_arm"]
+                hit = counterpart["first_search_returning_same_doc"]
+                page = counterpart["first_read_of_same_doc"]
+                matched = counterpart["first_same_doc_observation_with_exact_quote"]
+                if hit:
+                    summary += f"另一组在操作 {hit['step']} 的第 {hit['rank']} 名也搜到该文档。"
+                    if page:
+                        summary += f"另一组在操作 {page['step']} 打开了该文档的第 {page['page']} 页。"
+                if matched:
+                    summary += f"同一字段引文的原字句在另一组操作 {matched['step']} 的该文档回包中也已出现。"
+                    on_final = counterpart["exact_quote_visible_in_other_final_from_same_doc"]
+                    if on_final is not None:
+                        summary += ("另一组作答时仍可见此句。" if on_final else "另一组作答时的该文档回包已不含该原句。")
+                else:
+                    summary += "在另一组收到的该文档正文或片段中，未逐字匹配到这条字段引文。"
                 after = [
                     op["tool"]
                     for op in side["ordinary_operations"]
