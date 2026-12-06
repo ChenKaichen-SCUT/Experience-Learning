@@ -373,7 +373,9 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
             f"{grading['grades_with_unsubmitted_observations']} 条有部分真实观察未送达评审，"
             f"{grading['grades_with_technical_evidence_fault']} 条的证据评审出现技术异常。"
             f"另有 {grading['grades_with_field_support_downgraded_after_quote_check']} 条的字段被模型判为有据，"
-            "经逐字引文核对后保留为待定。每条首答的正误和字段支持分别报告。[评分覆盖明细](grader_coverage.redacted.jsonl)"
+            "经逐字引文核对后保留为待定。"
+            f"有 {grading['grades_with_complete_relations_downgraded_after_quote_check']} 条被模型判为关系完整，"
+            "其引文未同时核实目标字段和所需关系，关系标签保留为待定。[评分覆盖明细](grader_coverage.redacted.jsonl)"
         )
     if cal := checks["calibration_of_old_labels"]:
         out.append(
@@ -406,6 +408,11 @@ def narrative(slots, comp, hw, rt, cost, checks, learning):
             out.append(f"旧回执中有 {len(declined)} 条的字段被本地模型判为有据，"
                        f"但没有相应的逐字字段引文通过核验，实际标签为待定（{'、'.join(declined)}）。")
         for name, label in (("original_eight", "原八条"), ("supplement", "两条补查")):
+            members = {r["source"] for r in checks["historical_judge_prompt_replay"] if r["cohort"] == name}
+            relation_changes = sorted(members.intersection(checks["old_calibration_relations_downgraded_after_quote_check"]))
+            if members:
+                out.append(f"{label}中有 {len(relation_changes)} 条的本地评审输出写作关系完整，"
+                           f"逐字核验时缺少目标字段或关系引文，最终记为待定（{'、'.join(relation_changes) or '无'}）。")
             both = [r for r in checks.get("historical_judge_prompt_replay", [])
                     if r["cohort"] == name and r.get("identical_official_messages")
                     and all(r.get("ordinary_parse_success", [])) and "identical_normalized_extraction" in r]
@@ -457,6 +464,7 @@ def case_text(cases, slots):
         "both_correct": "共同成功",
         "both_wrong": "共同失败",
     }
+    field_labels = {"supported": "有据", "unsupported": "无据", "uncertain": "待定"}
     for item in cases:
         title.extend(
             [
@@ -468,7 +476,8 @@ def case_text(cases, slots):
         for side in item["branches"]:
             row = lookup[item["case"], side["arm"]]
             first = side["first_field"]
-            summary = f"{side['arm']} 作答{outcome(row['correct'])}，搜索 {row['search']} 次，阅读 {row['read']} 次，终止状态为 {row['status']}。"
+            summary = (f"{side['arm']} 作答{outcome(row['correct'])}，字段支持判为{field_labels[row['field']]}。"
+                       f"搜索 {row['search']} 次，阅读 {row['read']} 次，终止状态为 {row['status']}。")
             if first:
                 pos = (
                     f"搜索第 {first['rank']} 名"
@@ -481,7 +490,7 @@ def case_text(cases, slots):
                     None: "终答时的可见性无法判定",
                 }[first["visible_on_final"]]
                 summary += (
-                    f"已核验证据锚点位于操作 {first['step']} 的{pos}，{visibility}。"
+                    f"评审引用的字段原句逐字见于操作 {first['step']} 的{pos}，{visibility}。"
                 )
                 counterpart = side["same_field_in_other_arm"]
                 hit = counterpart["first_search_returning_same_doc"]
@@ -523,7 +532,7 @@ def case_text(cases, slots):
         title.extend(
             [
                 "",
-                "文档出现只说明有阅读机会。被本臂引用、核实的字段，才计入字段支持。",
+                "检索位置表示该组有机会读到这份文档。引文位置表示原句确实出现。字段支持还取决于本地评审对原句与目标字段关系的判断。",
                 "",
             ]
         )

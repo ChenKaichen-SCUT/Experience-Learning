@@ -1117,6 +1117,10 @@ def report():
             r["id"] for r in judge_coverage if r["scope"] == "old_calibration"
             and r["field_supported_to_uncertain_after_quote_check"]
         ],
+        "old_calibration_relations_downgraded_after_quote_check": [
+            r["id"].removeprefix("qwen-cal-") for r in judge_coverage
+            if r["scope"] == "old_calibration" and r["relations_complete_to_uncertain_after_quote_check"]
+        ],
         "study_phase_handoff": optional(WORK / "system/calibration-phase-handoff.json"),
         "source_coverage_handoff": optional(WORK / "system/source-history-handoff.json"),
         "actor_inputs_released": len(list((WORK / "cases").glob("V*.input.json"))),
@@ -1131,6 +1135,10 @@ def report():
             ),
             "grades_with_field_support_downgraded_after_quote_check": sum(
                 r["scope"] == "independent_validation" and bool(r["field_supported_to_uncertain_after_quote_check"])
+                for r in judge_coverage
+            ),
+            "grades_with_complete_relations_downgraded_after_quote_check": sum(
+                r["scope"] == "independent_validation" and r["relations_complete_to_uncertain_after_quote_check"]
                 for r in judge_coverage
             ),
             "grades_with_technical_evidence_fault": sum(
