@@ -9,6 +9,8 @@ from fd9_qwen_common import P, ROOT, WORK, filehash, hermetic, read
 
 def main():
     hermetic()
+    if (P / "three_case_stop.json").is_file():
+        raise SystemExit("The original queue was closed by the user after three questions. Use fd9_qwen_three.py for their report.")
     deps = ROOT / ".local/fd6/deps"
     assert (deps / "jsonschema/__init__.py").is_file()
     search_paths = os.environ.get("PYTHONPATH", "").split(os.pathsep)

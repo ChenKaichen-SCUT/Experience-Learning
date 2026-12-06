@@ -1,0 +1,21 @@
+{
+  "public_files_scanned": 23,
+  "private_question_or_long_reference_strings": 76,
+  "distinct_document_prefixes_checked": 2752,
+  "sensitive_field_names_checked": [
+    "api_key",
+    "correct_answer",
+    "exact_quote",
+    "final_answer",
+    "ordinary_final",
+    "question",
+    "quote",
+    "reasoning_content",
+    "request_body",
+    "response_body",
+    "snippet"
+  ],
+  "key_pattern_matches": 0,
+  "private_text_matches": 0,
+  "short_numeric_references": "Protected by output field schema; ordinary metric values can equal a short numeric answer."
+}

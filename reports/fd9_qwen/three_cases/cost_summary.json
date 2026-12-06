@@ -1,0 +1,120 @@
+{
+  "local": {
+    "requests": 138,
+    "responses": 137,
+    "known_prompt_tokens": 991687,
+    "known_generated_tokens": 153753,
+    "without_usage_receipt": [
+      "qwen-V04-F-d01"
+    ],
+    "prefill_tokens_per_s": 110.1491,
+    "decode_tokens_per_s": 4.4302,
+    "closed_request_wall_union_s": 42687.7025,
+    "accumulated_closed_response_s": 42687.4588,
+    "remote_model_calls": 0,
+    "remote_api_usd": 0
+  },
+  "by_role_and_scope": {
+    "engineering_and_preflight": {
+      "requests": 29,
+      "responses": 29,
+      "known_prompt_tokens": 69197,
+      "known_generated_tokens": 11145,
+      "without_usage_receipt": [],
+      "prefill_tokens_per_s": 107.8116,
+      "decode_tokens_per_s": 11.5315,
+      "closed_request_wall_union_s": 1481.2437,
+      "accumulated_closed_response_s": 1481.1923,
+      "remote_model_calls": 0,
+      "remote_api_usd": 0
+    },
+    "local_source_learning": {
+      "requests": 9,
+      "responses": 9,
+      "known_prompt_tokens": 197525,
+      "known_generated_tokens": 19377,
+      "without_usage_receipt": [],
+      "prefill_tokens_per_s": 107.0702,
+      "decode_tokens_per_s": 2.0345,
+      "closed_request_wall_union_s": 11355.6411,
+      "accumulated_closed_response_s": 11355.6266,
+      "remote_model_calls": 0,
+      "remote_api_usd": 0
+    },
+    "historical_local_calibration": {
+      "requests": 32,
+      "responses": 32,
+      "known_prompt_tokens": 455445,
+      "known_generated_tokens": 30736,
+      "without_usage_receipt": [],
+      "prefill_tokens_per_s": 107.3261,
+      "decode_tokens_per_s": 2.711,
+      "closed_request_wall_union_s": 15537.877,
+      "accumulated_closed_response_s": 15537.8192,
+      "remote_model_calls": 0,
+      "remote_api_usd": 0
+    },
+    "selected_first_attempts": {
+      "requests": 32,
+      "responses": 32,
+      "known_prompt_tokens": 165476,
+      "known_generated_tokens": 59517,
+      "without_usage_receipt": [],
+      "prefill_tokens_per_s": 120.8132,
+      "decode_tokens_per_s": 6.4663,
+      "closed_request_wall_union_s": 9921.41,
+      "accumulated_closed_response_s": 9921.3519,
+      "remote_model_calls": 0,
+      "remote_api_usd": 0
+    },
+    "excluded_fourth_question": {
+      "requests": 9,
+      "responses": 8,
+      "known_prompt_tokens": 30331,
+      "known_generated_tokens": 10620,
+      "without_usage_receipt": [
+        "qwen-V04-F-d01"
+      ],
+      "prefill_tokens_per_s": 122.9404,
+      "decode_tokens_per_s": 8.8348,
+      "closed_request_wall_union_s": 1338.1142,
+      "accumulated_closed_response_s": 1338.1003,
+      "remote_model_calls": 0,
+      "remote_api_usd": 0
+    },
+    "selected_local_grading": {
+      "requests": 24,
+      "responses": 24,
+      "known_prompt_tokens": 56713,
+      "known_generated_tokens": 19643,
+      "without_usage_receipt": [],
+      "prefill_tokens_per_s": 126.1024,
+      "decode_tokens_per_s": 9.5471,
+      "closed_request_wall_union_s": 2507.4718,
+      "accumulated_closed_response_s": 2507.4289,
+      "remote_model_calls": 0,
+      "remote_api_usd": 0
+    },
+    "selected_local_paired_review": {
+      "requests": 3,
+      "responses": 3,
+      "known_prompt_tokens": 17000,
+      "known_generated_tokens": 2715,
+      "without_usage_receipt": [],
+      "prefill_tokens_per_s": 126.3417,
+      "decode_tokens_per_s": 6.5665,
+      "closed_request_wall_union_s": 545.9448,
+      "accumulated_closed_response_s": 545.9398,
+      "remote_model_calls": 0,
+      "remote_api_usd": 0
+    }
+  },
+  "historical_DeepSeek": {
+    "closed_requests": 1658,
+    "usd": 3.35603517,
+    "tokens": 90539998,
+    "validation_first_attempts": 0
+  },
+  "electricity_kwh": null,
+  "unit": "Wall unions count overlapping closed intervals once. Usage missing for the interrupted excluded request is unknown."
+}

@@ -129,6 +129,7 @@ def projection_metrics():
                 "evaluate-",
                 "grade-new-",
                 "analyze-",
+                "three-case-scoring-and-review-",
             )
         ):
             v = read(f)
@@ -893,7 +894,15 @@ def other_branch_field_position(case, own_arm, other_arm, first):
 
     if not first:
         return None
-    assert (WORK / "system/validation-grades.json").is_file()
+    if not (WORK / "system/validation-grades.json").is_file():
+        assert (WORK / "system/three-case-grades.json").is_file() and (P / "three_case_stop.json").is_file()
+        stop = read(P / "three_case_stop.json")
+        grades = read(WORK / "system/three-case-grades.json")["grades"]
+        assert case in stop["selected_cases_in_original_order"]
+        assert set(grades) == set(stop["included_attempts"]) and len(grades) == 12
+        for arm in (own_arm, other_arm):
+            name = f"qwen-{case}-{arm}"
+            assert hashfile(WORK / "scoring" / (name + ".verified.json")) == grades[name]
     own = read(WORK / "scoring" / f"qwen-{case}-{own_arm}.verified.json")
     witness = next(w for w in own["witnesses"] if w["role"] == "field"
                    and w["event"] == first["event"] and w["quote_sha256"] == first["quote_sha256"]
@@ -1369,13 +1378,21 @@ def seal():
     verify()
 
 
-def privacy_check():
-    """Check the public data and prose against private records after the gold-release barrier."""
+def privacy_check(*, three_cases=False):
+    """Check the public data and prose against private records after the applicable score seal."""
     from fd9_qwen_common import HISTORY
 
-    assert read(WORK / "system/first-answers-sealed.json") and read(
-        WORK / "system/validation-grades.json"
-    )
+    destination = R
+    directories = [R, A]
+    if three_cases:
+        from fd9_qwen_three import CASES, GRADES, SEAL, run_ids
+
+        assert set(read(SEAL)["runs"]) == set(read(GRADES)["grades"]) == set(run_ids())
+        assert {p.name for p in (WORK / "scoring").glob("V*.gold.json")} == {c + ".gold.json" for c in CASES}
+        destination = R / "three_cases"
+        directories.append(destination)
+    else:
+        assert read(WORK / "system/first-answers-sealed.json") and read(WORK / "system/validation-grades.json")
     blocked = {
         "reasoning_content",
         "exact_quote",
@@ -1432,7 +1449,7 @@ def privacy_check():
                     bodies.add(clean[:100])
     outfiles = [
         f
-        for d in (R, A)
+        for d in directories
         for f in d.iterdir()
         if f.is_file()
         and f.suffix in (".jsonl", ".json", ".md")
@@ -1463,7 +1480,7 @@ def privacy_check():
             if any(low[i : i + 100] in bodies for i in range(len(low) - 99)):
                 raise ValueError("Body excerpt in " + rel(f))
     dump_json(
-        R / "privacy_check.json",
+        destination / "privacy_check.json",
         {
             "public_files_scanned": len(outfiles),
             "private_question_or_long_reference_strings": len(protected),

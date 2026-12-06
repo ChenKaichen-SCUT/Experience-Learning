@@ -39,7 +39,7 @@ def ready():
     )
 
 
-def readback(config, expected, files):
+def readback(config, expected, files, *, three_cases=False):
     # A fresh object store prevents local objects or private receipts from satisfying this check.
     tmp_root = (WORK / "tmp").resolve()
     tmp_root.mkdir(parents=True, exist_ok=True)
@@ -59,12 +59,15 @@ def readback(config, expected, files):
             assert sha(checkout / name) == digest, name
         env = os.environ.copy()
         env.pop("PYTHONPATH", None)
-        for action in (["verify-checkpoint", "da13534bb8be3963"],
-                       ["verify-checkpoint", "6275ae0a72613c74"], ["verify"]):
-            subprocess.run([sys.executable, str(checkout / "scripts/fd9_qwen_release.py"), *action],
-                           cwd=checkout, env=env, check=True)
+        for checkpoint in ("da13534bb8be3963", "6275ae0a72613c74"):
+            subprocess.run([sys.executable, str(checkout / "scripts/fd9_qwen_release.py"),
+                            "verify-checkpoint", checkpoint], cwd=checkout, env=env, check=True)
+        program = "fd9_qwen_three_report.py" if three_cases else "fd9_qwen_release.py"
+        subprocess.run([sys.executable, str(checkout / "scripts" / program), "verify"],
+                       cwd=checkout, env=env, check=True)
+        manifest = "reports/fd9_qwen/three_cases/manifest.json" if three_cases else "reports/fd9_qwen/manifest.json"
         return {"pushed_commit": expected, "observed_main_commit": head, "files_read_back": len(files),
-                "final_manifest_sha256": files["reports/fd9_qwen/manifest.json"]}
+                "final_manifest_sha256": files[manifest]}
 
 
 def main():

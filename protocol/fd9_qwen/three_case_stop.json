@@ -1,0 +1,48 @@
+{
+  "study": "FD9-Qwen",
+  "utc": "2026-12-06T05:00:58.445011+00:00",
+  "reason": "User requested stopping after three questions.",
+  "selected_cases_in_original_order": [
+    "V01",
+    "V02",
+    "V03"
+  ],
+  "included_attempts": {
+    "qwen-V01-N": "705798659aaf4995b36d82ca999347eb301c044615a0cd52b137e05f6196eadb",
+    "qwen-V01-K": "110f57fb0f98f17ccab8ab20773c52b727d7c3ee5f638660343456c5ea069fa5",
+    "qwen-V01-F": "4b2f8811392210a0c14996064962fb805b932506fcff2d9a5668fdad32b0e31a",
+    "qwen-V01-L-T": "3426970c89fd12c9abd4ea075724ebb8e81f813cf70f5d287cdffbc2e679d1e1",
+    "qwen-V02-K": "1d651c43f6a3c667fd03284d45e5b8c80ddaf823474306f325c55e85f0dac34b",
+    "qwen-V02-F": "dd97e4f9322651fc40df1becbe49b50f6c3b1449b7e879d420b100c88dac14ec",
+    "qwen-V02-L-T": "5aa946282b1d935e9dd7c72d0de4e505170be3626b6abb0dec3c7ef70e15f6c0",
+    "qwen-V02-N": "fe0686e25758461102ce1a9dc7c9c932383644e1ef06d197a0d112eba85b0a97",
+    "qwen-V03-F": "686893e0cdc2a411b6045c1ff2bb23013f8b6d3fa10adc11647c0b6455fa4b43",
+    "qwen-V03-L-T": "00c4ca436f4b08f3cf441001604115db1e2aca2c4075ad5fe34f13d71dd54fbb",
+    "qwen-V03-N": "2c86eabd1611de3a0ea691217bd5a7f225030d7a722d792fd6688c443aa439b3",
+    "qwen-V03-K": "7198ca63bb19838133c605e84d82580dbccaf1720732ac6c34479ebdfa8ce970"
+  },
+  "original_plan_sha256": "4b9ea4d73d703af194a0ddde65675f9e7100506e5ff8f315cae194780d223287",
+  "asset_freeze_sha256": "1ab5abea276500a8482dea476cee016244928bc0f4173067677e047b499af536",
+  "frozen_grader_sha256": "b747d065110a663c3050cf28230d9950f56e4f7860090f43760bddaeff6013e3",
+  "scoped_grader_sha256": "6793f71cc5d4d515bfa26b693d6b83497e3c492700cf40f03fec50ec81328b51",
+  "scope_at_stop": {
+    "original_questions": 24,
+    "planned_slots": 96,
+    "included_questions": 3,
+    "included_slots": 12,
+    "validation_questions_already_released": 24,
+    "reference_files_released": 0,
+    "independent_grades_opened": 0,
+    "excluded_saved_runs": [
+      "qwen-V04-K",
+      "qwen-V04-L-T",
+      "qwen-V04-N"
+    ],
+    "excluded_received_decisions": 8,
+    "excluded_requests_without_durable_response": [
+      "qwen-V04-F-d01"
+    ],
+    "slots_with_no_submitted_decision": 80
+  },
+  "score_release": "Only the selected 12 sealed attempts unlock their three reference answers. No subsequent actor calls."
+}

@@ -1,0 +1,1155 @@
+{
+  "unit": "Three independent validation questions, four first attempts each. Each paired comparison has three questions.",
+  "groups": {
+    "N": {
+      "planned": 3,
+      "started": 3,
+      "sealed": 3,
+      "graded": 3,
+      "correct": 1,
+      "wrong": 2,
+      "unknown_among_graded": 0,
+      "unscored_or_unrun": 0,
+      "correct_rate_bounds": [
+        0.3333333333333333,
+        0.33333333333333337
+      ],
+      "field_supported": 2,
+      "full_relations": 2,
+      "supported_correct": 1,
+      "full_correct": 1,
+      "full_trajectories_with_projection": 0,
+      "terminal_types": {
+        "completed": 3
+      },
+      "resources": {
+        "operations": {
+          "n": 3,
+          "mean": 1.6666666666666667,
+          "median": 2,
+          "min": 1,
+          "max": 2
+        },
+        "turns": {
+          "n": 3,
+          "mean": 2.6666666666666665,
+          "median": 3,
+          "min": 2,
+          "max": 3
+        },
+        "read": {
+          "n": 3,
+          "mean": 0.6666666666666666,
+          "median": 1,
+          "min": 0,
+          "max": 1
+        },
+        "search": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "min": 1,
+          "max": 1
+        },
+        "seconds": {
+          "n": 3,
+          "mean": 858.5899316000092,
+          "median": 913.4454930000356,
+          "min": 115.12807400000747,
+          "max": 1547.1962277999846
+        },
+        "actor_input_tokens": {
+          "n": 3,
+          "mean": 7176.333333333333,
+          "median": 8545,
+          "min": 4035,
+          "max": 8949
+        },
+        "actor_output_tokens": {
+          "n": 3,
+          "mean": 6523.333333333333,
+          "median": 6693,
+          "min": 1034,
+          "max": 11843
+        },
+        "projection_requests": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "K": {
+      "planned": 3,
+      "started": 3,
+      "sealed": 3,
+      "graded": 3,
+      "correct": 0,
+      "wrong": 3,
+      "unknown_among_graded": 0,
+      "unscored_or_unrun": 0,
+      "correct_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "field_supported": 0,
+      "full_relations": 0,
+      "supported_correct": 0,
+      "full_correct": 0,
+      "full_trajectories_with_projection": 0,
+      "terminal_types": {
+        "completed": 3
+      },
+      "resources": {
+        "operations": {
+          "n": 3,
+          "mean": 2.3333333333333335,
+          "median": 3,
+          "min": 1,
+          "max": 3
+        },
+        "turns": {
+          "n": 3,
+          "mean": 3.3333333333333335,
+          "median": 4,
+          "min": 2,
+          "max": 4
+        },
+        "read": {
+          "n": 3,
+          "mean": 0.3333333333333333,
+          "median": 0,
+          "min": 0,
+          "max": 1
+        },
+        "search": {
+          "n": 3,
+          "mean": 2,
+          "median": 2,
+          "min": 1,
+          "max": 3
+        },
+        "seconds": {
+          "n": 3,
+          "mean": 1067.9200429,
+          "median": 1141.9299990999862,
+          "min": 166.76865789998556,
+          "max": 1895.061471700028
+        },
+        "actor_input_tokens": {
+          "n": 3,
+          "mean": 15539.666666666666,
+          "median": 20747,
+          "min": 4119,
+          "max": 21753
+        },
+        "actor_output_tokens": {
+          "n": 3,
+          "mean": 6174.333333333333,
+          "median": 6580,
+          "min": 1563,
+          "max": 10380
+        },
+        "projection_requests": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "F": {
+      "planned": 3,
+      "started": 3,
+      "sealed": 3,
+      "graded": 3,
+      "correct": 0,
+      "wrong": 3,
+      "unknown_among_graded": 0,
+      "unscored_or_unrun": 0,
+      "correct_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "field_supported": 1,
+      "full_relations": 0,
+      "supported_correct": 0,
+      "full_correct": 0,
+      "full_trajectories_with_projection": 0,
+      "terminal_types": {
+        "completed": 3
+      },
+      "resources": {
+        "operations": {
+          "n": 3,
+          "mean": 1.3333333333333333,
+          "median": 1,
+          "min": 1,
+          "max": 2
+        },
+        "turns": {
+          "n": 3,
+          "mean": 2.3333333333333335,
+          "median": 2,
+          "min": 2,
+          "max": 3
+        },
+        "read": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "search": {
+          "n": 3,
+          "mean": 1.3333333333333333,
+          "median": 1,
+          "min": 1,
+          "max": 2
+        },
+        "seconds": {
+          "n": 3,
+          "mean": 862.9608546666763,
+          "median": 396.7104621999897,
+          "min": 382.24712700000964,
+          "max": 1809.9249748000293
+        },
+        "actor_input_tokens": {
+          "n": 3,
+          "mean": 24826.333333333332,
+          "median": 20076,
+          "min": 19676,
+          "max": 34727
+        },
+        "actor_output_tokens": {
+          "n": 3,
+          "mean": 3110.6666666666665,
+          "median": 1379,
+          "min": 1325,
+          "max": 6628
+        },
+        "projection_requests": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "L-T": {
+      "planned": 3,
+      "started": 3,
+      "sealed": 3,
+      "graded": 3,
+      "correct": 0,
+      "wrong": 3,
+      "unknown_among_graded": 0,
+      "unscored_or_unrun": 0,
+      "correct_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "field_supported": 0,
+      "full_relations": 0,
+      "supported_correct": 0,
+      "full_correct": 0,
+      "full_trajectories_with_projection": 0,
+      "terminal_types": {
+        "completed": 3
+      },
+      "resources": {
+        "operations": {
+          "n": 3,
+          "mean": 1.3333333333333333,
+          "median": 1,
+          "min": 1,
+          "max": 2
+        },
+        "turns": {
+          "n": 3,
+          "mean": 2.3333333333333335,
+          "median": 2,
+          "min": 2,
+          "max": 3
+        },
+        "read": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "search": {
+          "n": 3,
+          "mean": 1.3333333333333333,
+          "median": 1,
+          "min": 1,
+          "max": 2
+        },
+        "seconds": {
+          "n": 3,
+          "mean": 583.124199466644,
+          "median": 271.6653323000064,
+          "min": 231.6193604999571,
+          "max": 1246.0879055999685
+        },
+        "actor_input_tokens": {
+          "n": 3,
+          "mean": 7616.333333333333,
+          "median": 5145,
+          "min": 5137,
+          "max": 12567
+        },
+        "actor_output_tokens": {
+          "n": 3,
+          "mean": 4030.6666666666665,
+          "median": 2394,
+          "min": 1906,
+          "max": 7792
+        },
+        "projection_requests": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    }
+  },
+  "paired": {
+    "L-T minus K": {
+      "correct": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 3,
+          "unknown": 0
+        },
+        "scorable_pairs": 3,
+        "planned": 3,
+        "observed_delta": 0.0,
+        "planned_bounds": [
+          0.0,
+          0.0
+        ],
+        "conservative_paired95": [
+          -0.7679205583193611,
+          0.7679205583193611
+        ],
+        "mcnemar_exact": null,
+        "paired_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "field": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 3,
+          "unknown": 0
+        },
+        "scorable_pairs": 3,
+        "planned": 3,
+        "observed_delta": 0.0,
+        "planned_bounds": [
+          0.0,
+          0.0
+        ],
+        "conservative_paired95": [
+          -0.7679205583193611,
+          0.7679205583193611
+        ],
+        "mcnemar_exact": null,
+        "paired_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "relations": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 3
+        },
+        "scorable_pairs": 0,
+        "planned": 3,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "resources": {
+        "operations": {
+          "description": {
+            "n": 3,
+            "mean": -1,
+            "median": -1,
+            "min": -2,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -2.0,
+            0.0
+          ]
+        },
+        "turns": {
+          "description": {
+            "n": 3,
+            "mean": -1,
+            "median": -1,
+            "min": -2,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -2.0,
+            0.0
+          ]
+        },
+        "seconds": {
+          "description": {
+            "n": 3,
+            "mean": -484.7958434333559,
+            "median": -648.9735661000595,
+            "min": -870.2646667999798,
+            "max": 64.85070259997156
+          },
+          "paired_bootstrap95": [
+            -870.2647,
+            64.8507
+          ]
+        },
+        "read": {
+          "description": {
+            "n": 3,
+            "mean": -0.3333333333333333,
+            "median": 0,
+            "min": -1,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -1.0,
+            0.0
+          ]
+        },
+        "search": {
+          "description": {
+            "n": 3,
+            "mean": -0.6666666666666666,
+            "median": -1,
+            "min": -1,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -1.0,
+            0.0
+          ]
+        },
+        "actor_input_tokens": {
+          "description": {
+            "n": 3,
+            "mean": -7923.333333333333,
+            "median": -8180,
+            "min": -16616,
+            "max": 1026
+          },
+          "paired_bootstrap95": [
+            -16616.0,
+            1026.0
+          ]
+        },
+        "actor_output_tokens": {
+          "description": {
+            "n": 3,
+            "mean": -2143.6666666666665,
+            "median": -2588,
+            "min": -4186,
+            "max": 343
+          },
+          "paired_bootstrap95": [
+            -4186.0,
+            343.0
+          ]
+        }
+      }
+    },
+    "L-T minus F": {
+      "correct": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 3,
+          "unknown": 0
+        },
+        "scorable_pairs": 3,
+        "planned": 3,
+        "observed_delta": 0.0,
+        "planned_bounds": [
+          0.0,
+          0.0
+        ],
+        "conservative_paired95": [
+          -0.7679205583193611,
+          0.7679205583193611
+        ],
+        "mcnemar_exact": null,
+        "paired_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "field": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 1,
+          "both_correct": 0,
+          "both_wrong": 2,
+          "unknown": 0
+        },
+        "scorable_pairs": 3,
+        "planned": 3,
+        "observed_delta": -0.3333333333333333,
+        "planned_bounds": [
+          -0.3333333333333333,
+          -0.3333333333333333
+        ],
+        "conservative_paired95": [
+          -0.9339810982694494,
+          0.7637364089643176
+        ],
+        "mcnemar_exact": 1,
+        "paired_bootstrap95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "relations": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 3
+        },
+        "scorable_pairs": 0,
+        "planned": 3,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "resources": {
+        "operations": {
+          "description": {
+            "n": 3,
+            "mean": 0,
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "turns": {
+          "description": {
+            "n": 3,
+            "mean": 0,
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "seconds": {
+          "description": {
+            "n": 3,
+            "mean": -279.8366552000322,
+            "median": -150.62776650005253,
+            "min": -563.8370692000608,
+            "max": -125.0451298999833
+          },
+          "paired_bootstrap95": [
+            -563.8371,
+            -125.0451
+          ]
+        },
+        "read": {
+          "description": {
+            "n": 3,
+            "mean": 0,
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "search": {
+          "description": {
+            "n": 3,
+            "mean": 0,
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "actor_input_tokens": {
+          "description": {
+            "n": 3,
+            "mean": -17210,
+            "median": -14939,
+            "min": -22160,
+            "max": -14531
+          },
+          "paired_bootstrap95": [
+            -22160.0,
+            -14531.0
+          ]
+        },
+        "actor_output_tokens": {
+          "description": {
+            "n": 3,
+            "mean": 920,
+            "median": 1069,
+            "min": 527,
+            "max": 1164
+          },
+          "paired_bootstrap95": [
+            527.0,
+            1164.0
+          ]
+        }
+      }
+    },
+    "F minus K": {
+      "correct": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 3,
+          "unknown": 0
+        },
+        "scorable_pairs": 3,
+        "planned": 3,
+        "observed_delta": 0.0,
+        "planned_bounds": [
+          0.0,
+          0.0
+        ],
+        "conservative_paired95": [
+          -0.7679205583193611,
+          0.7679205583193611
+        ],
+        "mcnemar_exact": null,
+        "paired_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "field": {
+        "counts": {
+          "rescued": 1,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 2,
+          "unknown": 0
+        },
+        "scorable_pairs": 3,
+        "planned": 3,
+        "observed_delta": 0.3333333333333333,
+        "planned_bounds": [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "conservative_paired95": [
+          -0.7637364089643176,
+          0.9339810982694494
+        ],
+        "mcnemar_exact": 1,
+        "paired_bootstrap95": [
+          0.0,
+          1.0
+        ]
+      },
+      "relations": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 3
+        },
+        "scorable_pairs": 0,
+        "planned": 3,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "resources": {
+        "operations": {
+          "description": {
+            "n": 3,
+            "mean": -1,
+            "median": -1,
+            "min": -2,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -2.0,
+            0.0
+          ]
+        },
+        "turns": {
+          "description": {
+            "n": 3,
+            "mean": -1,
+            "median": -1,
+            "min": -2,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -2.0,
+            0.0
+          ]
+        },
+        "seconds": {
+          "description": {
+            "n": 3,
+            "mean": -204.95918823332372,
+            "median": -85.13649689999875,
+            "min": -745.2195368999965,
+            "max": 215.47846910002409
+          },
+          "paired_bootstrap95": [
+            -745.2195,
+            215.4785
+          ]
+        },
+        "read": {
+          "description": {
+            "n": 3,
+            "mean": -0.3333333333333333,
+            "median": 0,
+            "min": -1,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -1.0,
+            0.0
+          ]
+        },
+        "search": {
+          "description": {
+            "n": 3,
+            "mean": -0.6666666666666666,
+            "median": -1,
+            "min": -1,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -1.0,
+            0.0
+          ]
+        },
+        "actor_input_tokens": {
+          "description": {
+            "n": 3,
+            "mean": 9286.666666666666,
+            "median": 13980,
+            "min": -1677,
+            "max": 15557
+          },
+          "paired_bootstrap95": [
+            -1677.0,
+            15557.0
+          ]
+        },
+        "actor_output_tokens": {
+          "description": {
+            "n": 3,
+            "mean": -3063.6666666666665,
+            "median": -3752,
+            "min": -5255,
+            "max": -184
+          },
+          "paired_bootstrap95": [
+            -5255.0,
+            -184.0
+          ]
+        }
+      }
+    },
+    "K minus N": {
+      "correct": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 1,
+          "both_correct": 0,
+          "both_wrong": 2,
+          "unknown": 0
+        },
+        "scorable_pairs": 3,
+        "planned": 3,
+        "observed_delta": -0.3333333333333333,
+        "planned_bounds": [
+          -0.3333333333333333,
+          -0.3333333333333333
+        ],
+        "conservative_paired95": [
+          -0.9339810982694494,
+          0.7637364089643176
+        ],
+        "mcnemar_exact": 1,
+        "paired_bootstrap95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "field": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 2,
+          "both_correct": 0,
+          "both_wrong": 1,
+          "unknown": 0
+        },
+        "scorable_pairs": 3,
+        "planned": 3,
+        "observed_delta": -0.6666666666666666,
+        "planned_bounds": [
+          -0.6666666666666666,
+          -0.6666666666666666
+        ],
+        "conservative_paired95": [
+          -0.9958158506449566,
+          0.7019016565888109
+        ],
+        "mcnemar_exact": 0.5,
+        "paired_bootstrap95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "relations": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 1,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 2
+        },
+        "scorable_pairs": 1,
+        "planned": 3,
+        "observed_delta": -1.0,
+        "planned_bounds": [
+          -1.0,
+          0.3333333333333333
+        ],
+        "conservative_paired95": [
+          -1.0,
+          0.9750000000000002
+        ],
+        "mcnemar_exact": 1,
+        "paired_bootstrap95": [
+          -1.0,
+          -1.0
+        ]
+      },
+      "resources": {
+        "operations": {
+          "description": {
+            "n": 3,
+            "mean": 0.6666666666666666,
+            "median": 1,
+            "min": 0,
+            "max": 1
+          },
+          "paired_bootstrap95": [
+            0.0,
+            1.0
+          ]
+        },
+        "turns": {
+          "description": {
+            "n": 3,
+            "mean": 0.6666666666666666,
+            "median": 1,
+            "min": 0,
+            "max": 1
+          },
+          "paired_bootstrap95": [
+            0.0,
+            1.0
+          ]
+        },
+        "seconds": {
+          "description": {
+            "n": 3,
+            "mean": 209.33011129999068,
+            "median": 228.48450609995052,
+            "min": 51.64058389997808,
+            "max": 347.8652439000434
+          },
+          "paired_bootstrap95": [
+            51.6406,
+            347.8652
+          ]
+        },
+        "read": {
+          "description": {
+            "n": 3,
+            "mean": -0.3333333333333333,
+            "median": 0,
+            "min": -1,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -1.0,
+            0.0
+          ]
+        },
+        "search": {
+          "description": {
+            "n": 3,
+            "mean": 1,
+            "median": 1,
+            "min": 0,
+            "max": 2
+          },
+          "paired_bootstrap95": [
+            0.0,
+            2.0
+          ]
+        },
+        "actor_input_tokens": {
+          "description": {
+            "n": 3,
+            "mean": 8363.333333333334,
+            "median": 11798,
+            "min": 84,
+            "max": 13208
+          },
+          "paired_bootstrap95": [
+            84.0,
+            13208.0
+          ]
+        },
+        "actor_output_tokens": {
+          "description": {
+            "n": 3,
+            "mean": -349,
+            "median": -113,
+            "min": -1463,
+            "max": 529
+          },
+          "paired_bootstrap95": [
+            -1463.0,
+            529.0
+          ]
+        }
+      }
+    },
+    "L-T minus N": {
+      "correct": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 1,
+          "both_correct": 0,
+          "both_wrong": 2,
+          "unknown": 0
+        },
+        "scorable_pairs": 3,
+        "planned": 3,
+        "observed_delta": -0.3333333333333333,
+        "planned_bounds": [
+          -0.3333333333333333,
+          -0.3333333333333333
+        ],
+        "conservative_paired95": [
+          -0.9339810982694494,
+          0.7637364089643176
+        ],
+        "mcnemar_exact": 1,
+        "paired_bootstrap95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "field": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 2,
+          "both_correct": 0,
+          "both_wrong": 1,
+          "unknown": 0
+        },
+        "scorable_pairs": 3,
+        "planned": 3,
+        "observed_delta": -0.6666666666666666,
+        "planned_bounds": [
+          -0.6666666666666666,
+          -0.6666666666666666
+        ],
+        "conservative_paired95": [
+          -0.9958158506449566,
+          0.7019016565888109
+        ],
+        "mcnemar_exact": 0.5,
+        "paired_bootstrap95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "relations": {
+        "counts": {
+          "rescued": 0,
+          "regressed": 0,
+          "both_correct": 0,
+          "both_wrong": 0,
+          "unknown": 3
+        },
+        "scorable_pairs": 0,
+        "planned": 3,
+        "observed_delta": null,
+        "planned_bounds": [
+          -1.0,
+          1.0
+        ],
+        "conservative_paired95": null,
+        "mcnemar_exact": null,
+        "paired_bootstrap95": null
+      },
+      "resources": {
+        "operations": {
+          "description": {
+            "n": 3,
+            "mean": -0.3333333333333333,
+            "median": 0,
+            "min": -1,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -1.0,
+            0.0
+          ]
+        },
+        "turns": {
+          "description": {
+            "n": 3,
+            "mean": -0.3333333333333333,
+            "median": 0,
+            "min": -1,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -1.0,
+            0.0
+          ]
+        },
+        "seconds": {
+          "description": {
+            "n": 3,
+            "mean": -275.46573213336524,
+            "median": -301.1083222000161,
+            "min": -641.7801607000292,
+            "max": 116.49128649994964
+          },
+          "paired_bootstrap95": [
+            -641.7802,
+            116.4913
+          ]
+        },
+        "read": {
+          "description": {
+            "n": 3,
+            "mean": -0.6666666666666666,
+            "median": -1,
+            "min": -1,
+            "max": 0
+          },
+          "paired_bootstrap95": [
+            -1.0,
+            0.0
+          ]
+        },
+        "search": {
+          "description": {
+            "n": 3,
+            "mean": 0.3333333333333333,
+            "median": 0,
+            "min": 0,
+            "max": 1
+          },
+          "paired_bootstrap95": [
+            0.0,
+            1.0
+          ]
+        },
+        "actor_input_tokens": {
+          "description": {
+            "n": 3,
+            "mean": 440,
+            "median": 1110,
+            "min": -3408,
+            "max": 3618
+          },
+          "paired_bootstrap95": [
+            -3408.0,
+            3618.0
+          ]
+        },
+        "actor_output_tokens": {
+          "description": {
+            "n": 3,
+            "mean": -2492.6666666666665,
+            "median": -4051,
+            "min": -4299,
+            "max": 872
+          },
+          "paired_bootstrap95": [
+            -4299.0,
+            872.0
+          ]
+        }
+      }
+    }
+  },
+  "bootstrap_seed": 906,
+  "bootstrap_draws": 10000
+}

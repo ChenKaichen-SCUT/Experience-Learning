@@ -1,0 +1,24 @@
+{
+  "included_runs": 12,
+  "shared_question_across_four_arms": [
+    "V01",
+    "V02",
+    "V03"
+  ],
+  "totals": {
+    "decisions": 32,
+    "projected_decisions": 0,
+    "matching_native_tool_replies": 20
+  },
+  "actor_wall_elapsed_s": 10118.149,
+  "actor_run_wall_union_s": 10117.7851,
+  "reference_files_released": 3,
+  "validation_actor_requests_after_stop": 0,
+  "final_original_96_seal_present": false,
+  "source_runs_reverified": 90,
+  "source_reviews_reverified": 13,
+  "historical_paid_wires_reverified": 1658,
+  "retrieval_and_generator_bytes_reverified": true,
+  "owned_listeners_after_finish": [],
+  "offline_regression_tests_passed": 12
+}
