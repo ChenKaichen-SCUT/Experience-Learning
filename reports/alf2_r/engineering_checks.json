@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-06T17:35:50.167360+00:00",
+  "old_ALF0_ALF1_ALF2_and_FD9_release_verify": true,
+  "prospective_tests": 8,
+  "legacy_regressions": {
+    "test_alf1.py": 16,
+    "test_alf2*.py": 14
+  },
+  "old_control_steps": 55,
+  "natural_source_runs": 90,
+  "source_confirmed": 3701,
+  "new_non_actor_generations_offline_verified": 34,
+  "independent_actor_replay_count": 72,
+  "offline_actor_rebuilt": 3090,
+  "full_ordered_return_and_menu": true,
+  "at_most_one_dispatch_per_actor_decision": true,
+  "all_process_configs_match": true,
+  "new_subjects_after_freeze_only": true,
+  "G_seal_before_first_L": true,
+  "balanced_inherited_seeds": true,
+  "private_game_paths_checked": 61,
+  "distinct_private_observations_checked": 448,
+  "preflight_alternative": "Standalone ALF0 public verification was executed with the repository environment. Its script requires sibling imports; the ALF1 verifier also invoked it successfully.",
+  "expected_same_hash": "D06 B/C share the entire wire and seed by design, with separate processes, dispatches and confirmed responses. Ledger counts physical calls."
+}

@@ -1,0 +1,102 @@
+{
+  "utc": "2026-12-06T16:57:51.788759+00:00",
+  "base": "82a51bc42271d5ec3c31638f2f2ee502d904f132",
+  "guide": "docs/alf2_r/ALFWORLD_ALF2_R_EVIDENCE_GROUNDED_EXPERIENCE_LEARNING_RECOVERY_GUIDE.md",
+  "total_diagnostic": 18,
+  "total_proposal": 16,
+  "candidate_draws_per_slot": 1,
+  "source_effects": "natural histories only",
+  "new_official_split": "train, ALF2 inherited, no Seen/Unseen",
+  "diagnostic_order": [
+    [
+      "D01",
+      "A"
+    ],
+    [
+      "D01",
+      "B"
+    ],
+    [
+      "D01",
+      "C"
+    ],
+    [
+      "D02",
+      "B"
+    ],
+    [
+      "D02",
+      "C"
+    ],
+    [
+      "D02",
+      "A"
+    ],
+    [
+      "D03",
+      "C"
+    ],
+    [
+      "D03",
+      "A"
+    ],
+    [
+      "D03",
+      "B"
+    ],
+    [
+      "D04",
+      "A"
+    ],
+    [
+      "D04",
+      "B"
+    ],
+    [
+      "D04",
+      "C"
+    ],
+    [
+      "D05",
+      "B"
+    ],
+    [
+      "D05",
+      "C"
+    ],
+    [
+      "D05",
+      "A"
+    ],
+    [
+      "D06",
+      "C"
+    ],
+    [
+      "D06",
+      "A"
+    ],
+    [
+      "D06",
+      "B"
+    ]
+  ],
+  "semantic_examiner": "Researcher with local receipt access; sees source outcomes and full preceding ordinary history, no holdout reset; may admit/reject unchanged fields only",
+  "code_score": "Arm A JSON answer codes independently of validity of supports; B/C unique enumerated Q rows. Unparsed counted separately.",
+  "eligibility": "L: at least one supported reusable rule from selected events from both outcomes; otherwise T only. G omitted only when no eligible general rule.",
+  "token_budget_per_asset": 600,
+  "T_only_exception": 1200,
+  "common_k_when_both_nonempty": true,
+  "planned_slots": 72,
+  "actions": 50,
+  "decisions": 50,
+  "core": "L-G and L-O, or T-O primarily and T-G exploratory",
+  "bootstrap_seed": 120602,
+  "bootstrap": 10000,
+  "probes": "Only L with eligible registered discordance, earliest source R3/S3 in distinct floors; use ALF2 paired probe seeds, <=6 local actions",
+  "all_calls_local": true,
+  "real_heldout_reset_before_assets": false,
+  "new_consolidation_calls": 0,
+  "model_judge_calls": 0,
+  "remote_cost_authorization": 0
+}

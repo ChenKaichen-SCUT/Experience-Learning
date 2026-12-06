@@ -1,0 +1,219 @@
+{
+  "G01": {
+    "admit": true,
+    "issues": [],
+    "reason": "当前看不到目标时可用 inventory 核对携带物，携带清单可以检查。直接使用仍依任务所需条件。",
+    "evidence_grade": "generic_hypothesis",
+    "guards_checked": [],
+    "generated_fields_changed": false
+  },
+  "G02": {
+    "admit": false,
+    "issues": [
+      "unsupported_interface"
+    ],
+    "reason": "原动作可加热，但没有可核验的解冻状态或解冻反馈，且混入未验证的加热设备。",
+    "evidence_grade": "unestablished",
+    "guards_checked": [],
+    "generated_fields_changed": false
+  },
+  "G03": {
+    "admit": false,
+    "issues": [
+      "unsupported_interface"
+    ],
+    "reason": "规则依赖冻融及易碎性判断；原文本接口没有供演员验证解冻和易碎状态的回包。",
+    "evidence_grade": "unestablished",
+    "guards_checked": [],
+    "generated_fields_changed": false
+  },
+  "G04": {
+    "admit": true,
+    "issues": [],
+    "reason": "未持有所需物体时观察所在位置，判断是否出现物体，属于原接口可执行的一般假说。空环境只能按当前可见范围理解。",
+    "evidence_grade": "generic_hypothesis",
+    "guards_checked": [],
+    "generated_fields_changed": false
+  },
+  "G05": {
+    "admit": true,
+    "issues": [],
+    "reason": "当前未见目标时可以检查已知容器，检查无结果后再考虑换地点。缺少搜索优先级可能产生额外操作。",
+    "evidence_grade": "generic_hypothesis",
+    "guards_checked": [],
+    "generated_fields_changed": false
+  },
+  "G06": {
+    "admit": false,
+    "issues": [
+      "unsupported_interface",
+      "duplicate_candidate"
+    ],
+    "reason": "四字段与 G03 完全相同，同样依赖未提供的冻融与易碎反馈。",
+    "evidence_grade": "unestablished",
+    "guards_checked": [],
+    "generated_fields_changed": false
+  },
+  "G07": {
+    "admit": false,
+    "issues": [
+      "unsupported_interface"
+    ],
+    "reason": "以容器向另一物体传热并观察熔化，原接口没有相应操作或可检验结果。",
+    "evidence_grade": "unestablished",
+    "guards_checked": [],
+    "generated_fields_changed": false
+  },
+  "G08": {
+    "admit": true,
+    "issues": [],
+    "reason": "未持有所需物体时可查看当前观察。关容器例外仅在过去观察足以知道位置时适用；与 G04 前两字段相同，检查和例外不同。",
+    "evidence_grade": "generic_hypothesis",
+    "guards_checked": [],
+    "generated_fields_changed": false
+  },
+  "B01": {
+    "admit": false,
+    "issues": [
+      "id_invalid",
+      "unsupported_difference",
+      "instance_specific"
+    ],
+    "reason": "选了七个事件。败侧确实交付了非目标，胜侧发现并交付了目标。原规则却要求放下非目标后检查是否已经交付目标，该结果没有得到支持。",
+    "evidence_grade": "D1_observed_only_not_admitted",
+    "guards_checked": [
+      "B02-r1",
+      "B07-r2",
+      "B26-r1",
+      "B28-r3",
+      "B29-r1"
+    ],
+    "generated_fields_changed": false
+  },
+  "B03": {
+    "admit": false,
+    "issues": [
+      "id_invalid",
+      "instance_specific"
+    ],
+    "reason": "两侧均有真记录，胜侧先取后放、败侧取物与交付被拒。选择七个事件，动作写死了本题物品与接收处的具体编号。保留这个有内容的差异，不能替模型泛化原句。",
+    "evidence_grade": "D1_observed_only_not_admitted",
+    "guards_checked": [
+      "B02-r1",
+      "B07-r2",
+      "B26-r1",
+      "B28-r3",
+      "B29-r1"
+    ],
+    "generated_fields_changed": false
+  },
+  "B04": {
+    "admit": false,
+    "issues": [
+      "id_invalid",
+      "wrong_side",
+      "instance_specific"
+    ],
+    "reason": "七个事件全来自同一次胜局。发现目标再取物的局部行为真实，但候选绑定单一物品和台面，未比较失败。",
+    "evidence_grade": "unestablished",
+    "guards_checked": [
+      "B02-r1",
+      "B07-r2",
+      "B26-r1",
+      "B28-r3",
+      "B29-r1"
+    ],
+    "generated_fields_changed": false
+  },
+  "B05": {
+    "admit": false,
+    "issues": [
+      "id_invalid",
+      "wrong_side",
+      "instance_specific"
+    ],
+    "reason": "十三个事件全来自胜局。到达后看到目标，对后续取物属于可见信息；不能据此解释失败侧怎样选择去向。例外指向本题目的地。",
+    "evidence_grade": "unestablished",
+    "guards_checked": [
+      "B02-r1",
+      "B07-r2",
+      "B26-r1",
+      "B28-r3",
+      "B29-r1"
+    ],
+    "generated_fields_changed": false
+  },
+  "B06": {
+    "admit": false,
+    "issues": [
+      "unsupported_difference",
+      "instance_specific",
+      "uncertain"
+    ],
+    "reason": "四个选中事件含胜败，但败侧仅为最后一次无效查看；胜侧止于到架子后看到两件物品。所选回执没有拿起物品或持物确认，也不能证明灯已亮就应跳过使用。条件在到达后可见。",
+    "evidence_grade": "unestablished",
+    "guards_checked": [
+      "B02-r1",
+      "B07-r2",
+      "B26-r1",
+      "B28-r3",
+      "B29-r1"
+    ],
+    "generated_fields_changed": false
+  },
+  "B08": {
+    "admit": false,
+    "issues": [
+      "wrong_side",
+      "unsupported_difference",
+      "instance_specific"
+    ],
+    "reason": "四个事件全来自胜局，最后一条仅是到达。没有选中使用灯具后的肯定回包，也没有失败对照；原句包含实例编号。",
+    "evidence_grade": "unestablished",
+    "guards_checked": [
+      "B02-r1",
+      "B07-r2",
+      "B26-r1",
+      "B28-r3",
+      "B29-r1"
+    ],
+    "generated_fields_changed": false
+  },
+  "B22": {
+    "admit": false,
+    "issues": [
+      "id_invalid",
+      "wrong_side",
+      "unsupported_difference",
+      "instance_specific"
+    ],
+    "reason": "七个事件均为一局胜利。目标取走后处理，交付在处理之后。候选要求目标仍在原位置，与处理时持物的可见历史不符。",
+    "evidence_grade": "unestablished",
+    "guards_checked": [
+      "B02-r1",
+      "B07-r2",
+      "B26-r1",
+      "B28-r3",
+      "B29-r1"
+    ],
+    "generated_fields_changed": false
+  },
+  "B27": {
+    "admit": false,
+    "issues": [
+      "id_invalid",
+      "wrong_side",
+      "instance_specific"
+    ],
+    "reason": "七个事件只来自同一次成功尝试。两件交付真实，但候选只指定了第一件、具体起点与目的地，未选中失败侧的重复观察。",
+    "evidence_grade": "unestablished",
+    "guards_checked": [
+      "B02-r1",
+      "B07-r2",
+      "B26-r1",
+      "B28-r3",
+      "B29-r1"
+    ],
+    "generated_fields_changed": false
+  }
+}

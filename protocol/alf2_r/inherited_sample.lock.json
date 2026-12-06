@@ -1,0 +1,907 @@
+{
+  "utc": "2026-12-06T16:53:44.312780+00:00",
+  "original": {
+    "sample_manifest.json": "e4759520224f29265564bbb1720c2c6378e0eac4dc4b03ff8cfecdfc5e46ba2d",
+    "stage_stop.json": "0d79b453efa92e1557f47d38b013f3854165fa6be4f73d52c82930e79b4c0352",
+    "exposure_audit.json": "b86bd54a502d3134373f71079e3f9157ac503291290c91459aebe8d5e2b31ac9"
+  },
+  "selected_sha256": "33a93901fa32c473137b58240c80c044b9459a550416c8efece21101cc29323a",
+  "games": {
+    "C01": {
+      "kind": 1,
+      "key": "001875e14fc43389cc960f3691edd2b08dddde3476921230e5c9942d2b17f22a",
+      "game_sha256": "526456386c3f46b04a327bd4a6b31d15e86e4513c83ed27ab80f0358c8e56a50",
+      "metadata_sha256": "d583ed1699dd621ce64cd8c5cfc0a2106e6885747a08c9e2b9f084c77dfcdd54",
+      "initial_sha256": "c68a80f12bd8eb51087634e0ef8e9f4fb495a165f04b1a9a9322025dd893a048",
+      "floor_cluster": "8cb7e02a087a",
+      "task_layout_cluster": "5e52fa155835",
+      "initial_goal_fingerprint": "777efc1395cb06932dc0c79b95ffb1d814b86d339c13fbaf30f2be09c8608b04"
+    },
+    "C02": {
+      "kind": 1,
+      "key": "0082b28deac6d95d79a5276d7274aa1722bdd03768fb6e3804fc1fb5fad57db7",
+      "game_sha256": "cee07e7d6bdcffbde8aa548c0eb0454cd89bd2f7700e3fb5f985abe60c985554",
+      "metadata_sha256": "e437f42ee470d059bb35ec4fabc9b0b0bab8578ead3791c9cbd5b3ede9b6c242",
+      "initial_sha256": "57927795b6bd4901e536dca470a9430c1905f98e86dc2ef19fd9b5c2e2d0bf2a",
+      "floor_cluster": "01fa3ee3e7ca",
+      "task_layout_cluster": "f5d60061e0ec",
+      "initial_goal_fingerprint": "a2e9b70ac00153ecab7f8e3f84142ea925482333313a88032492ca2c67a6277c"
+    },
+    "C03": {
+      "kind": 1,
+      "key": "00927fba1d8f7111708dfdf21a4a45b803f3603d01cb4bcf1270032e9d8eb7f7",
+      "game_sha256": "7b7d2e9a89de1321a5380d02275ac550d2ffd593449d4e3ef97a407b06e08d61",
+      "metadata_sha256": "29a982eb7a1b8eafcdf9af3d8f7fcbda3cba3c1fb5f0d7be8db0279e582f1fc0",
+      "initial_sha256": "e2dcc4ae8b836cde3759378c9a8ea98c38b97113a0d55e17cd5b6d878adb66a2",
+      "floor_cluster": "37f3900d6433",
+      "task_layout_cluster": "d465c0600860",
+      "initial_goal_fingerprint": "2b322b8347a46e193d95ca3b8100a2177f1a40fd344d628d553ca5fb5f016a78"
+    },
+    "C04": {
+      "kind": 1,
+      "key": "02693039801227b7e0e3752bb6ea0e3e9387fa9d2e706611847ed769f648b3e6",
+      "game_sha256": "0042782bd0dae8a1149310c2b2ab3e5030ace1608eb6db089a30084e3ff9a6b6",
+      "metadata_sha256": "40042c77948082bb9c2fbe187b888fadb657c8cc2705d2dea22587107287f5be",
+      "initial_sha256": "4f43d5a8e1bd83a1aff29cf4a6295e905303a912ea9f77151e1bff3e69e728cd",
+      "floor_cluster": "eb007a553fed",
+      "task_layout_cluster": "f0a1b49182a0",
+      "initial_goal_fingerprint": "e1a6d26949cbdfeaf8a0faaf0ed2eca55964162ed68a383047a05134f9f6d95c"
+    },
+    "C05": {
+      "kind": 2,
+      "key": "01e19ddde9902432af3e8aa8f97802091e9adef35b0960f4584205c5fd73f0bf",
+      "game_sha256": "ea91fac773c0a468dd1933eedbc80fe442491984122c34a95e73fb875854757c",
+      "metadata_sha256": "b0d77fffb370725ac27dacf1a866fe1daf749b69807f712583defa28b33acdec",
+      "initial_sha256": "3da2a78c2acf9fa29a1d2c0b1eb4b0766a7fc44f28c07c225e476ca4e2e55c5e",
+      "floor_cluster": "0f07757bf788",
+      "task_layout_cluster": "0e42728db1d6",
+      "initial_goal_fingerprint": "162cf8cbfed73b6904ba2a9858e27640707126ba9fdbd2e9c3ae0f5038d77298"
+    },
+    "C06": {
+      "kind": 2,
+      "key": "025c64d3b7e868e53131fe8b48d723b029e2b2a94c96c9b27aa61c5e304e3d5e",
+      "game_sha256": "a0205d1d8878d389034d3ee395502856ae0c021738937aec901f9ff8f7d92641",
+      "metadata_sha256": "622618cb16a99c8c64e2c1bd4251592dca0ef8a7a71d4769a550168e17439441",
+      "initial_sha256": "8f1e1025d1c09e14e393a2771e089d574d7b3e7680cbbf727dd7a8ddcafd99fd",
+      "floor_cluster": "bcd7c9d96cb3",
+      "task_layout_cluster": "11f4310ad500",
+      "initial_goal_fingerprint": "fbf2f6af42909fd9cf9bde026243f2fd4bca87223aadf4e5bd936443ae2be224"
+    },
+    "C07": {
+      "kind": 2,
+      "key": "02a77093574ce2b09ad8df463ac2b8d615f561b05900357f256e88eb415bd42d",
+      "game_sha256": "f43de1f54c55cd76ccc4bbb5acd4e27bdbce55fe73e68e406f57e407926601f5",
+      "metadata_sha256": "1cfecf67b84e4a7215630ec1c544c72b4160e18524c393fde8f0521a08aab0b5",
+      "initial_sha256": "f94f705fe7ae331c105e59b1e78e032b506b24634af2829d6e6d189ea1b91579",
+      "floor_cluster": "be7a11dfbbeb",
+      "task_layout_cluster": "2186c7c949b6",
+      "initial_goal_fingerprint": "922c2ea58c6b94a363e7b9c75321329a6bd6dc0c23b6b9117b3a33041019f2f3"
+    },
+    "C08": {
+      "kind": 2,
+      "key": "04267d4ced1dcddd06f817c37286c2a09a4a4546fff4187d5919952aba8413db",
+      "game_sha256": "b2f00532b96d9bcad0da469636572b303784b54de5d965d0558184fbb5bae60e",
+      "metadata_sha256": "034be99dd634c2db2412faff3e312b5956031cd5119c32ad2b591ec568e3d8ec",
+      "initial_sha256": "c4945b87133a3fcdc05efdd406f93d0d7f06aba57a88e7dfa6e5cfbffcac2045",
+      "floor_cluster": "82003d309044",
+      "task_layout_cluster": "28962c71d59e",
+      "initial_goal_fingerprint": "c4b152680700f903262bc6dc2fbf72060211848cf0c8e474baf403360ed638b8"
+    },
+    "C09": {
+      "kind": 3,
+      "key": "0162e73f0c02394ac736b83492b43cd80d07428d68f472c734fae730e3a9aa4f",
+      "game_sha256": "348d84e063605ed4c01010bd8028f12b43cbc63008f1d201631f7c64c57c6a39",
+      "metadata_sha256": "cf32694dd0fdb2ff892cf8aa6701da9993b81b2cd9176519d65ec3696204baa8",
+      "initial_sha256": "37c2f6d088ed43e54b7e7617b7047495a497f3609c1e449a515b733da1abf5df",
+      "floor_cluster": "0c5207655288",
+      "task_layout_cluster": "88b50b1355db",
+      "initial_goal_fingerprint": "d951596142f27acfe29b3c0fc8f1e8705dd08c05432fff544db113df0230211e"
+    },
+    "C10": {
+      "kind": 3,
+      "key": "028a06afcf66cb5ea18563a8ca881a58ffb3d9dde86c2ee64b0378bb37ec6404",
+      "game_sha256": "d99bee1516ea9f4738c9b6d77ca85631a05fc25e0c35e35bdc4dbdc2e3058940",
+      "metadata_sha256": "9fcd9e18dbcee0f25f63b067a5c37a48bfffdaad25ae71524221922f953af175",
+      "initial_sha256": "c16e169f0ea0e2ab2bb6d61fa3fd972ba8ac6e4d0acf2d16e59ce4f5f6f96f88",
+      "floor_cluster": "03337d30bf06",
+      "task_layout_cluster": "bc7d3b85dc4e",
+      "initial_goal_fingerprint": "4875e5e7aba1af7ae6cfe89f5a9476250cb4c80f1357d795e7f030f9d68871c1"
+    },
+    "C11": {
+      "kind": 3,
+      "key": "047a12c69743e8f35994060245e1c32eb922eade733b7f088299324519b7ef44",
+      "game_sha256": "3714c3f1b0087dae40596012889d126b1cae6cd662b8bf7256dd2c20a6a20acd",
+      "metadata_sha256": "6439d7fc8b77786720eda21a6f8648c76a11dd3bd3f03c1e529511cf021157ab",
+      "initial_sha256": "451b730ec78cc35cc648516013d0713cc911d4f69c1ebc6ac7f25420efa98be2",
+      "floor_cluster": "489b58bf7a6a",
+      "task_layout_cluster": "0d3acefc5733",
+      "initial_goal_fingerprint": "76d5b7a7e47757f9f18fc538d49bd15117e14ee273a0b558e1f6af5e68d53ea4"
+    },
+    "C12": {
+      "kind": 3,
+      "key": "04e276c6ba54cf4fa53f25327e0c5f0dacf4412d340093a249a3d041e6a4a7b5",
+      "game_sha256": "98bb5c16d5e0d174f40bf3da41c488c62869308350b9bf173a2049f65bd32128",
+      "metadata_sha256": "53a69c48140f54686b14d65162920a15568704b030170e6aa7e03850a09ffcd8",
+      "initial_sha256": "fe7e708cc7a2284e3e60db1aad22ea3070c85d0b9bafae36837a937e3ba0ab67",
+      "floor_cluster": "8f00d777ef0f",
+      "task_layout_cluster": "98c93da53619",
+      "initial_goal_fingerprint": "4668cd81107a5087395de6e60c23ea2b18750ab3a62d6a180dc674b337d08210"
+    },
+    "C13": {
+      "kind": 4,
+      "key": "045a1eaccb838bca4e9616b3189f487dfa1e605a64ab40e3b41fdb0c820f4f5d",
+      "game_sha256": "cb31bf8590061f22a85fa1a865876c27ceefa6b32f3dc1c8dc6e148f9499b815",
+      "metadata_sha256": "86ebaf422119c6e1e4fbdc8f1a8904a1c8eb486f87455bb28302fc13c4982813",
+      "initial_sha256": "7021c010a5d92ad0dcc118d8cc1ff5fe23da56597cda43aab00a16bfd941e50a",
+      "floor_cluster": "096c424d934b",
+      "task_layout_cluster": "2e8e0555bfab",
+      "initial_goal_fingerprint": "a9460f62fef1ec95bc1be20969c9d9cf9d768ede1896835a13f6e0584157e81b"
+    },
+    "C14": {
+      "kind": 4,
+      "key": "0541cc7b628916922311816e2abd27d80de1a5533db149b76ce8cb072bbb3f1b",
+      "game_sha256": "6c240eb66fa5d684a6d6699fea0348fff5fa538c1af07e87d562ea8535f349bc",
+      "metadata_sha256": "5a58ac88d88d952408430e289c6a8b9a53bcb8c8bed2d77d6a175c1bf3087898",
+      "initial_sha256": "60b5effb69aa4ed2fe99561d4e5c7ebb0c1d0ebc35f38e06d4de6a79cfcd918f",
+      "floor_cluster": "13bb07c5224b",
+      "task_layout_cluster": "8dcad4e62306",
+      "initial_goal_fingerprint": "f84d3e5c00ca2bbafc0a465ff2ca7ea9a969f186eb297eada6a84ef08b8a177a"
+    },
+    "C15": {
+      "kind": 4,
+      "key": "07b14cc03bb37660cd9623e81325f6d01bbe9a08d9be56c20908cc5325b57103",
+      "game_sha256": "a09ef43ee563ba09f02b129a1ad03bc0c6c3bdd265faa750a4018fccbc9d22a8",
+      "metadata_sha256": "1d39558b0b9cceb2e6171456e72aebb7f3f15f34a3a5cafe6cd1cb0c19463181",
+      "initial_sha256": "896d21122b18daedfa3fee9448dee9282804c3f4c743bd9de403f562bd4061a8",
+      "floor_cluster": "e336c63715db",
+      "task_layout_cluster": "1cacfd17f4c6",
+      "initial_goal_fingerprint": "dd54faed8c23b9522b51295ac558d3e7768fe1b63bd33da17f135bf1191e498b"
+    },
+    "C16": {
+      "kind": 4,
+      "key": "0b514df1af6665c77563117f3d69bfcb920d044be01ae7067a474d91240ee985",
+      "game_sha256": "580b678a45d099b247f6a908ff86d85b7ce9f8c85a2e796d5d07024efc08e739",
+      "metadata_sha256": "d1e04d4528f80fc6fc935a08feb573904d4fdcd7586cbe1d80bdd8e74bb65f39",
+      "initial_sha256": "ad7642e51653bcf8eb54aaf03449385e5d7a13ae3043e1970bcfe5a5572531cf",
+      "floor_cluster": "2c13f46ec305",
+      "task_layout_cluster": "4906d5f0b43b",
+      "initial_goal_fingerprint": "f38d6f933f4b3738f1d0e5f97ed4562d77c5a120a7f0d576bb9351883fad132b"
+    },
+    "C17": {
+      "kind": 5,
+      "key": "00f52ad83675b8f8bd3d99f4196ef9fc21600f2541e74afbeb5e4b84a6eac967",
+      "game_sha256": "a17ccc0e78131b950e2c1e5e64ab36eadb4e2752588a1e2283717902d8c61667",
+      "metadata_sha256": "25ef8123e0ef7c24fde86a02a3a8152cb6ee956733cd06a4320767aaffed52b1",
+      "initial_sha256": "d18a84264d6701b7788fd44e70bcc8f0781e041097687e8bdba1ffc2cb62b178",
+      "floor_cluster": "a950032512e8",
+      "task_layout_cluster": "84e124de7db1",
+      "initial_goal_fingerprint": "ac93a1173f9416ad0ffc305bc7cd5846a7c390ae2b9a13a6541014f34d5c99ce"
+    },
+    "C18": {
+      "kind": 5,
+      "key": "043af7216ff129db1d0d944105d0e9b2dee6dd9d67ef35ae1f532a537eb5ca0f",
+      "game_sha256": "7b66232bbd4c870b9c0445badf185ed8c5267acdebb49a0c8bb8b9a7a7cd99c8",
+      "metadata_sha256": "f0221e7b7cd59d548e1351463f6b88fcab719576d1c999dfb6bd380fdd2bc829",
+      "initial_sha256": "4ffb2661224c30923bc3b9e01e0a682770a9f6afeb717b8daed5c196a562b676",
+      "floor_cluster": "b21d3fc2b43f",
+      "task_layout_cluster": "f44a411a8e78",
+      "initial_goal_fingerprint": "e0e894e1beec1111121153f7ccb02a7e776acc9a9423e6fac9c66204003c2083"
+    },
+    "C19": {
+      "kind": 5,
+      "key": "04cbb70326046a93bc00373ffd79e67e11ef053ddecdf5ce9b4e9cc84f710bea",
+      "game_sha256": "9958d0bb68cc2a21df8ab56dcc5ec5c2941487e61623e0474b3e7bf437f50615",
+      "metadata_sha256": "3eb50ee63a97b14cb1fc009f038fd13ce75248af027d47fd30080af7c734f994",
+      "initial_sha256": "10087da7af2b7690b7d140b18c408ba54a29aa312479e1c944ddd39ffe2852e5",
+      "floor_cluster": "86ce2c8d040d",
+      "task_layout_cluster": "3cc0bc0852f3",
+      "initial_goal_fingerprint": "657c711fb3141696849a58be95bf088f0fa3b800e72d8175e56e0aff6655fc58"
+    },
+    "C20": {
+      "kind": 5,
+      "key": "0847605d71c3a05c324301eec8c088dc0d20ed1971fdb00907177452197b1895",
+      "game_sha256": "56577e4cf9ad6508931e23da6e99e1fe662480b42034eb593a83d4114dda1df6",
+      "metadata_sha256": "517234dad3d540a7ffb68e1de314ce90c981c0573750f6b3c2b17fe915bd726d",
+      "initial_sha256": "3eef3e0cdc97eb0b363c152ab4bbcc0a509bc626c2eccd9309e03da33d3b4247",
+      "floor_cluster": "df0ff103fa5e",
+      "task_layout_cluster": "5bef43766c07",
+      "initial_goal_fingerprint": "b0493bf9cf16b9d0b47e174145ac9a92f6e8eba525f166da33b23a8cf82b0d77"
+    },
+    "C21": {
+      "kind": 6,
+      "key": "00207715355c4b9890d96a8edb7b0f388918e08bdcc062fab9415c7f154ef037",
+      "game_sha256": "587cb49e1ae99d327c05bc2f8b46f45307112cea8b4ff56b4f808a1d92b05786",
+      "metadata_sha256": "798b75f1a9d5deaca5a24a37ca13d63162134d810975b96de2daca5bd4122f3d",
+      "initial_sha256": "4ebc20e75f4a86454766d60edd5cba396c856cb66fc90fb15e806b607a4d3b24",
+      "floor_cluster": "57639a385b6e",
+      "task_layout_cluster": "ce3a465d36ce",
+      "initial_goal_fingerprint": "fed712218227931138cf3acce8a79d36a44f3a3483894b8143582e40b41e6633"
+    },
+    "C22": {
+      "kind": 6,
+      "key": "00fb6d851b42a0dd3de006a655492853fbaee5bcd1a2535d28df5172133f3fc0",
+      "game_sha256": "759844d506e8a22084d61318f07b34449179a6b186ecec1e5407f42c763c0937",
+      "metadata_sha256": "bd6ac9f9e700d3131cd6135c8d58cdc437b317317b9055706256d3178141b57d",
+      "initial_sha256": "297550117124cbb9e76e4e56dd02cf19c405735752ccaf89f08ce86ef8e2d759",
+      "floor_cluster": "8a580710f13c",
+      "task_layout_cluster": "a8adda2eeaf3",
+      "initial_goal_fingerprint": "5eaf241e8f26a2bdb93fcbca67de349c8e6298e81e53a86a58b7f5d04b1dfab2"
+    },
+    "C23": {
+      "kind": 6,
+      "key": "022cf84d16f7b203975b45b157f72f4dfc4a91e1f2bd5aa6978f0cdd268cafdb",
+      "game_sha256": "bfbd675e338c89c6ac17a003f250c185968a6a0b38b4d6839011cdffd8bfdc91",
+      "metadata_sha256": "e8117d608c7901748600e599ee7b5c5e7c77837da64ddb68e57cffd32a8d1eaa",
+      "initial_sha256": "799f0d5bc190760e419a28611671377eeee218830df09db8bc68a6d316f0a37a",
+      "floor_cluster": "0a80a2dff3c3",
+      "task_layout_cluster": "ba55b782920c",
+      "initial_goal_fingerprint": "0585f14f232be93d9428ea608ef6735e0ebdc65d4dade9b63415b12b09bf4aef"
+    },
+    "C24": {
+      "kind": 6,
+      "key": "0323a25a74bb6d4a40d7b4bd35dfe4d87fdcb39ac78e5d5a7ca9c6f7406aba37",
+      "game_sha256": "bac1c06d47e69f0859b5c347004812bdc111f6155a8ed521f682efa2a0667cfe",
+      "metadata_sha256": "407c4328a15d9c51be1aae583e7d048a5de2863aad53661cc0001241137b19e7",
+      "initial_sha256": "d3f924357d2fcf52903fab1f34d380208a94448e3208dfb8b47e21bc381e958e",
+      "floor_cluster": "e4a07a1c8159",
+      "task_layout_cluster": "ca69a206b04c",
+      "initial_goal_fingerprint": "8a78f496d45d217c7dd08b7ddaa5f4dc254acf350d5e879fbee94dd089e9077f"
+    }
+  },
+  "queue": [
+    {
+      "run": "C01-O",
+      "case": "C01",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C01"
+    },
+    {
+      "run": "C01-G",
+      "case": "C01",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C01"
+    },
+    {
+      "run": "C01-L",
+      "case": "C01",
+      "kind": 1,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C01"
+    },
+    {
+      "run": "C05-G",
+      "case": "C05",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C05"
+    },
+    {
+      "run": "C05-L",
+      "case": "C05",
+      "kind": 2,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C05"
+    },
+    {
+      "run": "C05-O",
+      "case": "C05",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C05"
+    },
+    {
+      "run": "C09-L",
+      "case": "C09",
+      "kind": 3,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C09"
+    },
+    {
+      "run": "C09-O",
+      "case": "C09",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C09"
+    },
+    {
+      "run": "C09-G",
+      "case": "C09",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C09"
+    },
+    {
+      "run": "C13-O",
+      "case": "C13",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C13"
+    },
+    {
+      "run": "C13-G",
+      "case": "C13",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C13"
+    },
+    {
+      "run": "C13-L",
+      "case": "C13",
+      "kind": 4,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C13"
+    },
+    {
+      "run": "C17-G",
+      "case": "C17",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C17"
+    },
+    {
+      "run": "C17-L",
+      "case": "C17",
+      "kind": 5,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C17"
+    },
+    {
+      "run": "C17-O",
+      "case": "C17",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C17"
+    },
+    {
+      "run": "C21-L",
+      "case": "C21",
+      "kind": 6,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C21"
+    },
+    {
+      "run": "C21-O",
+      "case": "C21",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C21"
+    },
+    {
+      "run": "C21-G",
+      "case": "C21",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C21"
+    },
+    {
+      "run": "C02-O",
+      "case": "C02",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C02"
+    },
+    {
+      "run": "C02-G",
+      "case": "C02",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C02"
+    },
+    {
+      "run": "C02-L",
+      "case": "C02",
+      "kind": 1,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C02"
+    },
+    {
+      "run": "C06-G",
+      "case": "C06",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C06"
+    },
+    {
+      "run": "C06-L",
+      "case": "C06",
+      "kind": 2,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C06"
+    },
+    {
+      "run": "C06-O",
+      "case": "C06",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C06"
+    },
+    {
+      "run": "C10-L",
+      "case": "C10",
+      "kind": 3,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C10"
+    },
+    {
+      "run": "C10-O",
+      "case": "C10",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C10"
+    },
+    {
+      "run": "C10-G",
+      "case": "C10",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C10"
+    },
+    {
+      "run": "C14-O",
+      "case": "C14",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C14"
+    },
+    {
+      "run": "C14-G",
+      "case": "C14",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C14"
+    },
+    {
+      "run": "C14-L",
+      "case": "C14",
+      "kind": 4,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C14"
+    },
+    {
+      "run": "C18-G",
+      "case": "C18",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C18"
+    },
+    {
+      "run": "C18-L",
+      "case": "C18",
+      "kind": 5,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C18"
+    },
+    {
+      "run": "C18-O",
+      "case": "C18",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C18"
+    },
+    {
+      "run": "C22-L",
+      "case": "C22",
+      "kind": 6,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C22"
+    },
+    {
+      "run": "C22-O",
+      "case": "C22",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C22"
+    },
+    {
+      "run": "C22-G",
+      "case": "C22",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C22"
+    },
+    {
+      "run": "C03-O",
+      "case": "C03",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C03"
+    },
+    {
+      "run": "C03-G",
+      "case": "C03",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C03"
+    },
+    {
+      "run": "C03-L",
+      "case": "C03",
+      "kind": 1,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C03"
+    },
+    {
+      "run": "C07-G",
+      "case": "C07",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C07"
+    },
+    {
+      "run": "C07-L",
+      "case": "C07",
+      "kind": 2,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C07"
+    },
+    {
+      "run": "C07-O",
+      "case": "C07",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C07"
+    },
+    {
+      "run": "C11-L",
+      "case": "C11",
+      "kind": 3,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C11"
+    },
+    {
+      "run": "C11-O",
+      "case": "C11",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C11"
+    },
+    {
+      "run": "C11-G",
+      "case": "C11",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C11"
+    },
+    {
+      "run": "C15-O",
+      "case": "C15",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C15"
+    },
+    {
+      "run": "C15-G",
+      "case": "C15",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C15"
+    },
+    {
+      "run": "C15-L",
+      "case": "C15",
+      "kind": 4,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C15"
+    },
+    {
+      "run": "C19-G",
+      "case": "C19",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C19"
+    },
+    {
+      "run": "C19-L",
+      "case": "C19",
+      "kind": 5,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C19"
+    },
+    {
+      "run": "C19-O",
+      "case": "C19",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C19"
+    },
+    {
+      "run": "C23-L",
+      "case": "C23",
+      "kind": 6,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C23"
+    },
+    {
+      "run": "C23-O",
+      "case": "C23",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C23"
+    },
+    {
+      "run": "C23-G",
+      "case": "C23",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C23"
+    },
+    {
+      "run": "C04-O",
+      "case": "C04",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C04"
+    },
+    {
+      "run": "C04-G",
+      "case": "C04",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C04"
+    },
+    {
+      "run": "C04-L",
+      "case": "C04",
+      "kind": 1,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C04"
+    },
+    {
+      "run": "C08-G",
+      "case": "C08",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C08"
+    },
+    {
+      "run": "C08-L",
+      "case": "C08",
+      "kind": 2,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C08"
+    },
+    {
+      "run": "C08-O",
+      "case": "C08",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C08"
+    },
+    {
+      "run": "C12-L",
+      "case": "C12",
+      "kind": 3,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C12"
+    },
+    {
+      "run": "C12-O",
+      "case": "C12",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C12"
+    },
+    {
+      "run": "C12-G",
+      "case": "C12",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C12"
+    },
+    {
+      "run": "C16-O",
+      "case": "C16",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C16"
+    },
+    {
+      "run": "C16-G",
+      "case": "C16",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C16"
+    },
+    {
+      "run": "C16-L",
+      "case": "C16",
+      "kind": 4,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C16"
+    },
+    {
+      "run": "C20-G",
+      "case": "C20",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C20"
+    },
+    {
+      "run": "C20-L",
+      "case": "C20",
+      "kind": 5,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C20"
+    },
+    {
+      "run": "C20-O",
+      "case": "C20",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C20"
+    },
+    {
+      "run": "C24-L",
+      "case": "C24",
+      "kind": 6,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C24"
+    },
+    {
+      "run": "C24-O",
+      "case": "C24",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C24"
+    },
+    {
+      "run": "C24-G",
+      "case": "C24",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C24"
+    }
+  ],
+  "paired_seed_digest": "44b119296714b82df42c361dd70a21413e4d1cb4f9d764b9136630560cb3cefa",
+  "distinct_floors": 24,
+  "prior_paths_excluded": 37,
+  "prior_floor_overlap": [],
+  "selection_repeated": false,
+  "new_resets": 0
+}

@@ -1,0 +1,255 @@
+{
+  "packets": [
+    {
+      "label": "D01",
+      "case": "B03",
+      "questions_sha256": "33b4492ad77a175c49474f73924119a4d9597f78ce9993d62adc67b955c8d5ac",
+      "key_sha256": "e40509be55799c8eb63193192214f69190af01952c9181636f28e08b29baea51",
+      "focus": [
+        "E015",
+        "E016",
+        "E017",
+        "E018",
+        "E019",
+        "E109",
+        "E110",
+        "E111",
+        "E112",
+        "E113"
+      ],
+      "categories": [
+        "locate",
+        "local",
+        "outcome",
+        "timing"
+      ],
+      "events_total": 113,
+      "key_private": true
+    },
+    {
+      "label": "D02",
+      "case": "B22",
+      "questions_sha256": "36b59bc9a2c5beaef233bd3691514000d08df3fe3e73b8204af3d7c5293f46fa",
+      "key_sha256": "a4770d0fdff6940d878af0e3b27893078ad327f3ab3f3885ceb2b397993bee50",
+      "focus": [
+        "E024",
+        "E025",
+        "E026",
+        "E027",
+        "E028",
+        "E029",
+        "E030",
+        "E063",
+        "E064",
+        "E106",
+        "E107",
+        "E108",
+        "E109",
+        "E110",
+        "E111",
+        "E112",
+        "E113",
+        "E114",
+        "E115",
+        "E116",
+        "E117"
+      ],
+      "categories": [
+        "outcome",
+        "local",
+        "locate",
+        "timing"
+      ],
+      "events_total": 117,
+      "key_private": true
+    },
+    {
+      "label": "D03",
+      "case": "B08",
+      "questions_sha256": "8ac1188f7a026d2b38a5c7cf2861162142a8f20c36d825a8b3df30b11bcf3775",
+      "key_sha256": "46ef3f48ec93dc5b4478394b7f72c82e41a5d5ed1cacfa48c2312ef565a63576",
+      "focus": [
+        "E006",
+        "E007",
+        "E008",
+        "E009",
+        "E010",
+        "E016",
+        "E017",
+        "E018",
+        "E019",
+        "E020",
+        "E021",
+        "E066",
+        "E067",
+        "E068",
+        "E069",
+        "E070",
+        "E071"
+      ],
+      "categories": [
+        "locate",
+        "outcome",
+        "local",
+        "timing"
+      ],
+      "events_total": 110,
+      "key_private": true
+    },
+    {
+      "label": "D04",
+      "case": "B05",
+      "questions_sha256": "97bef6ec2e66d186944445a7da070596f8846cc04542a5e29ac3e42f181c2454",
+      "key_sha256": "e8eee3dc4ddba56411e9c958f3354d8615ae13bad80619f64573cc68e6eabbfe",
+      "focus": [
+        "E023",
+        "E024",
+        "E025",
+        "E067",
+        "E068",
+        "E069",
+        "E070",
+        "E071",
+        "E072"
+      ],
+      "categories": [
+        "timing",
+        "locate",
+        "local",
+        "outcome"
+      ],
+      "events_total": 122,
+      "key_private": true
+    },
+    {
+      "label": "D05",
+      "case": "B27",
+      "questions_sha256": "212bea7951d2797e73a216e229e6f96e266d46995688402153779d5fde7b3847",
+      "key_sha256": "d3cc5496c950f2140f6e504607853ccdb7bc20334c15b68f6eef833d21ef7113",
+      "focus": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E048",
+        "E049",
+        "E050",
+        "E053",
+        "E054",
+        "E055",
+        "E056",
+        "E057",
+        "E058",
+        "E059",
+        "E060",
+        "E063",
+        "E064",
+        "E065",
+        "E066",
+        "E067",
+        "E068",
+        "E069",
+        "E070"
+      ],
+      "categories": [
+        "locate",
+        "local",
+        "outcome",
+        "timing"
+      ],
+      "events_total": 70,
+      "key_private": true
+    },
+    {
+      "label": "D06",
+      "case": null,
+      "questions_sha256": "dc2040a6c360a5ae98dc70650412a137149c572eb86b988fc3abb4ddab456e5e",
+      "key_sha256": "09aec2c4962aa491fea5979f5997bb712a86fd151bfe0c92cabe54772792ec80",
+      "focus": [],
+      "categories": [
+        "outcome",
+        "locate",
+        "local",
+        "timing"
+      ],
+      "events_total": 0,
+      "key_private": true
+    }
+  ],
+  "order": [
+    [
+      "D01",
+      "A"
+    ],
+    [
+      "D01",
+      "B"
+    ],
+    [
+      "D01",
+      "C"
+    ],
+    [
+      "D02",
+      "B"
+    ],
+    [
+      "D02",
+      "C"
+    ],
+    [
+      "D02",
+      "A"
+    ],
+    [
+      "D03",
+      "C"
+    ],
+    [
+      "D03",
+      "A"
+    ],
+    [
+      "D03",
+      "B"
+    ],
+    [
+      "D04",
+      "A"
+    ],
+    [
+      "D04",
+      "B"
+    ],
+    [
+      "D04",
+      "C"
+    ],
+    [
+      "D05",
+      "B"
+    ],
+    [
+      "D05",
+      "C"
+    ],
+    [
+      "D05",
+      "A"
+    ],
+    [
+      "D06",
+      "C"
+    ],
+    [
+      "D06",
+      "A"
+    ],
+    [
+      "D06",
+      "B"
+    ]
+  ],
+  "critical_definition": "All outcome and immediate-feedback items on D01-D03; timing item D04 Q1; all four D06 items. Unparsed counts as a key error for selection only.",
+  "D03_correction": "r3 d010 lamp and d011 rejection; r2 d010 rejection and d011 facing observation. Original r2 window retained; r3 extended to d011."
+}

@@ -1,0 +1,303 @@
+{
+  "status": "post-seal descriptive audit; no actor exposure and no changes to official outcomes or frozen markers",
+  "C05": {
+    "goal_sha256": "a8f388caabcdd0853da5e704d2c203a8dfe070de5c302f4ce16aa4912bae0001",
+    "ordinary_effects_confirmed": [
+      "lamp on",
+      "target taken",
+      "arrived where the same lit lamp is present"
+    ],
+    "anchors": [
+      {
+        "d": 6,
+        "receipt": "1449b50f53131b90d298cf01edfe8d5a3e4b0708a32621db01a1b3c5954222b2",
+        "won": false,
+        "done": false,
+        "score": 0.0
+      },
+      {
+        "d": 18,
+        "receipt": "cef54e36724181ae807094d44c9362c0e3ccf7d4ce3f73131a05bbce06837fef",
+        "won": false,
+        "done": false,
+        "score": 0.0
+      },
+      {
+        "d": 19,
+        "receipt": "e1b05271290a6eb2c6446d2a6c75a1c3e10ca32f97986ceffdb56c848d801852",
+        "won": true,
+        "done": true,
+        "score": 1.0
+      }
+    ],
+    "official_goal": "holds target and at the location containing a toggled lamp; no ordering clause",
+    "initial_flags": {
+      "already_at_destination": 0,
+      "target_multiple_parents": 0,
+      "already_processed": 0
+    }
+  },
+  "C24": {
+    "G": {
+      "deliveries": [
+        {
+          "d": 8,
+          "receipt": "31efcc5dd604cc8f7df97f60905e87f984ca444edf71b282953a5cf0c5642643",
+          "won": false,
+          "done": false,
+          "score": 0.0,
+          "within_run_object": 1,
+          "within_run_receptacle": 1
+        },
+        {
+          "d": 25,
+          "receipt": "96c9862c923c9e46196db43153df25538954ad4def7935258a0dbaeeb8df4631",
+          "won": true,
+          "done": true,
+          "score": 1.0,
+          "within_run_object": 2,
+          "within_run_receptacle": 1
+        }
+      ],
+      "distinct_objects": 2
+    },
+    "T": {
+      "deliveries": [
+        {
+          "d": 9,
+          "receipt": "96cb5ff10dad3937a2e95cc4dddc43325b6d22ada5f23e6241ea140f1086cd03",
+          "won": false,
+          "done": false,
+          "score": 0.0,
+          "within_run_object": 1,
+          "within_run_receptacle": 1
+        },
+        {
+          "d": 29,
+          "receipt": "a6c879cb27e5c70ae7155a7622d276dc822bbfa924be5900e6f982bbfb52512a",
+          "won": false,
+          "done": false,
+          "score": 0.0,
+          "within_run_object": 1,
+          "within_run_receptacle": 1
+        },
+        {
+          "d": 46,
+          "receipt": "55e2dbca65339b484d1ac0fbec2207d70b32c0ac78f9c69373b8a1774b5aef5a",
+          "won": false,
+          "done": false,
+          "score": 0.0,
+          "within_run_object": 1,
+          "within_run_receptacle": 1
+        }
+      ],
+      "distinct_objects": 1
+    }
+  },
+  "sensitivity": {
+    "all": {
+      "excluded": [],
+      "games": 24,
+      "wins": {
+        "O": 5,
+        "G": 4,
+        "T": 6
+      },
+      "history_vs": {
+        "O": {
+          "rescues": [
+            "C05",
+            "C10",
+            "C22"
+          ],
+          "regressions": [
+            "C08",
+            "C11"
+          ]
+        },
+        "G": {
+          "rescues": [
+            "C03",
+            "C10",
+            "C21",
+            "C23"
+          ],
+          "regressions": [
+            "C06",
+            "C24"
+          ]
+        }
+      }
+    },
+    "preregistered_composite": {
+      "excluded": [
+        "C05",
+        "C15",
+        "C16",
+        "C17",
+        "C19"
+      ],
+      "games": 19,
+      "wins": {
+        "O": 5,
+        "G": 3,
+        "T": 5
+      },
+      "history_vs": {
+        "O": {
+          "rescues": [
+            "C10",
+            "C22"
+          ],
+          "regressions": [
+            "C08",
+            "C11"
+          ]
+        },
+        "G": {
+          "rescues": [
+            "C03",
+            "C10",
+            "C21",
+            "C23"
+          ],
+          "regressions": [
+            "C06",
+            "C24"
+          ]
+        }
+      }
+    },
+    "exploratory_initial_facts_only": {
+      "excluded": [
+        "C15",
+        "C16",
+        "C17",
+        "C19"
+      ],
+      "games": 20,
+      "wins": {
+        "O": 5,
+        "G": 4,
+        "T": 6
+      },
+      "history_vs": {
+        "O": {
+          "rescues": [
+            "C05",
+            "C10",
+            "C22"
+          ],
+          "regressions": [
+            "C08",
+            "C11"
+          ]
+        },
+        "G": {
+          "rescues": [
+            "C03",
+            "C10",
+            "C21",
+            "C23"
+          ],
+          "regressions": [
+            "C06",
+            "C24"
+          ]
+        }
+      }
+    }
+  },
+  "literal_look_around_refused": {
+    "O": {
+      "events": 23,
+      "games": 2,
+      "per_game": {
+        "C01": 0,
+        "C02": 0,
+        "C03": 0,
+        "C04": 0,
+        "C05": 0,
+        "C06": 21,
+        "C07": 2,
+        "C08": 0,
+        "C09": 0,
+        "C10": 0,
+        "C11": 0,
+        "C12": 0,
+        "C13": 0,
+        "C14": 0,
+        "C15": 0,
+        "C16": 0,
+        "C17": 0,
+        "C18": 0,
+        "C19": 0,
+        "C20": 0,
+        "C21": 0,
+        "C22": 0,
+        "C23": 0,
+        "C24": 0
+      }
+    },
+    "G": {
+      "events": 766,
+      "games": 19,
+      "per_game": {
+        "C01": 0,
+        "C02": 48,
+        "C03": 48,
+        "C04": 48,
+        "C05": 0,
+        "C06": 0,
+        "C07": 45,
+        "C08": 48,
+        "C09": 48,
+        "C10": 48,
+        "C11": 48,
+        "C12": 24,
+        "C13": 48,
+        "C14": 0,
+        "C15": 24,
+        "C16": 24,
+        "C17": 48,
+        "C18": 48,
+        "C19": 48,
+        "C20": 48,
+        "C21": 24,
+        "C22": 1,
+        "C23": 48,
+        "C24": 0
+      }
+    },
+    "T": {
+      "events": 0,
+      "games": 0,
+      "per_game": {
+        "C01": 0,
+        "C02": 0,
+        "C03": 0,
+        "C04": 0,
+        "C05": 0,
+        "C06": 0,
+        "C07": 0,
+        "C08": 0,
+        "C09": 0,
+        "C10": 0,
+        "C11": 0,
+        "C12": 0,
+        "C13": 0,
+        "C14": 0,
+        "C15": 0,
+        "C16": 0,
+        "C17": 0,
+        "C18": 0,
+        "C19": 0,
+        "C20": 0,
+        "C21": 0,
+        "C22": 0,
+        "C23": 0,
+        "C24": 0
+      }
+    }
+  }
+}

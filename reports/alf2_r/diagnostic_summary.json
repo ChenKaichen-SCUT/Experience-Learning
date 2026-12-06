@@ -1,0 +1,72 @@
+{
+  "arms": {
+    "A": {
+      "correct": 15,
+      "unparsed": 4,
+      "structures": 5,
+      "by_packet": {
+        "D01": 4,
+        "D02": 2,
+        "D03": 1,
+        "D04": 4,
+        "D05": 0,
+        "D06": 4
+      },
+      "critical_errors": 3,
+      "empty_correct": 4,
+      "d04_timing": true,
+      "reference_met": false
+    },
+    "B": {
+      "correct": 19,
+      "unparsed": 0,
+      "structures": 6,
+      "by_packet": {
+        "D01": 4,
+        "D02": 3,
+        "D03": 1,
+        "D04": 4,
+        "D05": 3,
+        "D06": 4
+      },
+      "critical_errors": 3,
+      "empty_correct": 4,
+      "d04_timing": true,
+      "reference_met": true
+    },
+    "C": {
+      "correct": 20,
+      "unparsed": 0,
+      "structures": 6,
+      "by_packet": {
+        "D01": 4,
+        "D02": 4,
+        "D03": 2,
+        "D04": 3,
+        "D05": 3,
+        "D06": 4
+      },
+      "critical_errors": 1,
+      "empty_correct": 4,
+      "d04_timing": true,
+      "reference_met": true
+    }
+  },
+  "pairs": {
+    "A-B": {
+      "correct_to_correct": 14,
+      "wrong_to_correct": 2,
+      "wrong_to_wrong": 3,
+      "correct_to_wrong": 1,
+      "unparsed_to_wrong": 1,
+      "unparsed_to_correct": 3
+    },
+    "B-C": {
+      "correct_to_correct": 17,
+      "wrong_to_correct": 3,
+      "wrong_to_wrong": 2,
+      "correct_to_wrong": 2
+    }
+  },
+  "chosen": "C"
+}

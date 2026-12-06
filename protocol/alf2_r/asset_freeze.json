@@ -1,0 +1,853 @@
+{
+  "utc": "2026-12-06T17:03:51.344102+00:00",
+  "route": "T",
+  "arms": [
+    "O",
+    "G",
+    "T"
+  ],
+  "queue": [
+    {
+      "run": "C01-O",
+      "case": "C01",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C01",
+      "original_slot": "C01-O"
+    },
+    {
+      "run": "C01-G",
+      "case": "C01",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C01",
+      "original_slot": "C01-G"
+    },
+    {
+      "run": "C01-T",
+      "case": "C01",
+      "kind": 1,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C01",
+      "original_slot": "C01-L"
+    },
+    {
+      "run": "C05-G",
+      "case": "C05",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C05",
+      "original_slot": "C05-G"
+    },
+    {
+      "run": "C05-T",
+      "case": "C05",
+      "kind": 2,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C05",
+      "original_slot": "C05-L"
+    },
+    {
+      "run": "C05-O",
+      "case": "C05",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C05",
+      "original_slot": "C05-O"
+    },
+    {
+      "run": "C09-T",
+      "case": "C09",
+      "kind": 3,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C09",
+      "original_slot": "C09-L"
+    },
+    {
+      "run": "C09-O",
+      "case": "C09",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C09",
+      "original_slot": "C09-O"
+    },
+    {
+      "run": "C09-G",
+      "case": "C09",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C09",
+      "original_slot": "C09-G"
+    },
+    {
+      "run": "C13-O",
+      "case": "C13",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C13",
+      "original_slot": "C13-O"
+    },
+    {
+      "run": "C13-G",
+      "case": "C13",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C13",
+      "original_slot": "C13-G"
+    },
+    {
+      "run": "C13-T",
+      "case": "C13",
+      "kind": 4,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C13",
+      "original_slot": "C13-L"
+    },
+    {
+      "run": "C17-G",
+      "case": "C17",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C17",
+      "original_slot": "C17-G"
+    },
+    {
+      "run": "C17-T",
+      "case": "C17",
+      "kind": 5,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C17",
+      "original_slot": "C17-L"
+    },
+    {
+      "run": "C17-O",
+      "case": "C17",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C17",
+      "original_slot": "C17-O"
+    },
+    {
+      "run": "C21-T",
+      "case": "C21",
+      "kind": 6,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C21",
+      "original_slot": "C21-L"
+    },
+    {
+      "run": "C21-O",
+      "case": "C21",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C21",
+      "original_slot": "C21-O"
+    },
+    {
+      "run": "C21-G",
+      "case": "C21",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C21",
+      "original_slot": "C21-G"
+    },
+    {
+      "run": "C02-O",
+      "case": "C02",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C02",
+      "original_slot": "C02-O"
+    },
+    {
+      "run": "C02-G",
+      "case": "C02",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C02",
+      "original_slot": "C02-G"
+    },
+    {
+      "run": "C02-T",
+      "case": "C02",
+      "kind": 1,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C02",
+      "original_slot": "C02-L"
+    },
+    {
+      "run": "C06-G",
+      "case": "C06",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C06",
+      "original_slot": "C06-G"
+    },
+    {
+      "run": "C06-T",
+      "case": "C06",
+      "kind": 2,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C06",
+      "original_slot": "C06-L"
+    },
+    {
+      "run": "C06-O",
+      "case": "C06",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C06",
+      "original_slot": "C06-O"
+    },
+    {
+      "run": "C10-T",
+      "case": "C10",
+      "kind": 3,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C10",
+      "original_slot": "C10-L"
+    },
+    {
+      "run": "C10-O",
+      "case": "C10",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C10",
+      "original_slot": "C10-O"
+    },
+    {
+      "run": "C10-G",
+      "case": "C10",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C10",
+      "original_slot": "C10-G"
+    },
+    {
+      "run": "C14-O",
+      "case": "C14",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C14",
+      "original_slot": "C14-O"
+    },
+    {
+      "run": "C14-G",
+      "case": "C14",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C14",
+      "original_slot": "C14-G"
+    },
+    {
+      "run": "C14-T",
+      "case": "C14",
+      "kind": 4,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C14",
+      "original_slot": "C14-L"
+    },
+    {
+      "run": "C18-G",
+      "case": "C18",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C18",
+      "original_slot": "C18-G"
+    },
+    {
+      "run": "C18-T",
+      "case": "C18",
+      "kind": 5,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C18",
+      "original_slot": "C18-L"
+    },
+    {
+      "run": "C18-O",
+      "case": "C18",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C18",
+      "original_slot": "C18-O"
+    },
+    {
+      "run": "C22-T",
+      "case": "C22",
+      "kind": 6,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C22",
+      "original_slot": "C22-L"
+    },
+    {
+      "run": "C22-O",
+      "case": "C22",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C22",
+      "original_slot": "C22-O"
+    },
+    {
+      "run": "C22-G",
+      "case": "C22",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C22",
+      "original_slot": "C22-G"
+    },
+    {
+      "run": "C03-O",
+      "case": "C03",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C03",
+      "original_slot": "C03-O"
+    },
+    {
+      "run": "C03-G",
+      "case": "C03",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C03",
+      "original_slot": "C03-G"
+    },
+    {
+      "run": "C03-T",
+      "case": "C03",
+      "kind": 1,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C03",
+      "original_slot": "C03-L"
+    },
+    {
+      "run": "C07-G",
+      "case": "C07",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C07",
+      "original_slot": "C07-G"
+    },
+    {
+      "run": "C07-T",
+      "case": "C07",
+      "kind": 2,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C07",
+      "original_slot": "C07-L"
+    },
+    {
+      "run": "C07-O",
+      "case": "C07",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C07",
+      "original_slot": "C07-O"
+    },
+    {
+      "run": "C11-T",
+      "case": "C11",
+      "kind": 3,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C11",
+      "original_slot": "C11-L"
+    },
+    {
+      "run": "C11-O",
+      "case": "C11",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C11",
+      "original_slot": "C11-O"
+    },
+    {
+      "run": "C11-G",
+      "case": "C11",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C11",
+      "original_slot": "C11-G"
+    },
+    {
+      "run": "C15-O",
+      "case": "C15",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C15",
+      "original_slot": "C15-O"
+    },
+    {
+      "run": "C15-G",
+      "case": "C15",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C15",
+      "original_slot": "C15-G"
+    },
+    {
+      "run": "C15-T",
+      "case": "C15",
+      "kind": 4,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C15",
+      "original_slot": "C15-L"
+    },
+    {
+      "run": "C19-G",
+      "case": "C19",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C19",
+      "original_slot": "C19-G"
+    },
+    {
+      "run": "C19-T",
+      "case": "C19",
+      "kind": 5,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C19",
+      "original_slot": "C19-L"
+    },
+    {
+      "run": "C19-O",
+      "case": "C19",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C19",
+      "original_slot": "C19-O"
+    },
+    {
+      "run": "C23-T",
+      "case": "C23",
+      "kind": 6,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C23",
+      "original_slot": "C23-L"
+    },
+    {
+      "run": "C23-O",
+      "case": "C23",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C23",
+      "original_slot": "C23-O"
+    },
+    {
+      "run": "C23-G",
+      "case": "C23",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C23",
+      "original_slot": "C23-G"
+    },
+    {
+      "run": "C04-O",
+      "case": "C04",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C04",
+      "original_slot": "C04-O"
+    },
+    {
+      "run": "C04-G",
+      "case": "C04",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C04",
+      "original_slot": "C04-G"
+    },
+    {
+      "run": "C04-T",
+      "case": "C04",
+      "kind": 1,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C04",
+      "original_slot": "C04-L"
+    },
+    {
+      "run": "C08-G",
+      "case": "C08",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C08",
+      "original_slot": "C08-G"
+    },
+    {
+      "run": "C08-T",
+      "case": "C08",
+      "kind": 2,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C08",
+      "original_slot": "C08-L"
+    },
+    {
+      "run": "C08-O",
+      "case": "C08",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C08",
+      "original_slot": "C08-O"
+    },
+    {
+      "run": "C12-T",
+      "case": "C12",
+      "kind": 3,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C12",
+      "original_slot": "C12-L"
+    },
+    {
+      "run": "C12-O",
+      "case": "C12",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C12",
+      "original_slot": "C12-O"
+    },
+    {
+      "run": "C12-G",
+      "case": "C12",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C12",
+      "original_slot": "C12-G"
+    },
+    {
+      "run": "C16-O",
+      "case": "C16",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C16",
+      "original_slot": "C16-O"
+    },
+    {
+      "run": "C16-G",
+      "case": "C16",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C16",
+      "original_slot": "C16-G"
+    },
+    {
+      "run": "C16-T",
+      "case": "C16",
+      "kind": 4,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C16",
+      "original_slot": "C16-L"
+    },
+    {
+      "run": "C20-G",
+      "case": "C20",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C20",
+      "original_slot": "C20-G"
+    },
+    {
+      "run": "C20-T",
+      "case": "C20",
+      "kind": 5,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C20",
+      "original_slot": "C20-L"
+    },
+    {
+      "run": "C20-O",
+      "case": "C20",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C20",
+      "original_slot": "C20-O"
+    },
+    {
+      "run": "C24-T",
+      "case": "C24",
+      "kind": 6,
+      "arm": "T",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C24",
+      "original_slot": "C24-L"
+    },
+    {
+      "run": "C24-O",
+      "case": "C24",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C24",
+      "original_slot": "C24-O"
+    },
+    {
+      "run": "C24-G",
+      "case": "C24",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C24",
+      "original_slot": "C24-G"
+    }
+  ],
+  "assets": {
+    "G": {
+      "sha256": "bbfa693217721b2fc7496cf01e2e309f3b8991640b22a188b1ab94f3099e71b6",
+      "characters": 1142,
+      "tokens": 248,
+      "kept": [
+        "G01",
+        "G04",
+        "G05",
+        "G08"
+      ]
+    },
+    "T": {
+      "sha256": "14571976a21e72f6d26f9d89ee8ee3c8fafc38b80ac1be48b0baba7e9dd95f11",
+      "characters": 933,
+      "tokens": 291,
+      "refs": [
+        {
+          "run": "B08-r1",
+          "d": 6,
+          "file": "b1126f364dd692f17d332e583734dd8864680159387fed7c8f80abb843fc4089",
+          "before": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070",
+          "action": "16f48661819885d086b64c69a67887ad4bedcfc0e53f934eac6b8af439274b72",
+          "after": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070"
+        },
+        {
+          "run": "B08-r1",
+          "d": 7,
+          "file": "52536508ff868fb2f0cf343fb6b5f94671efbdc35d046e79ae24b82440e41c55",
+          "before": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070",
+          "action": "855e08234a222383e57978227f11a52a450b5343935f70d87f7749d9d1c8e39d",
+          "after": "fa4b3d093e7399c2e712cc4a775262eb50f0da05c22f6d446f09b34db0a376d9"
+        },
+        {
+          "run": "B08-r1",
+          "d": 8,
+          "file": "64b56b3a4e720a6d8df162cbf3bf687235c389b807deafd431986f2057cd3e53",
+          "before": "fa4b3d093e7399c2e712cc4a775262eb50f0da05c22f6d446f09b34db0a376d9",
+          "action": "ca1ab2d65dbfc929d7d115c64e9be8325a1f8632141c4f3978e8f76fdfe6ffd2",
+          "after": "511a43a6365710dcbf2e3339d8b60f654d378db5c9690f5fc0d6db5a61e1ddad"
+        },
+        {
+          "run": "B08-r1",
+          "d": 9,
+          "file": "2fb1630e35e92d27438449c442c06ad4c40954d95969dc198008e9c510ac4fa6",
+          "before": "511a43a6365710dcbf2e3339d8b60f654d378db5c9690f5fc0d6db5a61e1ddad",
+          "action": "f58cf3fdd330200dc6f66f878a01437053dea639f0195a8641d9e941d2f9dd23",
+          "after": "df3795aaa6caccb355d09f1cc2754e6bad719862c2570da7bb067f417d923b55"
+        },
+        {
+          "run": "B08-r1",
+          "d": 10,
+          "file": "b3e47cfc40002a88590d3f4feab72f8e1c83ab91bbbdc9118445a6a88a0a8bbd",
+          "before": "df3795aaa6caccb355d09f1cc2754e6bad719862c2570da7bb067f417d923b55",
+          "action": "50dc5e268003d6a45edd34740ab3ece572e4d30abd24944d7c7228c9c29b97bb",
+          "after": "1e2fa400546f7200a3e1bc59f01c966eb1d6ae59996985bd19148b8b0a57a2a2"
+        },
+        {
+          "run": "B08-r3",
+          "d": 6,
+          "file": "a4524c7f2327857b09e3b4c6aeb0a0179a5cc729d9f15feab03876ef4b1fbcfa",
+          "before": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070",
+          "action": "16f48661819885d086b64c69a67887ad4bedcfc0e53f934eac6b8af439274b72",
+          "after": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070"
+        },
+        {
+          "run": "B08-r3",
+          "d": 7,
+          "file": "b8f3f12bb575df9b43c41153f7fef045410f31db86e4b57ae42983ed570aba12",
+          "before": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070",
+          "action": "f58cf3fdd330200dc6f66f878a01437053dea639f0195a8641d9e941d2f9dd23",
+          "after": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070"
+        },
+        {
+          "run": "B08-r3",
+          "d": 8,
+          "file": "8772e78daa1079ae281c73c9fb65349877fc754201eae78283d39e66a8bbf85c",
+          "before": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070",
+          "action": "c9a083dfb47e61f0c49e640f240d16a29df1c274c5955932b7657e1f6c6b1352",
+          "after": "807c630588ac2a399a72d3dad974cd422774f32dfc805a75548a0aac3f00174e"
+        }
+      ],
+      "short_first_pair": false,
+      "omitted_pairs": [
+        "B27",
+        "B22"
+      ],
+      "max_capacity": 600
+    }
+  },
+  "systems": {
+    "O": "0255b382506fb8e36c8b02d69cf56706181a574ec6e97e329eac5ba18cc3b087",
+    "G": "e21bcf9b30b98562061f5df0232a952ce6ca213e5cb1d54d0478dfcd3bec932f",
+    "T": "23e9a13c3ec93f97098f0697d2a4fe7984b1b2b235e40608aabca87c1060faf5"
+  },
+  "capacity": {
+    "O": {
+      "synthetic_50": 1880,
+      "longest_natural": 2935
+    },
+    "G": {
+      "synthetic_50": 2139,
+      "longest_natural": 3194
+    },
+    "T": {
+      "synthetic_50": 2171,
+      "longest_natural": 3226
+    }
+  },
+  "files": {
+    "protocol/alf2_r/freeze.json": "66a806ebd0763faf1be63b622394c76d5598eac5951c4d209b9aa2c8b57fea0d",
+    "protocol/alf2_r/representation_decision.json": "9b1a65d66c37b6b3eb3bcc7f3b181220d90e2f7ad714527c560b1c6a0e023dbd",
+    "protocol/alf2_r/G_candidates.seal.json": "4bac83112c79da54b17c202c49b83dd69f96a1c7df518df0e145a035860b3c03",
+    "protocol/alf2_r/L_candidates.seal.json": "f2c341c589f733156fdbd053dfd3c35f2b7f948782eb7f05de19119367618e88",
+    "reports/alf2_r/semantic_review.json": "370e43d7210f03d394c22135b106cbbbf9b394ae4bdaecd6ed7222abb245a55c",
+    "reports/alf2_r/candidate_audit.jsonl": "d6acdd91e1004e2492bdf9716d7beccbd09d7f49a45177fc11f537d8863c0270",
+    "reports/alf2_r/asset_comparison.json": "82f22027834c7428dea7f4ed9720424441cff0e882134ec48fdcee1c163b4256",
+    "assets/alf2_r/provenance.json": "0a460beb48793b0385a3d36a9487003aaef84bea7afa1a42150ff3848cd9e5dd",
+    "assets/alf2_r/G.md": "bbfa693217721b2fc7496cf01e2e309f3b8991640b22a188b1ab94f3099e71b6"
+  },
+  "new_game_resets": 0,
+  "expected_active": 72
+}

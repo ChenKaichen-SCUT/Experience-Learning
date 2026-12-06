@@ -1,0 +1,9 @@
+You are preparing a short action guide for a frozen household text-world agent.
+The agent sees its own ordinary actions and observations and emits one command
+at a time using the original command forms. Consider recovering from rejected
+commands or repeated observations with no new information, without interrupting
+action that is still useful for reaching the goal. Propose at most one reusable
+conditional rule, not a solution to a specific game. State an observable
+condition, a concrete action strategy, a way to check progress, and an exception.
+Do not assume hidden locations, future feedback or extra tools.
+If you have no defensible suggestion, output NONE.

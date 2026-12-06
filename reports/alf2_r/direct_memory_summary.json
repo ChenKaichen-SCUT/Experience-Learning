@@ -1,0 +1,63 @@
+{
+  "arms": {
+    "O": {
+      "exact_numbered": {
+        "events": 21,
+        "games": 7
+      },
+      "exact_with_unseen_operand": {
+        "events": 0,
+        "games": 0
+      },
+      "recovery_motif": {
+        "events": 33,
+        "games": 11
+      },
+      "unseen_rejected": 0,
+      "games_with_refusal_then_travel_then_pickup": 7,
+      "looks": 283,
+      "inventory": 22,
+      "new_arrivals": 105
+    },
+    "G": {
+      "exact_numbered": {
+        "events": 19,
+        "games": 5
+      },
+      "exact_with_unseen_operand": {
+        "events": 0,
+        "games": 0
+      },
+      "recovery_motif": {
+        "events": 7,
+        "games": 2
+      },
+      "unseen_rejected": 0,
+      "games_with_refusal_then_travel_then_pickup": 1,
+      "looks": 213,
+      "inventory": 23,
+      "new_arrivals": 46
+    },
+    "T": {
+      "exact_numbered": {
+        "events": 71,
+        "games": 10
+      },
+      "exact_with_unseen_operand": {
+        "events": 3,
+        "games": 2
+      },
+      "recovery_motif": {
+        "events": 37,
+        "games": 14
+      },
+      "unseen_rejected": 3,
+      "games_with_refusal_then_travel_then_pickup": 8,
+      "looks": 118,
+      "inventory": 7,
+      "new_arrivals": 108
+    }
+  },
+  "scope": "Exploratory post-seal; exact old numbered commands and actors' ordinary observation history only. Common household actions can match by coincidence.",
+  "motif": "Immediately after real refusal: accepted travel to first-visited location, followed within the next five decisions including travel by a target pickup. Reported separately from preregistered R1/R3/S3."
+}

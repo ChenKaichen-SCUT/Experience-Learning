@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-06T17:32:55.837201+00:00",
+  "selected": [],
+  "main_sha256": "23ef4b24d1eea25b88c305d8b2d171c298dd96772219245573c8043ef308ca0d",
+  "n_max": 6,
+  "route": "T",
+  "reason": "The protocol permits matched one-step probes only on the abstract L route. Direct historical memory was frozen; no probe was opened."
+}

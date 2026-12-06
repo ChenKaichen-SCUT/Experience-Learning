@@ -1,0 +1,120 @@
+{
+  "active_arms": [
+    "O",
+    "G",
+    "T"
+  ],
+  "selected_route": "T",
+  "assets": {
+    "G": {
+      "sha256": "bbfa693217721b2fc7496cf01e2e309f3b8991640b22a188b1ab94f3099e71b6",
+      "characters": 1142,
+      "tokens": 248,
+      "kept": [
+        "G01",
+        "G04",
+        "G05",
+        "G08"
+      ]
+    },
+    "T": {
+      "sha256": "14571976a21e72f6d26f9d89ee8ee3c8fafc38b80ac1be48b0baba7e9dd95f11",
+      "characters": 933,
+      "tokens": 291,
+      "refs": [
+        {
+          "run": "B08-r1",
+          "d": 6,
+          "file": "b1126f364dd692f17d332e583734dd8864680159387fed7c8f80abb843fc4089",
+          "before": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070",
+          "action": "16f48661819885d086b64c69a67887ad4bedcfc0e53f934eac6b8af439274b72",
+          "after": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070"
+        },
+        {
+          "run": "B08-r1",
+          "d": 7,
+          "file": "52536508ff868fb2f0cf343fb6b5f94671efbdc35d046e79ae24b82440e41c55",
+          "before": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070",
+          "action": "855e08234a222383e57978227f11a52a450b5343935f70d87f7749d9d1c8e39d",
+          "after": "fa4b3d093e7399c2e712cc4a775262eb50f0da05c22f6d446f09b34db0a376d9"
+        },
+        {
+          "run": "B08-r1",
+          "d": 8,
+          "file": "64b56b3a4e720a6d8df162cbf3bf687235c389b807deafd431986f2057cd3e53",
+          "before": "fa4b3d093e7399c2e712cc4a775262eb50f0da05c22f6d446f09b34db0a376d9",
+          "action": "ca1ab2d65dbfc929d7d115c64e9be8325a1f8632141c4f3978e8f76fdfe6ffd2",
+          "after": "511a43a6365710dcbf2e3339d8b60f654d378db5c9690f5fc0d6db5a61e1ddad"
+        },
+        {
+          "run": "B08-r1",
+          "d": 9,
+          "file": "2fb1630e35e92d27438449c442c06ad4c40954d95969dc198008e9c510ac4fa6",
+          "before": "511a43a6365710dcbf2e3339d8b60f654d378db5c9690f5fc0d6db5a61e1ddad",
+          "action": "f58cf3fdd330200dc6f66f878a01437053dea639f0195a8641d9e941d2f9dd23",
+          "after": "df3795aaa6caccb355d09f1cc2754e6bad719862c2570da7bb067f417d923b55"
+        },
+        {
+          "run": "B08-r1",
+          "d": 10,
+          "file": "b3e47cfc40002a88590d3f4feab72f8e1c83ab91bbbdc9118445a6a88a0a8bbd",
+          "before": "df3795aaa6caccb355d09f1cc2754e6bad719862c2570da7bb067f417d923b55",
+          "action": "50dc5e268003d6a45edd34740ab3ece572e4d30abd24944d7c7228c9c29b97bb",
+          "after": "1e2fa400546f7200a3e1bc59f01c966eb1d6ae59996985bd19148b8b0a57a2a2"
+        },
+        {
+          "run": "B08-r3",
+          "d": 6,
+          "file": "a4524c7f2327857b09e3b4c6aeb0a0179a5cc729d9f15feab03876ef4b1fbcfa",
+          "before": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070",
+          "action": "16f48661819885d086b64c69a67887ad4bedcfc0e53f934eac6b8af439274b72",
+          "after": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070"
+        },
+        {
+          "run": "B08-r3",
+          "d": 7,
+          "file": "b8f3f12bb575df9b43c41153f7fef045410f31db86e4b57ae42983ed570aba12",
+          "before": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070",
+          "action": "f58cf3fdd330200dc6f66f878a01437053dea639f0195a8641d9e941d2f9dd23",
+          "after": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070"
+        },
+        {
+          "run": "B08-r3",
+          "d": 8,
+          "file": "8772e78daa1079ae281c73c9fb65349877fc754201eae78283d39e66a8bbf85c",
+          "before": "6e3b5022adea187320e9e3c7c897c73068f40a1418a66afa933c47719cd3b070",
+          "action": "c9a083dfb47e61f0c49e640f240d16a29df1c274c5955932b7657e1f6c6b1352",
+          "after": "807c630588ac2a399a72d3dad974cd422774f32dfc805a75548a0aac3f00174e"
+        }
+      ],
+      "short_first_pair": false,
+      "omitted_pairs": [
+        "B27",
+        "B22"
+      ],
+      "max_capacity": 600
+    }
+  },
+  "kept": {
+    "G": [
+      "G01",
+      "G04",
+      "G05",
+      "G08"
+    ],
+    "L": []
+  },
+  "omitted": {
+    "G": {},
+    "L": {}
+  },
+  "receipt_candidates": 16,
+  "G_to_history_token_ratio": 0.852233676975945,
+  "guard_runs": [
+    "B02-r1",
+    "B07-r2",
+    "B26-r1",
+    "B28-r3",
+    "B29-r1"
+  ]
+}

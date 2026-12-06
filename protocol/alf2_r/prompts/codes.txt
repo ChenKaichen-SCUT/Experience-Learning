@@ -1,0 +1,5 @@
+Read the recorded events, not the interface description as evidence.
+For Q1–Q4, choose the answer supported by the supplied records.
+If the supplied records do not support a claim, choose U (UNKNOWN).
+Return exactly four answers, one per line: Q1: <code>, ..., Q4: <code>.
+Do not propose a rule or a solution.

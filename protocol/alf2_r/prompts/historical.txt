@@ -1,0 +1,14 @@
+The records below are genuine attempts at one past game. The outcome header
+refers to the entire attempt; BEFORE and AFTER refer to an individual action.
+Compare what happened in a winning and a losing attempt. Select only relevant
+record IDs (at least one from each outcome, at most four total). A changed or
+accepted command alone does not prove progress. Use only information available
+before an action when stating its condition; a later discovery is a result, not
+prior knowledge. You need not copy quotations or retype run names. Do not claim
+that a strategy is guaranteed to win another game. If no defensible rule is
+supported, output NONE. Otherwise output exactly these five nonempty lines:
+EVENTS: <two to four event IDs separated by spaces>
+WHEN: ...
+DO: ...
+CHECK: ...
+EXCEPT: ...

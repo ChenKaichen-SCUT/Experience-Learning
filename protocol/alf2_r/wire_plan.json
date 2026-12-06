@@ -1,0 +1,440 @@
+{
+  "diagnostics": {
+    "D01-A": {
+      "wire": "8d9be2540182e87e86cae65fcb9b86b6680a8fe7cfcc54bb8890203bef7a9992",
+      "tokens": 8070,
+      "compact": false,
+      "seed": {
+        "raw": 1476059213,
+        "actual": 1476059213
+      }
+    },
+    "D01-B": {
+      "wire": "6ffedcb5c012bc799bf78b48b631369dce923aa8d87a4870e10447b44b7aec50",
+      "tokens": 8010,
+      "compact": false,
+      "seed": {
+        "raw": 1476059213,
+        "actual": 1476059213
+      }
+    },
+    "D01-C": {
+      "wire": "3219b3098ec2fc9f72c44734f8fc3449b50807887db8d7c6cd3690c1e1231df3",
+      "tokens": 1649,
+      "compact": false,
+      "seed": {
+        "raw": 1476059213,
+        "actual": 1476059213
+      }
+    },
+    "D02-A": {
+      "wire": "e338b84dabe93fb1c4aa87baec7b98517960affd9a48491d6a2705c0303639a7",
+      "tokens": 8975,
+      "compact": false,
+      "seed": {
+        "raw": 3926022354,
+        "actual": 1778538707
+      }
+    },
+    "D02-B": {
+      "wire": "bd2be41a5f00400a2e0fee6d0c09689343a2762bf42c9c1c94479475cfd68b43",
+      "tokens": 8915,
+      "compact": false,
+      "seed": {
+        "raw": 3926022354,
+        "actual": 1778538707
+      }
+    },
+    "D02-C": {
+      "wire": "1aff8ce4639efd2b961f365245b939d08dade4e0b4f2d7627324941d0e72d29e",
+      "tokens": 2571,
+      "compact": false,
+      "seed": {
+        "raw": 3926022354,
+        "actual": 1778538707
+      }
+    },
+    "D03-A": {
+      "wire": "950ebe3b021ca418628069f7acf604091de0e1e78ba307c694a08c99fa4f2073",
+      "tokens": 6863,
+      "compact": false,
+      "seed": {
+        "raw": 3219298318,
+        "actual": 1071814671
+      }
+    },
+    "D03-B": {
+      "wire": "4b4776492d69502617fed60d2d8f2fcb460e22b801069eade8ca58062c203f5c",
+      "tokens": 6803,
+      "compact": false,
+      "seed": {
+        "raw": 3219298318,
+        "actual": 1071814671
+      }
+    },
+    "D03-C": {
+      "wire": "fea0b9f28b8f4eea1cd07bb205578f9e2f69251b36632bf88a1fa2169bb2119f",
+      "tokens": 2030,
+      "compact": false,
+      "seed": {
+        "raw": 3219298318,
+        "actual": 1071814671
+      }
+    },
+    "D04-A": {
+      "wire": "f4145e78e3e485e9ec182e678ae6d37f35fa103e21421a310d8bf0f7d4449f9b",
+      "tokens": 8526,
+      "compact": false,
+      "seed": {
+        "raw": 1125597703,
+        "actual": 1125597703
+      }
+    },
+    "D04-B": {
+      "wire": "b1c72ff575a0f2d665ff68f0266c1f205f088056279531dbafd2ec7dc1e78fd3",
+      "tokens": 8466,
+      "compact": false,
+      "seed": {
+        "raw": 1125597703,
+        "actual": 1125597703
+      }
+    },
+    "D04-C": {
+      "wire": "497f4e140ada3a559cf2e35b73ea7216f431fa397c2ff8d1d53851a9ebefcd33",
+      "tokens": 1595,
+      "compact": false,
+      "seed": {
+        "raw": 1125597703,
+        "actual": 1125597703
+      }
+    },
+    "D05-A": {
+      "wire": "41d1887459de30971d160e90cad35f29c1e6697ce998b0153565e54e3e9069a6",
+      "tokens": 5622,
+      "compact": false,
+      "seed": {
+        "raw": 935565577,
+        "actual": 935565577
+      }
+    },
+    "D05-B": {
+      "wire": "e2c1bd339700006d4909e9b67bfc619315ead1573dfce467f6fb43a5bd23193e",
+      "tokens": 5562,
+      "compact": false,
+      "seed": {
+        "raw": 935565577,
+        "actual": 935565577
+      }
+    },
+    "D05-C": {
+      "wire": "d632fc1474f7ae87a4ffd08364482505b685515a69150ae75fa254492769ae59",
+      "tokens": 2785,
+      "compact": false,
+      "seed": {
+        "raw": 935565577,
+        "actual": 935565577
+      }
+    },
+    "D06-A": {
+      "wire": "a1447c32cfb844da9eb655c47dbec4ae16a62a4677b63409dc2c6d7cc30e6129",
+      "tokens": 558,
+      "compact": false,
+      "seed": {
+        "raw": 3362114985,
+        "actual": 1214631338
+      }
+    },
+    "D06-B": {
+      "wire": "1d9857ac9ff3727e2d69612e9a4b66632b824f41f2889092ca9b056451d6819a",
+      "tokens": 498,
+      "compact": false,
+      "seed": {
+        "raw": 3362114985,
+        "actual": 1214631338
+      }
+    },
+    "D06-C": {
+      "wire": "1d9857ac9ff3727e2d69612e9a4b66632b824f41f2889092ca9b056451d6819a",
+      "tokens": 498,
+      "compact": false,
+      "seed": {
+        "raw": 3362114985,
+        "actual": 1214631338
+      }
+    }
+  },
+  "proposals": {
+    "G01": {
+      "G": {
+        "wire": "ec84c3a7b0c68503f4880e2e48621d133880e4e81added6d5a32dc51d77f864e",
+        "tokens": 436,
+        "compact": false,
+        "representation": "G",
+        "seed": {
+          "raw": 1975688023,
+          "actual": 1975688023
+        }
+      }
+    },
+    "G02": {
+      "G": {
+        "wire": "ec84c3a7b0c68503f4880e2e48621d133880e4e81added6d5a32dc51d77f864e",
+        "tokens": 436,
+        "compact": false,
+        "representation": "G",
+        "seed": {
+          "raw": 2280040201,
+          "actual": 132556554
+        }
+      }
+    },
+    "G03": {
+      "G": {
+        "wire": "ec84c3a7b0c68503f4880e2e48621d133880e4e81added6d5a32dc51d77f864e",
+        "tokens": 436,
+        "compact": false,
+        "representation": "G",
+        "seed": {
+          "raw": 3532090396,
+          "actual": 1384606749
+        }
+      }
+    },
+    "G04": {
+      "G": {
+        "wire": "ec84c3a7b0c68503f4880e2e48621d133880e4e81added6d5a32dc51d77f864e",
+        "tokens": 436,
+        "compact": false,
+        "representation": "G",
+        "seed": {
+          "raw": 3167790464,
+          "actual": 1020306817
+        }
+      }
+    },
+    "G05": {
+      "G": {
+        "wire": "ec84c3a7b0c68503f4880e2e48621d133880e4e81added6d5a32dc51d77f864e",
+        "tokens": 436,
+        "compact": false,
+        "representation": "G",
+        "seed": {
+          "raw": 273635926,
+          "actual": 273635926
+        }
+      }
+    },
+    "G06": {
+      "G": {
+        "wire": "ec84c3a7b0c68503f4880e2e48621d133880e4e81added6d5a32dc51d77f864e",
+        "tokens": 436,
+        "compact": false,
+        "representation": "G",
+        "seed": {
+          "raw": 760311887,
+          "actual": 760311887
+        }
+      }
+    },
+    "G07": {
+      "G": {
+        "wire": "ec84c3a7b0c68503f4880e2e48621d133880e4e81added6d5a32dc51d77f864e",
+        "tokens": 436,
+        "compact": false,
+        "representation": "G",
+        "seed": {
+          "raw": 4203824863,
+          "actual": 2056341216
+        }
+      }
+    },
+    "G08": {
+      "G": {
+        "wire": "ec84c3a7b0c68503f4880e2e48621d133880e4e81added6d5a32dc51d77f864e",
+        "tokens": 436,
+        "compact": false,
+        "representation": "G",
+        "seed": {
+          "raw": 1309129627,
+          "actual": 1309129627
+        }
+      }
+    },
+    "B01": {
+      "B": {
+        "wire": "e636ea8384132463b82c34999e52ad01017daeb97d402f020c6bb20c464ec6ed",
+        "tokens": 8720,
+        "compact": false,
+        "representation": "B",
+        "seed": {
+          "raw": 1979128843,
+          "actual": 1979128843
+        }
+      },
+      "C": {
+        "wire": "b795b381a88a31cadfcd0f6908400d94e7a620d739bd249d70665bec54f1e06f",
+        "tokens": 3671,
+        "compact": false,
+        "representation": "C",
+        "seed": {
+          "raw": 1979128843,
+          "actual": 1979128843
+        }
+      }
+    },
+    "B03": {
+      "B": {
+        "wire": "7bedfe07aaba5669b5916a8c190d007331a3705c2512d67edf258ed3de2c2189",
+        "tokens": 8023,
+        "compact": false,
+        "representation": "B",
+        "seed": {
+          "raw": 429151087,
+          "actual": 429151087
+        }
+      },
+      "C": {
+        "wire": "be7c84bd791a31b53e92725ef1b5608c13ca45e1714b4d6f84167b28af818e83",
+        "tokens": 2690,
+        "compact": false,
+        "representation": "C",
+        "seed": {
+          "raw": 429151087,
+          "actual": 429151087
+        }
+      }
+    },
+    "B04": {
+      "B": {
+        "wire": "c09625777c73de86dff353398e66d298096aef0dcdc3ba0b93a2a249289eeac2",
+        "tokens": 7969,
+        "compact": false,
+        "representation": "B",
+        "seed": {
+          "raw": 3309775814,
+          "actual": 1162292167
+        }
+      },
+      "C": {
+        "wire": "42f6e8c0a5f8be73f6df4b2139be663cf3381aa18aff8c839ef3d496f9793717",
+        "tokens": 3908,
+        "compact": false,
+        "representation": "C",
+        "seed": {
+          "raw": 3309775814,
+          "actual": 1162292167
+        }
+      }
+    },
+    "B05": {
+      "B": {
+        "wire": "6ade910fa1faae05eefb0c55a832beaf8e88b225d006ff3347bb78463bf5c2ab",
+        "tokens": 8477,
+        "compact": false,
+        "representation": "B",
+        "seed": {
+          "raw": 2744018997,
+          "actual": 596535350
+        }
+      },
+      "C": {
+        "wire": "a2fb561b1f5f78ca7ae31c38d3d3bed5b8cf0dce688d0529f4a43f43869df749",
+        "tokens": 3172,
+        "compact": false,
+        "representation": "C",
+        "seed": {
+          "raw": 2744018997,
+          "actual": 596535350
+        }
+      }
+    },
+    "B06": {
+      "B": {
+        "wire": "1e81ab23b467ed328e59376fbfec4bf52ca41f9cbe4fce0f5089969ef3d296ff",
+        "tokens": 5586,
+        "compact": false,
+        "representation": "B",
+        "seed": {
+          "raw": 3585073859,
+          "actual": 1437590212
+        }
+      },
+      "C": {
+        "wire": "1f46a730772d5ba0f0ae25223f7ac61f2a2fc7eca1c3018a2742967359a35b3b",
+        "tokens": 2675,
+        "compact": false,
+        "representation": "C",
+        "seed": {
+          "raw": 3585073859,
+          "actual": 1437590212
+        }
+      }
+    },
+    "B08": {
+      "B": {
+        "wire": "c2601c576d384854bf679a54a7a611db4f51d222b9a1f2bf14119aba31f9c04e",
+        "tokens": 6790,
+        "compact": false,
+        "representation": "B",
+        "seed": {
+          "raw": 2523485842,
+          "actual": 376002195
+        }
+      },
+      "C": {
+        "wire": "439d7adea84f4ea735e49d773cc439de8078c62df5400fe31543a1b8ab0a4c8e",
+        "tokens": 3216,
+        "compact": false,
+        "representation": "C",
+        "seed": {
+          "raw": 2523485842,
+          "actual": 376002195
+        }
+      }
+    },
+    "B22": {
+      "B": {
+        "wire": "3813569db365d1344ee0e0e6104479899086cbb3a12cf07b01004c35f1b20ec4",
+        "tokens": 8924,
+        "compact": false,
+        "representation": "B",
+        "seed": {
+          "raw": 2589813413,
+          "actual": 442329766
+        }
+      },
+      "C": {
+        "wire": "74bcfcd0b25c88871b9426ceb2d2f1b9734cbeb73cbb9e9e6613f2d3d5a6c8b0",
+        "tokens": 4479,
+        "compact": false,
+        "representation": "C",
+        "seed": {
+          "raw": 2589813413,
+          "actual": 442329766
+        }
+      }
+    },
+    "B27": {
+      "B": {
+        "wire": "dd03ec91b72f264d3607172220821cf373f6937cbdd7cd7b00b1a34e3517ab1e",
+        "tokens": 5574,
+        "compact": false,
+        "representation": "B",
+        "seed": {
+          "raw": 3192867263,
+          "actual": 1045383616
+        }
+      },
+      "C": {
+        "wire": "1dd6769c5bc562555222c7e24e5c9c16da8adb9ab3847db6fda6aecd72c7f476",
+        "tokens": 2812,
+        "compact": false,
+        "representation": "C",
+        "seed": {
+          "raw": 3192867263,
+          "actual": 1045383616
+        }
+      }
+    }
+  }
+}
