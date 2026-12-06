@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-06T15:51:50.066496+00:00",
+  "base": "da7b661f7add6b36d20c01a50493be5b42744992",
+  "smoke_positive": 5,
+  "smoke_negative": 50,
+  "won": true,
+  "negative_won": false,
+  "image_attested": true,
+  "weights_and_binaries_attested": true,
+  "local_generations": 0,
+  "wall_s": 13.44527869997546
+}

@@ -1,0 +1,32 @@
+{
+  "upstream_commit": "aaba6870f86c5be6a08a491f32a50b906227bc3e",
+  "archives": [
+    {
+      "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_json.zip",
+      "bytes": 72018818,
+      "sha256": "25171f16e20ad7b048c47275c45b0babf3aa1cbab29cec97387922350a9844bc",
+      "upstream_digest": null,
+      "members": 7302
+    },
+    {
+      "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_pddl.zip",
+      "bytes": 34881784,
+      "sha256": "913942ebed06659ea0da2f8122512d98bc6add30d84961ca803132d8fbcad585",
+      "upstream_digest": null,
+      "members": 7080
+    },
+    {
+      "url": "https://github.com/alfworld/alfworld/releases/download/0.4.2/json_2.1.3_tw-pddl.zip",
+      "bytes": 36507267,
+      "sha256": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf",
+      "upstream_digest": null,
+      "members": 4027
+    }
+  ],
+  "inventory_sha256": "cf07a2d2562bac477839a5563a5d50289aca3368c58c6a2db47ca27bc9ff77c5",
+  "download_script_sha256": "9b7b7fe2250e789efcf7d69ed39f559be37225cb22a713573e1f1d6bb07cc8f9",
+  "logic": {
+    "alfred.pddl": "a3364fa3c3bcc54c3014115fb0234275b8172655f44696063a3ea4592c98fd3d",
+    "alfred.twl2": "1d2adf6f3aba648512e4eca4950cdf2ee926ae0557056f28dafba5a54c51a411"
+  }
+}

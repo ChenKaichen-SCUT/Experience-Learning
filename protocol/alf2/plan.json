@@ -1,0 +1,47 @@
+{
+  "study": "ALF2",
+  "base": "da7b661f7add6b36d20c01a50493be5b42744992",
+  "utc": "2026-12-06T15:57:27.878561+00:00",
+  "source_games": 30,
+  "source_runs": 90,
+  "mixed": 8,
+  "guards": 5,
+  "roles": {
+    "O": "unchanged original actor",
+    "G": "same generic brief, no source observations",
+    "L": "ordinary historical mixed and guard trajectories"
+  },
+  "new_split": "train only",
+  "official_seen_or_unseen_access": false,
+  "primary": "L-G",
+  "necessary_practical": "L-O",
+  "generic_control": "G-O",
+  "n": 24,
+  "arms": 3,
+  "repeats": 1,
+  "kinds": 6,
+  "per_kind": 4,
+  "decision_and_step_budget": 50,
+  "world_seed": 1729,
+  "no_learning_after_freeze": true,
+  "pre_registered_document": "docs/alf2/ALFWORLD_ALF2_FEEDBACK_DRIVEN_RECOVERY_EXPERIENCE_LEARNING_GUIDE.md",
+  "source_recollection": false,
+  "unknown": "report technical slots separately; conservative paired bounds over 24",
+  "sampling": "per-game per-decision paired seed; 8 games per arm ordering; separate model + worker per arm",
+  "bootstrap": {
+    "seed": 120602,
+    "replicates": 10000,
+    "unit": "paired game stratified by kind"
+  },
+  "probe": "Earliest eligible R3/S3, rescue then loss, first ascending C, distinct floors; three matched single actions only, <=6.",
+  "candidate": "One draw; exact literal excerpt and matching ID for each side; natural action versus consequence and before-visible timing reviewed by auditor. Single plain or fenced JSON object.",
+  "consolidation": "Once per arm, using admitted proposals; at most one structure-only repair. No semantic repair or human rewriting. Empty valid rules allowed.",
+  "body": "same 4 fields; <=6 rules; <=600 tokenizer tokens; empty body keeps shell, no source IDs",
+  "milestones": "sensitivity for initial goal anomalies and same-instance completion; pre-registered guide sections 10-11",
+  "money": {
+    "remote_model_requests_allowed": 0,
+    "remote_api_usd": 0,
+    "cloud_usd": 0
+  },
+  "trainable_parameters": 0
+}

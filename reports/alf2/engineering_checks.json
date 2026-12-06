@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-06T16:10:43.514231+00:00",
+  "test_counts": {
+    "legacy": 16,
+    "prospective": 7,
+    "receipt_audit": 7
+  },
+  "failed_tests": 0,
+  "initial_pre_learning_alf2_tests": 7,
+  "frozen_code_hashes_match": true,
+  "confirmed_requests_no_network": 20,
+  "source_confirmed_no_network": 3701,
+  "controlled_official_smoke_steps": 55,
+  "holdout_processes": 0,
+  "assets_missing_at_gate": true,
+  "physical_context_failure": false,
+  "privacy_private_game_paths": 61,
+  "privacy_distinct_specific_source_observations": 224,
+  "legacy_verification": {
+    "alf1_and_alf0": "passed",
+    "fd9_source_and_qwen_three_case": "passed",
+    "note": "The legacy full-migration FD9 verifier expects an unissued full-sample manifest. The released three-case verifier verifies the actual FD9 source checkpoint and the final 66-file three-case release."
+  },
+  "scope": "ALF2 first-attempt and probe code prepared, offline regression-tested, never executed on a new game."
+}

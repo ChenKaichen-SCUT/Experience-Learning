@@ -1,0 +1,29 @@
+{
+  "utc": "2026-12-06T16:06:00.531068+00:00",
+  "stage": "asset_admission",
+  "status": "blocked",
+  "guide_sections": [
+    "7.2",
+    "7.3",
+    "8",
+    "9",
+    "10.5"
+  ],
+  "cause": "No approved proposals; neither completed consolidation produced a valid manual or a valid empty rules result.",
+  "admissible_arms": {
+    "O": true,
+    "G": false,
+    "L": false
+  },
+  "valid_empty_manual": {
+    "G": false,
+    "L": false
+  },
+  "freeze_sha256": "fb45ce038a3085cb11dbeb515d609f608e202a445721341ef2a5e3dbfe8f3d90",
+  "learning_receipts_sha256": "2d5473f42a4731f426c8f229059fc1c6018c1218a749f784edb5725bfd311c05",
+  "asset_audit_sha256": "1e9bd37d1cc0f06ccb817bb6c770e99ce8a10da4a9a17bc665cb28ede581060f",
+  "new_game_resets": 0,
+  "formal_planned": 72,
+  "formal_started": 0,
+  "formal_scored": 0
+}

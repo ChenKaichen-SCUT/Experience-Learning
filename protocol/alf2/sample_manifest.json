@@ -1,0 +1,6998 @@
+{
+  "split": "train",
+  "utc": "2026-12-06T15:51:40.393325+00:00",
+  "salt": "ALF2-v1|holdout|",
+  "world_seed": 1729,
+  "games": {
+    "C01": {
+      "kind": 1,
+      "key": "001875e14fc43389cc960f3691edd2b08dddde3476921230e5c9942d2b17f22a",
+      "game_sha256": "526456386c3f46b04a327bd4a6b31d15e86e4513c83ed27ab80f0358c8e56a50",
+      "metadata_sha256": "d583ed1699dd621ce64cd8c5cfc0a2106e6885747a08c9e2b9f084c77dfcdd54",
+      "initial_sha256": "c68a80f12bd8eb51087634e0ef8e9f4fb495a165f04b1a9a9322025dd893a048",
+      "floor_cluster": "8cb7e02a087a",
+      "task_layout_cluster": "5e52fa155835",
+      "initial_goal_fingerprint": "777efc1395cb06932dc0c79b95ffb1d814b86d339c13fbaf30f2be09c8608b04"
+    },
+    "C02": {
+      "kind": 1,
+      "key": "0082b28deac6d95d79a5276d7274aa1722bdd03768fb6e3804fc1fb5fad57db7",
+      "game_sha256": "cee07e7d6bdcffbde8aa548c0eb0454cd89bd2f7700e3fb5f985abe60c985554",
+      "metadata_sha256": "e437f42ee470d059bb35ec4fabc9b0b0bab8578ead3791c9cbd5b3ede9b6c242",
+      "initial_sha256": "57927795b6bd4901e536dca470a9430c1905f98e86dc2ef19fd9b5c2e2d0bf2a",
+      "floor_cluster": "01fa3ee3e7ca",
+      "task_layout_cluster": "f5d60061e0ec",
+      "initial_goal_fingerprint": "a2e9b70ac00153ecab7f8e3f84142ea925482333313a88032492ca2c67a6277c"
+    },
+    "C03": {
+      "kind": 1,
+      "key": "00927fba1d8f7111708dfdf21a4a45b803f3603d01cb4bcf1270032e9d8eb7f7",
+      "game_sha256": "7b7d2e9a89de1321a5380d02275ac550d2ffd593449d4e3ef97a407b06e08d61",
+      "metadata_sha256": "29a982eb7a1b8eafcdf9af3d8f7fcbda3cba3c1fb5f0d7be8db0279e582f1fc0",
+      "initial_sha256": "e2dcc4ae8b836cde3759378c9a8ea98c38b97113a0d55e17cd5b6d878adb66a2",
+      "floor_cluster": "37f3900d6433",
+      "task_layout_cluster": "d465c0600860",
+      "initial_goal_fingerprint": "2b322b8347a46e193d95ca3b8100a2177f1a40fd344d628d553ca5fb5f016a78"
+    },
+    "C04": {
+      "kind": 1,
+      "key": "02693039801227b7e0e3752bb6ea0e3e9387fa9d2e706611847ed769f648b3e6",
+      "game_sha256": "0042782bd0dae8a1149310c2b2ab3e5030ace1608eb6db089a30084e3ff9a6b6",
+      "metadata_sha256": "40042c77948082bb9c2fbe187b888fadb657c8cc2705d2dea22587107287f5be",
+      "initial_sha256": "4f43d5a8e1bd83a1aff29cf4a6295e905303a912ea9f77151e1bff3e69e728cd",
+      "floor_cluster": "eb007a553fed",
+      "task_layout_cluster": "f0a1b49182a0",
+      "initial_goal_fingerprint": "e1a6d26949cbdfeaf8a0faaf0ed2eca55964162ed68a383047a05134f9f6d95c"
+    },
+    "C05": {
+      "kind": 2,
+      "key": "01e19ddde9902432af3e8aa8f97802091e9adef35b0960f4584205c5fd73f0bf",
+      "game_sha256": "ea91fac773c0a468dd1933eedbc80fe442491984122c34a95e73fb875854757c",
+      "metadata_sha256": "b0d77fffb370725ac27dacf1a866fe1daf749b69807f712583defa28b33acdec",
+      "initial_sha256": "3da2a78c2acf9fa29a1d2c0b1eb4b0766a7fc44f28c07c225e476ca4e2e55c5e",
+      "floor_cluster": "0f07757bf788",
+      "task_layout_cluster": "0e42728db1d6",
+      "initial_goal_fingerprint": "162cf8cbfed73b6904ba2a9858e27640707126ba9fdbd2e9c3ae0f5038d77298"
+    },
+    "C06": {
+      "kind": 2,
+      "key": "025c64d3b7e868e53131fe8b48d723b029e2b2a94c96c9b27aa61c5e304e3d5e",
+      "game_sha256": "a0205d1d8878d389034d3ee395502856ae0c021738937aec901f9ff8f7d92641",
+      "metadata_sha256": "622618cb16a99c8c64e2c1bd4251592dca0ef8a7a71d4769a550168e17439441",
+      "initial_sha256": "8f1e1025d1c09e14e393a2771e089d574d7b3e7680cbbf727dd7a8ddcafd99fd",
+      "floor_cluster": "bcd7c9d96cb3",
+      "task_layout_cluster": "11f4310ad500",
+      "initial_goal_fingerprint": "fbf2f6af42909fd9cf9bde026243f2fd4bca87223aadf4e5bd936443ae2be224"
+    },
+    "C07": {
+      "kind": 2,
+      "key": "02a77093574ce2b09ad8df463ac2b8d615f561b05900357f256e88eb415bd42d",
+      "game_sha256": "f43de1f54c55cd76ccc4bbb5acd4e27bdbce55fe73e68e406f57e407926601f5",
+      "metadata_sha256": "1cfecf67b84e4a7215630ec1c544c72b4160e18524c393fde8f0521a08aab0b5",
+      "initial_sha256": "f94f705fe7ae331c105e59b1e78e032b506b24634af2829d6e6d189ea1b91579",
+      "floor_cluster": "be7a11dfbbeb",
+      "task_layout_cluster": "2186c7c949b6",
+      "initial_goal_fingerprint": "922c2ea58c6b94a363e7b9c75321329a6bd6dc0c23b6b9117b3a33041019f2f3"
+    },
+    "C08": {
+      "kind": 2,
+      "key": "04267d4ced1dcddd06f817c37286c2a09a4a4546fff4187d5919952aba8413db",
+      "game_sha256": "b2f00532b96d9bcad0da469636572b303784b54de5d965d0558184fbb5bae60e",
+      "metadata_sha256": "034be99dd634c2db2412faff3e312b5956031cd5119c32ad2b591ec568e3d8ec",
+      "initial_sha256": "c4945b87133a3fcdc05efdd406f93d0d7f06aba57a88e7dfa6e5cfbffcac2045",
+      "floor_cluster": "82003d309044",
+      "task_layout_cluster": "28962c71d59e",
+      "initial_goal_fingerprint": "c4b152680700f903262bc6dc2fbf72060211848cf0c8e474baf403360ed638b8"
+    },
+    "C09": {
+      "kind": 3,
+      "key": "0162e73f0c02394ac736b83492b43cd80d07428d68f472c734fae730e3a9aa4f",
+      "game_sha256": "348d84e063605ed4c01010bd8028f12b43cbc63008f1d201631f7c64c57c6a39",
+      "metadata_sha256": "cf32694dd0fdb2ff892cf8aa6701da9993b81b2cd9176519d65ec3696204baa8",
+      "initial_sha256": "37c2f6d088ed43e54b7e7617b7047495a497f3609c1e449a515b733da1abf5df",
+      "floor_cluster": "0c5207655288",
+      "task_layout_cluster": "88b50b1355db",
+      "initial_goal_fingerprint": "d951596142f27acfe29b3c0fc8f1e8705dd08c05432fff544db113df0230211e"
+    },
+    "C10": {
+      "kind": 3,
+      "key": "028a06afcf66cb5ea18563a8ca881a58ffb3d9dde86c2ee64b0378bb37ec6404",
+      "game_sha256": "d99bee1516ea9f4738c9b6d77ca85631a05fc25e0c35e35bdc4dbdc2e3058940",
+      "metadata_sha256": "9fcd9e18dbcee0f25f63b067a5c37a48bfffdaad25ae71524221922f953af175",
+      "initial_sha256": "c16e169f0ea0e2ab2bb6d61fa3fd972ba8ac6e4d0acf2d16e59ce4f5f6f96f88",
+      "floor_cluster": "03337d30bf06",
+      "task_layout_cluster": "bc7d3b85dc4e",
+      "initial_goal_fingerprint": "4875e5e7aba1af7ae6cfe89f5a9476250cb4c80f1357d795e7f030f9d68871c1"
+    },
+    "C11": {
+      "kind": 3,
+      "key": "047a12c69743e8f35994060245e1c32eb922eade733b7f088299324519b7ef44",
+      "game_sha256": "3714c3f1b0087dae40596012889d126b1cae6cd662b8bf7256dd2c20a6a20acd",
+      "metadata_sha256": "6439d7fc8b77786720eda21a6f8648c76a11dd3bd3f03c1e529511cf021157ab",
+      "initial_sha256": "451b730ec78cc35cc648516013d0713cc911d4f69c1ebc6ac7f25420efa98be2",
+      "floor_cluster": "489b58bf7a6a",
+      "task_layout_cluster": "0d3acefc5733",
+      "initial_goal_fingerprint": "76d5b7a7e47757f9f18fc538d49bd15117e14ee273a0b558e1f6af5e68d53ea4"
+    },
+    "C12": {
+      "kind": 3,
+      "key": "04e276c6ba54cf4fa53f25327e0c5f0dacf4412d340093a249a3d041e6a4a7b5",
+      "game_sha256": "98bb5c16d5e0d174f40bf3da41c488c62869308350b9bf173a2049f65bd32128",
+      "metadata_sha256": "53a69c48140f54686b14d65162920a15568704b030170e6aa7e03850a09ffcd8",
+      "initial_sha256": "fe7e708cc7a2284e3e60db1aad22ea3070c85d0b9bafae36837a937e3ba0ab67",
+      "floor_cluster": "8f00d777ef0f",
+      "task_layout_cluster": "98c93da53619",
+      "initial_goal_fingerprint": "4668cd81107a5087395de6e60c23ea2b18750ab3a62d6a180dc674b337d08210"
+    },
+    "C13": {
+      "kind": 4,
+      "key": "045a1eaccb838bca4e9616b3189f487dfa1e605a64ab40e3b41fdb0c820f4f5d",
+      "game_sha256": "cb31bf8590061f22a85fa1a865876c27ceefa6b32f3dc1c8dc6e148f9499b815",
+      "metadata_sha256": "86ebaf422119c6e1e4fbdc8f1a8904a1c8eb486f87455bb28302fc13c4982813",
+      "initial_sha256": "7021c010a5d92ad0dcc118d8cc1ff5fe23da56597cda43aab00a16bfd941e50a",
+      "floor_cluster": "096c424d934b",
+      "task_layout_cluster": "2e8e0555bfab",
+      "initial_goal_fingerprint": "a9460f62fef1ec95bc1be20969c9d9cf9d768ede1896835a13f6e0584157e81b"
+    },
+    "C14": {
+      "kind": 4,
+      "key": "0541cc7b628916922311816e2abd27d80de1a5533db149b76ce8cb072bbb3f1b",
+      "game_sha256": "6c240eb66fa5d684a6d6699fea0348fff5fa538c1af07e87d562ea8535f349bc",
+      "metadata_sha256": "5a58ac88d88d952408430e289c6a8b9a53bcb8c8bed2d77d6a175c1bf3087898",
+      "initial_sha256": "60b5effb69aa4ed2fe99561d4e5c7ebb0c1d0ebc35f38e06d4de6a79cfcd918f",
+      "floor_cluster": "13bb07c5224b",
+      "task_layout_cluster": "8dcad4e62306",
+      "initial_goal_fingerprint": "f84d3e5c00ca2bbafc0a465ff2ca7ea9a969f186eb297eada6a84ef08b8a177a"
+    },
+    "C15": {
+      "kind": 4,
+      "key": "07b14cc03bb37660cd9623e81325f6d01bbe9a08d9be56c20908cc5325b57103",
+      "game_sha256": "a09ef43ee563ba09f02b129a1ad03bc0c6c3bdd265faa750a4018fccbc9d22a8",
+      "metadata_sha256": "1d39558b0b9cceb2e6171456e72aebb7f3f15f34a3a5cafe6cd1cb0c19463181",
+      "initial_sha256": "896d21122b18daedfa3fee9448dee9282804c3f4c743bd9de403f562bd4061a8",
+      "floor_cluster": "e336c63715db",
+      "task_layout_cluster": "1cacfd17f4c6",
+      "initial_goal_fingerprint": "dd54faed8c23b9522b51295ac558d3e7768fe1b63bd33da17f135bf1191e498b"
+    },
+    "C16": {
+      "kind": 4,
+      "key": "0b514df1af6665c77563117f3d69bfcb920d044be01ae7067a474d91240ee985",
+      "game_sha256": "580b678a45d099b247f6a908ff86d85b7ce9f8c85a2e796d5d07024efc08e739",
+      "metadata_sha256": "d1e04d4528f80fc6fc935a08feb573904d4fdcd7586cbe1d80bdd8e74bb65f39",
+      "initial_sha256": "ad7642e51653bcf8eb54aaf03449385e5d7a13ae3043e1970bcfe5a5572531cf",
+      "floor_cluster": "2c13f46ec305",
+      "task_layout_cluster": "4906d5f0b43b",
+      "initial_goal_fingerprint": "f38d6f933f4b3738f1d0e5f97ed4562d77c5a120a7f0d576bb9351883fad132b"
+    },
+    "C17": {
+      "kind": 5,
+      "key": "00f52ad83675b8f8bd3d99f4196ef9fc21600f2541e74afbeb5e4b84a6eac967",
+      "game_sha256": "a17ccc0e78131b950e2c1e5e64ab36eadb4e2752588a1e2283717902d8c61667",
+      "metadata_sha256": "25ef8123e0ef7c24fde86a02a3a8152cb6ee956733cd06a4320767aaffed52b1",
+      "initial_sha256": "d18a84264d6701b7788fd44e70bcc8f0781e041097687e8bdba1ffc2cb62b178",
+      "floor_cluster": "a950032512e8",
+      "task_layout_cluster": "84e124de7db1",
+      "initial_goal_fingerprint": "ac93a1173f9416ad0ffc305bc7cd5846a7c390ae2b9a13a6541014f34d5c99ce"
+    },
+    "C18": {
+      "kind": 5,
+      "key": "043af7216ff129db1d0d944105d0e9b2dee6dd9d67ef35ae1f532a537eb5ca0f",
+      "game_sha256": "7b66232bbd4c870b9c0445badf185ed8c5267acdebb49a0c8bb8b9a7a7cd99c8",
+      "metadata_sha256": "f0221e7b7cd59d548e1351463f6b88fcab719576d1c999dfb6bd380fdd2bc829",
+      "initial_sha256": "4ffb2661224c30923bc3b9e01e0a682770a9f6afeb717b8daed5c196a562b676",
+      "floor_cluster": "b21d3fc2b43f",
+      "task_layout_cluster": "f44a411a8e78",
+      "initial_goal_fingerprint": "e0e894e1beec1111121153f7ccb02a7e776acc9a9423e6fac9c66204003c2083"
+    },
+    "C19": {
+      "kind": 5,
+      "key": "04cbb70326046a93bc00373ffd79e67e11ef053ddecdf5ce9b4e9cc84f710bea",
+      "game_sha256": "9958d0bb68cc2a21df8ab56dcc5ec5c2941487e61623e0474b3e7bf437f50615",
+      "metadata_sha256": "3eb50ee63a97b14cb1fc009f038fd13ce75248af027d47fd30080af7c734f994",
+      "initial_sha256": "10087da7af2b7690b7d140b18c408ba54a29aa312479e1c944ddd39ffe2852e5",
+      "floor_cluster": "86ce2c8d040d",
+      "task_layout_cluster": "3cc0bc0852f3",
+      "initial_goal_fingerprint": "657c711fb3141696849a58be95bf088f0fa3b800e72d8175e56e0aff6655fc58"
+    },
+    "C20": {
+      "kind": 5,
+      "key": "0847605d71c3a05c324301eec8c088dc0d20ed1971fdb00907177452197b1895",
+      "game_sha256": "56577e4cf9ad6508931e23da6e99e1fe662480b42034eb593a83d4114dda1df6",
+      "metadata_sha256": "517234dad3d540a7ffb68e1de314ce90c981c0573750f6b3c2b17fe915bd726d",
+      "initial_sha256": "3eef3e0cdc97eb0b363c152ab4bbcc0a509bc626c2eccd9309e03da33d3b4247",
+      "floor_cluster": "df0ff103fa5e",
+      "task_layout_cluster": "5bef43766c07",
+      "initial_goal_fingerprint": "b0493bf9cf16b9d0b47e174145ac9a92f6e8eba525f166da33b23a8cf82b0d77"
+    },
+    "C21": {
+      "kind": 6,
+      "key": "00207715355c4b9890d96a8edb7b0f388918e08bdcc062fab9415c7f154ef037",
+      "game_sha256": "587cb49e1ae99d327c05bc2f8b46f45307112cea8b4ff56b4f808a1d92b05786",
+      "metadata_sha256": "798b75f1a9d5deaca5a24a37ca13d63162134d810975b96de2daca5bd4122f3d",
+      "initial_sha256": "4ebc20e75f4a86454766d60edd5cba396c856cb66fc90fb15e806b607a4d3b24",
+      "floor_cluster": "57639a385b6e",
+      "task_layout_cluster": "ce3a465d36ce",
+      "initial_goal_fingerprint": "fed712218227931138cf3acce8a79d36a44f3a3483894b8143582e40b41e6633"
+    },
+    "C22": {
+      "kind": 6,
+      "key": "00fb6d851b42a0dd3de006a655492853fbaee5bcd1a2535d28df5172133f3fc0",
+      "game_sha256": "759844d506e8a22084d61318f07b34449179a6b186ecec1e5407f42c763c0937",
+      "metadata_sha256": "bd6ac9f9e700d3131cd6135c8d58cdc437b317317b9055706256d3178141b57d",
+      "initial_sha256": "297550117124cbb9e76e4e56dd02cf19c405735752ccaf89f08ce86ef8e2d759",
+      "floor_cluster": "8a580710f13c",
+      "task_layout_cluster": "a8adda2eeaf3",
+      "initial_goal_fingerprint": "5eaf241e8f26a2bdb93fcbca67de349c8e6298e81e53a86a58b7f5d04b1dfab2"
+    },
+    "C23": {
+      "kind": 6,
+      "key": "022cf84d16f7b203975b45b157f72f4dfc4a91e1f2bd5aa6978f0cdd268cafdb",
+      "game_sha256": "bfbd675e338c89c6ac17a003f250c185968a6a0b38b4d6839011cdffd8bfdc91",
+      "metadata_sha256": "e8117d608c7901748600e599ee7b5c5e7c77837da64ddb68e57cffd32a8d1eaa",
+      "initial_sha256": "799f0d5bc190760e419a28611671377eeee218830df09db8bc68a6d316f0a37a",
+      "floor_cluster": "0a80a2dff3c3",
+      "task_layout_cluster": "ba55b782920c",
+      "initial_goal_fingerprint": "0585f14f232be93d9428ea608ef6735e0ebdc65d4dade9b63415b12b09bf4aef"
+    },
+    "C24": {
+      "kind": 6,
+      "key": "0323a25a74bb6d4a40d7b4bd35dfe4d87fdcb39ac78e5d5a7ca9c6f7406aba37",
+      "game_sha256": "bac1c06d47e69f0859b5c347004812bdc111f6155a8ed521f682efa2a0667cfe",
+      "metadata_sha256": "407c4328a15d9c51be1aae583e7d048a5de2863aad53661cc0001241137b19e7",
+      "initial_sha256": "d3f924357d2fcf52903fab1f34d380208a94448e3208dfb8b47e21bc381e958e",
+      "floor_cluster": "e4a07a1c8159",
+      "task_layout_cluster": "ca69a206b04c",
+      "initial_goal_fingerprint": "8a78f496d45d217c7dd08b7ddaa5f4dc254acf350d5e879fbee94dd089e9077f"
+    }
+  },
+  "queue": [
+    {
+      "run": "C01-O",
+      "case": "C01",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C01"
+    },
+    {
+      "run": "C01-G",
+      "case": "C01",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C01"
+    },
+    {
+      "run": "C01-L",
+      "case": "C01",
+      "kind": 1,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C01"
+    },
+    {
+      "run": "C05-G",
+      "case": "C05",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C05"
+    },
+    {
+      "run": "C05-L",
+      "case": "C05",
+      "kind": 2,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C05"
+    },
+    {
+      "run": "C05-O",
+      "case": "C05",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C05"
+    },
+    {
+      "run": "C09-L",
+      "case": "C09",
+      "kind": 3,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C09"
+    },
+    {
+      "run": "C09-O",
+      "case": "C09",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C09"
+    },
+    {
+      "run": "C09-G",
+      "case": "C09",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C09"
+    },
+    {
+      "run": "C13-O",
+      "case": "C13",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C13"
+    },
+    {
+      "run": "C13-G",
+      "case": "C13",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C13"
+    },
+    {
+      "run": "C13-L",
+      "case": "C13",
+      "kind": 4,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C13"
+    },
+    {
+      "run": "C17-G",
+      "case": "C17",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C17"
+    },
+    {
+      "run": "C17-L",
+      "case": "C17",
+      "kind": 5,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C17"
+    },
+    {
+      "run": "C17-O",
+      "case": "C17",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C17"
+    },
+    {
+      "run": "C21-L",
+      "case": "C21",
+      "kind": 6,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C21"
+    },
+    {
+      "run": "C21-O",
+      "case": "C21",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C21"
+    },
+    {
+      "run": "C21-G",
+      "case": "C21",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C21"
+    },
+    {
+      "run": "C02-O",
+      "case": "C02",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C02"
+    },
+    {
+      "run": "C02-G",
+      "case": "C02",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C02"
+    },
+    {
+      "run": "C02-L",
+      "case": "C02",
+      "kind": 1,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C02"
+    },
+    {
+      "run": "C06-G",
+      "case": "C06",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C06"
+    },
+    {
+      "run": "C06-L",
+      "case": "C06",
+      "kind": 2,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C06"
+    },
+    {
+      "run": "C06-O",
+      "case": "C06",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C06"
+    },
+    {
+      "run": "C10-L",
+      "case": "C10",
+      "kind": 3,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C10"
+    },
+    {
+      "run": "C10-O",
+      "case": "C10",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C10"
+    },
+    {
+      "run": "C10-G",
+      "case": "C10",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C10"
+    },
+    {
+      "run": "C14-O",
+      "case": "C14",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C14"
+    },
+    {
+      "run": "C14-G",
+      "case": "C14",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C14"
+    },
+    {
+      "run": "C14-L",
+      "case": "C14",
+      "kind": 4,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C14"
+    },
+    {
+      "run": "C18-G",
+      "case": "C18",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C18"
+    },
+    {
+      "run": "C18-L",
+      "case": "C18",
+      "kind": 5,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C18"
+    },
+    {
+      "run": "C18-O",
+      "case": "C18",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C18"
+    },
+    {
+      "run": "C22-L",
+      "case": "C22",
+      "kind": 6,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C22"
+    },
+    {
+      "run": "C22-O",
+      "case": "C22",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C22"
+    },
+    {
+      "run": "C22-G",
+      "case": "C22",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C22"
+    },
+    {
+      "run": "C03-O",
+      "case": "C03",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C03"
+    },
+    {
+      "run": "C03-G",
+      "case": "C03",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C03"
+    },
+    {
+      "run": "C03-L",
+      "case": "C03",
+      "kind": 1,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C03"
+    },
+    {
+      "run": "C07-G",
+      "case": "C07",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C07"
+    },
+    {
+      "run": "C07-L",
+      "case": "C07",
+      "kind": 2,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C07"
+    },
+    {
+      "run": "C07-O",
+      "case": "C07",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C07"
+    },
+    {
+      "run": "C11-L",
+      "case": "C11",
+      "kind": 3,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C11"
+    },
+    {
+      "run": "C11-O",
+      "case": "C11",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C11"
+    },
+    {
+      "run": "C11-G",
+      "case": "C11",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C11"
+    },
+    {
+      "run": "C15-O",
+      "case": "C15",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C15"
+    },
+    {
+      "run": "C15-G",
+      "case": "C15",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C15"
+    },
+    {
+      "run": "C15-L",
+      "case": "C15",
+      "kind": 4,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C15"
+    },
+    {
+      "run": "C19-G",
+      "case": "C19",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C19"
+    },
+    {
+      "run": "C19-L",
+      "case": "C19",
+      "kind": 5,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C19"
+    },
+    {
+      "run": "C19-O",
+      "case": "C19",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C19"
+    },
+    {
+      "run": "C23-L",
+      "case": "C23",
+      "kind": 6,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C23"
+    },
+    {
+      "run": "C23-O",
+      "case": "C23",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C23"
+    },
+    {
+      "run": "C23-G",
+      "case": "C23",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C23"
+    },
+    {
+      "run": "C04-O",
+      "case": "C04",
+      "kind": 1,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C04"
+    },
+    {
+      "run": "C04-G",
+      "case": "C04",
+      "kind": 1,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C04"
+    },
+    {
+      "run": "C04-L",
+      "case": "C04",
+      "kind": 1,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C04"
+    },
+    {
+      "run": "C08-G",
+      "case": "C08",
+      "kind": 2,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C08"
+    },
+    {
+      "run": "C08-L",
+      "case": "C08",
+      "kind": 2,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C08"
+    },
+    {
+      "run": "C08-O",
+      "case": "C08",
+      "kind": 2,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C08"
+    },
+    {
+      "run": "C12-L",
+      "case": "C12",
+      "kind": 3,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C12"
+    },
+    {
+      "run": "C12-O",
+      "case": "C12",
+      "kind": 3,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C12"
+    },
+    {
+      "run": "C12-G",
+      "case": "C12",
+      "kind": 3,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C12"
+    },
+    {
+      "run": "C16-O",
+      "case": "C16",
+      "kind": 4,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C16"
+    },
+    {
+      "run": "C16-G",
+      "case": "C16",
+      "kind": 4,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C16"
+    },
+    {
+      "run": "C16-L",
+      "case": "C16",
+      "kind": 4,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C16"
+    },
+    {
+      "run": "C20-G",
+      "case": "C20",
+      "kind": 5,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C20"
+    },
+    {
+      "run": "C20-L",
+      "case": "C20",
+      "kind": 5,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C20"
+    },
+    {
+      "run": "C20-O",
+      "case": "C20",
+      "kind": 5,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C20"
+    },
+    {
+      "run": "C24-L",
+      "case": "C24",
+      "kind": 6,
+      "arm": "L",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C24"
+    },
+    {
+      "run": "C24-O",
+      "case": "C24",
+      "kind": 6,
+      "arm": "O",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C24"
+    },
+    {
+      "run": "C24-G",
+      "case": "C24",
+      "kind": 6,
+      "arm": "G",
+      "phase": "eval",
+      "repeat": 1,
+      "namespace": "eval|C24"
+    }
+  ],
+  "paired_seeds": {
+    "C01": [
+      {
+        "raw": 933091905,
+        "actual": 933091905
+      },
+      {
+        "raw": 1280108597,
+        "actual": 1280108597
+      },
+      {
+        "raw": 321690751,
+        "actual": 321690751
+      },
+      {
+        "raw": 171901631,
+        "actual": 171901631
+      },
+      {
+        "raw": 2873479597,
+        "actual": 725995950
+      },
+      {
+        "raw": 610664825,
+        "actual": 610664825
+      },
+      {
+        "raw": 1105606595,
+        "actual": 1105606595
+      },
+      {
+        "raw": 235130240,
+        "actual": 235130240
+      },
+      {
+        "raw": 2050995194,
+        "actual": 2050995194
+      },
+      {
+        "raw": 1729326288,
+        "actual": 1729326288
+      },
+      {
+        "raw": 1522283266,
+        "actual": 1522283266
+      },
+      {
+        "raw": 1629945805,
+        "actual": 1629945805
+      },
+      {
+        "raw": 4062333239,
+        "actual": 1914849592
+      },
+      {
+        "raw": 1085001044,
+        "actual": 1085001044
+      },
+      {
+        "raw": 985714427,
+        "actual": 985714427
+      },
+      {
+        "raw": 2348072732,
+        "actual": 200589085
+      },
+      {
+        "raw": 2276276678,
+        "actual": 128793031
+      },
+      {
+        "raw": 2105248624,
+        "actual": 2105248624
+      },
+      {
+        "raw": 3437407398,
+        "actual": 1289923751
+      },
+      {
+        "raw": 4045792009,
+        "actual": 1898308362
+      },
+      {
+        "raw": 3262900861,
+        "actual": 1115417214
+      },
+      {
+        "raw": 4017596894,
+        "actual": 1870113247
+      },
+      {
+        "raw": 4049530683,
+        "actual": 1902047036
+      },
+      {
+        "raw": 943440470,
+        "actual": 943440470
+      },
+      {
+        "raw": 2345533215,
+        "actual": 198049568
+      },
+      {
+        "raw": 378189967,
+        "actual": 378189967
+      },
+      {
+        "raw": 61074954,
+        "actual": 61074954
+      },
+      {
+        "raw": 2527275091,
+        "actual": 379791444
+      },
+      {
+        "raw": 1508491237,
+        "actual": 1508491237
+      },
+      {
+        "raw": 3359226128,
+        "actual": 1211742481
+      },
+      {
+        "raw": 1800680990,
+        "actual": 1800680990
+      },
+      {
+        "raw": 2907641081,
+        "actual": 760157434
+      },
+      {
+        "raw": 3709587058,
+        "actual": 1562103411
+      },
+      {
+        "raw": 1507080668,
+        "actual": 1507080668
+      },
+      {
+        "raw": 1738278780,
+        "actual": 1738278780
+      },
+      {
+        "raw": 3752693546,
+        "actual": 1605209899
+      },
+      {
+        "raw": 246423448,
+        "actual": 246423448
+      },
+      {
+        "raw": 3714690023,
+        "actual": 1567206376
+      },
+      {
+        "raw": 1118345760,
+        "actual": 1118345760
+      },
+      {
+        "raw": 3307129093,
+        "actual": 1159645446
+      },
+      {
+        "raw": 3674148651,
+        "actual": 1526665004
+      },
+      {
+        "raw": 3664789170,
+        "actual": 1517305523
+      },
+      {
+        "raw": 2016515061,
+        "actual": 2016515061
+      },
+      {
+        "raw": 4042964675,
+        "actual": 1895481028
+      },
+      {
+        "raw": 3170115595,
+        "actual": 1022631948
+      },
+      {
+        "raw": 2885049263,
+        "actual": 737565616
+      },
+      {
+        "raw": 3705876254,
+        "actual": 1558392607
+      },
+      {
+        "raw": 654419355,
+        "actual": 654419355
+      },
+      {
+        "raw": 1082860117,
+        "actual": 1082860117
+      },
+      {
+        "raw": 3108807426,
+        "actual": 961323779
+      }
+    ],
+    "C02": [
+      {
+        "raw": 4216315310,
+        "actual": 2068831663
+      },
+      {
+        "raw": 2571080286,
+        "actual": 423596639
+      },
+      {
+        "raw": 535049365,
+        "actual": 535049365
+      },
+      {
+        "raw": 2412915803,
+        "actual": 265432156
+      },
+      {
+        "raw": 46787947,
+        "actual": 46787947
+      },
+      {
+        "raw": 593101053,
+        "actual": 593101053
+      },
+      {
+        "raw": 24544567,
+        "actual": 24544567
+      },
+      {
+        "raw": 2701345270,
+        "actual": 553861623
+      },
+      {
+        "raw": 3920618089,
+        "actual": 1773134442
+      },
+      {
+        "raw": 2938435093,
+        "actual": 790951446
+      },
+      {
+        "raw": 3938904742,
+        "actual": 1791421095
+      },
+      {
+        "raw": 4224559912,
+        "actual": 2077076265
+      },
+      {
+        "raw": 3726646835,
+        "actual": 1579163188
+      },
+      {
+        "raw": 3233669008,
+        "actual": 1086185361
+      },
+      {
+        "raw": 875358978,
+        "actual": 875358978
+      },
+      {
+        "raw": 176118216,
+        "actual": 176118216
+      },
+      {
+        "raw": 3174623553,
+        "actual": 1027139906
+      },
+      {
+        "raw": 3885147023,
+        "actual": 1737663376
+      },
+      {
+        "raw": 2410590871,
+        "actual": 263107224
+      },
+      {
+        "raw": 536872766,
+        "actual": 536872766
+      },
+      {
+        "raw": 653388572,
+        "actual": 653388572
+      },
+      {
+        "raw": 1433860015,
+        "actual": 1433860015
+      },
+      {
+        "raw": 1826676458,
+        "actual": 1826676458
+      },
+      {
+        "raw": 4095587868,
+        "actual": 1948104221
+      },
+      {
+        "raw": 4216774808,
+        "actual": 2069291161
+      },
+      {
+        "raw": 1933922734,
+        "actual": 1933922734
+      },
+      {
+        "raw": 202857645,
+        "actual": 202857645
+      },
+      {
+        "raw": 4061329208,
+        "actual": 1913845561
+      },
+      {
+        "raw": 3630234714,
+        "actual": 1482751067
+      },
+      {
+        "raw": 1630443551,
+        "actual": 1630443551
+      },
+      {
+        "raw": 154165945,
+        "actual": 154165945
+      },
+      {
+        "raw": 270318563,
+        "actual": 270318563
+      },
+      {
+        "raw": 2645435750,
+        "actual": 497952103
+      },
+      {
+        "raw": 1956127553,
+        "actual": 1956127553
+      },
+      {
+        "raw": 823131766,
+        "actual": 823131766
+      },
+      {
+        "raw": 783928525,
+        "actual": 783928525
+      },
+      {
+        "raw": 4208862861,
+        "actual": 2061379214
+      },
+      {
+        "raw": 2707885711,
+        "actual": 560402064
+      },
+      {
+        "raw": 1268842084,
+        "actual": 1268842084
+      },
+      {
+        "raw": 3489893403,
+        "actual": 1342409756
+      },
+      {
+        "raw": 742117702,
+        "actual": 742117702
+      },
+      {
+        "raw": 2380573506,
+        "actual": 233089859
+      },
+      {
+        "raw": 4213119264,
+        "actual": 2065635617
+      },
+      {
+        "raw": 3092763736,
+        "actual": 945280089
+      },
+      {
+        "raw": 880772515,
+        "actual": 880772515
+      },
+      {
+        "raw": 1921951550,
+        "actual": 1921951550
+      },
+      {
+        "raw": 3519439250,
+        "actual": 1371955603
+      },
+      {
+        "raw": 3365233447,
+        "actual": 1217749800
+      },
+      {
+        "raw": 4011639775,
+        "actual": 1864156128
+      },
+      {
+        "raw": 2896169558,
+        "actual": 748685911
+      }
+    ],
+    "C03": [
+      {
+        "raw": 2984093833,
+        "actual": 836610186
+      },
+      {
+        "raw": 3331988881,
+        "actual": 1184505234
+      },
+      {
+        "raw": 1569756504,
+        "actual": 1569756504
+      },
+      {
+        "raw": 1778433593,
+        "actual": 1778433593
+      },
+      {
+        "raw": 17568361,
+        "actual": 17568361
+      },
+      {
+        "raw": 3809772473,
+        "actual": 1662288826
+      },
+      {
+        "raw": 3109860059,
+        "actual": 962376412
+      },
+      {
+        "raw": 3782680399,
+        "actual": 1635196752
+      },
+      {
+        "raw": 1469297582,
+        "actual": 1469297582
+      },
+      {
+        "raw": 1769495709,
+        "actual": 1769495709
+      },
+      {
+        "raw": 2443555771,
+        "actual": 296072124
+      },
+      {
+        "raw": 3393499948,
+        "actual": 1246016301
+      },
+      {
+        "raw": 429961388,
+        "actual": 429961388
+      },
+      {
+        "raw": 2129854105,
+        "actual": 2129854105
+      },
+      {
+        "raw": 77131183,
+        "actual": 77131183
+      },
+      {
+        "raw": 500074017,
+        "actual": 500074017
+      },
+      {
+        "raw": 2355786456,
+        "actual": 208302809
+      },
+      {
+        "raw": 1366591771,
+        "actual": 1366591771
+      },
+      {
+        "raw": 1469082499,
+        "actual": 1469082499
+      },
+      {
+        "raw": 3357147903,
+        "actual": 1209664256
+      },
+      {
+        "raw": 3318038902,
+        "actual": 1170555255
+      },
+      {
+        "raw": 4274019540,
+        "actual": 2126535893
+      },
+      {
+        "raw": 2390912507,
+        "actual": 243428860
+      },
+      {
+        "raw": 2795132306,
+        "actual": 647648659
+      },
+      {
+        "raw": 215222507,
+        "actual": 215222507
+      },
+      {
+        "raw": 2815423686,
+        "actual": 667940039
+      },
+      {
+        "raw": 197117570,
+        "actual": 197117570
+      },
+      {
+        "raw": 1822805114,
+        "actual": 1822805114
+      },
+      {
+        "raw": 3482370270,
+        "actual": 1334886623
+      },
+      {
+        "raw": 2793597225,
+        "actual": 646113578
+      },
+      {
+        "raw": 4006392247,
+        "actual": 1858908600
+      },
+      {
+        "raw": 1388592131,
+        "actual": 1388592131
+      },
+      {
+        "raw": 4156821523,
+        "actual": 2009337876
+      },
+      {
+        "raw": 2612634051,
+        "actual": 465150404
+      },
+      {
+        "raw": 3061505407,
+        "actual": 914021760
+      },
+      {
+        "raw": 324107122,
+        "actual": 324107122
+      },
+      {
+        "raw": 728206505,
+        "actual": 728206505
+      },
+      {
+        "raw": 1604046234,
+        "actual": 1604046234
+      },
+      {
+        "raw": 3175810347,
+        "actual": 1028326700
+      },
+      {
+        "raw": 1226093501,
+        "actual": 1226093501
+      },
+      {
+        "raw": 1821155838,
+        "actual": 1821155838
+      },
+      {
+        "raw": 1405870956,
+        "actual": 1405870956
+      },
+      {
+        "raw": 3139501479,
+        "actual": 992017832
+      },
+      {
+        "raw": 1147142954,
+        "actual": 1147142954
+      },
+      {
+        "raw": 917618754,
+        "actual": 917618754
+      },
+      {
+        "raw": 2953553397,
+        "actual": 806069750
+      },
+      {
+        "raw": 2386821766,
+        "actual": 239338119
+      },
+      {
+        "raw": 2743461613,
+        "actual": 595977966
+      },
+      {
+        "raw": 628584241,
+        "actual": 628584241
+      },
+      {
+        "raw": 604662065,
+        "actual": 604662065
+      }
+    ],
+    "C04": [
+      {
+        "raw": 3256436445,
+        "actual": 1108952798
+      },
+      {
+        "raw": 2060847102,
+        "actual": 2060847102
+      },
+      {
+        "raw": 1618190691,
+        "actual": 1618190691
+      },
+      {
+        "raw": 3671884268,
+        "actual": 1524400621
+      },
+      {
+        "raw": 3175163047,
+        "actual": 1027679400
+      },
+      {
+        "raw": 3764559321,
+        "actual": 1617075674
+      },
+      {
+        "raw": 2377960044,
+        "actual": 230476397
+      },
+      {
+        "raw": 3100807160,
+        "actual": 953323513
+      },
+      {
+        "raw": 4035652402,
+        "actual": 1888168755
+      },
+      {
+        "raw": 723673536,
+        "actual": 723673536
+      },
+      {
+        "raw": 444044166,
+        "actual": 444044166
+      },
+      {
+        "raw": 264398335,
+        "actual": 264398335
+      },
+      {
+        "raw": 1718712917,
+        "actual": 1718712917
+      },
+      {
+        "raw": 2054449359,
+        "actual": 2054449359
+      },
+      {
+        "raw": 785293,
+        "actual": 785293
+      },
+      {
+        "raw": 241491491,
+        "actual": 241491491
+      },
+      {
+        "raw": 2161987759,
+        "actual": 14504112
+      },
+      {
+        "raw": 3061236462,
+        "actual": 913752815
+      },
+      {
+        "raw": 8544648,
+        "actual": 8544648
+      },
+      {
+        "raw": 4048420825,
+        "actual": 1900937178
+      },
+      {
+        "raw": 3047626322,
+        "actual": 900142675
+      },
+      {
+        "raw": 2623634297,
+        "actual": 476150650
+      },
+      {
+        "raw": 1515406850,
+        "actual": 1515406850
+      },
+      {
+        "raw": 2521037858,
+        "actual": 373554211
+      },
+      {
+        "raw": 4229889116,
+        "actual": 2082405469
+      },
+      {
+        "raw": 3698969155,
+        "actual": 1551485508
+      },
+      {
+        "raw": 327794445,
+        "actual": 327794445
+      },
+      {
+        "raw": 2415406029,
+        "actual": 267922382
+      },
+      {
+        "raw": 2439318086,
+        "actual": 291834439
+      },
+      {
+        "raw": 1561540552,
+        "actual": 1561540552
+      },
+      {
+        "raw": 2527612671,
+        "actual": 380129024
+      },
+      {
+        "raw": 2535383295,
+        "actual": 387899648
+      },
+      {
+        "raw": 3170320081,
+        "actual": 1022836434
+      },
+      {
+        "raw": 1242204211,
+        "actual": 1242204211
+      },
+      {
+        "raw": 266476252,
+        "actual": 266476252
+      },
+      {
+        "raw": 2127841156,
+        "actual": 2127841156
+      },
+      {
+        "raw": 725307381,
+        "actual": 725307381
+      },
+      {
+        "raw": 2942947684,
+        "actual": 795464037
+      },
+      {
+        "raw": 2444356056,
+        "actual": 296872409
+      },
+      {
+        "raw": 1689948773,
+        "actual": 1689948773
+      },
+      {
+        "raw": 384087744,
+        "actual": 384087744
+      },
+      {
+        "raw": 2820884771,
+        "actual": 673401124
+      },
+      {
+        "raw": 117142892,
+        "actual": 117142892
+      },
+      {
+        "raw": 4081931531,
+        "actual": 1934447884
+      },
+      {
+        "raw": 1833424709,
+        "actual": 1833424709
+      },
+      {
+        "raw": 1001175928,
+        "actual": 1001175928
+      },
+      {
+        "raw": 2009761059,
+        "actual": 2009761059
+      },
+      {
+        "raw": 223552668,
+        "actual": 223552668
+      },
+      {
+        "raw": 3961621229,
+        "actual": 1814137582
+      },
+      {
+        "raw": 283793952,
+        "actual": 283793952
+      }
+    ],
+    "C05": [
+      {
+        "raw": 1137491350,
+        "actual": 1137491350
+      },
+      {
+        "raw": 2935297565,
+        "actual": 787813918
+      },
+      {
+        "raw": 62241602,
+        "actual": 62241602
+      },
+      {
+        "raw": 1185756105,
+        "actual": 1185756105
+      },
+      {
+        "raw": 214443578,
+        "actual": 214443578
+      },
+      {
+        "raw": 3209744775,
+        "actual": 1062261128
+      },
+      {
+        "raw": 200570765,
+        "actual": 200570765
+      },
+      {
+        "raw": 2692649295,
+        "actual": 545165648
+      },
+      {
+        "raw": 294608375,
+        "actual": 294608375
+      },
+      {
+        "raw": 1421966365,
+        "actual": 1421966365
+      },
+      {
+        "raw": 876989243,
+        "actual": 876989243
+      },
+      {
+        "raw": 2291857027,
+        "actual": 144373380
+      },
+      {
+        "raw": 1528718072,
+        "actual": 1528718072
+      },
+      {
+        "raw": 3868596642,
+        "actual": 1721112995
+      },
+      {
+        "raw": 2434959196,
+        "actual": 287475549
+      },
+      {
+        "raw": 1352565078,
+        "actual": 1352565078
+      },
+      {
+        "raw": 466202642,
+        "actual": 466202642
+      },
+      {
+        "raw": 1488329671,
+        "actual": 1488329671
+      },
+      {
+        "raw": 1433028118,
+        "actual": 1433028118
+      },
+      {
+        "raw": 1665404627,
+        "actual": 1665404627
+      },
+      {
+        "raw": 3249185811,
+        "actual": 1101702164
+      },
+      {
+        "raw": 3839552505,
+        "actual": 1692068858
+      },
+      {
+        "raw": 1816850254,
+        "actual": 1816850254
+      },
+      {
+        "raw": 2199406666,
+        "actual": 51923019
+      },
+      {
+        "raw": 2026076201,
+        "actual": 2026076201
+      },
+      {
+        "raw": 744062784,
+        "actual": 744062784
+      },
+      {
+        "raw": 3289954053,
+        "actual": 1142470406
+      },
+      {
+        "raw": 2941713931,
+        "actual": 794230284
+      },
+      {
+        "raw": 1374469781,
+        "actual": 1374469781
+      },
+      {
+        "raw": 1501791587,
+        "actual": 1501791587
+      },
+      {
+        "raw": 4040443513,
+        "actual": 1892959866
+      },
+      {
+        "raw": 496265944,
+        "actual": 496265944
+      },
+      {
+        "raw": 3880454437,
+        "actual": 1732970790
+      },
+      {
+        "raw": 2661923830,
+        "actual": 514440183
+      },
+      {
+        "raw": 1165909333,
+        "actual": 1165909333
+      },
+      {
+        "raw": 1543597223,
+        "actual": 1543597223
+      },
+      {
+        "raw": 1708035655,
+        "actual": 1708035655
+      },
+      {
+        "raw": 11909766,
+        "actual": 11909766
+      },
+      {
+        "raw": 3119735498,
+        "actual": 972251851
+      },
+      {
+        "raw": 3464934473,
+        "actual": 1317450826
+      },
+      {
+        "raw": 1596699134,
+        "actual": 1596699134
+      },
+      {
+        "raw": 2401682959,
+        "actual": 254199312
+      },
+      {
+        "raw": 3393779828,
+        "actual": 1246296181
+      },
+      {
+        "raw": 3287297527,
+        "actual": 1139813880
+      },
+      {
+        "raw": 2295555165,
+        "actual": 148071518
+      },
+      {
+        "raw": 1174034835,
+        "actual": 1174034835
+      },
+      {
+        "raw": 671691851,
+        "actual": 671691851
+      },
+      {
+        "raw": 4185914253,
+        "actual": 2038430606
+      },
+      {
+        "raw": 1643969614,
+        "actual": 1643969614
+      },
+      {
+        "raw": 151785800,
+        "actual": 151785800
+      }
+    ],
+    "C06": [
+      {
+        "raw": 425072744,
+        "actual": 425072744
+      },
+      {
+        "raw": 2286806938,
+        "actual": 139323291
+      },
+      {
+        "raw": 913516682,
+        "actual": 913516682
+      },
+      {
+        "raw": 3840323966,
+        "actual": 1692840319
+      },
+      {
+        "raw": 3341007862,
+        "actual": 1193524215
+      },
+      {
+        "raw": 2079253801,
+        "actual": 2079253801
+      },
+      {
+        "raw": 654338661,
+        "actual": 654338661
+      },
+      {
+        "raw": 3592718511,
+        "actual": 1445234864
+      },
+      {
+        "raw": 1145227956,
+        "actual": 1145227956
+      },
+      {
+        "raw": 439037767,
+        "actual": 439037767
+      },
+      {
+        "raw": 3005461098,
+        "actual": 857977451
+      },
+      {
+        "raw": 4117303429,
+        "actual": 1969819782
+      },
+      {
+        "raw": 2336244000,
+        "actual": 188760353
+      },
+      {
+        "raw": 3702554725,
+        "actual": 1555071078
+      },
+      {
+        "raw": 228558348,
+        "actual": 228558348
+      },
+      {
+        "raw": 811107211,
+        "actual": 811107211
+      },
+      {
+        "raw": 3255078160,
+        "actual": 1107594513
+      },
+      {
+        "raw": 2428983471,
+        "actual": 281499824
+      },
+      {
+        "raw": 1295155694,
+        "actual": 1295155694
+      },
+      {
+        "raw": 1543908369,
+        "actual": 1543908369
+      },
+      {
+        "raw": 3697420193,
+        "actual": 1549936546
+      },
+      {
+        "raw": 3232336051,
+        "actual": 1084852404
+      },
+      {
+        "raw": 639913462,
+        "actual": 639913462
+      },
+      {
+        "raw": 1952796663,
+        "actual": 1952796663
+      },
+      {
+        "raw": 226071363,
+        "actual": 226071363
+      },
+      {
+        "raw": 3427477538,
+        "actual": 1279993891
+      },
+      {
+        "raw": 1507267800,
+        "actual": 1507267800
+      },
+      {
+        "raw": 1174390,
+        "actual": 1174390
+      },
+      {
+        "raw": 1159540876,
+        "actual": 1159540876
+      },
+      {
+        "raw": 1090055045,
+        "actual": 1090055045
+      },
+      {
+        "raw": 2838933225,
+        "actual": 691449578
+      },
+      {
+        "raw": 2724222423,
+        "actual": 576738776
+      },
+      {
+        "raw": 4049977564,
+        "actual": 1902493917
+      },
+      {
+        "raw": 2747666768,
+        "actual": 600183121
+      },
+      {
+        "raw": 3035988700,
+        "actual": 888505053
+      },
+      {
+        "raw": 2496505667,
+        "actual": 349022020
+      },
+      {
+        "raw": 2125806968,
+        "actual": 2125806968
+      },
+      {
+        "raw": 839804130,
+        "actual": 839804130
+      },
+      {
+        "raw": 2396992762,
+        "actual": 249509115
+      },
+      {
+        "raw": 2555084853,
+        "actual": 407601206
+      },
+      {
+        "raw": 3533146508,
+        "actual": 1385662861
+      },
+      {
+        "raw": 2890858516,
+        "actual": 743374869
+      },
+      {
+        "raw": 827226803,
+        "actual": 827226803
+      },
+      {
+        "raw": 3476985184,
+        "actual": 1329501537
+      },
+      {
+        "raw": 4289809793,
+        "actual": 2142326146
+      },
+      {
+        "raw": 133866675,
+        "actual": 133866675
+      },
+      {
+        "raw": 1013459370,
+        "actual": 1013459370
+      },
+      {
+        "raw": 1544942007,
+        "actual": 1544942007
+      },
+      {
+        "raw": 3974048775,
+        "actual": 1826565128
+      },
+      {
+        "raw": 1219098450,
+        "actual": 1219098450
+      }
+    ],
+    "C07": [
+      {
+        "raw": 1472230464,
+        "actual": 1472230464
+      },
+      {
+        "raw": 825054619,
+        "actual": 825054619
+      },
+      {
+        "raw": 954435383,
+        "actual": 954435383
+      },
+      {
+        "raw": 764777021,
+        "actual": 764777021
+      },
+      {
+        "raw": 2693212270,
+        "actual": 545728623
+      },
+      {
+        "raw": 2604956028,
+        "actual": 457472381
+      },
+      {
+        "raw": 1128938069,
+        "actual": 1128938069
+      },
+      {
+        "raw": 3810528988,
+        "actual": 1663045341
+      },
+      {
+        "raw": 4229065579,
+        "actual": 2081581932
+      },
+      {
+        "raw": 2023205175,
+        "actual": 2023205175
+      },
+      {
+        "raw": 326849040,
+        "actual": 326849040
+      },
+      {
+        "raw": 1723819658,
+        "actual": 1723819658
+      },
+      {
+        "raw": 3398104998,
+        "actual": 1250621351
+      },
+      {
+        "raw": 3855202832,
+        "actual": 1707719185
+      },
+      {
+        "raw": 2076868990,
+        "actual": 2076868990
+      },
+      {
+        "raw": 1081752459,
+        "actual": 1081752459
+      },
+      {
+        "raw": 4290280900,
+        "actual": 2142797253
+      },
+      {
+        "raw": 61219156,
+        "actual": 61219156
+      },
+      {
+        "raw": 2788405927,
+        "actual": 640922280
+      },
+      {
+        "raw": 2440408969,
+        "actual": 292925322
+      },
+      {
+        "raw": 2308211092,
+        "actual": 160727445
+      },
+      {
+        "raw": 1097594617,
+        "actual": 1097594617
+      },
+      {
+        "raw": 2479865315,
+        "actual": 332381668
+      },
+      {
+        "raw": 2585748969,
+        "actual": 438265322
+      },
+      {
+        "raw": 4124307651,
+        "actual": 1976824004
+      },
+      {
+        "raw": 2114383508,
+        "actual": 2114383508
+      },
+      {
+        "raw": 3424661115,
+        "actual": 1277177468
+      },
+      {
+        "raw": 1120113277,
+        "actual": 1120113277
+      },
+      {
+        "raw": 4153574289,
+        "actual": 2006090642
+      },
+      {
+        "raw": 3439094337,
+        "actual": 1291610690
+      },
+      {
+        "raw": 286542619,
+        "actual": 286542619
+      },
+      {
+        "raw": 3287307590,
+        "actual": 1139823943
+      },
+      {
+        "raw": 91939016,
+        "actual": 91939016
+      },
+      {
+        "raw": 794320377,
+        "actual": 794320377
+      },
+      {
+        "raw": 55326762,
+        "actual": 55326762
+      },
+      {
+        "raw": 2432474147,
+        "actual": 284990500
+      },
+      {
+        "raw": 2381045517,
+        "actual": 233561870
+      },
+      {
+        "raw": 3512756242,
+        "actual": 1365272595
+      },
+      {
+        "raw": 2713040738,
+        "actual": 565557091
+      },
+      {
+        "raw": 615631621,
+        "actual": 615631621
+      },
+      {
+        "raw": 1502404605,
+        "actual": 1502404605
+      },
+      {
+        "raw": 1917055151,
+        "actual": 1917055151
+      },
+      {
+        "raw": 2273461265,
+        "actual": 125977618
+      },
+      {
+        "raw": 2477436352,
+        "actual": 329952705
+      },
+      {
+        "raw": 3177184511,
+        "actual": 1029700864
+      },
+      {
+        "raw": 703271282,
+        "actual": 703271282
+      },
+      {
+        "raw": 3294061468,
+        "actual": 1146577821
+      },
+      {
+        "raw": 2836210802,
+        "actual": 688727155
+      },
+      {
+        "raw": 4170080485,
+        "actual": 2022596838
+      },
+      {
+        "raw": 2798745853,
+        "actual": 651262206
+      }
+    ],
+    "C08": [
+      {
+        "raw": 4121741763,
+        "actual": 1974258116
+      },
+      {
+        "raw": 3111823337,
+        "actual": 964339690
+      },
+      {
+        "raw": 4071951944,
+        "actual": 1924468297
+      },
+      {
+        "raw": 659192934,
+        "actual": 659192934
+      },
+      {
+        "raw": 1336772212,
+        "actual": 1336772212
+      },
+      {
+        "raw": 1821160772,
+        "actual": 1821160772
+      },
+      {
+        "raw": 849161994,
+        "actual": 849161994
+      },
+      {
+        "raw": 1391709123,
+        "actual": 1391709123
+      },
+      {
+        "raw": 874493798,
+        "actual": 874493798
+      },
+      {
+        "raw": 3211432273,
+        "actual": 1063948626
+      },
+      {
+        "raw": 3095233106,
+        "actual": 947749459
+      },
+      {
+        "raw": 2639399573,
+        "actual": 491915926
+      },
+      {
+        "raw": 4079742303,
+        "actual": 1932258656
+      },
+      {
+        "raw": 3793090116,
+        "actual": 1645606469
+      },
+      {
+        "raw": 2037959193,
+        "actual": 2037959193
+      },
+      {
+        "raw": 400096028,
+        "actual": 400096028
+      },
+      {
+        "raw": 652763247,
+        "actual": 652763247
+      },
+      {
+        "raw": 289667183,
+        "actual": 289667183
+      },
+      {
+        "raw": 2979969359,
+        "actual": 832485712
+      },
+      {
+        "raw": 3517128767,
+        "actual": 1369645120
+      },
+      {
+        "raw": 1455651153,
+        "actual": 1455651153
+      },
+      {
+        "raw": 3630677100,
+        "actual": 1483193453
+      },
+      {
+        "raw": 1058715239,
+        "actual": 1058715239
+      },
+      {
+        "raw": 2701338665,
+        "actual": 553855018
+      },
+      {
+        "raw": 4043793587,
+        "actual": 1896309940
+      },
+      {
+        "raw": 1870489746,
+        "actual": 1870489746
+      },
+      {
+        "raw": 574974932,
+        "actual": 574974932
+      },
+      {
+        "raw": 3614629901,
+        "actual": 1467146254
+      },
+      {
+        "raw": 224601481,
+        "actual": 224601481
+      },
+      {
+        "raw": 355005543,
+        "actual": 355005543
+      },
+      {
+        "raw": 467292704,
+        "actual": 467292704
+      },
+      {
+        "raw": 851072439,
+        "actual": 851072439
+      },
+      {
+        "raw": 3870096803,
+        "actual": 1722613156
+      },
+      {
+        "raw": 4160452872,
+        "actual": 2012969225
+      },
+      {
+        "raw": 2373620380,
+        "actual": 226136733
+      },
+      {
+        "raw": 2257847112,
+        "actual": 110363465
+      },
+      {
+        "raw": 862403067,
+        "actual": 862403067
+      },
+      {
+        "raw": 3312483125,
+        "actual": 1164999478
+      },
+      {
+        "raw": 2170634561,
+        "actual": 23150914
+      },
+      {
+        "raw": 541255758,
+        "actual": 541255758
+      },
+      {
+        "raw": 2458287691,
+        "actual": 310804044
+      },
+      {
+        "raw": 1782117633,
+        "actual": 1782117633
+      },
+      {
+        "raw": 1038181100,
+        "actual": 1038181100
+      },
+      {
+        "raw": 3974600667,
+        "actual": 1827117020
+      },
+      {
+        "raw": 1516158600,
+        "actual": 1516158600
+      },
+      {
+        "raw": 3796014569,
+        "actual": 1648530922
+      },
+      {
+        "raw": 1508175719,
+        "actual": 1508175719
+      },
+      {
+        "raw": 1584434306,
+        "actual": 1584434306
+      },
+      {
+        "raw": 390047169,
+        "actual": 390047169
+      },
+      {
+        "raw": 817173307,
+        "actual": 817173307
+      }
+    ],
+    "C09": [
+      {
+        "raw": 1427776829,
+        "actual": 1427776829
+      },
+      {
+        "raw": 3937725160,
+        "actual": 1790241513
+      },
+      {
+        "raw": 2584068288,
+        "actual": 436584641
+      },
+      {
+        "raw": 793970274,
+        "actual": 793970274
+      },
+      {
+        "raw": 2491343333,
+        "actual": 343859686
+      },
+      {
+        "raw": 1200545018,
+        "actual": 1200545018
+      },
+      {
+        "raw": 3680911150,
+        "actual": 1533427503
+      },
+      {
+        "raw": 4069939560,
+        "actual": 1922455913
+      },
+      {
+        "raw": 1113300195,
+        "actual": 1113300195
+      },
+      {
+        "raw": 872152984,
+        "actual": 872152984
+      },
+      {
+        "raw": 3169418318,
+        "actual": 1021934671
+      },
+      {
+        "raw": 3924537064,
+        "actual": 1777053417
+      },
+      {
+        "raw": 1633490305,
+        "actual": 1633490305
+      },
+      {
+        "raw": 3058729366,
+        "actual": 911245719
+      },
+      {
+        "raw": 1053609080,
+        "actual": 1053609080
+      },
+      {
+        "raw": 3367459689,
+        "actual": 1219976042
+      },
+      {
+        "raw": 2908138172,
+        "actual": 760654525
+      },
+      {
+        "raw": 2975026860,
+        "actual": 827543213
+      },
+      {
+        "raw": 1295070958,
+        "actual": 1295070958
+      },
+      {
+        "raw": 197146264,
+        "actual": 197146264
+      },
+      {
+        "raw": 1791782691,
+        "actual": 1791782691
+      },
+      {
+        "raw": 3263371662,
+        "actual": 1115888015
+      },
+      {
+        "raw": 930794107,
+        "actual": 930794107
+      },
+      {
+        "raw": 405963304,
+        "actual": 405963304
+      },
+      {
+        "raw": 2541620127,
+        "actual": 394136480
+      },
+      {
+        "raw": 412606589,
+        "actual": 412606589
+      },
+      {
+        "raw": 750808973,
+        "actual": 750808973
+      },
+      {
+        "raw": 625948501,
+        "actual": 625948501
+      },
+      {
+        "raw": 1721940613,
+        "actual": 1721940613
+      },
+      {
+        "raw": 767367312,
+        "actual": 767367312
+      },
+      {
+        "raw": 278429210,
+        "actual": 278429210
+      },
+      {
+        "raw": 1457631521,
+        "actual": 1457631521
+      },
+      {
+        "raw": 508646309,
+        "actual": 508646309
+      },
+      {
+        "raw": 2775251570,
+        "actual": 627767923
+      },
+      {
+        "raw": 476702624,
+        "actual": 476702624
+      },
+      {
+        "raw": 1073681387,
+        "actual": 1073681387
+      },
+      {
+        "raw": 3587327399,
+        "actual": 1439843752
+      },
+      {
+        "raw": 4240555878,
+        "actual": 2093072231
+      },
+      {
+        "raw": 2468766441,
+        "actual": 321282794
+      },
+      {
+        "raw": 3663287385,
+        "actual": 1515803738
+      },
+      {
+        "raw": 3555234166,
+        "actual": 1407750519
+      },
+      {
+        "raw": 1360921085,
+        "actual": 1360921085
+      },
+      {
+        "raw": 73935385,
+        "actual": 73935385
+      },
+      {
+        "raw": 2562392078,
+        "actual": 414908431
+      },
+      {
+        "raw": 1202606453,
+        "actual": 1202606453
+      },
+      {
+        "raw": 2648285541,
+        "actual": 500801894
+      },
+      {
+        "raw": 2796968553,
+        "actual": 649484906
+      },
+      {
+        "raw": 2575613761,
+        "actual": 428130114
+      },
+      {
+        "raw": 610491422,
+        "actual": 610491422
+      },
+      {
+        "raw": 3762717089,
+        "actual": 1615233442
+      }
+    ],
+    "C10": [
+      {
+        "raw": 1884681512,
+        "actual": 1884681512
+      },
+      {
+        "raw": 816598476,
+        "actual": 816598476
+      },
+      {
+        "raw": 674468811,
+        "actual": 674468811
+      },
+      {
+        "raw": 1419736049,
+        "actual": 1419736049
+      },
+      {
+        "raw": 2859680939,
+        "actual": 712197292
+      },
+      {
+        "raw": 3093338381,
+        "actual": 945854734
+      },
+      {
+        "raw": 2647399222,
+        "actual": 499915575
+      },
+      {
+        "raw": 2397140524,
+        "actual": 249656877
+      },
+      {
+        "raw": 3521856912,
+        "actual": 1374373265
+      },
+      {
+        "raw": 750560310,
+        "actual": 750560310
+      },
+      {
+        "raw": 381862155,
+        "actual": 381862155
+      },
+      {
+        "raw": 1709761570,
+        "actual": 1709761570
+      },
+      {
+        "raw": 2638791280,
+        "actual": 491307633
+      },
+      {
+        "raw": 842913925,
+        "actual": 842913925
+      },
+      {
+        "raw": 3642205,
+        "actual": 3642205
+      },
+      {
+        "raw": 1287120902,
+        "actual": 1287120902
+      },
+      {
+        "raw": 1128011642,
+        "actual": 1128011642
+      },
+      {
+        "raw": 1206055172,
+        "actual": 1206055172
+      },
+      {
+        "raw": 212022499,
+        "actual": 212022499
+      },
+      {
+        "raw": 435745598,
+        "actual": 435745598
+      },
+      {
+        "raw": 1082276735,
+        "actual": 1082276735
+      },
+      {
+        "raw": 1578228087,
+        "actual": 1578228087
+      },
+      {
+        "raw": 3348855307,
+        "actual": 1201371660
+      },
+      {
+        "raw": 4092394681,
+        "actual": 1944911034
+      },
+      {
+        "raw": 2274011348,
+        "actual": 126527701
+      },
+      {
+        "raw": 2399949422,
+        "actual": 252465775
+      },
+      {
+        "raw": 2151972858,
+        "actual": 4489211
+      },
+      {
+        "raw": 2248215800,
+        "actual": 100732153
+      },
+      {
+        "raw": 2785195110,
+        "actual": 637711463
+      },
+      {
+        "raw": 3510934048,
+        "actual": 1363450401
+      },
+      {
+        "raw": 2481976902,
+        "actual": 334493255
+      },
+      {
+        "raw": 561680443,
+        "actual": 561680443
+      },
+      {
+        "raw": 1861666973,
+        "actual": 1861666973
+      },
+      {
+        "raw": 3999763518,
+        "actual": 1852279871
+      },
+      {
+        "raw": 3952048808,
+        "actual": 1804565161
+      },
+      {
+        "raw": 3534431735,
+        "actual": 1386948088
+      },
+      {
+        "raw": 900379682,
+        "actual": 900379682
+      },
+      {
+        "raw": 3572915984,
+        "actual": 1425432337
+      },
+      {
+        "raw": 3809105212,
+        "actual": 1661621565
+      },
+      {
+        "raw": 2436138437,
+        "actual": 288654790
+      },
+      {
+        "raw": 4198127225,
+        "actual": 2050643578
+      },
+      {
+        "raw": 818690681,
+        "actual": 818690681
+      },
+      {
+        "raw": 2615377745,
+        "actual": 467894098
+      },
+      {
+        "raw": 2624151783,
+        "actual": 476668136
+      },
+      {
+        "raw": 1740576371,
+        "actual": 1740576371
+      },
+      {
+        "raw": 3944166625,
+        "actual": 1796682978
+      },
+      {
+        "raw": 1305275118,
+        "actual": 1305275118
+      },
+      {
+        "raw": 919825748,
+        "actual": 919825748
+      },
+      {
+        "raw": 3336251006,
+        "actual": 1188767359
+      },
+      {
+        "raw": 1465913737,
+        "actual": 1465913737
+      }
+    ],
+    "C11": [
+      {
+        "raw": 1361973365,
+        "actual": 1361973365
+      },
+      {
+        "raw": 3231706690,
+        "actual": 1084223043
+      },
+      {
+        "raw": 2111348573,
+        "actual": 2111348573
+      },
+      {
+        "raw": 894516817,
+        "actual": 894516817
+      },
+      {
+        "raw": 795014008,
+        "actual": 795014008
+      },
+      {
+        "raw": 1703213035,
+        "actual": 1703213035
+      },
+      {
+        "raw": 514384992,
+        "actual": 514384992
+      },
+      {
+        "raw": 1584342267,
+        "actual": 1584342267
+      },
+      {
+        "raw": 3800671106,
+        "actual": 1653187459
+      },
+      {
+        "raw": 49460864,
+        "actual": 49460864
+      },
+      {
+        "raw": 4208267203,
+        "actual": 2060783556
+      },
+      {
+        "raw": 233493135,
+        "actual": 233493135
+      },
+      {
+        "raw": 1615723194,
+        "actual": 1615723194
+      },
+      {
+        "raw": 3794392975,
+        "actual": 1646909328
+      },
+      {
+        "raw": 311936811,
+        "actual": 311936811
+      },
+      {
+        "raw": 982918571,
+        "actual": 982918571
+      },
+      {
+        "raw": 2224906396,
+        "actual": 77422749
+      },
+      {
+        "raw": 1192261036,
+        "actual": 1192261036
+      },
+      {
+        "raw": 519578440,
+        "actual": 519578440
+      },
+      {
+        "raw": 2954671958,
+        "actual": 807188311
+      },
+      {
+        "raw": 3073109959,
+        "actual": 925626312
+      },
+      {
+        "raw": 2210338881,
+        "actual": 62855234
+      },
+      {
+        "raw": 912586760,
+        "actual": 912586760
+      },
+      {
+        "raw": 574536303,
+        "actual": 574536303
+      },
+      {
+        "raw": 149000656,
+        "actual": 149000656
+      },
+      {
+        "raw": 2419724533,
+        "actual": 272240886
+      },
+      {
+        "raw": 1981863575,
+        "actual": 1981863575
+      },
+      {
+        "raw": 3920639338,
+        "actual": 1773155691
+      },
+      {
+        "raw": 961825827,
+        "actual": 961825827
+      },
+      {
+        "raw": 3104679134,
+        "actual": 957195487
+      },
+      {
+        "raw": 4044748389,
+        "actual": 1897264742
+      },
+      {
+        "raw": 4275081783,
+        "actual": 2127598136
+      },
+      {
+        "raw": 3213138801,
+        "actual": 1065655154
+      },
+      {
+        "raw": 3325358257,
+        "actual": 1177874610
+      },
+      {
+        "raw": 41639631,
+        "actual": 41639631
+      },
+      {
+        "raw": 3250673822,
+        "actual": 1103190175
+      },
+      {
+        "raw": 45956538,
+        "actual": 45956538
+      },
+      {
+        "raw": 979170808,
+        "actual": 979170808
+      },
+      {
+        "raw": 3462760713,
+        "actual": 1315277066
+      },
+      {
+        "raw": 1424900681,
+        "actual": 1424900681
+      },
+      {
+        "raw": 958161140,
+        "actual": 958161140
+      },
+      {
+        "raw": 525710988,
+        "actual": 525710988
+      },
+      {
+        "raw": 3244656618,
+        "actual": 1097172971
+      },
+      {
+        "raw": 3331469689,
+        "actual": 1183986042
+      },
+      {
+        "raw": 3402888101,
+        "actual": 1255404454
+      },
+      {
+        "raw": 3966986850,
+        "actual": 1819503203
+      },
+      {
+        "raw": 2503154936,
+        "actual": 355671289
+      },
+      {
+        "raw": 1970398579,
+        "actual": 1970398579
+      },
+      {
+        "raw": 1319830978,
+        "actual": 1319830978
+      },
+      {
+        "raw": 1861382632,
+        "actual": 1861382632
+      }
+    ],
+    "C12": [
+      {
+        "raw": 3609398229,
+        "actual": 1461914582
+      },
+      {
+        "raw": 3571870520,
+        "actual": 1424386873
+      },
+      {
+        "raw": 472044463,
+        "actual": 472044463
+      },
+      {
+        "raw": 4228790354,
+        "actual": 2081306707
+      },
+      {
+        "raw": 1451659849,
+        "actual": 1451659849
+      },
+      {
+        "raw": 3681309694,
+        "actual": 1533826047
+      },
+      {
+        "raw": 51451906,
+        "actual": 51451906
+      },
+      {
+        "raw": 2885937385,
+        "actual": 738453738
+      },
+      {
+        "raw": 459792560,
+        "actual": 459792560
+      },
+      {
+        "raw": 2563441220,
+        "actual": 415957573
+      },
+      {
+        "raw": 1520404528,
+        "actual": 1520404528
+      },
+      {
+        "raw": 3880614665,
+        "actual": 1733131018
+      },
+      {
+        "raw": 4168536676,
+        "actual": 2021053029
+      },
+      {
+        "raw": 1538270582,
+        "actual": 1538270582
+      },
+      {
+        "raw": 2906190603,
+        "actual": 758706956
+      },
+      {
+        "raw": 2639254280,
+        "actual": 491770633
+      },
+      {
+        "raw": 1519510359,
+        "actual": 1519510359
+      },
+      {
+        "raw": 3886179789,
+        "actual": 1738696142
+      },
+      {
+        "raw": 1580163991,
+        "actual": 1580163991
+      },
+      {
+        "raw": 674318401,
+        "actual": 674318401
+      },
+      {
+        "raw": 1775524617,
+        "actual": 1775524617
+      },
+      {
+        "raw": 228982290,
+        "actual": 228982290
+      },
+      {
+        "raw": 3044074514,
+        "actual": 896590867
+      },
+      {
+        "raw": 2368058464,
+        "actual": 220574817
+      },
+      {
+        "raw": 654355291,
+        "actual": 654355291
+      },
+      {
+        "raw": 3920804869,
+        "actual": 1773321222
+      },
+      {
+        "raw": 3776306180,
+        "actual": 1628822533
+      },
+      {
+        "raw": 3549295881,
+        "actual": 1401812234
+      },
+      {
+        "raw": 1192462878,
+        "actual": 1192462878
+      },
+      {
+        "raw": 3698359559,
+        "actual": 1550875912
+      },
+      {
+        "raw": 986699566,
+        "actual": 986699566
+      },
+      {
+        "raw": 949386338,
+        "actual": 949386338
+      },
+      {
+        "raw": 3893584604,
+        "actual": 1746100957
+      },
+      {
+        "raw": 4241980987,
+        "actual": 2094497340
+      },
+      {
+        "raw": 4164957216,
+        "actual": 2017473569
+      },
+      {
+        "raw": 1058345302,
+        "actual": 1058345302
+      },
+      {
+        "raw": 4222378043,
+        "actual": 2074894396
+      },
+      {
+        "raw": 4255312853,
+        "actual": 2107829206
+      },
+      {
+        "raw": 377619791,
+        "actual": 377619791
+      },
+      {
+        "raw": 2480978983,
+        "actual": 333495336
+      },
+      {
+        "raw": 2542246809,
+        "actual": 394763162
+      },
+      {
+        "raw": 2450410908,
+        "actual": 302927261
+      },
+      {
+        "raw": 1929347209,
+        "actual": 1929347209
+      },
+      {
+        "raw": 2106330764,
+        "actual": 2106330764
+      },
+      {
+        "raw": 2485422381,
+        "actual": 337938734
+      },
+      {
+        "raw": 2868933474,
+        "actual": 721449827
+      },
+      {
+        "raw": 1936196580,
+        "actual": 1936196580
+      },
+      {
+        "raw": 364000934,
+        "actual": 364000934
+      },
+      {
+        "raw": 980924772,
+        "actual": 980924772
+      },
+      {
+        "raw": 2137980922,
+        "actual": 2137980922
+      }
+    ],
+    "C13": [
+      {
+        "raw": 3004635464,
+        "actual": 857151817
+      },
+      {
+        "raw": 3557073525,
+        "actual": 1409589878
+      },
+      {
+        "raw": 695707448,
+        "actual": 695707448
+      },
+      {
+        "raw": 2212378648,
+        "actual": 64895001
+      },
+      {
+        "raw": 209385247,
+        "actual": 209385247
+      },
+      {
+        "raw": 3132232162,
+        "actual": 984748515
+      },
+      {
+        "raw": 445474779,
+        "actual": 445474779
+      },
+      {
+        "raw": 2501612411,
+        "actual": 354128764
+      },
+      {
+        "raw": 3685887332,
+        "actual": 1538403685
+      },
+      {
+        "raw": 2525158306,
+        "actual": 377674659
+      },
+      {
+        "raw": 2390377419,
+        "actual": 242893772
+      },
+      {
+        "raw": 2098775065,
+        "actual": 2098775065
+      },
+      {
+        "raw": 3572502706,
+        "actual": 1425019059
+      },
+      {
+        "raw": 369348924,
+        "actual": 369348924
+      },
+      {
+        "raw": 1805452615,
+        "actual": 1805452615
+      },
+      {
+        "raw": 2117621712,
+        "actual": 2117621712
+      },
+      {
+        "raw": 413325291,
+        "actual": 413325291
+      },
+      {
+        "raw": 471793718,
+        "actual": 471793718
+      },
+      {
+        "raw": 320883619,
+        "actual": 320883619
+      },
+      {
+        "raw": 1612764994,
+        "actual": 1612764994
+      },
+      {
+        "raw": 1425764592,
+        "actual": 1425764592
+      },
+      {
+        "raw": 3669671861,
+        "actual": 1522188214
+      },
+      {
+        "raw": 2190585058,
+        "actual": 43101411
+      },
+      {
+        "raw": 4099357968,
+        "actual": 1951874321
+      },
+      {
+        "raw": 1430555059,
+        "actual": 1430555059
+      },
+      {
+        "raw": 233381144,
+        "actual": 233381144
+      },
+      {
+        "raw": 1891655340,
+        "actual": 1891655340
+      },
+      {
+        "raw": 1102773121,
+        "actual": 1102773121
+      },
+      {
+        "raw": 960617064,
+        "actual": 960617064
+      },
+      {
+        "raw": 4029983909,
+        "actual": 1882500262
+      },
+      {
+        "raw": 1291176594,
+        "actual": 1291176594
+      },
+      {
+        "raw": 268555402,
+        "actual": 268555402
+      },
+      {
+        "raw": 3766416678,
+        "actual": 1618933031
+      },
+      {
+        "raw": 936328030,
+        "actual": 936328030
+      },
+      {
+        "raw": 3430226179,
+        "actual": 1282742532
+      },
+      {
+        "raw": 1008685381,
+        "actual": 1008685381
+      },
+      {
+        "raw": 3549404247,
+        "actual": 1401920600
+      },
+      {
+        "raw": 3813112631,
+        "actual": 1665628984
+      },
+      {
+        "raw": 2310846047,
+        "actual": 163362400
+      },
+      {
+        "raw": 3791532668,
+        "actual": 1644049021
+      },
+      {
+        "raw": 3526866131,
+        "actual": 1379382484
+      },
+      {
+        "raw": 423953288,
+        "actual": 423953288
+      },
+      {
+        "raw": 4217498926,
+        "actual": 2070015279
+      },
+      {
+        "raw": 313058151,
+        "actual": 313058151
+      },
+      {
+        "raw": 1802909877,
+        "actual": 1802909877
+      },
+      {
+        "raw": 1943276124,
+        "actual": 1943276124
+      },
+      {
+        "raw": 1985307641,
+        "actual": 1985307641
+      },
+      {
+        "raw": 1376184044,
+        "actual": 1376184044
+      },
+      {
+        "raw": 1700632208,
+        "actual": 1700632208
+      },
+      {
+        "raw": 3269482168,
+        "actual": 1121998521
+      }
+    ],
+    "C14": [
+      {
+        "raw": 1979123725,
+        "actual": 1979123725
+      },
+      {
+        "raw": 581402308,
+        "actual": 581402308
+      },
+      {
+        "raw": 1607280462,
+        "actual": 1607280462
+      },
+      {
+        "raw": 1248058198,
+        "actual": 1248058198
+      },
+      {
+        "raw": 2261677505,
+        "actual": 114193858
+      },
+      {
+        "raw": 1812883284,
+        "actual": 1812883284
+      },
+      {
+        "raw": 1804220473,
+        "actual": 1804220473
+      },
+      {
+        "raw": 3706234674,
+        "actual": 1558751027
+      },
+      {
+        "raw": 1008034803,
+        "actual": 1008034803
+      },
+      {
+        "raw": 3880922779,
+        "actual": 1733439132
+      },
+      {
+        "raw": 35897402,
+        "actual": 35897402
+      },
+      {
+        "raw": 134796767,
+        "actual": 134796767
+      },
+      {
+        "raw": 242519671,
+        "actual": 242519671
+      },
+      {
+        "raw": 1715495625,
+        "actual": 1715495625
+      },
+      {
+        "raw": 3766279228,
+        "actual": 1618795581
+      },
+      {
+        "raw": 2018415343,
+        "actual": 2018415343
+      },
+      {
+        "raw": 2542494557,
+        "actual": 395010910
+      },
+      {
+        "raw": 4184771595,
+        "actual": 2037287948
+      },
+      {
+        "raw": 3789432128,
+        "actual": 1641948481
+      },
+      {
+        "raw": 1802416565,
+        "actual": 1802416565
+      },
+      {
+        "raw": 3722043967,
+        "actual": 1574560320
+      },
+      {
+        "raw": 3477510771,
+        "actual": 1330027124
+      },
+      {
+        "raw": 1900888937,
+        "actual": 1900888937
+      },
+      {
+        "raw": 1993342318,
+        "actual": 1993342318
+      },
+      {
+        "raw": 1407946310,
+        "actual": 1407946310
+      },
+      {
+        "raw": 3976620536,
+        "actual": 1829136889
+      },
+      {
+        "raw": 2957145408,
+        "actual": 809661761
+      },
+      {
+        "raw": 3223403687,
+        "actual": 1075920040
+      },
+      {
+        "raw": 347188943,
+        "actual": 347188943
+      },
+      {
+        "raw": 3967650572,
+        "actual": 1820166925
+      },
+      {
+        "raw": 744853582,
+        "actual": 744853582
+      },
+      {
+        "raw": 2226409730,
+        "actual": 78926083
+      },
+      {
+        "raw": 1841321673,
+        "actual": 1841321673
+      },
+      {
+        "raw": 1058923762,
+        "actual": 1058923762
+      },
+      {
+        "raw": 1946688044,
+        "actual": 1946688044
+      },
+      {
+        "raw": 1966724632,
+        "actual": 1966724632
+      },
+      {
+        "raw": 1499195278,
+        "actual": 1499195278
+      },
+      {
+        "raw": 3311037124,
+        "actual": 1163553477
+      },
+      {
+        "raw": 2071887687,
+        "actual": 2071887687
+      },
+      {
+        "raw": 78211227,
+        "actual": 78211227
+      },
+      {
+        "raw": 2313455605,
+        "actual": 165971958
+      },
+      {
+        "raw": 1581881714,
+        "actual": 1581881714
+      },
+      {
+        "raw": 3419064444,
+        "actual": 1271580797
+      },
+      {
+        "raw": 961432712,
+        "actual": 961432712
+      },
+      {
+        "raw": 1895162261,
+        "actual": 1895162261
+      },
+      {
+        "raw": 2682802578,
+        "actual": 535318931
+      },
+      {
+        "raw": 1579390226,
+        "actual": 1579390226
+      },
+      {
+        "raw": 1545922111,
+        "actual": 1545922111
+      },
+      {
+        "raw": 838477584,
+        "actual": 838477584
+      },
+      {
+        "raw": 3492973693,
+        "actual": 1345490046
+      }
+    ],
+    "C15": [
+      {
+        "raw": 224052899,
+        "actual": 224052899
+      },
+      {
+        "raw": 2023876577,
+        "actual": 2023876577
+      },
+      {
+        "raw": 2471536142,
+        "actual": 324052495
+      },
+      {
+        "raw": 3506137307,
+        "actual": 1358653660
+      },
+      {
+        "raw": 2390403873,
+        "actual": 242920226
+      },
+      {
+        "raw": 1946447042,
+        "actual": 1946447042
+      },
+      {
+        "raw": 599705541,
+        "actual": 599705541
+      },
+      {
+        "raw": 2661997611,
+        "actual": 514513964
+      },
+      {
+        "raw": 840883661,
+        "actual": 840883661
+      },
+      {
+        "raw": 736534666,
+        "actual": 736534666
+      },
+      {
+        "raw": 2012321875,
+        "actual": 2012321875
+      },
+      {
+        "raw": 763735998,
+        "actual": 763735998
+      },
+      {
+        "raw": 4091737360,
+        "actual": 1944253713
+      },
+      {
+        "raw": 2904593056,
+        "actual": 757109409
+      },
+      {
+        "raw": 2199193072,
+        "actual": 51709425
+      },
+      {
+        "raw": 673367624,
+        "actual": 673367624
+      },
+      {
+        "raw": 2455955204,
+        "actual": 308471557
+      },
+      {
+        "raw": 3989371634,
+        "actual": 1841887987
+      },
+      {
+        "raw": 3220484983,
+        "actual": 1073001336
+      },
+      {
+        "raw": 1443732093,
+        "actual": 1443732093
+      },
+      {
+        "raw": 2433591135,
+        "actual": 286107488
+      },
+      {
+        "raw": 12259212,
+        "actual": 12259212
+      },
+      {
+        "raw": 2180413882,
+        "actual": 32930235
+      },
+      {
+        "raw": 3177583126,
+        "actual": 1030099479
+      },
+      {
+        "raw": 1575952943,
+        "actual": 1575952943
+      },
+      {
+        "raw": 666315866,
+        "actual": 666315866
+      },
+      {
+        "raw": 2810862538,
+        "actual": 663378891
+      },
+      {
+        "raw": 516713802,
+        "actual": 516713802
+      },
+      {
+        "raw": 1866750566,
+        "actual": 1866750566
+      },
+      {
+        "raw": 3959779732,
+        "actual": 1812296085
+      },
+      {
+        "raw": 2826191679,
+        "actual": 678708032
+      },
+      {
+        "raw": 4205585405,
+        "actual": 2058101758
+      },
+      {
+        "raw": 899248676,
+        "actual": 899248676
+      },
+      {
+        "raw": 2074475750,
+        "actual": 2074475750
+      },
+      {
+        "raw": 2818393411,
+        "actual": 670909764
+      },
+      {
+        "raw": 1264216506,
+        "actual": 1264216506
+      },
+      {
+        "raw": 3864619699,
+        "actual": 1717136052
+      },
+      {
+        "raw": 2932515848,
+        "actual": 785032201
+      },
+      {
+        "raw": 3856902328,
+        "actual": 1709418681
+      },
+      {
+        "raw": 3302102564,
+        "actual": 1154618917
+      },
+      {
+        "raw": 3471100195,
+        "actual": 1323616548
+      },
+      {
+        "raw": 2807594966,
+        "actual": 660111319
+      },
+      {
+        "raw": 2073208395,
+        "actual": 2073208395
+      },
+      {
+        "raw": 3817426038,
+        "actual": 1669942391
+      },
+      {
+        "raw": 805660389,
+        "actual": 805660389
+      },
+      {
+        "raw": 621576408,
+        "actual": 621576408
+      },
+      {
+        "raw": 2371602062,
+        "actual": 224118415
+      },
+      {
+        "raw": 183996367,
+        "actual": 183996367
+      },
+      {
+        "raw": 1525574587,
+        "actual": 1525574587
+      },
+      {
+        "raw": 1883773410,
+        "actual": 1883773410
+      }
+    ],
+    "C16": [
+      {
+        "raw": 1191345217,
+        "actual": 1191345217
+      },
+      {
+        "raw": 4280485852,
+        "actual": 2133002205
+      },
+      {
+        "raw": 895236567,
+        "actual": 895236567
+      },
+      {
+        "raw": 1668388754,
+        "actual": 1668388754
+      },
+      {
+        "raw": 1494627982,
+        "actual": 1494627982
+      },
+      {
+        "raw": 327344691,
+        "actual": 327344691
+      },
+      {
+        "raw": 2005492387,
+        "actual": 2005492387
+      },
+      {
+        "raw": 104958973,
+        "actual": 104958973
+      },
+      {
+        "raw": 1247845393,
+        "actual": 1247845393
+      },
+      {
+        "raw": 3137876311,
+        "actual": 990392664
+      },
+      {
+        "raw": 1317274561,
+        "actual": 1317274561
+      },
+      {
+        "raw": 2471307431,
+        "actual": 323823784
+      },
+      {
+        "raw": 2851527215,
+        "actual": 704043568
+      },
+      {
+        "raw": 924977269,
+        "actual": 924977269
+      },
+      {
+        "raw": 2068024983,
+        "actual": 2068024983
+      },
+      {
+        "raw": 188711296,
+        "actual": 188711296
+      },
+      {
+        "raw": 3740089205,
+        "actual": 1592605558
+      },
+      {
+        "raw": 320411083,
+        "actual": 320411083
+      },
+      {
+        "raw": 459450803,
+        "actual": 459450803
+      },
+      {
+        "raw": 2426810656,
+        "actual": 279327009
+      },
+      {
+        "raw": 4170214094,
+        "actual": 2022730447
+      },
+      {
+        "raw": 2911260833,
+        "actual": 763777186
+      },
+      {
+        "raw": 909179443,
+        "actual": 909179443
+      },
+      {
+        "raw": 3082380482,
+        "actual": 934896835
+      },
+      {
+        "raw": 3072632414,
+        "actual": 925148767
+      },
+      {
+        "raw": 865229173,
+        "actual": 865229173
+      },
+      {
+        "raw": 634377968,
+        "actual": 634377968
+      },
+      {
+        "raw": 3469321622,
+        "actual": 1321837975
+      },
+      {
+        "raw": 656643604,
+        "actual": 656643604
+      },
+      {
+        "raw": 3536677112,
+        "actual": 1389193465
+      },
+      {
+        "raw": 3490136492,
+        "actual": 1342652845
+      },
+      {
+        "raw": 982965185,
+        "actual": 982965185
+      },
+      {
+        "raw": 4158091680,
+        "actual": 2010608033
+      },
+      {
+        "raw": 3067431482,
+        "actual": 919947835
+      },
+      {
+        "raw": 3309154961,
+        "actual": 1161671314
+      },
+      {
+        "raw": 531683097,
+        "actual": 531683097
+      },
+      {
+        "raw": 3038860221,
+        "actual": 891376574
+      },
+      {
+        "raw": 4103531839,
+        "actual": 1956048192
+      },
+      {
+        "raw": 294485962,
+        "actual": 294485962
+      },
+      {
+        "raw": 2687866743,
+        "actual": 540383096
+      },
+      {
+        "raw": 3236275177,
+        "actual": 1088791530
+      },
+      {
+        "raw": 4138789276,
+        "actual": 1991305629
+      },
+      {
+        "raw": 3819988379,
+        "actual": 1672504732
+      },
+      {
+        "raw": 554565459,
+        "actual": 554565459
+      },
+      {
+        "raw": 3179752692,
+        "actual": 1032269045
+      },
+      {
+        "raw": 1381448138,
+        "actual": 1381448138
+      },
+      {
+        "raw": 711139199,
+        "actual": 711139199
+      },
+      {
+        "raw": 1785675918,
+        "actual": 1785675918
+      },
+      {
+        "raw": 3002625814,
+        "actual": 855142167
+      },
+      {
+        "raw": 1991422606,
+        "actual": 1991422606
+      }
+    ],
+    "C17": [
+      {
+        "raw": 1933792293,
+        "actual": 1933792293
+      },
+      {
+        "raw": 1449673774,
+        "actual": 1449673774
+      },
+      {
+        "raw": 537507423,
+        "actual": 537507423
+      },
+      {
+        "raw": 2076980087,
+        "actual": 2076980087
+      },
+      {
+        "raw": 3234909520,
+        "actual": 1087425873
+      },
+      {
+        "raw": 3278475582,
+        "actual": 1130991935
+      },
+      {
+        "raw": 165168851,
+        "actual": 165168851
+      },
+      {
+        "raw": 127900990,
+        "actual": 127900990
+      },
+      {
+        "raw": 1854649673,
+        "actual": 1854649673
+      },
+      {
+        "raw": 2250163647,
+        "actual": 102680000
+      },
+      {
+        "raw": 3428717961,
+        "actual": 1281234314
+      },
+      {
+        "raw": 1766217077,
+        "actual": 1766217077
+      },
+      {
+        "raw": 2974604187,
+        "actual": 827120540
+      },
+      {
+        "raw": 1159689051,
+        "actual": 1159689051
+      },
+      {
+        "raw": 1750229438,
+        "actual": 1750229438
+      },
+      {
+        "raw": 745869232,
+        "actual": 745869232
+      },
+      {
+        "raw": 2160559407,
+        "actual": 13075760
+      },
+      {
+        "raw": 3916231423,
+        "actual": 1768747776
+      },
+      {
+        "raw": 3039677173,
+        "actual": 892193526
+      },
+      {
+        "raw": 4156891418,
+        "actual": 2009407771
+      },
+      {
+        "raw": 2924792828,
+        "actual": 777309181
+      },
+      {
+        "raw": 3053460432,
+        "actual": 905976785
+      },
+      {
+        "raw": 3709995404,
+        "actual": 1562511757
+      },
+      {
+        "raw": 3434929020,
+        "actual": 1287445373
+      },
+      {
+        "raw": 2263440680,
+        "actual": 115957033
+      },
+      {
+        "raw": 2953337141,
+        "actual": 805853494
+      },
+      {
+        "raw": 3009494114,
+        "actual": 862010467
+      },
+      {
+        "raw": 701674160,
+        "actual": 701674160
+      },
+      {
+        "raw": 3700711648,
+        "actual": 1553228001
+      },
+      {
+        "raw": 1487480059,
+        "actual": 1487480059
+      },
+      {
+        "raw": 2046652755,
+        "actual": 2046652755
+      },
+      {
+        "raw": 1485417629,
+        "actual": 1485417629
+      },
+      {
+        "raw": 2700904804,
+        "actual": 553421157
+      },
+      {
+        "raw": 3301771669,
+        "actual": 1154288022
+      },
+      {
+        "raw": 4192081201,
+        "actual": 2044597554
+      },
+      {
+        "raw": 2458228603,
+        "actual": 310744956
+      },
+      {
+        "raw": 3587358628,
+        "actual": 1439874981
+      },
+      {
+        "raw": 2879388583,
+        "actual": 731904936
+      },
+      {
+        "raw": 738242737,
+        "actual": 738242737
+      },
+      {
+        "raw": 2344076909,
+        "actual": 196593262
+      },
+      {
+        "raw": 3606434236,
+        "actual": 1458950589
+      },
+      {
+        "raw": 1454081526,
+        "actual": 1454081526
+      },
+      {
+        "raw": 90113394,
+        "actual": 90113394
+      },
+      {
+        "raw": 1728883466,
+        "actual": 1728883466
+      },
+      {
+        "raw": 1201162116,
+        "actual": 1201162116
+      },
+      {
+        "raw": 2662499261,
+        "actual": 515015614
+      },
+      {
+        "raw": 2503756397,
+        "actual": 356272750
+      },
+      {
+        "raw": 529156113,
+        "actual": 529156113
+      },
+      {
+        "raw": 3160250968,
+        "actual": 1012767321
+      },
+      {
+        "raw": 3257100488,
+        "actual": 1109616841
+      }
+    ],
+    "C18": [
+      {
+        "raw": 183525056,
+        "actual": 183525056
+      },
+      {
+        "raw": 3984740486,
+        "actual": 1837256839
+      },
+      {
+        "raw": 3637303994,
+        "actual": 1489820347
+      },
+      {
+        "raw": 2307671917,
+        "actual": 160188270
+      },
+      {
+        "raw": 866087181,
+        "actual": 866087181
+      },
+      {
+        "raw": 2572093927,
+        "actual": 424610280
+      },
+      {
+        "raw": 1291985448,
+        "actual": 1291985448
+      },
+      {
+        "raw": 992357290,
+        "actual": 992357290
+      },
+      {
+        "raw": 2371969855,
+        "actual": 224486208
+      },
+      {
+        "raw": 3388780505,
+        "actual": 1241296858
+      },
+      {
+        "raw": 2585837213,
+        "actual": 438353566
+      },
+      {
+        "raw": 3019876613,
+        "actual": 872392966
+      },
+      {
+        "raw": 676692996,
+        "actual": 676692996
+      },
+      {
+        "raw": 2476995386,
+        "actual": 329511739
+      },
+      {
+        "raw": 1437190604,
+        "actual": 1437190604
+      },
+      {
+        "raw": 1855042865,
+        "actual": 1855042865
+      },
+      {
+        "raw": 1111397839,
+        "actual": 1111397839
+      },
+      {
+        "raw": 1123847270,
+        "actual": 1123847270
+      },
+      {
+        "raw": 1618682807,
+        "actual": 1618682807
+      },
+      {
+        "raw": 4075143330,
+        "actual": 1927659683
+      },
+      {
+        "raw": 3322702479,
+        "actual": 1175218832
+      },
+      {
+        "raw": 2429578339,
+        "actual": 282094692
+      },
+      {
+        "raw": 1313153597,
+        "actual": 1313153597
+      },
+      {
+        "raw": 2339281948,
+        "actual": 191798301
+      },
+      {
+        "raw": 4252346775,
+        "actual": 2104863128
+      },
+      {
+        "raw": 1765521714,
+        "actual": 1765521714
+      },
+      {
+        "raw": 1100128876,
+        "actual": 1100128876
+      },
+      {
+        "raw": 2382277483,
+        "actual": 234793836
+      },
+      {
+        "raw": 278513842,
+        "actual": 278513842
+      },
+      {
+        "raw": 2422380038,
+        "actual": 274896391
+      },
+      {
+        "raw": 1856160478,
+        "actual": 1856160478
+      },
+      {
+        "raw": 503493129,
+        "actual": 503493129
+      },
+      {
+        "raw": 3586321747,
+        "actual": 1438838100
+      },
+      {
+        "raw": 2304190915,
+        "actual": 156707268
+      },
+      {
+        "raw": 399685246,
+        "actual": 399685246
+      },
+      {
+        "raw": 1457778296,
+        "actual": 1457778296
+      },
+      {
+        "raw": 1908221687,
+        "actual": 1908221687
+      },
+      {
+        "raw": 1536536319,
+        "actual": 1536536319
+      },
+      {
+        "raw": 3631296168,
+        "actual": 1483812521
+      },
+      {
+        "raw": 1729450175,
+        "actual": 1729450175
+      },
+      {
+        "raw": 4001179499,
+        "actual": 1853695852
+      },
+      {
+        "raw": 4256097162,
+        "actual": 2108613515
+      },
+      {
+        "raw": 3089085709,
+        "actual": 941602062
+      },
+      {
+        "raw": 187273510,
+        "actual": 187273510
+      },
+      {
+        "raw": 483198575,
+        "actual": 483198575
+      },
+      {
+        "raw": 3243974457,
+        "actual": 1096490810
+      },
+      {
+        "raw": 3786928583,
+        "actual": 1639444936
+      },
+      {
+        "raw": 1544668240,
+        "actual": 1544668240
+      },
+      {
+        "raw": 3385675097,
+        "actual": 1238191450
+      },
+      {
+        "raw": 1721556285,
+        "actual": 1721556285
+      }
+    ],
+    "C19": [
+      {
+        "raw": 3982591947,
+        "actual": 1835108300
+      },
+      {
+        "raw": 3704705541,
+        "actual": 1557221894
+      },
+      {
+        "raw": 3818001570,
+        "actual": 1670517923
+      },
+      {
+        "raw": 30267448,
+        "actual": 30267448
+      },
+      {
+        "raw": 3249923123,
+        "actual": 1102439476
+      },
+      {
+        "raw": 1547611791,
+        "actual": 1547611791
+      },
+      {
+        "raw": 2200106613,
+        "actual": 52622966
+      },
+      {
+        "raw": 3357146010,
+        "actual": 1209662363
+      },
+      {
+        "raw": 2592613311,
+        "actual": 445129664
+      },
+      {
+        "raw": 1359611972,
+        "actual": 1359611972
+      },
+      {
+        "raw": 2573679373,
+        "actual": 426195726
+      },
+      {
+        "raw": 69638480,
+        "actual": 69638480
+      },
+      {
+        "raw": 2308487831,
+        "actual": 161004184
+      },
+      {
+        "raw": 2190207143,
+        "actual": 42723496
+      },
+      {
+        "raw": 331391628,
+        "actual": 331391628
+      },
+      {
+        "raw": 2599602035,
+        "actual": 452118388
+      },
+      {
+        "raw": 2129517728,
+        "actual": 2129517728
+      },
+      {
+        "raw": 2551836746,
+        "actual": 404353099
+      },
+      {
+        "raw": 2779954039,
+        "actual": 632470392
+      },
+      {
+        "raw": 3416750190,
+        "actual": 1269266543
+      },
+      {
+        "raw": 3587634305,
+        "actual": 1440150658
+      },
+      {
+        "raw": 1138344596,
+        "actual": 1138344596
+      },
+      {
+        "raw": 1075399273,
+        "actual": 1075399273
+      },
+      {
+        "raw": 3734016007,
+        "actual": 1586532360
+      },
+      {
+        "raw": 1159809333,
+        "actual": 1159809333
+      },
+      {
+        "raw": 92186491,
+        "actual": 92186491
+      },
+      {
+        "raw": 4004597995,
+        "actual": 1857114348
+      },
+      {
+        "raw": 392115707,
+        "actual": 392115707
+      },
+      {
+        "raw": 3214287961,
+        "actual": 1066804314
+      },
+      {
+        "raw": 263487184,
+        "actual": 263487184
+      },
+      {
+        "raw": 988322813,
+        "actual": 988322813
+      },
+      {
+        "raw": 3423861970,
+        "actual": 1276378323
+      },
+      {
+        "raw": 4188080672,
+        "actual": 2040597025
+      },
+      {
+        "raw": 1488374524,
+        "actual": 1488374524
+      },
+      {
+        "raw": 2221296580,
+        "actual": 73812933
+      },
+      {
+        "raw": 2099424317,
+        "actual": 2099424317
+      },
+      {
+        "raw": 2884235238,
+        "actual": 736751591
+      },
+      {
+        "raw": 1682778406,
+        "actual": 1682778406
+      },
+      {
+        "raw": 1415053787,
+        "actual": 1415053787
+      },
+      {
+        "raw": 2197598155,
+        "actual": 50114508
+      },
+      {
+        "raw": 1042514693,
+        "actual": 1042514693
+      },
+      {
+        "raw": 4104213263,
+        "actual": 1956729616
+      },
+      {
+        "raw": 1739341507,
+        "actual": 1739341507
+      },
+      {
+        "raw": 3890980742,
+        "actual": 1743497095
+      },
+      {
+        "raw": 925158769,
+        "actual": 925158769
+      },
+      {
+        "raw": 569304276,
+        "actual": 569304276
+      },
+      {
+        "raw": 1078569042,
+        "actual": 1078569042
+      },
+      {
+        "raw": 2762327121,
+        "actual": 614843474
+      },
+      {
+        "raw": 3758929628,
+        "actual": 1611445981
+      },
+      {
+        "raw": 703975314,
+        "actual": 703975314
+      }
+    ],
+    "C20": [
+      {
+        "raw": 3399474825,
+        "actual": 1251991178
+      },
+      {
+        "raw": 865279844,
+        "actual": 865279844
+      },
+      {
+        "raw": 3058057313,
+        "actual": 910573666
+      },
+      {
+        "raw": 2574174518,
+        "actual": 426690871
+      },
+      {
+        "raw": 3603039801,
+        "actual": 1455556154
+      },
+      {
+        "raw": 1405379963,
+        "actual": 1405379963
+      },
+      {
+        "raw": 933661072,
+        "actual": 933661072
+      },
+      {
+        "raw": 2463661368,
+        "actual": 316177721
+      },
+      {
+        "raw": 3619906447,
+        "actual": 1472422800
+      },
+      {
+        "raw": 2682393324,
+        "actual": 534909677
+      },
+      {
+        "raw": 1844051465,
+        "actual": 1844051465
+      },
+      {
+        "raw": 3765432087,
+        "actual": 1617948440
+      },
+      {
+        "raw": 3603985361,
+        "actual": 1456501714
+      },
+      {
+        "raw": 800437239,
+        "actual": 800437239
+      },
+      {
+        "raw": 172868172,
+        "actual": 172868172
+      },
+      {
+        "raw": 1790215660,
+        "actual": 1790215660
+      },
+      {
+        "raw": 3397615110,
+        "actual": 1250131463
+      },
+      {
+        "raw": 1078506760,
+        "actual": 1078506760
+      },
+      {
+        "raw": 3587155854,
+        "actual": 1439672207
+      },
+      {
+        "raw": 746684960,
+        "actual": 746684960
+      },
+      {
+        "raw": 2015430358,
+        "actual": 2015430358
+      },
+      {
+        "raw": 1494981589,
+        "actual": 1494981589
+      },
+      {
+        "raw": 347200043,
+        "actual": 347200043
+      },
+      {
+        "raw": 4038279567,
+        "actual": 1890795920
+      },
+      {
+        "raw": 279401990,
+        "actual": 279401990
+      },
+      {
+        "raw": 1624565702,
+        "actual": 1624565702
+      },
+      {
+        "raw": 2414435712,
+        "actual": 266952065
+      },
+      {
+        "raw": 1141488744,
+        "actual": 1141488744
+      },
+      {
+        "raw": 976140109,
+        "actual": 976140109
+      },
+      {
+        "raw": 3483412335,
+        "actual": 1335928688
+      },
+      {
+        "raw": 457427570,
+        "actual": 457427570
+      },
+      {
+        "raw": 2086459729,
+        "actual": 2086459729
+      },
+      {
+        "raw": 390608716,
+        "actual": 390608716
+      },
+      {
+        "raw": 1157868645,
+        "actual": 1157868645
+      },
+      {
+        "raw": 3502523323,
+        "actual": 1355039676
+      },
+      {
+        "raw": 3916749242,
+        "actual": 1769265595
+      },
+      {
+        "raw": 2834073168,
+        "actual": 686589521
+      },
+      {
+        "raw": 2723584947,
+        "actual": 576101300
+      },
+      {
+        "raw": 996334340,
+        "actual": 996334340
+      },
+      {
+        "raw": 4262550355,
+        "actual": 2115066708
+      },
+      {
+        "raw": 1733661941,
+        "actual": 1733661941
+      },
+      {
+        "raw": 253143580,
+        "actual": 253143580
+      },
+      {
+        "raw": 636602726,
+        "actual": 636602726
+      },
+      {
+        "raw": 2488826354,
+        "actual": 341342707
+      },
+      {
+        "raw": 308598217,
+        "actual": 308598217
+      },
+      {
+        "raw": 4249934846,
+        "actual": 2102451199
+      },
+      {
+        "raw": 549160550,
+        "actual": 549160550
+      },
+      {
+        "raw": 1771473228,
+        "actual": 1771473228
+      },
+      {
+        "raw": 3162073853,
+        "actual": 1014590206
+      },
+      {
+        "raw": 3616482675,
+        "actual": 1468999028
+      }
+    ],
+    "C21": [
+      {
+        "raw": 3941852409,
+        "actual": 1794368762
+      },
+      {
+        "raw": 3030481060,
+        "actual": 882997413
+      },
+      {
+        "raw": 3877649978,
+        "actual": 1730166331
+      },
+      {
+        "raw": 2565901963,
+        "actual": 418418316
+      },
+      {
+        "raw": 2772037158,
+        "actual": 624553511
+      },
+      {
+        "raw": 400717630,
+        "actual": 400717630
+      },
+      {
+        "raw": 1900380620,
+        "actual": 1900380620
+      },
+      {
+        "raw": 3383753859,
+        "actual": 1236270212
+      },
+      {
+        "raw": 2978580396,
+        "actual": 831096749
+      },
+      {
+        "raw": 4246538226,
+        "actual": 2099054579
+      },
+      {
+        "raw": 4026104704,
+        "actual": 1878621057
+      },
+      {
+        "raw": 1722126365,
+        "actual": 1722126365
+      },
+      {
+        "raw": 1800008839,
+        "actual": 1800008839
+      },
+      {
+        "raw": 2998055503,
+        "actual": 850571856
+      },
+      {
+        "raw": 1691126714,
+        "actual": 1691126714
+      },
+      {
+        "raw": 1090870864,
+        "actual": 1090870864
+      },
+      {
+        "raw": 2920579240,
+        "actual": 773095593
+      },
+      {
+        "raw": 3234428660,
+        "actual": 1086945013
+      },
+      {
+        "raw": 2169112814,
+        "actual": 21629167
+      },
+      {
+        "raw": 3257889907,
+        "actual": 1110406260
+      },
+      {
+        "raw": 3718229743,
+        "actual": 1570746096
+      },
+      {
+        "raw": 3154352017,
+        "actual": 1006868370
+      },
+      {
+        "raw": 4074970358,
+        "actual": 1927486711
+      },
+      {
+        "raw": 1467752608,
+        "actual": 1467752608
+      },
+      {
+        "raw": 3062788812,
+        "actual": 915305165
+      },
+      {
+        "raw": 1148804156,
+        "actual": 1148804156
+      },
+      {
+        "raw": 2859674518,
+        "actual": 712190871
+      },
+      {
+        "raw": 4284852410,
+        "actual": 2137368763
+      },
+      {
+        "raw": 3721982613,
+        "actual": 1574498966
+      },
+      {
+        "raw": 3556994116,
+        "actual": 1409510469
+      },
+      {
+        "raw": 3825503419,
+        "actual": 1678019772
+      },
+      {
+        "raw": 534659051,
+        "actual": 534659051
+      },
+      {
+        "raw": 3139786372,
+        "actual": 992302725
+      },
+      {
+        "raw": 545189279,
+        "actual": 545189279
+      },
+      {
+        "raw": 3662423108,
+        "actual": 1514939461
+      },
+      {
+        "raw": 1135963803,
+        "actual": 1135963803
+      },
+      {
+        "raw": 3184496606,
+        "actual": 1037012959
+      },
+      {
+        "raw": 3421603747,
+        "actual": 1274120100
+      },
+      {
+        "raw": 1052500473,
+        "actual": 1052500473
+      },
+      {
+        "raw": 1588127717,
+        "actual": 1588127717
+      },
+      {
+        "raw": 2890750036,
+        "actual": 743266389
+      },
+      {
+        "raw": 2230837494,
+        "actual": 83353847
+      },
+      {
+        "raw": 1403945653,
+        "actual": 1403945653
+      },
+      {
+        "raw": 827883757,
+        "actual": 827883757
+      },
+      {
+        "raw": 35433779,
+        "actual": 35433779
+      },
+      {
+        "raw": 454339184,
+        "actual": 454339184
+      },
+      {
+        "raw": 3062484522,
+        "actual": 915000875
+      },
+      {
+        "raw": 45433432,
+        "actual": 45433432
+      },
+      {
+        "raw": 3767543677,
+        "actual": 1620060030
+      },
+      {
+        "raw": 2180724428,
+        "actual": 33240781
+      }
+    ],
+    "C22": [
+      {
+        "raw": 242803873,
+        "actual": 242803873
+      },
+      {
+        "raw": 270344839,
+        "actual": 270344839
+      },
+      {
+        "raw": 1060655122,
+        "actual": 1060655122
+      },
+      {
+        "raw": 372209042,
+        "actual": 372209042
+      },
+      {
+        "raw": 3898992417,
+        "actual": 1751508770
+      },
+      {
+        "raw": 3541650377,
+        "actual": 1394166730
+      },
+      {
+        "raw": 3527835245,
+        "actual": 1380351598
+      },
+      {
+        "raw": 2108872841,
+        "actual": 2108872841
+      },
+      {
+        "raw": 2760234053,
+        "actual": 612750406
+      },
+      {
+        "raw": 673945403,
+        "actual": 673945403
+      },
+      {
+        "raw": 4250324104,
+        "actual": 2102840457
+      },
+      {
+        "raw": 3549664722,
+        "actual": 1402181075
+      },
+      {
+        "raw": 2446770082,
+        "actual": 299286435
+      },
+      {
+        "raw": 786591604,
+        "actual": 786591604
+      },
+      {
+        "raw": 1157677963,
+        "actual": 1157677963
+      },
+      {
+        "raw": 6426159,
+        "actual": 6426159
+      },
+      {
+        "raw": 4166622874,
+        "actual": 2019139227
+      },
+      {
+        "raw": 4043846048,
+        "actual": 1896362401
+      },
+      {
+        "raw": 1854450638,
+        "actual": 1854450638
+      },
+      {
+        "raw": 2385834114,
+        "actual": 238350467
+      },
+      {
+        "raw": 3981408970,
+        "actual": 1833925323
+      },
+      {
+        "raw": 1640717732,
+        "actual": 1640717732
+      },
+      {
+        "raw": 185130905,
+        "actual": 185130905
+      },
+      {
+        "raw": 1714020509,
+        "actual": 1714020509
+      },
+      {
+        "raw": 1159328724,
+        "actual": 1159328724
+      },
+      {
+        "raw": 3890457648,
+        "actual": 1742974001
+      },
+      {
+        "raw": 4046012101,
+        "actual": 1898528454
+      },
+      {
+        "raw": 1366248931,
+        "actual": 1366248931
+      },
+      {
+        "raw": 320020251,
+        "actual": 320020251
+      },
+      {
+        "raw": 1249124547,
+        "actual": 1249124547
+      },
+      {
+        "raw": 197727206,
+        "actual": 197727206
+      },
+      {
+        "raw": 125868578,
+        "actual": 125868578
+      },
+      {
+        "raw": 3334958959,
+        "actual": 1187475312
+      },
+      {
+        "raw": 3571316730,
+        "actual": 1423833083
+      },
+      {
+        "raw": 361036523,
+        "actual": 361036523
+      },
+      {
+        "raw": 3102280239,
+        "actual": 954796592
+      },
+      {
+        "raw": 3599444248,
+        "actual": 1451960601
+      },
+      {
+        "raw": 878274458,
+        "actual": 878274458
+      },
+      {
+        "raw": 3877918822,
+        "actual": 1730435175
+      },
+      {
+        "raw": 2824411194,
+        "actual": 676927547
+      },
+      {
+        "raw": 678713333,
+        "actual": 678713333
+      },
+      {
+        "raw": 1550073376,
+        "actual": 1550073376
+      },
+      {
+        "raw": 4084746620,
+        "actual": 1937262973
+      },
+      {
+        "raw": 842942749,
+        "actual": 842942749
+      },
+      {
+        "raw": 2622099757,
+        "actual": 474616110
+      },
+      {
+        "raw": 4112923207,
+        "actual": 1965439560
+      },
+      {
+        "raw": 741307391,
+        "actual": 741307391
+      },
+      {
+        "raw": 1171334147,
+        "actual": 1171334147
+      },
+      {
+        "raw": 682706075,
+        "actual": 682706075
+      },
+      {
+        "raw": 611504564,
+        "actual": 611504564
+      }
+    ],
+    "C23": [
+      {
+        "raw": 4150066960,
+        "actual": 2002583313
+      },
+      {
+        "raw": 3902854949,
+        "actual": 1755371302
+      },
+      {
+        "raw": 2211832717,
+        "actual": 64349070
+      },
+      {
+        "raw": 3611882289,
+        "actual": 1464398642
+      },
+      {
+        "raw": 2521555724,
+        "actual": 374072077
+      },
+      {
+        "raw": 522949721,
+        "actual": 522949721
+      },
+      {
+        "raw": 4013549120,
+        "actual": 1866065473
+      },
+      {
+        "raw": 3154196809,
+        "actual": 1006713162
+      },
+      {
+        "raw": 11496953,
+        "actual": 11496953
+      },
+      {
+        "raw": 2745449497,
+        "actual": 597965850
+      },
+      {
+        "raw": 1870731672,
+        "actual": 1870731672
+      },
+      {
+        "raw": 64194291,
+        "actual": 64194291
+      },
+      {
+        "raw": 3982242303,
+        "actual": 1834758656
+      },
+      {
+        "raw": 1847846219,
+        "actual": 1847846219
+      },
+      {
+        "raw": 2776107567,
+        "actual": 628623920
+      },
+      {
+        "raw": 548487083,
+        "actual": 548487083
+      },
+      {
+        "raw": 1187161116,
+        "actual": 1187161116
+      },
+      {
+        "raw": 2615525853,
+        "actual": 468042206
+      },
+      {
+        "raw": 2426417380,
+        "actual": 278933733
+      },
+      {
+        "raw": 3992009460,
+        "actual": 1844525813
+      },
+      {
+        "raw": 4105295373,
+        "actual": 1957811726
+      },
+      {
+        "raw": 4234223303,
+        "actual": 2086739656
+      },
+      {
+        "raw": 1166617449,
+        "actual": 1166617449
+      },
+      {
+        "raw": 3968335150,
+        "actual": 1820851503
+      },
+      {
+        "raw": 3652905838,
+        "actual": 1505422191
+      },
+      {
+        "raw": 1771838984,
+        "actual": 1771838984
+      },
+      {
+        "raw": 3850712444,
+        "actual": 1703228797
+      },
+      {
+        "raw": 2524445292,
+        "actual": 376961645
+      },
+      {
+        "raw": 2639287527,
+        "actual": 491803880
+      },
+      {
+        "raw": 480297366,
+        "actual": 480297366
+      },
+      {
+        "raw": 1382334414,
+        "actual": 1382334414
+      },
+      {
+        "raw": 1317907824,
+        "actual": 1317907824
+      },
+      {
+        "raw": 677976593,
+        "actual": 677976593
+      },
+      {
+        "raw": 2819659350,
+        "actual": 672175703
+      },
+      {
+        "raw": 3415488612,
+        "actual": 1268004965
+      },
+      {
+        "raw": 4131576795,
+        "actual": 1984093148
+      },
+      {
+        "raw": 4152206268,
+        "actual": 2004722621
+      },
+      {
+        "raw": 2786263043,
+        "actual": 638779396
+      },
+      {
+        "raw": 1262306963,
+        "actual": 1262306963
+      },
+      {
+        "raw": 548133281,
+        "actual": 548133281
+      },
+      {
+        "raw": 3374214847,
+        "actual": 1226731200
+      },
+      {
+        "raw": 531681094,
+        "actual": 531681094
+      },
+      {
+        "raw": 2072917501,
+        "actual": 2072917501
+      },
+      {
+        "raw": 2515959814,
+        "actual": 368476167
+      },
+      {
+        "raw": 2933164388,
+        "actual": 785680741
+      },
+      {
+        "raw": 2889221212,
+        "actual": 741737565
+      },
+      {
+        "raw": 3686492332,
+        "actual": 1539008685
+      },
+      {
+        "raw": 209007062,
+        "actual": 209007062
+      },
+      {
+        "raw": 849199584,
+        "actual": 849199584
+      },
+      {
+        "raw": 3820922949,
+        "actual": 1673439302
+      }
+    ],
+    "C24": [
+      {
+        "raw": 89048406,
+        "actual": 89048406
+      },
+      {
+        "raw": 489679227,
+        "actual": 489679227
+      },
+      {
+        "raw": 3625594154,
+        "actual": 1478110507
+      },
+      {
+        "raw": 1540130536,
+        "actual": 1540130536
+      },
+      {
+        "raw": 1547319297,
+        "actual": 1547319297
+      },
+      {
+        "raw": 3599941405,
+        "actual": 1452457758
+      },
+      {
+        "raw": 3371111966,
+        "actual": 1223628319
+      },
+      {
+        "raw": 4199918059,
+        "actual": 2052434412
+      },
+      {
+        "raw": 1971193734,
+        "actual": 1971193734
+      },
+      {
+        "raw": 536634802,
+        "actual": 536634802
+      },
+      {
+        "raw": 520415983,
+        "actual": 520415983
+      },
+      {
+        "raw": 3604504476,
+        "actual": 1457020829
+      },
+      {
+        "raw": 2178812210,
+        "actual": 31328563
+      },
+      {
+        "raw": 181624798,
+        "actual": 181624798
+      },
+      {
+        "raw": 2596340700,
+        "actual": 448857053
+      },
+      {
+        "raw": 1672696578,
+        "actual": 1672696578
+      },
+      {
+        "raw": 3871582532,
+        "actual": 1724098885
+      },
+      {
+        "raw": 2793346130,
+        "actual": 645862483
+      },
+      {
+        "raw": 3783763075,
+        "actual": 1636279428
+      },
+      {
+        "raw": 3731515058,
+        "actual": 1584031411
+      },
+      {
+        "raw": 2396652575,
+        "actual": 249168928
+      },
+      {
+        "raw": 1340626761,
+        "actual": 1340626761
+      },
+      {
+        "raw": 1537916487,
+        "actual": 1537916487
+      },
+      {
+        "raw": 4053653736,
+        "actual": 1906170089
+      },
+      {
+        "raw": 676235077,
+        "actual": 676235077
+      },
+      {
+        "raw": 96046920,
+        "actual": 96046920
+      },
+      {
+        "raw": 2482921697,
+        "actual": 335438050
+      },
+      {
+        "raw": 23649024,
+        "actual": 23649024
+      },
+      {
+        "raw": 938398772,
+        "actual": 938398772
+      },
+      {
+        "raw": 2801707274,
+        "actual": 654223627
+      },
+      {
+        "raw": 2947945463,
+        "actual": 800461816
+      },
+      {
+        "raw": 3847864966,
+        "actual": 1700381319
+      },
+      {
+        "raw": 2383485310,
+        "actual": 236001663
+      },
+      {
+        "raw": 740037259,
+        "actual": 740037259
+      },
+      {
+        "raw": 1484254651,
+        "actual": 1484254651
+      },
+      {
+        "raw": 4041801102,
+        "actual": 1894317455
+      },
+      {
+        "raw": 1406875536,
+        "actual": 1406875536
+      },
+      {
+        "raw": 285088955,
+        "actual": 285088955
+      },
+      {
+        "raw": 2398936448,
+        "actual": 251452801
+      },
+      {
+        "raw": 2255787438,
+        "actual": 108303791
+      },
+      {
+        "raw": 2309628583,
+        "actual": 162144936
+      },
+      {
+        "raw": 686100667,
+        "actual": 686100667
+      },
+      {
+        "raw": 1816415649,
+        "actual": 1816415649
+      },
+      {
+        "raw": 1094984527,
+        "actual": 1094984527
+      },
+      {
+        "raw": 1183378628,
+        "actual": 1183378628
+      },
+      {
+        "raw": 3299146588,
+        "actual": 1151662941
+      },
+      {
+        "raw": 2033518928,
+        "actual": 2033518928
+      },
+      {
+        "raw": 1334896901,
+        "actual": 1334896901
+      },
+      {
+        "raw": 1705830371,
+        "actual": 1705830371
+      },
+      {
+        "raw": 3459847915,
+        "actual": 1312364268
+      }
+    ]
+  },
+  "probe_seeds": {
+    "C01": [
+      1005421171,
+      1522860376,
+      1332819185,
+      1572803142,
+      472783694,
+      986467587,
+      1739382926,
+      141239467,
+      600658375,
+      567905314,
+      655286176,
+      1291802978,
+      522011534,
+      833039791,
+      116858996,
+      974942223,
+      1584014022,
+      814514679,
+      1069398564,
+      89776323,
+      1942221571,
+      1031300655,
+      1537907110,
+      1786496092,
+      269290640,
+      206457442,
+      2137191350,
+      1293643315,
+      1591486496,
+      847781346,
+      754137003,
+      336569970,
+      738697524,
+      1806105019,
+      380564384,
+      837383727,
+      1009227481,
+      1620348557,
+      377136907,
+      1778148846,
+      156902698,
+      1325101360,
+      1093035044,
+      1743617047,
+      1805632281,
+      1324347318,
+      762471409,
+      1974568468,
+      1016459416,
+      47768625
+    ],
+    "C02": [
+      73144789,
+      635552300,
+      50642237,
+      157216042,
+      1677101131,
+      199727976,
+      1087961592,
+      1651187543,
+      225086804,
+      198241857,
+      1629729546,
+      854355924,
+      1530829664,
+      1206562555,
+      1383951962,
+      1023850920,
+      1495440084,
+      641785057,
+      1380505487,
+      897710580,
+      1560499067,
+      1100401608,
+      225264867,
+      1883972161,
+      1048252037,
+      65338117,
+      1167381801,
+      1183330670,
+      1926122756,
+      402227741,
+      2024788270,
+      271599929,
+      1676915628,
+      286938364,
+      59610388,
+      1385053546,
+      828440614,
+      1324804175,
+      1647650147,
+      1882335824,
+      1138494929,
+      723555307,
+      1170505789,
+      452979968,
+      204963748,
+      438767591,
+      1956358775,
+      1278641170,
+      1171488630,
+      1307572116
+    ],
+    "C03": [
+      1036725049,
+      269830086,
+      1504181922,
+      1057250736,
+      2034013406,
+      1491928206,
+      1836348977,
+      1263193364,
+      892439990,
+      2127708385,
+      1867680817,
+      1014497719,
+      2005482479,
+      57031790,
+      1079681391,
+      1421043109,
+      758812443,
+      2117615088,
+      1683590488,
+      193840333,
+      1422601852,
+      1977754887,
+      480830487,
+      931211423,
+      2045832739,
+      2078561308,
+      956325347,
+      666441987,
+      1455668853,
+      166809512,
+      666203108,
+      1812206349,
+      1904695301,
+      835248605,
+      35729817,
+      1384663700,
+      461015471,
+      969823612,
+      2102249294,
+      1345253054,
+      1202067949,
+      181953367,
+      986528680,
+      826262582,
+      1694808781,
+      1385420241,
+      1753961860,
+      716123977,
+      1430430655,
+      1832570928
+    ],
+    "C04": [
+      961582166,
+      1600178574,
+      1575548307,
+      2008831554,
+      1402579316,
+      1634414937,
+      1849576636,
+      505180163,
+      1732847266,
+      729458483,
+      1924720046,
+      1718415184,
+      433999738,
+      1468347203,
+      1635643210,
+      1956535840,
+      1076157081,
+      1265041342,
+      2028118971,
+      1543485589,
+      162845639,
+      1491283924,
+      1251487019,
+      1932838114,
+      1707573,
+      2055858965,
+      2017006408,
+      92499615,
+      148683989,
+      1758801601,
+      2054751806,
+      194925469,
+      1072298614,
+      1352183778,
+      1165468673,
+      820018188,
+      1593219077,
+      2909847,
+      1472227723,
+      1655638559,
+      1733038064,
+      129598658,
+      1569535362,
+      1549032370,
+      950104033,
+      2020383871,
+      900659264,
+      1417448229,
+      1426302162,
+      800240369
+    ],
+    "C05": [
+      1480945752,
+      725207436,
+      626888110,
+      1265630490,
+      1151475951,
+      1880828928,
+      1487711608,
+      2088684795,
+      1761412571,
+      1836408173,
+      576200569,
+      743868215,
+      255829270,
+      1807652917,
+      1881673616,
+      715780893,
+      731414179,
+      1990587828,
+      679130811,
+      752236945,
+      1033350681,
+      89663026,
+      1776041184,
+      434566475,
+      1626527494,
+      157242564,
+      378086310,
+      924762763,
+      1386063356,
+      2085114255,
+      1992149325,
+      1224853396,
+      325584551,
+      225807959,
+      1058080247,
+      1785698097,
+      602280525,
+      2094321646,
+      578656006,
+      1796915860,
+      1321857615,
+      202599280,
+      1946665445,
+      1143364853,
+      279425485,
+      1100341656,
+      459728037,
+      1235845942,
+      76613136,
+      85002234
+    ],
+    "C06": [
+      481995832,
+      719314413,
+      1121990863,
+      1959904412,
+      715946066,
+      821676245,
+      1956291591,
+      1482015684,
+      2079982124,
+      2086144670,
+      1609334931,
+      275449393,
+      583953083,
+      1480585806,
+      1448574623,
+      427259328,
+      274152746,
+      642732466,
+      11418108,
+      1874480793,
+      1854618378,
+      2035438703,
+      177244517,
+      425810440,
+      1072621596,
+      1787439444,
+      38982540,
+      992543243,
+      1372301129,
+      1198536006,
+      143803290,
+      459595322,
+      725152656,
+      1394790999,
+      422885382,
+      2076046341,
+      2082183330,
+      2063129672,
+      707387629,
+      1650174969,
+      139450859,
+      833154562,
+      30867033,
+      1625217620,
+      1969618953,
+      480384753,
+      1673377380,
+      1314834419,
+      2125602795,
+      439665907
+    ],
+    "C07": [
+      1815901366,
+      1244197562,
+      468737744,
+      723699439,
+      930925286,
+      2120253065,
+      1891200223,
+      1931813390,
+      210750325,
+      1189047747,
+      1227225126,
+      250201978,
+      113595395,
+      1283690392,
+      1390952024,
+      580227716,
+      1333123228,
+      1119953933,
+      1834300673,
+      819434195,
+      1448884864,
+      247502967,
+      797579930,
+      97670256,
+      246235905,
+      2064144320,
+      691908271,
+      1625385385,
+      94988759,
+      215819498,
+      939583965,
+      1117452195,
+      29244922,
+      356503419,
+      1751884616,
+      1946781082,
+      1807202829,
+      1140686256,
+      440234521,
+      453077391,
+      1806184522,
+      1530785364,
+      1406642148,
+      1291254913,
+      207859141,
+      212824831,
+      143015393,
+      1632054476,
+      1243774544,
+      612419431
+    ],
+    "C08": [
+      154748330,
+      348804922,
+      1009302598,
+      1449539324,
+      1089053886,
+      669234372,
+      1801259126,
+      1271619613,
+      1521214534,
+      221100119,
+      925118581,
+      1059796742,
+      1820910630,
+      314853069,
+      2079642049,
+      1448781136,
+      614864189,
+      104639926,
+      1630461870,
+      706681209,
+      2124763572,
+      117124635,
+      2026461216,
+      924344114,
+      292645335,
+      377626088,
+      1523151863,
+      1715882801,
+      723574119,
+      1080824611,
+      59517180,
+      412315996,
+      1325625553,
+      54332427,
+      739644121,
+      2130475339,
+      647336,
+      1649705281,
+      1313884211,
+      754078189,
+      1797057964,
+      12724262,
+      1804691348,
+      2079012069,
+      155689988,
+      702467952,
+      1680772968,
+      339397094,
+      1131835723,
+      2004389917
+    ],
+    "C09": [
+      748462868,
+      1378279829,
+      736767472,
+      516941850,
+      1348264171,
+      1671541862,
+      1937491827,
+      1853609829,
+      2135009592,
+      239009338,
+      915506010,
+      201870924,
+      1235939400,
+      1236789023,
+      964022533,
+      1601272456,
+      917056253,
+      1070461213,
+      1422545574,
+      1268851579,
+      503832556,
+      2040990870,
+      574162530,
+      23861762,
+      1657780334,
+      1451211099,
+      1540336911,
+      258186335,
+      1425165722,
+      1957325414,
+      245630504,
+      931365484,
+      1878127907,
+      1169418443,
+      2066358421,
+      530467598,
+      922795830,
+      432727509,
+      1703584826,
+      435583112,
+      249935962,
+      1498377207,
+      1297518260,
+      854879826,
+      650880215,
+      67732075,
+      833076687,
+      160255724,
+      48488408,
+      1134863375
+    ],
+    "C10": [
+      176689377,
+      586212118,
+      1873608880,
+      314921352,
+      1366266484,
+      1124140622,
+      10044480,
+      1439317339,
+      1807211844,
+      990475704,
+      1001842046,
+      14813724,
+      667164909,
+      505379826,
+      398830301,
+      1372170644,
+      1724002692,
+      1594050360,
+      1465198060,
+      942058335,
+      1079825899,
+      265144973,
+      1033333452,
+      250745326,
+      1191367799,
+      1274187583,
+      2037391868,
+      1867090555,
+      1411877996,
+      1134898006,
+      1277074839,
+      2026098611,
+      850161878,
+      355322271,
+      1766799687,
+      1190879662,
+      1479957152,
+      1940406518,
+      666921446,
+      527399295,
+      1546270101,
+      897963927,
+      2105206708,
+      1080906923,
+      16390110,
+      1205058477,
+      1658655451,
+      1502828924,
+      612422056,
+      1630242929
+    ],
+    "C11": [
+      944194566,
+      1628061287,
+      1493187948,
+      2130265651,
+      548214241,
+      802175978,
+      2144474964,
+      784051526,
+      1458237875,
+      316257008,
+      351385814,
+      606120879,
+      201614974,
+      1574607365,
+      164482635,
+      800171437,
+      2113311335,
+      199282186,
+      745576989,
+      520742891,
+      1446076852,
+      1350726908,
+      1155956253,
+      972681938,
+      1702403063,
+      1003011975,
+      1830015010,
+      809664694,
+      1642383391,
+      455291336,
+      1312846493,
+      2009862423,
+      151004169,
+      1254629393,
+      1178532294,
+      383626204,
+      1789993621,
+      778967607,
+      1383192883,
+      349409364,
+      1110289194,
+      1968002994,
+      801048841,
+      1470976905,
+      1503775060,
+      1486733941,
+      1005279083,
+      850575192,
+      560870925,
+      854870558
+    ],
+    "C12": [
+      1327942266,
+      1538961975,
+      44945368,
+      1233059798,
+      2052230790,
+      1700717734,
+      215841089,
+      474555084,
+      511621552,
+      1770456269,
+      2146888341,
+      1568547085,
+      1556188475,
+      1970398860,
+      1941289205,
+      539675074,
+      1498229298,
+      1305454127,
+      814564953,
+      4827010,
+      1103375249,
+      1457744171,
+      291469817,
+      1498959895,
+      1848231004,
+      308618179,
+      10899871,
+      1969486241,
+      869036723,
+      1139921900,
+      2048896265,
+      1175075240,
+      953481836,
+      1961634799,
+      1631121468,
+      873878019,
+      685568550,
+      1057244412,
+      763357509,
+      416060686,
+      765197797,
+      2077868506,
+      1830195204,
+      1220615672,
+      1477461273,
+      1160504323,
+      194438835,
+      429091093,
+      23381135,
+      2031887592
+    ],
+    "C13": [
+      1720065841,
+      1013115971,
+      407733970,
+      80163281,
+      1140299484,
+      944377126,
+      1720337135,
+      703918504,
+      1750617092,
+      162377734,
+      788431288,
+      1859932755,
+      990388494,
+      118793101,
+      292253844,
+      1863007842,
+      1702755561,
+      1046224837,
+      1356127322,
+      1339719541,
+      1359616996,
+      116081318,
+      1084629169,
+      1345808151,
+      1911166868,
+      164797314,
+      793591022,
+      1768873920,
+      693467792,
+      961126813,
+      1004728613,
+      1819667457,
+      578051392,
+      229413132,
+      1419967679,
+      1272837580,
+      453558970,
+      524839234,
+      2042829572,
+      742762142,
+      1176091033,
+      618503501,
+      1763723722,
+      1660104430,
+      1789193938,
+      1814195963,
+      599318368,
+      2132010640,
+      191803662,
+      1916942301
+    ],
+    "C14": [
+      1015899954,
+      2146571193,
+      159650722,
+      1536238163,
+      1633604782,
+      974910638,
+      1202987909,
+      683585940,
+      2065868810,
+      1227585632,
+      2043047226,
+      912011268,
+      414918344,
+      771669803,
+      78852879,
+      992885728,
+      203138814,
+      2012753922,
+      555868864,
+      1813084925,
+      412944657,
+      2026365473,
+      804212074,
+      544112504,
+      2131982752,
+      376463654,
+      1013935338,
+      1460427390,
+      2063999956,
+      1677522872,
+      1111888770,
+      979265058,
+      1082370288,
+      1542821107,
+      576044602,
+      6839279,
+      1805782631,
+      2130787073,
+      664719573,
+      1063640638,
+      982350478,
+      1721286991,
+      1545007539,
+      1444521738,
+      946537251,
+      1117885399,
+      1048103569,
+      560231438,
+      985599947,
+      1918057643
+    ],
+    "C15": [
+      1818952484,
+      1587214337,
+      2006649555,
+      763094379,
+      1240831747,
+      1851720934,
+      1036231452,
+      869416460,
+      629159646,
+      737857083,
+      1980577122,
+      920043235,
+      657088613,
+      966714530,
+      109934945,
+      573567257,
+      1393683843,
+      238627750,
+      526115543,
+      81183952,
+      1616996895,
+      1125723825,
+      1664006485,
+      1895801238,
+      555752868,
+      1558757038,
+      584321777,
+      803001543,
+      1204228425,
+      1409402331,
+      475172744,
+      1954398711,
+      2066849056,
+      2015726696,
+      241542703,
+      213890653,
+      832176550,
+      1546692438,
+      214342441,
+      127128810,
+      408637313,
+      181185335,
+      292943521,
+      1968102535,
+      279849675,
+      1052779863,
+      835279188,
+      1741516788,
+      1006922222,
+      792351315
+    ],
+    "C16": [
+      1416704702,
+      2126672605,
+      703067878,
+      285550668,
+      1108189054,
+      596824113,
+      1067492517,
+      1595169519,
+      1363573990,
+      1751531353,
+      52753184,
+      487639659,
+      257577475,
+      63441874,
+      1807132498,
+      1351341763,
+      1208474457,
+      1264966048,
+      16874813,
+      1760918681,
+      1566241919,
+      1398976900,
+      1305359058,
+      620308436,
+      1003638536,
+      820634967,
+      188138074,
+      1681711086,
+      635383908,
+      1286330915,
+      1674040502,
+      1050877173,
+      1962987141,
+      256847570,
+      213890331,
+      362166044,
+      1965431623,
+      1861111868,
+      1277338773,
+      1072402048,
+      1111344213,
+      514214728,
+      2076243456,
+      1552119449,
+      408593761,
+      1184881962,
+      829154474,
+      494255655,
+      363706005,
+      1316203147
+    ],
+    "C17": [
+      1048701874,
+      2060407055,
+      1709371769,
+      1942460808,
+      178318724,
+      1828717855,
+      503478593,
+      413718256,
+      400640772,
+      2077994750,
+      1919882375,
+      720659067,
+      1669817147,
+      920687413,
+      184511983,
+      536180666,
+      879261086,
+      1415009018,
+      212669738,
+      438905285,
+      1562849631,
+      1214364140,
+      1296714266,
+      1589742196,
+      931236511,
+      1805698266,
+      1426944330,
+      1716389548,
+      933481688,
+      790606766,
+      1924560888,
+      2033471627,
+      732668869,
+      822729541,
+      1732987030,
+      2039041520,
+      1364531048,
+      1790670643,
+      1387812375,
+      914951091,
+      1399925559,
+      330186720,
+      1699439600,
+      796664969,
+      775919896,
+      137763138,
+      463601807,
+      601824696,
+      1795488128,
+      543029826
+    ],
+    "C18": [
+      997164689,
+      1555866431,
+      341193934,
+      1875568275,
+      1966800876,
+      1961071885,
+      609436467,
+      381933541,
+      957927988,
+      1269972058,
+      648242061,
+      1396511977,
+      1503454746,
+      929256541,
+      1270133876,
+      1732815042,
+      90151522,
+      658808835,
+      1304120282,
+      1542873208,
+      920130773,
+      657992113,
+      1829726415,
+      1773802379,
+      1748194110,
+      2913126,
+      1124517759,
+      1724314141,
+      76475403,
+      886025633,
+      285296882,
+      2095973943,
+      681762096,
+      699865709,
+      870033209,
+      1634444165,
+      1706808498,
+      1661918302,
+      716627083,
+      1849106457,
+      1029767876,
+      1307776672,
+      1673425216,
+      1076488570,
+      1320048050,
+      1311860136,
+      832957347,
+      1889949926,
+      2052726448,
+      476115450
+    ],
+    "C19": [
+      1036588086,
+      48433642,
+      497646976,
+      1212984204,
+      1375954957,
+      1602936900,
+      1104537800,
+      493744459,
+      687128116,
+      2138554525,
+      391036456,
+      598061551,
+      1208324861,
+      1649823718,
+      1206686678,
+      1815146394,
+      972182672,
+      1087665825,
+      1899811502,
+      1769176096,
+      829056762,
+      943094840,
+      180684053,
+      520818698,
+      1057809748,
+      2132064436,
+      264909438,
+      570732902,
+      1139007760,
+      408958873,
+      1396223527,
+      1965146482,
+      645787928,
+      201987928,
+      1613834871,
+      7008355,
+      806330800,
+      1710993203,
+      738298143,
+      571412668,
+      1254249382,
+      2009950528,
+      1092167075,
+      1789283363,
+      797045324,
+      304367602,
+      1775455834,
+      377507357,
+      1705849997,
+      719669741
+    ],
+    "C20": [
+      1700982913,
+      1745646458,
+      1194459589,
+      1492694924,
+      756179538,
+      1271286410,
+      871821638,
+      954213409,
+      654130848,
+      1047643108,
+      1873638062,
+      727871280,
+      1936314165,
+      1026201886,
+      901073572,
+      915787146,
+      33067940,
+      1870609051,
+      1671249185,
+      927382463,
+      2004434766,
+      1818805540,
+      1357940841,
+      1605156434,
+      1514674147,
+      1840972793,
+      104853116,
+      762751149,
+      876378832,
+      317705458,
+      926955344,
+      1361971731,
+      952041525,
+      1290122845,
+      360327314,
+      589648299,
+      2110257193,
+      1720537055,
+      910743890,
+      1187369756,
+      1838498719,
+      377726053,
+      1752766560,
+      25986684,
+      609518329,
+      1673779871,
+      384987888,
+      284923670,
+      47013075,
+      508045083
+    ],
+    "C21": [
+      758599283,
+      1081412398,
+      983347290,
+      1252549695,
+      1044679388,
+      1114555492,
+      1080033840,
+      1418929344,
+      1838042378,
+      1720308517,
+      952662037,
+      621317011,
+      2009828497,
+      881401172,
+      793034386,
+      120218010,
+      2078266632,
+      909955598,
+      196950236,
+      1529761063,
+      1522701777,
+      65872414,
+      1456852918,
+      1960405137,
+      1607643311,
+      480981549,
+      937769358,
+      1197943565,
+      383587040,
+      1657648957,
+      464367428,
+      1420810519,
+      1727873412,
+      1749821312,
+      1009566100,
+      1226447598,
+      1774963700,
+      753528853,
+      151231870,
+      544082367,
+      758972275,
+      1290050647,
+      1423014995,
+      211659189,
+      558110364,
+      143448473,
+      83317635,
+      669806949,
+      1889033953,
+      1759168955
+    ],
+    "C22": [
+      1499951167,
+      1454019668,
+      690910756,
+      1992165501,
+      1464402265,
+      63759531,
+      1821933709,
+      2002880931,
+      1961871901,
+      425044427,
+      126446437,
+      1702219695,
+      2022703167,
+      1160363283,
+      1820290114,
+      1780748410,
+      1420610714,
+      900636123,
+      179749977,
+      1912686412,
+      1657690580,
+      171998309,
+      742948300,
+      612731424,
+      1942161312,
+      1429146832,
+      874991824,
+      954713716,
+      1141836183,
+      1070097402,
+      991588215,
+      746815628,
+      197447360,
+      2129606958,
+      968434045,
+      1355495560,
+      1870032412,
+      1656835501,
+      1251294697,
+      1227433468,
+      1403144070,
+      829499062,
+      859917752,
+      941848945,
+      1172002846,
+      1981783661,
+      146937515,
+      216658299,
+      833381201,
+      2073711005
+    ],
+    "C23": [
+      248914363,
+      1372815094,
+      1161013126,
+      1563856413,
+      944191027,
+      81624305,
+      1949702055,
+      1898171365,
+      1556177249,
+      552500433,
+      188442711,
+      652975850,
+      1893900633,
+      1599062437,
+      1412877300,
+      2084164625,
+      1567989569,
+      272414140,
+      974530720,
+      1864171,
+      1106611297,
+      376223233,
+      1764802449,
+      353856493,
+      1021857658,
+      1054780567,
+      549218068,
+      1266253010,
+      2040989279,
+      1531468847,
+      1587114442,
+      609791907,
+      1038066779,
+      2146183598,
+      450133285,
+      1434993860,
+      2035228853,
+      708183675,
+      1854974492,
+      908712226,
+      699243905,
+      248001569,
+      1481971954,
+      1457109167,
+      926005997,
+      507363842,
+      2036110849,
+      1683160495,
+      1146100376,
+      143366452
+    ],
+    "C24": [
+      1101467977,
+      114851111,
+      1355780360,
+      358774599,
+      1418283866,
+      740740350,
+      1820326216,
+      155225054,
+      326283317,
+      681687881,
+      996793012,
+      652631317,
+      952365061,
+      1274776415,
+      911926824,
+      720805972,
+      293961528,
+      1560897094,
+      532918419,
+      1671652707,
+      1249457781,
+      741720153,
+      706127845,
+      2104713498,
+      606190461,
+      1852528090,
+      525614272,
+      862036422,
+      663472782,
+      637226563,
+      2141295132,
+      976923667,
+      359768013,
+      1003877545,
+      232308196,
+      1088264157,
+      2049525276,
+      434698610,
+      1005908233,
+      1658702365,
+      1719441056,
+      1543543411,
+      224546383,
+      440040302,
+      920092456,
+      743594368,
+      755395914,
+      870048645,
+      1126661096,
+      1197906966
+    ]
+  }
+}

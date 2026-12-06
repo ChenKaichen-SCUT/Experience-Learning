@@ -1,0 +1,11 @@
+{
+  "source_cached_decisions": 3701,
+  "source_runs": 90,
+  "new_learning_responses": 20,
+  "source_recollection": false,
+  "new_formal_runs_available": 0,
+  "new_formal_runs_replayed": 0,
+  "old_smoke_real_worker_steps": 55,
+  "formal_environment_replay": "not applicable, no formal dispatch",
+  "replay_generation_requests": 0
+}

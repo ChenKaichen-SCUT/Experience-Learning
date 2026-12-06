@@ -1,0 +1,47 @@
+{
+  "utc": "2026-12-06T15:51:39.918211+00:00",
+  "start": "2026-12-06T15:51:36.621250+00:00",
+  "wall_s": 3.296972700045444,
+  "base": "da7b661f7add6b36d20c01a50493be5b42744992",
+  "alf1_report_hashes": {
+    "summary.md": "10f61a131a7585f17428636983bca69af493c6cf7ea56eb0297a61a7a92a13f5",
+    "qualitative_cases.md": "c3cdfc32dadf5cefb21a3e70415581294841ccc1db7b0c58df717331b17b25d1",
+    "case_catalog.md": "0cccd31ed80ffe575d7fe876af5060ab7e346de2e97cc4c1b3b76cc96b7daeaf",
+    "next_direction.md": "bb41f02ab94ee5adcdde72ed7fe4c6bb9bc692c5e468284d3eba165ec715207f",
+    "task_results.jsonl": "97fe9b5ab04c0f619f5fc4dce6b7b6855a01488fd0434b2fead72da7ce8548c0",
+    "per_game.jsonl": "2caf22ff9e2e001fc6b240e513abadd9fe82ae9af764be30d267fdd184dd18a0",
+    "pair_results.jsonl": "ea2bfc02a567b5ff1edb7133d6d96e08e36a485f4c42bd40d3fe7c4b98d6a365",
+    "case_packets.jsonl": "aa80fc4aaace204e3a76a8ad97f1dfa08a754bb7c60af8c7c222bdadc0a18678",
+    "behavior_events.redacted.jsonl": "49e8198c7cb26c8b2ab5123a3fb185990af060152326c19725acc066103032ee",
+    "behavior_summary.json": "b983e40fc6e63d5ca9b3b18b8dffda2daec728eab0ba98c096c0adbee13a1228",
+    "learning_opportunities.jsonl": "6265313ceb1ae11e252bb4167ae562c672300989f775354382ab9514c6b5c6c0",
+    "menu_pairs.jsonl": "a484752ee09d5964f3ae3b8774296a01d7364d5766173bb7c4d6c42d0e04f002",
+    "prefix_interventions.jsonl": "75f31284b3ac21ea0362d61765cdca7c076f877130bc2b34376a5b52f51f5dad",
+    "goal_audit.json": "a6df9a2d9b0b36144d44dd4a7ea075a00fe8f16a6390713a47b30b14116af028",
+    "replay_verification.json": "d653ae263f872cc52d1265d20bfe7106f7e3f9f307608dcced317a5eb1be9107",
+    "cost_summary.json": "850e2374211a17b43102309112e70909e2ade8f49fd07a49d2a37815bf09d749",
+    "runtime_metrics.json": "60ffdf27394e8975da9d161f3a7870cfde2cd7288647742882f42d9ce403b845",
+    "manifest.json": "14b90f246ac9b2a40e018a91f3e0b4c2808c3517a3e2e1d78b8c1402a22edf5b",
+    "closure.json": "b5bc384ac52d7178c450258fe609333e703c8cd7586e04fdde96e10d98fba929"
+  },
+  "alf1_main": "e7bb1b784254b53e38e8c910192684fc9bf66a01bd45b6c655131e70445aae6c",
+  "alf0_manifest": "464603557ee5d6b98b5c96e8280a4a5d072ffa050476ca33640f1f85b4159dee",
+  "imported": 90,
+  "new_source_env_steps": 0,
+  "new_source_generations": 0,
+  "model_receipts": 3701,
+  "recalculated": {
+    "R1": {
+      "all": 1278,
+      "uncensored": 1250
+    },
+    "R3": {
+      "all": 13,
+      "uncensored": 13
+    },
+    "S3": {
+      "all": 12,
+      "uncensored": 12
+    }
+  }
+}

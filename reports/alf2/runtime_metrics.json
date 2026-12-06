@@ -1,0 +1,288 @@
+{
+  "model": {
+    "generations": 20,
+    "processes": 18,
+    "start_utc": "2026-12-06T15:57:33.690762+00:00",
+    "end_utc": "2026-12-06T16:03:33.270763+00:00",
+    "span_s": 359.580001,
+    "active_process_wall_sum_s": 250.628515,
+    "model_startup_sum_s": 71.01689650001936,
+    "input_tokens": 54407,
+    "generated_tokens": 6989,
+    "uncached_input_tokens": 53915,
+    "cached_input_tokens": 492,
+    "prefill_s": 20.275329000000003,
+    "decode_s": 149.34822599999998,
+    "model_http_s": 169.76397379976697,
+    "measured_write_s": 0.4613979001296684,
+    "max_input": 6210,
+    "peak_gpu_mib": 7002,
+    "peak_gpu_c": 86,
+    "peak_rss_bytes": 5221933056,
+    "peak_host_ram_used_bytes": 20315836416,
+    "min_available_ram_bytes": 13848137728,
+    "all_processes_full_gpu": true,
+    "samples": 291
+  },
+  "stage": {
+    "G": {
+      "candidates": {
+        "generations": 8,
+        "processes": 8,
+        "start_utc": "2026-12-06T15:57:33.690762+00:00",
+        "end_utc": "2026-12-06T15:58:52.735714+00:00",
+        "span_s": 79.044952,
+        "active_process_wall_sum_s": 78.817983,
+        "model_startup_sum_s": 31.34690980007872,
+        "input_tokens": 5024,
+        "generated_tokens": 2050,
+        "uncached_input_tokens": 5024,
+        "cached_input_tokens": 0,
+        "prefill_s": 1.839423,
+        "decode_s": 41.238856,
+        "model_http_s": 43.13305599987507,
+        "measured_write_s": 0.187822200008668,
+        "max_input": 628,
+        "peak_gpu_mib": 7002,
+        "peak_gpu_c": 66,
+        "peak_rss_bytes": 5219921920,
+        "peak_host_ram_used_bytes": 20315836416,
+        "min_available_ram_bytes": 13848137728,
+        "all_processes_full_gpu": true,
+        "samples": 91
+      },
+      "consolidation": {
+        "generations": 2,
+        "processes": 1,
+        "start_utc": "2026-12-06T15:59:30.556384+00:00",
+        "end_utc": "2026-12-06T15:59:49.340515+00:00",
+        "span_s": 18.784131,
+        "active_process_wall_sum_s": 18.784131,
+        "model_startup_sum_s": 3.8584293000167236,
+        "input_tokens": 1294,
+        "generated_tokens": 696,
+        "uncached_input_tokens": 1048,
+        "cached_input_tokens": 246,
+        "prefill_s": 0.38374699999999995,
+        "decode_s": 13.967088,
+        "model_http_s": 14.355772000038996,
+        "measured_write_s": 0.0448975000763312,
+        "max_input": 846,
+        "peak_gpu_mib": 6912,
+        "peak_gpu_c": 67,
+        "peak_rss_bytes": 5219729408,
+        "peak_host_ram_used_bytes": 18662899712,
+        "min_available_ram_bytes": 15501074432,
+        "all_processes_full_gpu": true,
+        "samples": 22
+      }
+    },
+    "L": {
+      "candidates": {
+        "generations": 8,
+        "processes": 8,
+        "start_utc": "2026-12-06T16:00:18.833092+00:00",
+        "end_utc": "2026-12-06T16:02:23.557114+00:00",
+        "span_s": 124.724022,
+        "active_process_wall_sum_s": 124.478983,
+        "model_startup_sum_s": 31.682940699975006,
+        "input_tokens": 42239,
+        "generated_tokens": 3228,
+        "uncached_input_tokens": 42239,
+        "cached_input_tokens": 0,
+        "prefill_s": 15.993538000000001,
+        "decode_s": 72.36414,
+        "model_http_s": 88.40779029985424,
+        "measured_write_s": 0.18968100007623434,
+        "max_input": 6210,
+        "peak_gpu_mib": 6931,
+        "peak_gpu_c": 86,
+        "peak_rss_bytes": 5221933056,
+        "peak_host_ram_used_bytes": 18831159296,
+        "min_available_ram_bytes": 15332814848,
+        "all_processes_full_gpu": true,
+        "samples": 145
+      },
+      "consolidation": {
+        "generations": 2,
+        "processes": 1,
+        "start_utc": "2026-12-06T16:03:04.723345+00:00",
+        "end_utc": "2026-12-06T16:03:33.270763+00:00",
+        "span_s": 28.547418,
+        "active_process_wall_sum_s": 28.547418,
+        "model_startup_sum_s": 4.128616699948907,
+        "input_tokens": 5850,
+        "generated_tokens": 1015,
+        "uncached_input_tokens": 5604,
+        "cached_input_tokens": 246,
+        "prefill_s": 2.058621,
+        "decode_s": 21.778142,
+        "model_http_s": 23.867355499998666,
+        "measured_write_s": 0.03899719996843487,
+        "max_input": 4793,
+        "peak_gpu_mib": 6896,
+        "peak_gpu_c": 82,
+        "peak_rss_bytes": 5221289984,
+        "peak_host_ram_used_bytes": 18710564864,
+        "min_available_ram_bytes": 15453409280,
+        "all_processes_full_gpu": true,
+        "samples": 33
+      }
+    }
+  },
+  "source_verification_s": 3.296972700045444,
+  "sample_selection_s": 3.802137800026685,
+  "preflight_s": 13.44527869997546,
+  "learning_receipt_replay_s": 0.05049779999535531,
+  "formal_wall_s": 0,
+  "formal_replay_s": 0,
+  "diagnostic_s": 0,
+  "formal_score_s": 0,
+  "model_accounting": "process spans include startup, inference and local writes. HTTP includes prefill/decode. Inter-stage gaps include setup, review and other work.",
+  "processes": [
+    {
+      "label": "learn-B01",
+      "start_utc": "2026-12-06T16:00:18.833092+00:00",
+      "end_utc": "2026-12-06T16:00:33.648742+00:00",
+      "load_s": 3.9262332000071183,
+      "offloaded": 37,
+      "log_sha256": "d0c5ff67cfef9c82e4353f062747b57d42999e1b6393c22c2c6dd85e490e086b"
+    },
+    {
+      "label": "learn-B03",
+      "start_utc": "2026-12-06T16:00:33.684895+00:00",
+      "end_utc": "2026-12-06T16:00:51.294574+00:00",
+      "load_s": 4.095753800007515,
+      "offloaded": 37,
+      "log_sha256": "e05e43d345f8582450d98cdbce40c77b3ceb7c0ed1abc063c00a2cef5448e8e6"
+    },
+    {
+      "label": "learn-B04",
+      "start_utc": "2026-12-06T16:00:51.325069+00:00",
+      "end_utc": "2026-12-06T16:01:05.834380+00:00",
+      "load_s": 3.8777287000557408,
+      "offloaded": 37,
+      "log_sha256": "d5844aa2cb302b40b006a6770da5fa9f3479fda1d17c58cc73c427c31181b09d"
+    },
+    {
+      "label": "learn-B05",
+      "start_utc": "2026-12-06T16:01:05.863640+00:00",
+      "end_utc": "2026-12-06T16:01:23.550764+00:00",
+      "load_s": 3.92207019997295,
+      "offloaded": 37,
+      "log_sha256": "864334ac75b03a8b1bbf079341165d00ed8697befaf259840c0a120d57da51dc"
+    },
+    {
+      "label": "learn-B06",
+      "start_utc": "2026-12-06T16:01:23.597372+00:00",
+      "end_utc": "2026-12-06T16:01:39.428998+00:00",
+      "load_s": 3.9219795999815688,
+      "offloaded": 37,
+      "log_sha256": "2f2934fccd89bfcf67cf1b8c9dac075fb22dc54beb4ccebb52c98c86d785ec11"
+    },
+    {
+      "label": "learn-B08",
+      "start_utc": "2026-12-06T16:01:39.465167+00:00",
+      "end_utc": "2026-12-06T16:01:55.309809+00:00",
+      "load_s": 3.8956860000034794,
+      "offloaded": 37,
+      "log_sha256": "b6f3350ab5768c39d6cbdfde0d6ec05f8332745eb349d125947aa054f1c25e68"
+    },
+    {
+      "label": "learn-B22",
+      "start_utc": "2026-12-06T16:01:55.340013+00:00",
+      "end_utc": "2026-12-06T16:02:09.938574+00:00",
+      "load_s": 3.8986473999684677,
+      "offloaded": 37,
+      "log_sha256": "fb22b32dbabcf47fd80635505692aa64acfdb9acbb7b7614629cb673d3b87173"
+    },
+    {
+      "label": "learn-B27",
+      "start_utc": "2026-12-06T16:02:09.974724+00:00",
+      "end_utc": "2026-12-06T16:02:23.557114+00:00",
+      "load_s": 4.144841799978167,
+      "offloaded": 37,
+      "log_sha256": "8b5a6ca716b8f838ebf83bf44404ccd6a583e5b66cda8442b36ce3315c4870e0"
+    },
+    {
+      "label": "learn-G01",
+      "start_utc": "2026-12-06T15:57:33.690762+00:00",
+      "end_utc": "2026-12-06T15:57:44.102719+00:00",
+      "load_s": 4.135777999996208,
+      "offloaded": 37,
+      "log_sha256": "52a00dcd0e916542eab86f2b1e246bbe4a3953f6fc6c1c907b50ef0c6bc1eae3"
+    },
+    {
+      "label": "learn-G02",
+      "start_utc": "2026-12-06T15:57:44.135939+00:00",
+      "end_utc": "2026-12-06T15:57:53.877015+00:00",
+      "load_s": 3.8798935000086203,
+      "offloaded": 37,
+      "log_sha256": "078de8adc19ab3a5a3db3830a63a98f5d5357b192136299f4a29eef0f6b6421a"
+    },
+    {
+      "label": "learn-G03",
+      "start_utc": "2026-12-06T15:57:53.904365+00:00",
+      "end_utc": "2026-12-06T15:58:04.094744+00:00",
+      "load_s": 3.908306200057268,
+      "offloaded": 37,
+      "log_sha256": "c119ee4ed7260cda867d1cd9cb02a01713742aca25e7d82c8097848945bd569b"
+    },
+    {
+      "label": "learn-G04",
+      "start_utc": "2026-12-06T15:58:04.122676+00:00",
+      "end_utc": "2026-12-06T15:58:12.999807+00:00",
+      "load_s": 3.9020453999983147,
+      "offloaded": 37,
+      "log_sha256": "e3479351796ee5e170b91244e616cb836a47af67acb1fc2ab5b0413cf904c958"
+    },
+    {
+      "label": "learn-G05",
+      "start_utc": "2026-12-06T15:58:13.037055+00:00",
+      "end_utc": "2026-12-06T15:58:22.312441+00:00",
+      "load_s": 3.897170800017193,
+      "offloaded": 37,
+      "log_sha256": "2b6410d2b71cee8707a33519445b9fbc4f450614bb37b62ddb386993356b1b9f"
+    },
+    {
+      "label": "learn-G06",
+      "start_utc": "2026-12-06T15:58:22.347102+00:00",
+      "end_utc": "2026-12-06T15:58:32.016519+00:00",
+      "load_s": 3.847865500021726,
+      "offloaded": 37,
+      "log_sha256": "6b07afdfc769e62f1bdf413147a5815acdc8f8b4d2d995cb18072e2e1c75fc6f"
+    },
+    {
+      "label": "learn-G07",
+      "start_utc": "2026-12-06T15:58:32.048772+00:00",
+      "end_utc": "2026-12-06T15:58:42.118799+00:00",
+      "load_s": 3.8635733999544755,
+      "offloaded": 37,
+      "log_sha256": "2f9a33d23a09cd8b29f685c7cce03ea1c3863c4f01d23b919f45555a74da9995"
+    },
+    {
+      "label": "learn-G08",
+      "start_utc": "2026-12-06T15:58:42.153104+00:00",
+      "end_utc": "2026-12-06T15:58:52.735714+00:00",
+      "load_s": 3.9122770000249147,
+      "offloaded": 37,
+      "log_sha256": "96b908bb4654e0013bd009fad5afe27e1a4ba7990716be872d718c6c7abb1ebe"
+    },
+    {
+      "label": "merge-G",
+      "start_utc": "2026-12-06T15:59:30.556384+00:00",
+      "end_utc": "2026-12-06T15:59:49.340515+00:00",
+      "load_s": 3.8584293000167236,
+      "offloaded": 37,
+      "log_sha256": "d98492ac7ba6aec00dab2469271fd9716de11804bc2000d0c0c8a7f7b061c825"
+    },
+    {
+      "label": "merge-L",
+      "start_utc": "2026-12-06T16:03:04.723345+00:00",
+      "end_utc": "2026-12-06T16:03:33.270763+00:00",
+      "load_s": 4.128616699948907,
+      "offloaded": 37,
+      "log_sha256": "96ccae46e0695b2ce56296329c166cce3337497ba1bb74977be1d9a9573d2dd9"
+    }
+  ]
+}

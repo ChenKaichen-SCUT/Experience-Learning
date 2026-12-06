@@ -1,0 +1,38 @@
+{
+  "arm": "G",
+  "status": "no_eligible_asset",
+  "admitted_candidates": [],
+  "emitted_actor_body": false,
+  "candidate_audit_sha256": "c678cf801e8e6e7db2519c2e7d4a20a3205139f87c495ee8c7954955b8e08461",
+  "consolidation": [
+    {
+      "call": "merge",
+      "parseable": false,
+      "valid_fields_and_lineage": false,
+      "error": "Extra data: line 1 column 1209 (char 1208)",
+      "parsed_rule_count": null,
+      "unadmitted_references": 0,
+      "unadmitted_reference_digests": [],
+      "valid_empty": false
+    },
+    {
+      "call": "repair",
+      "parseable": true,
+      "valid_fields_and_lineage": false,
+      "error": "four nonempty single-line fields",
+      "parsed_rule_count": 6,
+      "unadmitted_references": 6,
+      "unadmitted_reference_digests": [
+        "9f191b3167af0649edeb8888946bee1c523b87aff6219fa7765ac731bca74fb1",
+        "2715880faf8355714b8267ecf7c015f0affae71773b349f88c5ec5ef552bb1e7",
+        "f762923e8c62878c1fbee360a3fac4a281b4b90b7621369ccf779bce3cc24bef",
+        "8c654936117f28567ceef6049cf1fea5f19ff90042f253f0ce1cdaff28449c73",
+        "900f1b2aee702d6f2c1ae16b6f0f737b480811ba0adcdbf3f578b436a0ea0c36",
+        "2158e72a0f062dd93d3a36c09e9aec1e4429798a06ffed19b2ad75c298e30b4d"
+      ],
+      "valid_empty": false
+    }
+  ],
+  "final_response_sha256": "3ae7b514fe39f6a7a1ab22796dec3dc5707dbe72c657b65095f38ae282364404",
+  "source_guard_games": []
+}

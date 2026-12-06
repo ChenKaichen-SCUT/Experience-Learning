@@ -1,0 +1,16 @@
+{
+  "start_utc": "2026-12-06T16:04:09.845016+00:00",
+  "end_utc": "2026-12-06T16:04:09.895515+00:00",
+  "wall_s": 0.05049779999535531,
+  "requests": 20,
+  "source_receipts": 3701,
+  "real_model_transports": 0,
+  "verified": [
+    "actual requests and responses and dispatch bytes",
+    "role-correct ordinary messages and full guard inclusion",
+    "seed and full physical context budget",
+    "output ordinary channel and finish_reason",
+    "candidate evidence and lineage",
+    "individual timings and usage"
+  ]
+}

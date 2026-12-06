@@ -1,0 +1,11 @@
+You are preparing concise, transferable action guidance for a frozen text-world agent.
+The agent can act only through the original single-command interface and sees only its
+own ordinary action/observation history. It must achieve the stated household goal.
+Consider how to recover from rejected commands or repeated observations that supply no
+new information, while preserving actions that actually advance a goal. The task families
+are place one object, inspect with a lamp, clean then place, heat then place, cool then
+place, and place two distinct instances. Do not change the interface or assume extra tools.
+Propose at most ONE conditional, actionable rule. State the observable condition, action
+strategy, a way to check progress in the following observation, and when not to use it.
+Do not invent a hidden location, an object identifier, a winning path or an observed result.
+No suggestion is required if you cannot offer a defensible rule.

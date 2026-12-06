@@ -1,0 +1,271 @@
+{
+  "eligible": 3553,
+  "catalog_sha256": "39ae675b234e9d07b4a6078f10c888944fe95add8c917a5b048b7ad083bcdf88",
+  "known_games": 37,
+  "known_floors": [
+    "0bc0bb709385",
+    "10cf54896e2f",
+    "12a05f3ed7ee",
+    "1488815dcb20",
+    "14997829c4d2",
+    "14d4b72e0073",
+    "15f83b95f959",
+    "3f88e65f2d96",
+    "40c6f9c66c56",
+    "419c74d1046d",
+    "44eb2669ed90",
+    "4b0d006cb746",
+    "4c6c445110cd",
+    "56aa4e02d8ed",
+    "5d16c7a84aa0",
+    "6ddc064f3fe3",
+    "703baccf1192",
+    "76a9bd57e66e",
+    "8ce41b09dcf5",
+    "a2395be6d831",
+    "a72c50925cb0",
+    "b01c56b8bace",
+    "b958f897fe83",
+    "bf2d83f69a5b",
+    "d7c43b69ccab",
+    "dce9c6f56fd7",
+    "dfab2f86eeea",
+    "dfbd83de4014",
+    "f39af986eda9",
+    "f80d498ec786"
+  ],
+  "historical_identifiers": [
+    {
+      "game": "94327ff3091c269c2c345420e01db1c9c6929e4690349b45443e8fc257c4a322",
+      "meta": "416fd81290b427e95aad064f37f4c1cd85d61c14fb2062ea97f20809b5d20521",
+      "path_sha256": "1f5ca763664b5288f778622ea2dbb8bda34143333efed64b26ffec05be56b5fd",
+      "initial_goal": "d054446fd37e21a7775545d0eab4b6442156db1aecb71717c5a4a48002aa1735"
+    },
+    {
+      "game": "addc9494136db57daa27dcb6f66e993d03e608dbd7f04c7f05dbd188ee6c0eeb",
+      "meta": "7b68f43c643bcf2b7db4529a2f8457f42a8b5ec4ac23d9ec84030eb03f0d0366",
+      "path_sha256": "865233d8104d1ee7b295df02e92b35d739d47fefc8cb32611dcd6ee52dea6884",
+      "initial_goal": "8a9e8a5e30aceb8d0bb178ac2d201f01dcdd8f5a99e448313c47c9131144b459"
+    },
+    {
+      "game": "0e3e305f11f2e99c1ade3bf3a5437aff2dd392537613a48dccc64d172076f3fd",
+      "meta": "4d26178bd29f13f52b933d9890645082fc1f4568c197a8bde6af5ad06bd6c5a6",
+      "path_sha256": "f4f68676f3da56f151b6d7a1d71ae785407055ffe5ef0d81eb8f2b8fce687370",
+      "initial_goal": "80c897297fe2d7be67c3d0855d51380b3365027dfbcc10a89fc51d64a7f948bf"
+    },
+    {
+      "game": "8e3f5d8f3bb5e23702c2321444e8dac98687d3ea471168e7eb7dc326ac3da0ac",
+      "meta": "eeb7cd79e00f032b8b505b759dd46473ea6f284f8850dbd74c4f892fe944b4c5",
+      "path_sha256": "43a7e1aadeaf634f2a234f231a4950d6e746ea16de6ed28ac9744475d342e8ff",
+      "initial_goal": "c3102721154886d9906a38a9db5e97a2cbbfd6031d4f665ac5884a4782d71741"
+    },
+    {
+      "game": "8f67fc0ef3dc904df5035e153c57c29b3b2bbe79f2186a570303fefa0c1fd40a",
+      "meta": "2fbd4571f339426a64ca7e9b078a6c3fff800ad4c523485ec42bffc26be03641",
+      "path_sha256": "777b6d36d3a9182902757e062bdabdc849c014523e23142ebb29ea6ef2a10b77",
+      "initial_goal": "c37cda41c33f191112756f314455fcffd7b557bf4499448725521ed1f45efcb6"
+    },
+    {
+      "game": "745e330feb9cfa681b3be91c14e932411b4f81f8e0f33092ecfb538e71742fe6",
+      "meta": "2ea8f2e8442a7b53cca150011a3332ef4976e927da94d69d0a37e785fbccfb71",
+      "path_sha256": "10629918ac445a0e800d59dfeedd3a34a3d22832ca4bbbee8f7f7cde33fd592a",
+      "initial_goal": "8afa5bd96fcbd861d7ae10b4243c665f7e3830212e3e835eded39fb6513a1637"
+    },
+    {
+      "game": "84636c64b443d81e6aa3417c9bbe9d92733ef7805697e9c03651bcb8c91fe806",
+      "meta": "f82dcd01e8a6039b3103a1cad9150c69c6865b72eb9619f4a63c2e319156679d",
+      "path_sha256": "2c91f16781cb817fbb6ba645891dcf0ba895ed5e87e38f2c9f42c4245ffb249e",
+      "initial_goal": "201538f3f9386699896dc8104a46329f1392c087e0c6305391269eb2a5837f64"
+    },
+    {
+      "game": "b20fb58e614bdf92863de501ced9372fad5b7b1f136fd79868f6717d4a601ce3",
+      "meta": "8cc20e7e25f6c033d757db1cdd0c513452cfc114feff314c981cdb4905da4812",
+      "path_sha256": "0d7c412f91ec7b8e8127dd20e2b76af4aa719e423a51df3c8961d9bac1ce6879",
+      "initial_goal": "80768986526c349d510c06ac8dc20ea970e2f52f34ab334604245565a7543b22"
+    },
+    {
+      "game": "e2555a324057d5b9bf6a78bff1284a3fa8e6d79684fba57d55a817a816df3799",
+      "meta": "c1f7c5feed7c405b21e10fded76951798eb1ce5632fe9951651a71d2365592ef",
+      "path_sha256": "ebdebf771e654763eb72e7cb95e92c4cf75010abf863b1f12713c7ee02399935",
+      "initial_goal": "4cd8e7faca024ec8e35a27379f0a9c0e1fb3d4c6bec47fd791e5edeb2f8186c9"
+    },
+    {
+      "game": "4149df6378f156512ac808664f256de919800fa6c4d8e57fdba2e4a8ff8be191",
+      "meta": "a7bcabb21bfd7192cadbd3ffd9d556535753db1b7b5840063e1a5c533240cb8e",
+      "path_sha256": "37027b51266b13fd34fe34c33598d08f81fc9e0c9aff0397dee555d82ef1954c",
+      "initial_goal": "1bc3867936e9cb7049ec4661a3fc2094a3e1228e45173e42bf33a54022be0edd"
+    },
+    {
+      "game": "bfd1611356feb4d635a28d5f4043da8f1cdfe4e36635b55e692bc99e103f801c",
+      "meta": "79d5a64cc54ab16a413c0aa6a508b394e264d1e55699e0d530c626c7d9a5d59a",
+      "path_sha256": "9b5cd4ad2bf53939099d467d85d21901f970b07608bc6620f7c5a7ecea842fa6",
+      "initial_goal": "7cac5a295bc102e14c7398ea39db34c82894bae59dbb42e81c5242375b7b33ad"
+    },
+    {
+      "game": "697d6b67cf67d1ff363a75933cf050ca450c19e7591c1abed8f117d934bb7d25",
+      "meta": "054f797b0c31624b1cb85b6f5d87ca9d7a8c02140f51dfa213eeb3fe5de4e396",
+      "path_sha256": "b713c88602506b6f809cad3394456dbf57395560ae0a957314d81840c524221f",
+      "initial_goal": "92a09c6b3d69f70dee6fca625f75a345521e8e1b8b71a7621758d16e5588b6a4"
+    },
+    {
+      "game": "ac309cf8cad618eaba73e708be3864b8bcfdb4c38922f402d1aa092ebefee8f7",
+      "meta": "edcff83faa52b23c8362fdd4d97d4103f9f88eff44e95a3a67ed6e767cc36038",
+      "path_sha256": "0a99c142050dd9b13be9bf448e785d4bb8e005f6d526c1feec04685ab4004533",
+      "initial_goal": "0020239fca37660fe8d2fa369b5e42a0862f96a0907bfee7e8e7ba5e4daf2593"
+    },
+    {
+      "game": "ae7ea6f2dd0f7b76d54b48d216695e21155d73261ba9058c2ca1a1472867487c",
+      "meta": "5c014e6efcb186aeedd1350699aff43b2cb3363c8de44c2c76b90d3689832eed",
+      "path_sha256": "1e4d327c554971ff3f0a5a47d3c787522af1f702360de17f6ce2246f64c4c188",
+      "initial_goal": "87abbb56aedcf434d7b0afa2cf470efffaf44a0c6c4942daa8d40625cb010b54"
+    },
+    {
+      "game": "4930ed7b39b707a845370f896c347f0bd49d8f60f3bc03e1e622190bb6b01db9",
+      "meta": "577ba5b09afa98acaf8bc34ac7914e41ac61fe56f73c08b7cbf6f90fe41c41cc",
+      "path_sha256": "28e039179964077c9b3fc3c7b984779b80307d8e83b24100e38f6dde7540f3e0",
+      "initial_goal": "422f26929c372f092507265e084503f83349c65fac9bdf4057d7833bd665a05f"
+    },
+    {
+      "game": "93caf8340f089f41e88f7294b7f9714954d7497730649ffefdaff83395064171",
+      "meta": "2f431db7705e6118c239a7e29036d367b86895ad0a628ada9a66ef886f514a20",
+      "path_sha256": "947affde036d6cd04a524b8cf20bce47a811b3bd791bc223261890a53515a0f9",
+      "initial_goal": "b8e09a6d1707187150ba39b77a21c71a80b76f06b5843c7602ae82192614e3fe"
+    },
+    {
+      "game": "abbac9fc7ca3b7c8b3e655c6501e6ba99f5c09aa71c9a4712cd9acb2b5fff6a3",
+      "meta": "e0a9d28da0c455084b3986bd29bcdc3b5695f6c41d49a25df3443b6c3c49d684",
+      "path_sha256": "75d03e3be76b056a12a8c7f4a0239e1c0a50ec233c0aac816e1a9ca47dff7e40",
+      "initial_goal": "c72f4bc7d37b38b10f16176cf3efdb9993eae9bef32418ab8cb639881ff308a9"
+    },
+    {
+      "game": "5d2cd2e47b4e7a755396e2826980550a283462706fd9404ce3eb917c1cdf1428",
+      "meta": "464b92e6b2ec1bffd77e49786688433ec9816a2c5fba178010d8d33cb31e8571",
+      "path_sha256": "b353a3840ddc9366dc118509fa836570d75a3f9d8bcda2829a5051200d657af1",
+      "initial_goal": "dd5d08612d3c1ec7e5a2a870f74cbc25a63a81d37549e1a07967a96611e129ef"
+    },
+    {
+      "game": "2af69a4659c6897deb6a1c8096cd9c7cb57bb58696921cd370020143aac86cd9",
+      "meta": "7c2f2d00f9e976a7a557827b8b28a528caf8fceea1284a252fe9d84dfc9089a8",
+      "path_sha256": "9ad4b85b94303e3314a9936a0f975ce9fca95379447addce4ec0d71fad7e10be",
+      "initial_goal": "a21fe4c8b68a6baa8fc5c7fd2d5fe582fbc7fae79106f26a9823c194fa438b31"
+    },
+    {
+      "game": "95b1f10f107468405256f6f6f9e232769696ad8d8ce80a1fb71b9d975a70f4cd",
+      "meta": "b47ea883d831630dc64cbdbf81d1b20b6366dfe936565d15a634efda483843e7",
+      "path_sha256": "d51c20cadcc57150a797e9b2832f9594647ed819d3a295b217374883fe95e3eb",
+      "initial_goal": "7df5166b69c123110972de65c8fd2a461cbd61c356f92e5f4db37cf481ef7cd7"
+    },
+    {
+      "game": "cb0a720781bec7cff61d5ceceae5f0818e2f778d32054efba0e4b89fd0a0a0f4",
+      "meta": "3a35548bb50cdfdacd87d124b9c546203744483b1ab772d501c1a83b81b72eda",
+      "path_sha256": "aa265bcc7237ab9e3721c2c475f16ac41f8d971ae2461e90b5d8a369d5c387c1",
+      "initial_goal": "5cc8462b5945bc6fc545bdb702c73811197d889a159b59f38e5675065bf7b6e6"
+    },
+    {
+      "game": "4dadaf292f7ef9dbff29145f591bf3b633aac2c04f30dc1ae556cb08ed66c378",
+      "meta": "1380b91bab6956dd3da5c36c9fa45003e1d39f7affa40cf4bd1d7d2a4bb0d537",
+      "path_sha256": "90c2fcabe6c78b08e52d9554448f15f7bccf08fa70208cfe0a5d5ae30a88c66a",
+      "initial_goal": "a6b6b4f02167c6b00317a8a25e998e71ce3110a39328a2ac467af018483b7ea8"
+    },
+    {
+      "game": "3be4edc1d2a0268e050c4e02bbee49e7e20466ef85b1fd2283205f701594b6fa",
+      "meta": "24c18bec746ae16639401bc2ced87cbfd576961ec0877b68975dbf7e25eef40b",
+      "path_sha256": "de35673027629d108d179ea7ca9ba0f0012c5cadc469cf0bc25d34b55b928a79",
+      "initial_goal": "f64f485cb8a848cd894517a7f9dc73f4382b62b28dae2248c9a591ff2b47c8d1"
+    },
+    {
+      "game": "31be8db6473cbabe7fdf995bfc8aa5a37a011628be8b3353dce01581ecd38011",
+      "meta": "21cceae0beba0ccaaf9db54903b856ba57f4ace1fc991bf2d2c70b22330f614b",
+      "path_sha256": "d33ac981faa5bff6b7f94f19654e4050dcab2906ed59e7b93fa7db6f4ccc00c9",
+      "initial_goal": "5b057cccf913dda9bb785c9303c32a933ce64e364b2d7aa9049c5df846c56922"
+    },
+    {
+      "game": "db4771ad0041a2890288a0a0198162e2c0a0ae7134404cb5dabc141e1976276c",
+      "meta": "ba7fc7959d43a5640881ff47279f578e1d900acb008f4393d08f1dbc34d8e682",
+      "path_sha256": "d081e0ade568720105375241a30c1cbf59732442a65bc34d3a5a0f26584c8aac",
+      "initial_goal": "c9c868de801948d56c0a470f8ab0b60831cabf45859df4fd21d6f4d936295f1d"
+    },
+    {
+      "game": "089636a74332ce302e058e36af8b6142b53fcf900860042259cb75cce7a5f1e7",
+      "meta": "0c890a02732b46db2562d8b8553a55ee40d13c38c02224edd50223f49e5436d6",
+      "path_sha256": "6bf89dced1fc5192b79f38d213a6d62c46f6ab39bd69ad8068741621533b8c6b",
+      "initial_goal": "11ca3753126a599628ccf86cb37a29a0f8bbb0ab0e56b64befb20d2b909d9a04"
+    },
+    {
+      "game": "d8404648facba7e3ba083389dc4951ff80a94f2dec104f7b23aa165b1b825287",
+      "meta": "f1eb55141b5abef22afdd45a6865ab4c4ad466185c4541b9b1551672f65e70f1",
+      "path_sha256": "4cfbc5b502b67cc19098e6dac18a8a0f02eb149b501d3bd1c087ece3610fa9ff",
+      "initial_goal": "966ebc20812ff24afb5523d39873bea7199d62018d1b336d6f4010adf60d8b33"
+    },
+    {
+      "game": "aeb7b272179ae918fe95804c0db4fe7e4415d1321af021065257f1215da10289",
+      "meta": "9160c0b7654ab7038c7348d7753fc1bbdc85004779bafff61809c70590144bc7",
+      "path_sha256": "9ff5e2b7dc33b610190686861985e7e36c905f855b65dbc30089dfdb99949efa",
+      "initial_goal": "3e2d7bb81949a1fe75f5dc59759a033d5e3ead60842dc870e63721b9815f6df8"
+    },
+    {
+      "game": "8f5d434e25d1c91f7a718aed30c38605415f2353d71cdeae616c896fd0deb627",
+      "meta": "e30d96daee81318061e23411de81b6f8b968ece8971d7ffb27f8651bbe190a1b",
+      "path_sha256": "ab3548b8119e25f23df5957a414bb5de7d8299d4f8e37a6aa65ef276f7a6f846",
+      "initial_goal": "abdde4cdf575f0b99c829482ea47473b990114b0a74fffa866a17affcabf35f1"
+    },
+    {
+      "game": "a9ac6d9c2cf5db909e2c1976b47f2a114f280a6659fbc9fe6087f07ca380b830",
+      "meta": "09b4f9489cd1d0a18f4302994e53a56f175e4e798c3400e5e96ad7cc2be2a5f7",
+      "path_sha256": "45cd95a822bd1868f4a7fafd5544a0261b6e9201d5d373066c0786a489a4212e",
+      "initial_goal": "7434a9605a93fdfb6d7c222cd6a99ce93ae60373631bd58ee092bb7efb77e14f"
+    },
+    {
+      "game": "fb9f081d3543ec3bc079c400bf119388315d17e5cbd80aaf25245cb5b11697fd",
+      "meta": "675c6de15aaceff1ef4154945b901ed5ae9de1554ca3b8f312c86f313082bc0f",
+      "path_sha256": "293636cb56caa3dfb8e4b34e806d1013b2f8eb951a9b5fa77ecb31b509f8de58",
+      "initial_goal": "f2b227533420aaac4886a0486ec3ee318057d7bcc2cd953806ca9ef05a43cdae"
+    },
+    {
+      "game": "53458ac06fe6362701276d8ff3e1e5acb19252e7e983a727e99f6d04872dccab",
+      "meta": "1b189033abcb166fa0fb09cdb949219e0a30bbdecb2f05bba9db04eff7b9d543",
+      "path_sha256": "eceb1a493d62b536e68cc3dcd406d5d6db29ec0f02bf2b022428cb72fa30a643",
+      "initial_goal": "549fabe3f8a968abc3b5387258dfb5ab9b04e51efc5bf75a520e44a2ce20a712"
+    },
+    {
+      "game": "32c5f5c91f220194e596be7c9a1de9a4f972e26add0a5f75d1a24bae0bc61ae4",
+      "meta": "127a210f8a76e0f7f03fc3f4d51e255367b5048834b41f8c8a841235bb406df6",
+      "path_sha256": "ce351c37d60bd3b079976ac9784d6469d51ed7dac53c665557cb0d67e31408ae",
+      "initial_goal": "2f0452a19b72fcf26e3911a905079976f1209046138d7f9607bb3c8a3e3e4b58"
+    },
+    {
+      "game": "42f58d212f68aad374d989e07f4d49a54c8170b7d47c7a0fe9dce5bc2a643a14",
+      "meta": "a3261988afe27073151b65877c7bf74d8e54f9f2fb2db04235d18e9e8830f76a",
+      "path_sha256": "67dc48d8f61bec0e2abf19db55652e00d6f2e643119a98be810ecc38eeb6041f",
+      "initial_goal": "8c8de74c8c4f1f30e313ba180dd869d12fa4816d5f360e8218db309151c0c913"
+    },
+    {
+      "game": "3e889c062ce07a105b095c683fdfb388e797998674a4a67853ee6224cc228c53",
+      "meta": "a449c45ff0b9817e778890569407ebabb4dcdf91feed8ce2c91aaa0c6e210796",
+      "path_sha256": "7e0a940e6379ebd18cbc348e49ee9b0ebc05bfb38b967e628eee3417eed03a64",
+      "initial_goal": "035d27b8be3b958522dbb6a6b8ee0578afa866f2589613e6625bf06b52bd0954"
+    },
+    {
+      "game": "0aba43a13c781c48a3b27bf89a747d53b391ca854513489f791a6e989bf1bb53",
+      "meta": "fa2c8c3a5adde1a17e17914500dda3178e765a9ec37509084b5ca5850a328139",
+      "path_sha256": "fa5a35373fd9a59c2fdd6517d1e045a3269459ab293433c1d72e22873b1359a3",
+      "initial_goal": "4bab93a0c718a8579a317b6ed8dc7a17603a65cc384175de1a09f685246be62c"
+    },
+    {
+      "game": "da03dbc01f85b3936b3e7aac119eefd0ff487692317cdee56225eb42c8434ec6",
+      "meta": "e867851e14256ef54a9dc3aa2aa67373d4797d7df7a42037c791862aa9bfdfae",
+      "path_sha256": "6ae0320ef1e009cffdf35c1d06e10aed0a2b11aec67cb117b6c5b3fa69c214ae",
+      "initial_goal": "d55375b3fd3c62ff55cc306451f3967871dae552723eb2ea42c384f8d8722bf0"
+    }
+  ],
+  "exclusions": {
+    "historical_task_layout": 63,
+    "known_path": 37
+  },
+  "layout_tier": 0,
+  "distinct_new_floors": 24,
+  "overlapping_floors": [],
+  "new_resets_before_asset_freeze": 0,
+  "official_heldout_access": false,
+  "wall_s": 3.802137800026685
+}

@@ -1,0 +1,6 @@
+{
+  "scope": "holdout initial-state anomaly audit requires a sealed main evaluation",
+  "cases_inspected_after_evaluation": 0,
+  "initial_state_selection_fingerprints": 24,
+  "observed_goal_completions": null
+}

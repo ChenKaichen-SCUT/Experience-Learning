@@ -1,0 +1,211 @@
+{
+  "B01": {
+    "ref": "B01-r3",
+    "checks": {
+      "distinct_targets_taken": 1,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 1,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": false,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 36,
+        "target_placed_in_requested_destination": 38,
+        "official_win": 38
+      }
+    }
+  },
+  "B03": {
+    "ref": "B03-r3",
+    "checks": {
+      "distinct_targets_taken": 1,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 1,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": false,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 11,
+        "target_placed_in_requested_destination": 13,
+        "official_win": 13
+      }
+    }
+  },
+  "B04": {
+    "ref": "B04-r1",
+    "checks": {
+      "distinct_targets_taken": 1,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 1,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": false,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 15,
+        "target_placed_in_requested_destination": 18,
+        "official_win": 18
+      }
+    }
+  },
+  "B05": {
+    "ref": "B05-r2",
+    "checks": {
+      "distinct_targets_taken": 1,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 1,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": false,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 19,
+        "target_placed_in_requested_destination": 22,
+        "official_win": 22
+      }
+    }
+  },
+  "B06": {
+    "ref": "B06-r2",
+    "checks": {
+      "distinct_targets_taken": 1,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 0,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": true,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 9,
+        "lamp_used_while_holding_target": 15,
+        "official_win": 15
+      }
+    }
+  },
+  "B08": {
+    "ref": "B08-r1",
+    "checks": {
+      "distinct_targets_taken": 1,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 0,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": true,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 8,
+        "lamp_used_while_holding_target": 10,
+        "official_win": 10
+      }
+    }
+  },
+  "B22": {
+    "ref": "B22-r1",
+    "checks": {
+      "distinct_targets_taken": 1,
+      "distinct_processed_after_pickup": 1,
+      "distinct_targets_delivered": 1,
+      "distinct_processed_then_delivered": 1,
+      "lamp_used_while_holding_target": false,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 23,
+        "required_processing": 28,
+        "target_placed_in_requested_destination": 30,
+        "official_win": 30
+      }
+    }
+  },
+  "B27": {
+    "ref": "B27-r2",
+    "checks": {
+      "distinct_targets_taken": 2,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 2,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": false,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 4,
+        "target_placed_in_requested_destination": 6,
+        "official_win": 10
+      }
+    }
+  },
+  "B02": {
+    "ref": "B02-r1",
+    "checks": {
+      "distinct_targets_taken": 1,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 1,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": false,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 8,
+        "target_placed_in_requested_destination": 10,
+        "official_win": 10
+      }
+    }
+  },
+  "B07": {
+    "ref": "B07-r2",
+    "checks": {
+      "distinct_targets_taken": 1,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 0,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": true,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 29,
+        "lamp_used_while_holding_target": 43,
+        "official_win": 43
+      }
+    }
+  },
+  "B26": {
+    "ref": "B26-r1",
+    "checks": {
+      "distinct_targets_taken": 2,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 2,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": false,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 4,
+        "target_placed_in_requested_destination": 6,
+        "official_win": 10
+      }
+    }
+  },
+  "B28": {
+    "ref": "B28-r3",
+    "checks": {
+      "distinct_targets_taken": 2,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 2,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": false,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 6,
+        "target_placed_in_requested_destination": 8,
+        "official_win": 12
+      }
+    }
+  },
+  "B29": {
+    "ref": "B29-r1",
+    "checks": {
+      "distinct_targets_taken": 2,
+      "distinct_processed_after_pickup": 0,
+      "distinct_targets_delivered": 2,
+      "distinct_processed_then_delivered": 0,
+      "lamp_used_while_holding_target": false,
+      "complete_observed_substeps": true,
+      "first_decisions": {
+        "target_pickup": 3,
+        "target_placed_in_requested_destination": 5,
+        "official_win": 10
+      }
+    }
+  }
+}

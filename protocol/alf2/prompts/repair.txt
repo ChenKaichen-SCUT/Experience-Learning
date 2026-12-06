@@ -1,0 +1,1 @@
+Correct only JSON syntax or schema in the previous consolidation. Return the same content under the specified schema; do not add advice or new sources.

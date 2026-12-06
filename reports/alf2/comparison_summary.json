@@ -1,0 +1,55 @@
+{
+  "arms": {
+    "O": {
+      "planned": 24,
+      "not_started": 24,
+      "completed": 0,
+      "official_wins": 0,
+      "official_losses": 0,
+      "technical_unknown": 0,
+      "rate": null
+    },
+    "G": {
+      "planned": 24,
+      "not_started": 24,
+      "completed": 0,
+      "official_wins": 0,
+      "official_losses": 0,
+      "technical_unknown": 0,
+      "rate": null
+    },
+    "L": {
+      "planned": 24,
+      "not_started": 24,
+      "completed": 0,
+      "official_wins": 0,
+      "official_losses": 0,
+      "technical_unknown": 0,
+      "rate": null
+    }
+  },
+  "pairs": {
+    "L-G": {
+      "both_scored": 0,
+      "rescues": null,
+      "regressions": null,
+      "rate_difference": null,
+      "interval": null
+    },
+    "L-O": {
+      "both_scored": 0,
+      "rescues": null,
+      "regressions": null,
+      "rate_difference": null,
+      "interval": null
+    },
+    "G-O": {
+      "both_scored": 0,
+      "rescues": null,
+      "regressions": null,
+      "rate_difference": null,
+      "interval": null
+    }
+  },
+  "reason": "No actor saw a holdout game; the independent effects and protection denominators are unobserved."
+}
