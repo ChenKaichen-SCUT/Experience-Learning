@@ -1,0 +1,533 @@
+[
+  {
+    "id": "qwen-V01-N-d01",
+    "role": "actor",
+    "response_sha256": "703ffb1f1d9d16c68363b855f0ca995c2efb4a6a06adb1d5ca3cdfb6075a78b9",
+    "completion": 613,
+    "reasoning": 538,
+    "ordinary": 0,
+    "function_names_and_arguments": 59
+  },
+  {
+    "id": "qwen-V01-N-d02",
+    "role": "actor",
+    "response_sha256": "7cf4a1cfe6101ac240bd6623064863633c45764e4d2788a5880b4c6b7534f6d5",
+    "completion": 2398,
+    "reasoning": 2363,
+    "ordinary": 0,
+    "function_names_and_arguments": 19
+  },
+  {
+    "id": "qwen-V01-N-d03",
+    "role": "actor",
+    "response_sha256": "4c8b23bc377791061871b41825703f89720d82d1956bb5c9f43ee4d594b9cff2",
+    "completion": 3682,
+    "reasoning": 3443,
+    "ordinary": 234,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-N-judge",
+    "role": "answer_judge",
+    "response_sha256": "4ca5b44df84294fd23fdbbfe43e60bec56143dd6c56568d0c00bf20d4a7d9fc4",
+    "completion": 1520,
+    "reasoning": 1375,
+    "ordinary": 140,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-N-ev",
+    "role": "evidence_judge",
+    "response_sha256": "3e60535ba675026016eb510c8d3f5157a463a2af37f311d9009e651ca2f1701d",
+    "completion": 2151,
+    "reasoning": 1773,
+    "ordinary": 373,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-K-d01",
+    "role": "actor",
+    "response_sha256": "5fd37a25f79f8b9a66311fe90fe46794d2fb5aa16c7c579980eb702f549fcd1e",
+    "completion": 1293,
+    "reasoning": 1251,
+    "ordinary": 0,
+    "function_names_and_arguments": 26
+  },
+  {
+    "id": "qwen-V01-K-d02",
+    "role": "actor",
+    "response_sha256": "9f0e011ddae9c6b1a885806e11051768deb475b120d2c50e147e91a9a751ec20",
+    "completion": 1574,
+    "reasoning": 1533,
+    "ordinary": 0,
+    "function_names_and_arguments": 25
+  },
+  {
+    "id": "qwen-V01-K-d03",
+    "role": "actor",
+    "response_sha256": "6fac0916cd1f30b6f2c68bb384f8d04842581cbce49607e208cb62c0d144a462",
+    "completion": 1691,
+    "reasoning": 1656,
+    "ordinary": 0,
+    "function_names_and_arguments": 19
+  },
+  {
+    "id": "qwen-V01-K-d04",
+    "role": "actor",
+    "response_sha256": "7da590945d665278b240c006acfa4842eae3ce19f3cf731f4e7ddb1e3feebe77",
+    "completion": 2022,
+    "reasoning": 1822,
+    "ordinary": 195,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-K-judge",
+    "role": "answer_judge",
+    "response_sha256": "1458c9201bf4cf44709ab57e745ea7163f564fd9194cb3e5ffd3c4b67d0bf9f2",
+    "completion": 360,
+    "reasoning": 335,
+    "ordinary": 20,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-K-ev",
+    "role": "evidence_judge",
+    "response_sha256": "e6fdc58a4df8a916f2b85a27836db7561b96aa63da7a41df48270a64eee88e7f",
+    "completion": 1205,
+    "reasoning": 967,
+    "ordinary": 233,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-F-d01",
+    "role": "actor",
+    "response_sha256": "a707e173c454ab62027ee2035f14cd2fc6d299901c5f12a5999e6b3d7a7186a5",
+    "completion": 553,
+    "reasoning": 499,
+    "ordinary": 0,
+    "function_names_and_arguments": 38
+  },
+  {
+    "id": "qwen-V01-F-d02",
+    "role": "actor",
+    "response_sha256": "ca87449843a08799f266082c0e588d69019b36a33a64f8ef40ba648a2e870585",
+    "completion": 772,
+    "reasoning": 642,
+    "ordinary": 125,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-F-judge",
+    "role": "answer_judge",
+    "response_sha256": "76a3411deaf21b125eabea0f4f13db8da4fe1d5ace1f55c2fffd8f105bcf6938",
+    "completion": 338,
+    "reasoning": 269,
+    "ordinary": 64,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-F-ev",
+    "role": "evidence_judge",
+    "response_sha256": "04a85d0ccc60858ead52e847cfae75e5c0db5226cb867dc6209b20dfca67b518",
+    "completion": 849,
+    "reasoning": 655,
+    "ordinary": 189,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-L-T-d01",
+    "role": "actor",
+    "response_sha256": "d742b3de9511f08328f9721b92df7fdb4b77e735a7c5cbecfb599ecc665583eb",
+    "completion": 1087,
+    "reasoning": 1039,
+    "ordinary": 0,
+    "function_names_and_arguments": 32
+  },
+  {
+    "id": "qwen-V01-L-T-d02",
+    "role": "actor",
+    "response_sha256": "04d5948a25a70103a3e1bd45894786a6a36121ee6d87e824d8c2124e47b74e49",
+    "completion": 1307,
+    "reasoning": 1111,
+    "ordinary": 191,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-L-T-judge",
+    "role": "answer_judge",
+    "response_sha256": "0145bd144444d073f1f36a98784735d627f85994ce32905bfeac3986ede019f7",
+    "completion": 398,
+    "reasoning": 285,
+    "ordinary": 108,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V01-L-T-ev",
+    "role": "evidence_judge",
+    "response_sha256": "483186ef7caa8f8d6e3897e1a66c08e33c949507278d0e4912b26314bd7f0376",
+    "completion": 1194,
+    "reasoning": 1027,
+    "ordinary": 162,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-review-V01-L-T-K",
+    "role": "pair_review",
+    "response_sha256": "307f9f63fd94b2bedaa3917d44d32ec66939e74cb86039bd1cb6694d2f7e352d",
+    "completion": 819,
+    "reasoning": 467,
+    "ordinary": 337,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-N-d01",
+    "role": "actor",
+    "response_sha256": "ca16d96a5b9668d105777727512724865d90a37c48caa411394685f5312f6a0f",
+    "completion": 616,
+    "reasoning": 578,
+    "ordinary": 0,
+    "function_names_and_arguments": 22
+  },
+  {
+    "id": "qwen-V02-N-d02",
+    "role": "actor",
+    "response_sha256": "54c4f86f61171e60d341811a6a5a8f0fc7cf6b3ebe5cf79d4ff78bb90cef3472",
+    "completion": 418,
+    "reasoning": 318,
+    "ordinary": 95,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-N-judge",
+    "role": "answer_judge",
+    "response_sha256": "183016d1e4757e4240c5f5c1caa6d203adc813b8596a0e830dd3f7670eb1345f",
+    "completion": 441,
+    "reasoning": 351,
+    "ordinary": 85,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-N-ev",
+    "role": "evidence_judge",
+    "response_sha256": "57af1571afbda6f01eb8f64025fa0a63265e03b8e5355657d6da9981c59651b2",
+    "completion": 847,
+    "reasoning": 651,
+    "ordinary": 191,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-K-d01",
+    "role": "actor",
+    "response_sha256": "b1742f8d78e4b783103dddf35352a32f98f58161bd4ac6cfa5e212845b9e8047",
+    "completion": 704,
+    "reasoning": 669,
+    "ordinary": 0,
+    "function_names_and_arguments": 19
+  },
+  {
+    "id": "qwen-V02-K-d02",
+    "role": "actor",
+    "response_sha256": "34220a714a96f224b3ab73964c871c6c84c2e927f4e77b5e1b9b79666e4b3016",
+    "completion": 859,
+    "reasoning": 762,
+    "ordinary": 92,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-K-judge",
+    "role": "answer_judge",
+    "response_sha256": "2a17042fdc4c84979051f6a1d7b06d160cca4dc95b9acdc2cbf0b5a5381c8f94",
+    "completion": 358,
+    "reasoning": 273,
+    "ordinary": 80,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-K-ev",
+    "role": "evidence_judge",
+    "response_sha256": "3bc040193603e44ba0c51f83ba1c0d5c9624ce5485fffcf974c51c8720a46f0b",
+    "completion": 594,
+    "reasoning": 390,
+    "ordinary": 199,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-F-d01",
+    "role": "actor",
+    "response_sha256": "dda598ec80132c795e971d5209d3c5047f4c449561be38112ee8a5d77fcb9b95",
+    "completion": 1041,
+    "reasoning": 1006,
+    "ordinary": 0,
+    "function_names_and_arguments": 19
+  },
+  {
+    "id": "qwen-V02-F-d02",
+    "role": "actor",
+    "response_sha256": "4c12e0c9154d1072f0d9f6e665e6ba2c327c6bb1f3ca6f6fdb7af374b3023f40",
+    "completion": 338,
+    "reasoning": 253,
+    "ordinary": 80,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-F-judge",
+    "role": "answer_judge",
+    "response_sha256": "72de9c7d27400cba1a3e1f0fd65145cca8b468a74e332bf96e63bad80a671273",
+    "completion": 1256,
+    "reasoning": 1155,
+    "ordinary": 96,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-F-ev",
+    "role": "evidence_judge",
+    "response_sha256": "8e9a853264bfa5396bfd0c8ffdfd70e1016ba9486b9e9c53c9cac1e8e45a9c02",
+    "completion": 455,
+    "reasoning": 383,
+    "ordinary": 67,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-L-T-d01",
+    "role": "actor",
+    "response_sha256": "d6f241d097c23e30f384b69523c1c53fa1b54cfc1f4860c20286fec3fa17b425",
+    "completion": 659,
+    "reasoning": 624,
+    "ordinary": 0,
+    "function_names_and_arguments": 19
+  },
+  {
+    "id": "qwen-V02-L-T-d02",
+    "role": "actor",
+    "response_sha256": "fcc4e1eff3986d43076c02350d4c8e397036846c393f439035ece8646e05e9d5",
+    "completion": 1247,
+    "reasoning": 1124,
+    "ordinary": 118,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-L-T-judge",
+    "role": "answer_judge",
+    "response_sha256": "2c2eec8ace4ecf810ff51c1a50b869d066a2bf8c41deb23b35fc3cc0afc9bf13",
+    "completion": 313,
+    "reasoning": 229,
+    "ordinary": 79,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V02-L-T-ev",
+    "role": "evidence_judge",
+    "response_sha256": "967b109c2bc9b363602f10dc4e9794e6c9451233885c381e7c304e4ba58bcf3c",
+    "completion": 541,
+    "reasoning": 512,
+    "ordinary": 24,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-review-V02-L-T-K",
+    "role": "pair_review",
+    "response_sha256": "be01ed32020ffbdd884b6efde518b0f2fd5ecde0a3c45c88a9d73e0d63d30255",
+    "completion": 706,
+    "reasoning": 356,
+    "ordinary": 336,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-N-d01",
+    "role": "actor",
+    "response_sha256": "7add2b85f58c673e125d0a72fefbb25d15a6563a0add26071511e7bc7356421a",
+    "completion": 3570,
+    "reasoning": 3532,
+    "ordinary": 0,
+    "function_names_and_arguments": 22
+  },
+  {
+    "id": "qwen-V03-N-d02",
+    "role": "actor",
+    "response_sha256": "aa0cfe4abe8fab69556ac415e976d8498b8c710f1a9110ce24838cee0d6d83ac",
+    "completion": 4966,
+    "reasoning": 4931,
+    "ordinary": 0,
+    "function_names_and_arguments": 19
+  },
+  {
+    "id": "qwen-V03-N-d03",
+    "role": "actor",
+    "response_sha256": "17f606eee90c804fa0253b7610bfdf9b26fe58ad5b5f7f27a7d7c893618fae23",
+    "completion": 3307,
+    "reasoning": 3044,
+    "ordinary": 258,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-N-judge",
+    "role": "answer_judge",
+    "response_sha256": "a6dd33a7c343b68af41ef3239fca6402a4fb94728f507d0fdd5c266c44d4cf02",
+    "completion": 500,
+    "reasoning": 351,
+    "ordinary": 144,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-N-ev",
+    "role": "evidence_judge",
+    "response_sha256": "f8b703a155303c5dff02602a10b905b17baf3b89b7651199f9602a163a1839ed",
+    "completion": 925,
+    "reasoning": 635,
+    "ordinary": 285,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-K-d01",
+    "role": "actor",
+    "response_sha256": "49b8fe87334e696515ad427a2e3bea51537a7492dfc98d55b20aa011d4e8cce7",
+    "completion": 1248,
+    "reasoning": 1217,
+    "ordinary": 0,
+    "function_names_and_arguments": 15
+  },
+  {
+    "id": "qwen-V03-K-d02",
+    "role": "actor",
+    "response_sha256": "78647b705afb2a9a52650fb1f8cea093093516c686ef7e9ba27e039dae8ea07e",
+    "completion": 2471,
+    "reasoning": 2433,
+    "ordinary": 0,
+    "function_names_and_arguments": 22
+  },
+  {
+    "id": "qwen-V03-K-d03",
+    "role": "actor",
+    "response_sha256": "78f6bafcb033a8eee8de96e94de32147f55e4528ee2d125736f1671ae09a67cb",
+    "completion": 2827,
+    "reasoning": 2788,
+    "ordinary": 0,
+    "function_names_and_arguments": 23
+  },
+  {
+    "id": "qwen-V03-K-d04",
+    "role": "actor",
+    "response_sha256": "7d5014a3848968c5081113aa9adef5ef28952a5f0b913eb4775ba56defac6d18",
+    "completion": 3834,
+    "reasoning": 3543,
+    "ordinary": 286,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-K-judge",
+    "role": "answer_judge",
+    "response_sha256": "276dd77eddb22e2a12be5ef323ca7bfb2aaa056ec1acb20a71b5d171c7b4b191",
+    "completion": 289,
+    "reasoning": 266,
+    "ordinary": 18,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-K-ev",
+    "role": "evidence_judge",
+    "response_sha256": "1f37a56583ddf4f224a0a9cc8d11bf3451b38d31de4ba91e4d19b71d427fb5bb",
+    "completion": 1054,
+    "reasoning": 904,
+    "ordinary": 145,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-F-d01",
+    "role": "actor",
+    "response_sha256": "48d63aaf544cfc317b6c397dd4ef7d8b65074706a84af140dd1f0e26682c17ef",
+    "completion": 2727,
+    "reasoning": 2688,
+    "ordinary": 0,
+    "function_names_and_arguments": 23
+  },
+  {
+    "id": "qwen-V03-F-d02",
+    "role": "actor",
+    "response_sha256": "8625fba00ed116bea48a1589737e2dd3e72412d5a627c93ec4cdc73a957b2552",
+    "completion": 1797,
+    "reasoning": 1750,
+    "ordinary": 0,
+    "function_names_and_arguments": 31
+  },
+  {
+    "id": "qwen-V03-F-d03",
+    "role": "actor",
+    "response_sha256": "2fc6ee64a8261fe076bedceaccb9fe4afd326456ab28d7c29cfc647a7197787f",
+    "completion": 2104,
+    "reasoning": 1931,
+    "ordinary": 168,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-F-judge",
+    "role": "answer_judge",
+    "response_sha256": "1f3292c7a53e006567708461eda6c40b6629f01cca0b07b2db88f07598cb5243",
+    "completion": 740,
+    "reasoning": 645,
+    "ordinary": 90,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-F-ev",
+    "role": "evidence_judge",
+    "response_sha256": "48588daab3f546ff3785faf316dd8a9ea8ae5e28207128715bbbcab3b1480432",
+    "completion": 1413,
+    "reasoning": 1267,
+    "ordinary": 141,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-L-T-d01",
+    "role": "actor",
+    "response_sha256": "3e61254d0948e9908c4266d038dfedfda015a55dba4d2a03e8dd36f0c04c3aca",
+    "completion": 1179,
+    "reasoning": 1141,
+    "ordinary": 0,
+    "function_names_and_arguments": 22
+  },
+  {
+    "id": "qwen-V03-L-T-d02",
+    "role": "actor",
+    "response_sha256": "0cd3c14257b711178e10a04f0f611c705c23aca4a875640c489baf26c79afbf2",
+    "completion": 3617,
+    "reasoning": 3578,
+    "ordinary": 0,
+    "function_names_and_arguments": 23
+  },
+  {
+    "id": "qwen-V03-L-T-d03",
+    "role": "actor",
+    "response_sha256": "bf93a238573846c76b4a4a95ac567217129d0a78916aa049ebefed9e9a5f8f8b",
+    "completion": 2996,
+    "reasoning": 2832,
+    "ordinary": 159,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-L-T-judge",
+    "role": "answer_judge",
+    "response_sha256": "43e5452d20c8ae1d221b09d138b2011e861d4dfcd2652fd4a7c80c53bebafa0e",
+    "completion": 439,
+    "reasoning": 301,
+    "ordinary": 133,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-V03-L-T-ev",
+    "role": "evidence_judge",
+    "response_sha256": "4fce7b8876c295c2c53ec98d179224af7a7b8284f0ea7358b15bd148ddd32874",
+    "completion": 1463,
+    "reasoning": 1238,
+    "ordinary": 220,
+    "function_names_and_arguments": 0
+  },
+  {
+    "id": "qwen-review-V03-L-T-K",
+    "role": "pair_review",
+    "response_sha256": "5e1b8d059f63530ab4a7353149c6930ba61bb796f9bf93927cafc85e250d819e",
+    "completion": 1190,
+    "reasoning": 701,
+    "ordinary": 474,
+    "function_names_and_arguments": 0
+  }
+]

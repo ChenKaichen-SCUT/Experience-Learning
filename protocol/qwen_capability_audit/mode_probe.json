@@ -1,0 +1,50 @@
+{
+  "kind": "engineering_only_after_close",
+  "population": "Three closed FD9-Qwen cases. Purposefully selected after inspecting archived decisions, before generating any new responses.",
+  "server_receipt": "evaluate-1796521399896403300.json",
+  "source_commit": "921fee08926f0ce1a94a6e21293c47375a1cf3a5",
+  "design": "One generation per listed cell from the unmodified archived wire prefix. Cold server per cell, same seed, tools, sampler and shared engineering cap. Never execute actions or send subsequent messages. No grading model, no gold in runner.",
+  "output_cap": 4096,
+  "sequence": [
+    [
+      "qwen-V01-N-d01",
+      "off"
+    ],
+    [
+      "qwen-V01-N-d01",
+      "on"
+    ],
+    [
+      "qwen-V01-N-d02",
+      "off"
+    ],
+    [
+      "qwen-V01-N-d03",
+      "off"
+    ],
+    [
+      "qwen-V02-F-d02",
+      "on"
+    ],
+    [
+      "qwen-V02-F-d02",
+      "off"
+    ],
+    [
+      "qwen-V02-K-d02",
+      "off"
+    ],
+    [
+      "qwen-V03-K-d04",
+      "off"
+    ]
+  ],
+  "selection": "Initial search control, page-reading decision, surname-only terminal, numerically correct disputed terminal control, abstention, and weakly supported identity terminal. All original completions fit 4096. Fresh control order alternates.",
+  "measures": [
+    "template change and reasoning channel",
+    "completion tokens, HTTP, prefill, decode and load time",
+    "native action/schema/seen-document validity or ordinary exact field",
+    "within-prefix behavior and coverage; no end-to-end accuracy extrapolation"
+  ],
+  "on_interruption": "Reuse durable received responses; never reissue a dispatched generation without a receipt."
+}

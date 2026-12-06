@@ -1,0 +1,19 @@
+{
+  "frozen_files_verified": 66,
+  "sealed_manifest_sha256": "6746d5cb5204fa2eaa3077ddd2e8c497b7b152f68901d6ed820564e3527372ad",
+  "original_ledger_status": {
+    "dispatched": 1,
+    "received": 137
+  },
+  "original_requests_in_scope": 59,
+  "actor_decisions": 32,
+  "returned_native_calls": 20,
+  "new_formal_tasks": 0,
+  "audited_cases": [
+    "V01",
+    "V02",
+    "V03"
+  ],
+  "deployed_loop_sha256": "abe9eacd02823fcd9d92aecd8d577fc92b15ac4caed0d10a7b7fefa887d75bf1",
+  "local_private_dossier": ".local/qwen_capability_audit/answers.zh.md"
+}
