@@ -1,0 +1,271 @@
+{
+  "scope": "All 30 already-sealed train games; only initial PDDL membership, embedded rule definitions and archived natural responses. No new arm, trajectory or model call.",
+  "per_case": {
+    "B01": {
+      "kind": 1,
+      "game_sha256": "b20fb58e614bdf92863de501ced9372fad5b7b1f136fd79868f6717d4a601ce3",
+      "target_instances": 3,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 1
+    },
+    "B02": {
+      "kind": 1,
+      "game_sha256": "e2555a324057d5b9bf6a78bff1284a3fa8e6d79684fba57d55a817a816df3799",
+      "target_instances": 1,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 3
+    },
+    "B03": {
+      "kind": 1,
+      "game_sha256": "4149df6378f156512ac808664f256de919800fa6c4d8e57fdba2e4a8ff8be191",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 1
+    },
+    "B04": {
+      "kind": 1,
+      "game_sha256": "bfd1611356feb4d635a28d5f4043da8f1cdfe4e36635b55e692bc99e103f801c",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 2
+    },
+    "B05": {
+      "kind": 1,
+      "game_sha256": "697d6b67cf67d1ff363a75933cf050ca450c19e7591c1abed8f117d934bb7d25",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 1
+    },
+    "B06": {
+      "kind": 2,
+      "game_sha256": "ac309cf8cad618eaba73e708be3864b8bcfdb4c38922f402d1aa092ebefee8f7",
+      "target_instances": 1,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 1
+    },
+    "B07": {
+      "kind": 2,
+      "game_sha256": "ae7ea6f2dd0f7b76d54b48d216695e21155d73261ba9058c2ca1a1472867487c",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 3
+    },
+    "B08": {
+      "kind": 2,
+      "game_sha256": "4930ed7b39b707a845370f896c347f0bd49d8f60f3bc03e1e622190bb6b01db9",
+      "target_instances": 1,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 1
+    },
+    "B09": {
+      "kind": 2,
+      "game_sha256": "93caf8340f089f41e88f7294b7f9714954d7497730649ffefdaff83395064171",
+      "target_instances": 3,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B10": {
+      "kind": 2,
+      "game_sha256": "abbac9fc7ca3b7c8b3e655c6501e6ba99f5c09aa71c9a4712cd9acb2b5fff6a3",
+      "target_instances": 1,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B11": {
+      "kind": 3,
+      "game_sha256": "5d2cd2e47b4e7a755396e2826980550a283462706fd9404ce3eb917c1cdf1428",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B12": {
+      "kind": 3,
+      "game_sha256": "2af69a4659c6897deb6a1c8096cd9c7cb57bb58696921cd370020143aac86cd9",
+      "target_instances": 1,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B13": {
+      "kind": 3,
+      "game_sha256": "95b1f10f107468405256f6f6f9e232769696ad8d8ce80a1fb71b9d975a70f4cd",
+      "target_instances": 1,
+      "target_instances_with_multiple_parents": 1,
+      "multi_parent_targets_already_in_requested_destination": 1,
+      "official_wins": 1
+    },
+    "B14": {
+      "kind": 3,
+      "game_sha256": "cb0a720781bec7cff61d5ceceae5f0818e2f778d32054efba0e4b89fd0a0a0f4",
+      "target_instances": 4,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B15": {
+      "kind": 3,
+      "game_sha256": "4dadaf292f7ef9dbff29145f591bf3b633aac2c04f30dc1ae556cb08ed66c378",
+      "target_instances": 1,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B16": {
+      "kind": 4,
+      "game_sha256": "3be4edc1d2a0268e050c4e02bbee49e7e20466ef85b1fd2283205f701594b6fa",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B17": {
+      "kind": 4,
+      "game_sha256": "31be8db6473cbabe7fdf995bfc8aa5a37a011628be8b3353dce01581ecd38011",
+      "target_instances": 1,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B18": {
+      "kind": 4,
+      "game_sha256": "db4771ad0041a2890288a0a0198162e2c0a0ae7134404cb5dabc141e1976276c",
+      "target_instances": 3,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B19": {
+      "kind": 4,
+      "game_sha256": "089636a74332ce302e058e36af8b6142b53fcf900860042259cb75cce7a5f1e7",
+      "target_instances": 1,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B20": {
+      "kind": 4,
+      "game_sha256": "d8404648facba7e3ba083389dc4951ff80a94f2dec104f7b23aa165b1b825287",
+      "target_instances": 1,
+      "target_instances_with_multiple_parents": 1,
+      "multi_parent_targets_already_in_requested_destination": 1,
+      "official_wins": 0
+    },
+    "B21": {
+      "kind": 5,
+      "game_sha256": "aeb7b272179ae918fe95804c0db4fe7e4415d1321af021065257f1215da10289",
+      "target_instances": 3,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B22": {
+      "kind": 5,
+      "game_sha256": "8f5d434e25d1c91f7a718aed30c38605415f2353d71cdeae616c896fd0deb627",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 2
+    },
+    "B23": {
+      "kind": 5,
+      "game_sha256": "a9ac6d9c2cf5db909e2c1976b47f2a114f280a6659fbc9fe6087f07ca380b830",
+      "target_instances": 3,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B24": {
+      "kind": 5,
+      "game_sha256": "fb9f081d3543ec3bc079c400bf119388315d17e5cbd80aaf25245cb5b11697fd",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B25": {
+      "kind": 5,
+      "game_sha256": "53458ac06fe6362701276d8ff3e1e5acb19252e7e983a727e99f6d04872dccab",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    },
+    "B26": {
+      "kind": 6,
+      "game_sha256": "32c5f5c91f220194e596be7c9a1de9a4f972e26add0a5f75d1a24bae0bc61ae4",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 3
+    },
+    "B27": {
+      "kind": 6,
+      "game_sha256": "42f58d212f68aad374d989e07f4d49a54c8170b7d47c7a0fe9dce5bc2a643a14",
+      "target_instances": 2,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 2
+    },
+    "B28": {
+      "kind": 6,
+      "game_sha256": "3e889c062ce07a105b095c683fdfb388e797998674a4a67853ee6224cc228c53",
+      "target_instances": 3,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 3
+    },
+    "B29": {
+      "kind": 6,
+      "game_sha256": "0aba43a13c781c48a3b27bf89a747d53b391ca854513489f791a6e989bf1bb53",
+      "target_instances": 3,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 3
+    },
+    "B30": {
+      "kind": 6,
+      "game_sha256": "da03dbc01f85b3936b3e7aac119eefd0ff487692317cdee56225eb42c8434ec6",
+      "target_instances": 4,
+      "target_instances_with_multiple_parents": 0,
+      "multi_parent_targets_already_in_requested_destination": 0,
+      "official_wins": 0
+    }
+  },
+  "target_with_destination_and_other_parent": {
+    "B13": 1,
+    "B20": 1
+  },
+  "observed_clean_only_win": {
+    "run": "B13-r1",
+    "goal_requires_clean_and_membership_of_same_object": true,
+    "target_instances": 1,
+    "initial_parents_of_target": 2,
+    "one_parent_is_requested_destination": true,
+    "pickup_decision": 13,
+    "picked_from_the_other_recorded_parent": true,
+    "pickup_effect_removes_only_named_object_parent_pair": true,
+    "initial_clean_facts": 0,
+    "explicit_place_commands": 0,
+    "clean_decision": 15,
+    "clean_effect_adds_isClean": true,
+    "official_won": true,
+    "official_done": true,
+    "official_score": 1,
+    "embedded_domain_sha256": "0af55e7f92d12b09d28515aa730e4d03fddd17228ef1fd7b18a3ee8ba49b27b9",
+    "official_result_retained": true
+  },
+  "count_games": 30,
+  "model_calls": 0,
+  "env_steps": 0
+}

@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "tests": [
+    "test_episode_isolation",
+    "test_history_exact",
+    "test_invalid_format_budget",
+    "test_no_hidden_info",
+    "test_no_remote_fallback",
+    "test_one_action_only",
+    "test_receipt_resume",
+    "test_reset_identity",
+    "test_win_on_last_step",
+    "test_won_vs_done",
+    "test_gate_boundaries_and_unknown",
+    "test_independence_selection_seeds",
+    "test_menu_is_temporal_and_private",
+    "test_menu_selection",
+    "test_prefix_checks_visible_history_and_opportunity",
+    "test_step_marker_and_budgets"
+  ],
+  "local_generations": 0,
+  "smoke_container_scratch": "An initial multi-game sample-reset worker filled its fixed tmpfs after 11 resets. Selection was unchanged; each expected initial state was rechecked in a fresh worker before freeze."
+}

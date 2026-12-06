@@ -1,0 +1,60 @@
+{
+  "study": "ALF1",
+  "version": "v1",
+  "source": "docs/alf1/ALFWORLD_ALF1_BEHAVIORAL_DIVERGENCE_LEARNING_OPPORTUNITY_GUIDE.md",
+  "ALF0_commit": "f1f2fb35245025c5eadd0143cc238a3e305b658e",
+  "questions": [
+    "Independent games and families with verified wins",
+    "Natural matched outcomes and first shared-state divergence",
+    "Action syntax and conditions, observed feedback and action strategy; evidence for future transfer"
+  ],
+  "split": "official train only",
+  "sample": "SHA256(ALF1-v1|train| + train-relative POSIX game path), globally deduplicate game+metadata; exclude known ALF0 games and smoke; first five by kind",
+  "queue": "r1,r2,r3, conditional r4; rank 1..5 then kind 1..6",
+  "budget": {
+    "decisions": 50,
+    "environment_steps": 50,
+    "win_before_budget": true,
+    "forced_prefix_consumes_both": true
+  },
+  "run_seed": "alf0_common.seed('ALF1-v1|Bxx|rN'); decision suffix |dDDD. All actual main integers stored in sample_manifest.",
+  "outcomes": {
+    "won": "official won, done, positive score",
+    "true_failure": [
+      "budget_exhausted",
+      "env_terminal_not_won",
+      "agent_stop"
+    ],
+    "unknown": "Unconfirmed transmission, infrastructure, context or inconsistent state; pause to inspect",
+    "unused_reserve": "not_started_gate_closed; exclude from active sample denominator"
+  },
+  "baseline": "Original ALF0 messages, parser, actor advance, model generation, scoring and exact sampled argv. Single isolated process+worker per repeat. No expert, menus, previous games, retrieval or learning.",
+  "reserve": "After sealing 90, open all 30 if fewer than six natural mixed games or fewer than two mixed kinds. No fifth. Pause for unresolved technical uncertainty.",
+  "D1": {
+    "threshold": "At least 3 failure games across >=2 kinds with one failure having >=10 off-menu dispatches returning Nothing happens. and >=40% of actual dispatched commands.",
+    "selection": "Round-robin ascending kind then ascending B ID; earliest qualifying repeat. Lowest B with win in target kinds outside selected, else lowest other winner.",
+    "seeds": "seed('ALF1-v1|menu|Bxx|dDDD'); identical between arms",
+    "order": "Free,Menu for ranks 1,3; Menu,Free for ranks 2,4. New full attempts.",
+    "instruction": "The environment currently lists the following admissible commands.\nYou may choose one command, using the original ACTION format.\nThis list does not tell you which action will achieve the goal.",
+    "visibility": "Append only the current official complete menu in original order to a temporary copy of the latest user message.",
+    "candidate_baseline": "At least 2 different target Free-loss/Menu-win with observed improvement and success control does not regress."
+  },
+  "D2": {
+    "selection": "First two eligible natural mixed B IDs. Shortest win by decisions, then steps then repeat, failures by repeat. Screen alternate pairs in that order. First unequal dispatched command only, ordinary history and full prior world identical. Require differential rejection, unchanged surface, verified target operation, or newly obtainable target. Do not select differing destinations alone.",
+    "seeds": "seed('ALF1-v1|prefix|Bxx|dDDD'); matched across branches from absolute next decision",
+    "order": "failure arm A then success arm B; archive raw common history and branch action. Researcher dispatches exactly once; remaining decisions autonomous."
+  },
+  "audit": {
+    "surface": "ALF0 hash over observation, sorted menu, won, numeric score (None normalized to 0); separate full wire hash includes done/initial null.",
+    "rubric": [
+      "D0 observation",
+      "D1 action, official consequence or precondition",
+      "D2 matched natural opportunities with verified successful advance",
+      "D3 experimental consequence measured; final outcome reported separately"
+    ],
+    "primary": "core 90 independently; reserve 30 and cumulative separately, then diagnostics separately. All games and pairs incl exceptions. No trajectory-independent significance test.",
+    "decision": "Investigate learning preparation only with >=6 mixed games/>=2 kinds and >=3 independent games of matched action opportunity evidence D2 or stronger beyond a single layout. Separate a strong menu baseline from learning."
+  },
+  "cost": "Local loopback only, no model judging, paid resources or API. No total time or token cap.",
+  "implementation": "Reuses upstream frozen actor, parser, controller replay, local model HTTP and worker wire. Server lifecycle scoped copy of scripts/alf0_model.py server/hardware; only telemetry root and GPU temperature field differ. ALF0 Worker subclass changes mount, name and log directory."
+}

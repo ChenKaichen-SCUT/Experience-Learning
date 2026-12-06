@@ -1,0 +1,6 @@
+{"scope":"core","repeat":1,"n":30,"wins":9,"failures":21,"unknown":0,"not_started":0,"scored":30,"win_over_planned":0.3,"win_over_scored":0.3,"unknown_bounds":[0.3,0.3]}
+{"scope":"core","repeat":2,"n":30,"wins":10,"failures":20,"unknown":0,"not_started":0,"scored":30,"win_over_planned":0.3333333333333333,"win_over_scored":0.3333333333333333,"unknown_bounds":[0.3333333333333333,0.3333333333333333]}
+{"scope":"core","repeat":3,"n":30,"wins":8,"failures":22,"unknown":0,"not_started":0,"scored":30,"win_over_planned":0.26666666666666666,"win_over_scored":0.26666666666666666,"unknown_bounds":[0.26666666666666666,0.26666666666666666]}
+{"scope":"cumulative","repeat":1,"n":30,"wins":9,"failures":21,"unknown":0,"not_started":0,"scored":30,"win_over_planned":0.3,"win_over_scored":0.3,"unknown_bounds":[0.3,0.3]}
+{"scope":"cumulative","repeat":2,"n":30,"wins":10,"failures":20,"unknown":0,"not_started":0,"scored":30,"win_over_planned":0.3333333333333333,"win_over_scored":0.3333333333333333,"unknown_bounds":[0.3333333333333333,0.3333333333333333]}
+{"scope":"cumulative","repeat":3,"n":30,"wins":8,"failures":22,"unknown":0,"not_started":0,"scored":30,"win_over_planned":0.26666666666666666,"win_over_scored":0.26666666666666666,"unknown_bounds":[0.26666666666666666,0.26666666666666666]}

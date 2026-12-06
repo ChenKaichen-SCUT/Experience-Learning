@@ -1,0 +1,21 @@
+{
+  "local_generations": 4166,
+  "local_by_phase": {
+    "core": 3701,
+    "reserve": 0,
+    "menu": 322,
+    "prefix": 142,
+    "engineering": 1,
+    "postseal_replay": 0
+  },
+  "prompt_tokens": 4732269,
+  "generated_tokens": 32879,
+  "remote_model_requests": 0,
+  "model_judge_requests": 0,
+  "api_fees": 0,
+  "purchased_compute": 0,
+  "electricity_kwh": null,
+  "earliest_main": "2026-12-06T14:08:28.558972+00:00",
+  "last_diagnostic_or_main": "2026-12-06T14:47:57.134825+00:00",
+  "old_release": "8a73298a5ba5a4b7970c9a337b33b2f6d2d48426505dcaa100da5b4849fdb349"
+}

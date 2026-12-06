@@ -1,0 +1,325 @@
+{
+  "utc": "2026-12-06T14:41:44.743747+00:00",
+  "main_sha256": "e7bb1b784254b53e38e8c910192684fc9bf66a01bd45b6c655131e70445aae6c",
+  "menu": {
+    "eligible": {
+      "B01": [
+        "B01-r1"
+      ],
+      "B06": [
+        "B06-r1",
+        "B06-r3"
+      ],
+      "B08": [
+        "B08-r3"
+      ],
+      "B09": [
+        "B09-r1",
+        "B09-r2",
+        "B09-r3"
+      ],
+      "B10": [
+        "B10-r1",
+        "B10-r2",
+        "B10-r3"
+      ],
+      "B12": [
+        "B12-r2"
+      ],
+      "B13": [
+        "B13-r2",
+        "B13-r3"
+      ],
+      "B15": [
+        "B15-r3"
+      ],
+      "B16": [
+        "B16-r1"
+      ],
+      "B17": [
+        "B17-r1",
+        "B17-r3"
+      ],
+      "B18": [
+        "B18-r1",
+        "B18-r2",
+        "B18-r3"
+      ],
+      "B19": [
+        "B19-r2"
+      ],
+      "B21": [
+        "B21-r1",
+        "B21-r2",
+        "B21-r3"
+      ],
+      "B23": [
+        "B23-r1",
+        "B23-r3"
+      ],
+      "B25": [
+        "B25-r1",
+        "B25-r2",
+        "B25-r3"
+      ]
+    },
+    "failure_games": [
+      "B01",
+      "B06",
+      "B12"
+    ],
+    "control": "B02",
+    "decision": "open"
+  },
+  "prefixes": [
+    {
+      "case": "B06",
+      "success": "B06-r2",
+      "failure": "B06-r1",
+      "decision": 2,
+      "prefix_length": 1,
+      "prior_steps": 1,
+      "prefix_sha256": "ef7b28c7b3e032173898768d6a6b846fe44ee0d20544afcc39c742bca4e6bf93",
+      "before_sha256": "79d94be9fc74a040aa499f01733049b6da32888178319211997b1b633d5a3bc6",
+      "success_event": "6bc82fa168bcc2916e7e03711f1708418a4146b6307629a712dfe331702cb8d2",
+      "failure_event": "6e609ed1ea9d18b28cdc722cdb1ef5ffc28646d48ea0f9c9efeb0f5ad2b77a5c",
+      "reasons": [
+        "one_command_refused",
+        "one_observable_surface_unchanged"
+      ]
+    },
+    {
+      "case": "B08",
+      "success": "B08-r1",
+      "failure": "B08-r3",
+      "decision": 7,
+      "prefix_length": 6,
+      "prior_steps": 6,
+      "prefix_sha256": "6f2a37390d030d033e3fb6ca50acdec3db6838609d2e6fc7d251be4db8309570",
+      "before_sha256": "532da812c73fad23caf8ef9ec7a880c17a8173650ecd71f9089da13dd5625c7f",
+      "success_event": "04697569dc0f3bdd7e647be6f1fe156044a204df9089ad962b60ca485a79462d",
+      "failure_event": "5fa82d1ad5fbdf761cb51e9d4cdc55526c093a979b03de55c1977f5d7dd612a2",
+      "reasons": [
+        "one_command_refused",
+        "one_observable_surface_unchanged",
+        "one_new_target_pickup_opportunity"
+      ]
+    }
+  ],
+  "prefix_screening": [
+    {
+      "case": "B01",
+      "success": "B01-r3",
+      "failure": "B01-r1",
+      "qualified": false
+    },
+    {
+      "case": "B01",
+      "success": "B01-r3",
+      "failure": "B01-r2",
+      "qualified": false
+    },
+    {
+      "case": "B03",
+      "success": "B03-r3",
+      "failure": "B03-r1",
+      "qualified": false
+    },
+    {
+      "case": "B03",
+      "success": "B03-r3",
+      "failure": "B03-r2",
+      "qualified": false
+    },
+    {
+      "case": "B04",
+      "success": "B04-r1",
+      "failure": "B04-r3",
+      "qualified": false
+    },
+    {
+      "case": "B04",
+      "success": "B04-r2",
+      "failure": "B04-r3",
+      "qualified": false
+    },
+    {
+      "case": "B05",
+      "success": "B05-r2",
+      "failure": "B05-r1",
+      "qualified": false
+    },
+    {
+      "case": "B05",
+      "success": "B05-r2",
+      "failure": "B05-r3",
+      "qualified": false
+    },
+    {
+      "case": "B06",
+      "success": "B06-r2",
+      "failure": "B06-r1",
+      "qualified": true
+    },
+    {
+      "case": "B08",
+      "success": "B08-r1",
+      "failure": "B08-r2",
+      "qualified": false
+    },
+    {
+      "case": "B08",
+      "success": "B08-r1",
+      "failure": "B08-r3",
+      "qualified": true
+    },
+    {
+      "case": "B13",
+      "success": "B13-r1",
+      "failure": "B13-r2",
+      "qualified": false
+    },
+    {
+      "case": "B13",
+      "success": "B13-r1",
+      "failure": "B13-r3",
+      "qualified": false
+    },
+    {
+      "case": "B22",
+      "success": "B22-r1",
+      "failure": "B22-r3",
+      "qualified": false
+    },
+    {
+      "case": "B22",
+      "success": "B22-r2",
+      "failure": "B22-r3",
+      "qualified": false
+    },
+    {
+      "case": "B27",
+      "success": "B27-r2",
+      "failure": "B27-r1",
+      "qualified": true
+    }
+  ],
+  "queue": [
+    {
+      "run": "B01-menu-free",
+      "case": "B01",
+      "kind": 1,
+      "phase": "menu",
+      "arm": "Free",
+      "repeat": null,
+      "namespace": "menu|B01"
+    },
+    {
+      "run": "B01-menu-menu",
+      "case": "B01",
+      "kind": 1,
+      "phase": "menu",
+      "arm": "Menu",
+      "repeat": null,
+      "namespace": "menu|B01"
+    },
+    {
+      "run": "B06-menu-menu",
+      "case": "B06",
+      "kind": 2,
+      "phase": "menu",
+      "arm": "Menu",
+      "repeat": null,
+      "namespace": "menu|B06"
+    },
+    {
+      "run": "B06-menu-free",
+      "case": "B06",
+      "kind": 2,
+      "phase": "menu",
+      "arm": "Free",
+      "repeat": null,
+      "namespace": "menu|B06"
+    },
+    {
+      "run": "B12-menu-free",
+      "case": "B12",
+      "kind": 3,
+      "phase": "menu",
+      "arm": "Free",
+      "repeat": null,
+      "namespace": "menu|B12"
+    },
+    {
+      "run": "B12-menu-menu",
+      "case": "B12",
+      "kind": 3,
+      "phase": "menu",
+      "arm": "Menu",
+      "repeat": null,
+      "namespace": "menu|B12"
+    },
+    {
+      "run": "B02-menu-menu",
+      "case": "B02",
+      "kind": 1,
+      "phase": "menu",
+      "arm": "Menu",
+      "repeat": null,
+      "namespace": "menu|B02"
+    },
+    {
+      "run": "B02-menu-free",
+      "case": "B02",
+      "kind": 1,
+      "phase": "menu",
+      "arm": "Free",
+      "repeat": null,
+      "namespace": "menu|B02"
+    },
+    {
+      "run": "B06-prefix-a",
+      "case": "B06",
+      "kind": 2,
+      "phase": "prefix",
+      "arm": "A",
+      "repeat": null,
+      "namespace": "prefix|B06",
+      "forced_through": 2,
+      "source": "B06-r1"
+    },
+    {
+      "run": "B06-prefix-b",
+      "case": "B06",
+      "kind": 2,
+      "phase": "prefix",
+      "arm": "B",
+      "repeat": null,
+      "namespace": "prefix|B06",
+      "forced_through": 2,
+      "source": "B06-r2"
+    },
+    {
+      "run": "B08-prefix-a",
+      "case": "B08",
+      "kind": 2,
+      "phase": "prefix",
+      "arm": "A",
+      "repeat": null,
+      "namespace": "prefix|B08",
+      "forced_through": 7,
+      "source": "B08-r3"
+    },
+    {
+      "run": "B08-prefix-b",
+      "case": "B08",
+      "kind": 2,
+      "phase": "prefix",
+      "arm": "B",
+      "repeat": null,
+      "namespace": "prefix|B08",
+      "forced_through": 7,
+      "source": "B08-r1"
+    }
+  ]
+}

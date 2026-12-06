@@ -1,0 +1,187 @@
+{
+  "groups": {
+    "core": {
+      "n": 90,
+      "wins": 27,
+      "failures": 63,
+      "unknown": 0,
+      "not_started": 0,
+      "scored": 90,
+      "win_over_planned": 0.3,
+      "win_over_scored": 0.3,
+      "unknown_bounds": [
+        0.3,
+        0.3
+      ],
+      "game_counts": {
+        "mixed": 9,
+        "all_win": 5,
+        "all_fail": 16
+      },
+      "games": 30,
+      "ever_win": 14,
+      "ever_fail": 25,
+      "game_rate_mean": 0.3,
+      "game_rate_median": 0.0
+    },
+    "cumulative": {
+      "n": 90,
+      "wins": 27,
+      "failures": 63,
+      "unknown": 0,
+      "not_started": 0,
+      "scored": 90,
+      "win_over_planned": 0.3,
+      "win_over_scored": 0.3,
+      "unknown_bounds": [
+        0.3,
+        0.3
+      ],
+      "game_counts": {
+        "mixed": 9,
+        "all_win": 5,
+        "all_fail": 16
+      },
+      "games": 30,
+      "ever_win": 14,
+      "ever_fail": 25,
+      "game_rate_mean": 0.3,
+      "game_rate_median": 0.0
+    }
+  },
+  "core_divergence": {
+    "pairs": 90,
+    "diverging_pairs": 64,
+    "different_command_games": [
+      "B01",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07",
+      "B08",
+      "B09",
+      "B10",
+      "B12",
+      "B13",
+      "B15",
+      "B16",
+      "B17",
+      "B18",
+      "B19",
+      "B21",
+      "B22",
+      "B23",
+      "B25",
+      "B27",
+      "B28",
+      "B30"
+    ]
+  },
+  "core_equal_floor_sensitivity": {
+    "n": 24,
+    "average_game_rate_by_floor": {
+      "14d4b72e0073": 0.3333333333333333,
+      "dfbd83de4014": 1.0,
+      "f39af986eda9": 0.3333333333333333,
+      "bf2d83f69a5b": 0.6666666666666666,
+      "d7c43b69ccab": 0.3333333333333333,
+      "dce9c6f56fd7": 0.3333333333333333,
+      "a72c50925cb0": 1.0,
+      "f80d498ec786": 0.3333333333333333,
+      "1488815dcb20": 0.0,
+      "5d16c7a84aa0": 0.3333333333333333,
+      "14997829c4d2": 0.0,
+      "b958f897fe83": 0.0,
+      "76a9bd57e66e": 0.3333333333333333,
+      "12a05f3ed7ee": 0.0,
+      "4c6c445110cd": 0.0,
+      "b01c56b8bace": 0.3333333333333333,
+      "56aa4e02d8ed": 0.0,
+      "8ce41b09dcf5": 0.0,
+      "40c6f9c66c56": 0.0,
+      "6ddc064f3fe3": 0.0,
+      "4b0d006cb746": 0.0,
+      "10cf54896e2f": 1.0,
+      "703baccf1192": 1.0,
+      "a2395be6d831": 0.0
+    }
+  },
+  "primary_stratified_game_bootstrap": {
+    "seed": 1206,
+    "draws": 10000,
+    "descriptive_95": [
+      0.2,
+      0.4
+    ]
+  },
+  "action_totals": {
+    "steps": 3603,
+    "listed": 2325,
+    "unlisted": 1278,
+    "format_errors": 98,
+    "stops": 0,
+    "nothing": 1278,
+    "off_menu_rejected": 1278,
+    "listed_nothing": 0,
+    "off_menu_other_feedback": 0,
+    "repeat_commands": 1805,
+    "repeat_same_surface": 1458,
+    "unchanged": 1399,
+    "changed_after_refusal": 396,
+    "comparable_after_refusal": 1243,
+    "hand_precondition": 40,
+    "previously_available_rejections": 259
+  },
+  "distinct_paths_by_case": {
+    "B01": 3,
+    "B02": 1,
+    "B03": 3,
+    "B04": 2,
+    "B05": 3,
+    "B06": 3,
+    "B07": 3,
+    "B08": 3,
+    "B09": 3,
+    "B10": 2,
+    "B11": 1,
+    "B12": 3,
+    "B13": 2,
+    "B14": 1,
+    "B15": 3,
+    "B16": 2,
+    "B17": 3,
+    "B18": 3,
+    "B19": 3,
+    "B20": 1,
+    "B21": 3,
+    "B22": 3,
+    "B23": 3,
+    "B24": 1,
+    "B25": 3,
+    "B26": 1,
+    "B27": 2,
+    "B28": 3,
+    "B29": 1,
+    "B30": 3
+  },
+  "natural_mixed_games": [
+    "B01",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B08",
+    "B13",
+    "B22",
+    "B27"
+  ],
+  "same_return_opportunity_games": [
+    "B05",
+    "B06",
+    "B08"
+  ],
+  "pairs": 90,
+  "diverging_pairs": 64,
+  "games_with_action_divergence": 23
+}

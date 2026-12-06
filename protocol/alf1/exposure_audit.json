@@ -1,0 +1,35 @@
+{
+  "known_ALF0": [
+    "A01",
+    "smoke",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06"
+  ],
+  "exclusions": {
+    "known_paths": 7
+  },
+  "source": "ALF0 selected mapping, episode directories and smoke journal; no other project ALFWorld run directories before ALF1",
+  "old_run_count": 12,
+  "eligible": 3553,
+  "raw": 6374,
+  "official_exclusions": {
+    "missing_game": 1086,
+    "movable_or_sliced": 1735
+  },
+  "per_kind": {
+    "3": 650,
+    "1": 790,
+    "6": 813,
+    "2": 308,
+    "4": 459,
+    "5": 533
+  },
+  "cross_kind_duplicate_signatures": 0,
+  "unique_floors": 24,
+  "exact_game_meta_distinct": 30,
+  "pretraining_exposure": "unknown",
+  "heldout": "No Seen/Unseen enumeration, game reads or evaluation in ALF1. ALF0 extracted upstream archives including archived split directories."
+}
