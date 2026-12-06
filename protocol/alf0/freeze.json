@@ -1,0 +1,29 @@
+{
+  "utc": "2026-12-06T13:03:02.921484+00:00",
+  "files": {
+    "scripts/alf0_actor.py": "9e5f66f3b497e92065d2f733dfc6d77a07af1a65c0b5ae94a2afc5d5a6410fd0",
+    "scripts/alf0_common.py": "62b5e098b6fc4610eac1b646dc8b3f964ad0760f943cf72f57c2b25da5db6714",
+    "scripts/alf0_env.py": "1bc9cae7f50dfeb24bc5a66b84bb3bfd78e11fd2a169d6cd5bb0a2710ae50b0c",
+    "scripts/alf0_model.py": "209a1e22891d82235565cf429da74c312d626bcc32d77578db40ac37ae864398",
+    "scripts/alf0_preflight.py": "12e4f7bca6ee0f01e062d1638d6096d2257c0e81a31c4c1d512657e332a69607",
+    "scripts/alf0_run.py": "ccccdd417e1ceac8e36834ba18a17334bf600cac2fb029e48d5042fa7cc91c23",
+    "scripts/alf0_setup.py": "8faa612f6ecc188137caeeedb44e79b710ad3d3d326370046421ec426ed1fb40",
+    "scripts/alf0_worker.py": "b85230d7cee713183cba6bf7dbe51fca3c7ed891f0e77fec51b4ad1e8cd9d9e9",
+    "scripts/alf0.Dockerfile": "f1881f475e9df83129c9ce9759c456bfbc1224710790e3d483278ac0f572d916",
+    "scripts/alf0.Dockerfile.dockerignore": "191790074263d7607941b8e303190d7a0be850631d0f6cc6db78a48d2417adb8",
+    "tests/test_alf0.py": "4f4ba991967c669c90199deddbf5d7a3ef4295584c476d66f1797c2bfc6cbb90",
+    "protocol/alf0/prompt.txt": "565d46df9af455f81fcfb6e3eda6aa999739b426c7d340103e22051086f357c5",
+    "protocol/alf0/score_rules.md": "3aed9fa0deb230743dbf19509911f246d698bda533a408d9b43231d05c60a730",
+    "protocol/alf0/plan.json": "c6eba0d469f8e44536d3f12d30e5ee76dd6399c6dd5fb3c89b053b2c228ddc0d",
+    "protocol/alf0/sample_manifest.json": "65748a5159a57b358b827969f8bbe95f79e611d414667b2ce1abb25d36348274",
+    "protocol/alf0/model.lock.json": "11975aa9ded9f776a5d373da521530481a7e510bb385db3abe840543a4d3a8a8",
+    "protocol/alf0/environment.lock.json": "3b83e2e31198d7892ac4eaece2991857b2e04fbe06c3da2f9b069fec00001f7b",
+    "protocol/alf0/data.lock.json": "ccf514967fc13a3e619bec27130a74fb04cd42ebccf3c977974feb2ee91641ef"
+  },
+  "engineering": {
+    "environment_checks.json": "2057f7514a66f5d17691d0d2e16d7796668fa950af37b79cdba02456c17bbe5a",
+    "engineering_checks.json": "5b064dad9f7e0dc2ffc6bfad61a93810e459122009818acee128e9ebd1ecc0a6",
+    "hardware_preflight.json": "63d26a1a99c59df855295a8ba27b3ea41daa9dfce2095764ee51f7a303dc9314"
+  },
+  "sampling_basis": "predeclared path rank; no formal outputs at freeze"
+}

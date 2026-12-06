@@ -1,0 +1,144 @@
+{
+  "split": "train",
+  "path_definition": "POSIX path to game.tw-pddl relative to train",
+  "selection": "ascending sha256(ALF0-v1|train| + path), then path; deduplicate identical game and metadata by family",
+  "eligible": 3553,
+  "raw_metadata": 6374,
+  "excluded": {
+    "missing_game": 1086,
+    "movable_or_sliced": 1735
+  },
+  "counts": {
+    "A01": 790,
+    "A02": 308,
+    "A03": 650,
+    "A04": 459,
+    "A05": 533,
+    "A06": 813
+  },
+  "duplicates": {
+    "A01": 0,
+    "A02": 0,
+    "A03": 0,
+    "A04": 0,
+    "A05": 0,
+    "A06": 0
+  },
+  "catalog_sha256": "39ae675b234e9d07b4a6078f10c888944fe95add8c917a5b048b7ad083bcdf88",
+  "games": {
+    "A01": {
+      "kind": 1,
+      "key": "000b981ff88d9869871c33f6c32d150922d2301111eeed94adc6c5c653984d81",
+      "game_sha256": "94327ff3091c269c2c345420e01db1c9c6929e4690349b45443e8fc257c4a322",
+      "metadata_sha256": "416fd81290b427e95aad064f37f4c1cd85d61c14fb2062ea97f20809b5d20521",
+      "initial_sha256": "1785b4232c301f7b5fb8b906afcdab9fa542c352f92a89c1d908d45b29bfa4b7"
+    },
+    "smoke": {
+      "kind": 1,
+      "key": "001e2c9c20a957563a9212753dfffdc93ed509158891de23b75cc70d1fba6ef1",
+      "game_sha256": "addc9494136db57daa27dcb6f66e993d03e608dbd7f04c7f05dbd188ee6c0eeb",
+      "metadata_sha256": "7b68f43c643bcf2b7db4529a2f8457f42a8b5ec4ac23d9ec84030eb03f0d0366",
+      "initial_sha256": "89dada3534a3c8470000f500819e42b60a3be136a917c3cf289bb62a507cc617"
+    },
+    "A02": {
+      "kind": 2,
+      "key": "00d91de51247a76c727547c0fcbec5cb8b0118c65d935de1261dc5eae4ddf878",
+      "game_sha256": "0e3e305f11f2e99c1ade3bf3a5437aff2dd392537613a48dccc64d172076f3fd",
+      "metadata_sha256": "4d26178bd29f13f52b933d9890645082fc1f4568c197a8bde6af5ad06bd6c5a6",
+      "initial_sha256": "99f78ce265149f2a333f0b981357086541e6fd5204970b54e26700daa1a05771"
+    },
+    "A03": {
+      "kind": 3,
+      "key": "0003dfe79adbd322146e6e8879f23e1cb9b3cfe074a23172957514d976315daf",
+      "game_sha256": "8e3f5d8f3bb5e23702c2321444e8dac98687d3ea471168e7eb7dc326ac3da0ac",
+      "metadata_sha256": "eeb7cd79e00f032b8b505b759dd46473ea6f284f8850dbd74c4f892fe944b4c5",
+      "initial_sha256": "39589e1d2137bbdad0608b49213b730f894fc8931444ca662ab9d7a69c7bf82c"
+    },
+    "A04": {
+      "kind": 4,
+      "key": "00d9efefe84b5b5e8745d7966f9479f5e51c0a3a332331acc185f5d867cb4fb7",
+      "game_sha256": "8f67fc0ef3dc904df5035e153c57c29b3b2bbe79f2186a570303fefa0c1fd40a",
+      "metadata_sha256": "2fbd4571f339426a64ca7e9b078a6c3fff800ad4c523485ec42bffc26be03641",
+      "initial_sha256": "4d986f517bda802b2baad81db87cacca6c24702e97977dfc5001f334d1bf2d62"
+    },
+    "A05": {
+      "kind": 5,
+      "key": "021cf70753aab7e39495eb68cef9b8c8edb522a1b2656d9d8ba6981bca949532",
+      "game_sha256": "745e330feb9cfa681b3be91c14e932411b4f81f8e0f33092ecfb538e71742fe6",
+      "metadata_sha256": "2ea8f2e8442a7b53cca150011a3332ef4976e927da94d69d0a37e785fbccfb71",
+      "initial_sha256": "417057308b6300ef5d994c9e256b7579734b4ce8664d0a0b85a363d84bc3bdef"
+    },
+    "A06": {
+      "kind": 6,
+      "key": "0010c3aebec1d7168af0b1fa314c7df3a6632dd28781979607d932bd8f744f2a",
+      "game_sha256": "84636c64b443d81e6aa3417c9bbe9d92733ef7805697e9c03651bcb8c91fe806",
+      "metadata_sha256": "f82dcd01e8a6039b3103a1cad9150c69c6865b72eb9619f4a63c2e319156679d",
+      "initial_sha256": "fe91ba011863276159fe208e76b8ef8b7a577cf5523d55c5b970b84c0fa36517"
+    }
+  },
+  "queue": [
+    "A01-r1",
+    "A02-r1",
+    "A03-r1",
+    "A04-r1",
+    "A05-r1",
+    "A06-r1",
+    "A01-r2",
+    "A02-r2",
+    "A03-r2",
+    "A04-r2",
+    "A05-r2",
+    "A06-r2"
+  ],
+  "run_seeds": {
+    "A01-r1": {
+      "raw": 2655631593,
+      "actual": 508147946
+    },
+    "A02-r1": {
+      "raw": 187458662,
+      "actual": 187458662
+    },
+    "A03-r1": {
+      "raw": 3695107997,
+      "actual": 1547624350
+    },
+    "A04-r1": {
+      "raw": 3362228033,
+      "actual": 1214744386
+    },
+    "A05-r1": {
+      "raw": 3639610328,
+      "actual": 1492126681
+    },
+    "A06-r1": {
+      "raw": 880028168,
+      "actual": 880028168
+    },
+    "A01-r2": {
+      "raw": 3598031678,
+      "actual": 1450548031
+    },
+    "A02-r2": {
+      "raw": 3695550802,
+      "actual": 1548067155
+    },
+    "A03-r2": {
+      "raw": 1889316743,
+      "actual": 1889316743
+    },
+    "A04-r2": {
+      "raw": 2549752140,
+      "actual": 402268493
+    },
+    "A05-r2": {
+      "raw": 2455951375,
+      "actual": 308467728
+    },
+    "A06-r2": {
+      "raw": 3883925512,
+      "actual": 1736441865
+    }
+  },
+  "world_seed": 1729
+}

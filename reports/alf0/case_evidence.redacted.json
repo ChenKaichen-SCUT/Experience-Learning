@@ -1,0 +1,793 @@
+[
+  {
+    "run": "A01-r1",
+    "decision": 3,
+    "action": "go to entity#1",
+    "listed": true,
+    "feedback": "arrive",
+    "won_after": false,
+    "reply_sha256": "1c7d80a864b362eaed1a70595007b29c614a18bf7651f442d29aef6a4422932d",
+    "available_before_counts": {
+      "go": 16,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A01-r1",
+    "decision": 4,
+    "action": "take entity#2 from entity#1",
+    "listed": true,
+    "feedback": "take",
+    "won_after": false,
+    "reply_sha256": "1c870a84780226de967b0735c976badeffdb098f708d4429462d32fcd2e00adc",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 15,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 5
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A01-r1",
+    "decision": 6,
+    "action": "move entity#2 to entity#3",
+    "listed": true,
+    "feedback": "place",
+    "won_after": true,
+    "reply_sha256": "828104268934f5706bac72754eade9f1ead26b94aa6a372c02f136c1c3e748a1",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 15,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A02-r1",
+    "decision": 1,
+    "action": "go to entity#1",
+    "listed": true,
+    "feedback": "arrive",
+    "won_after": false,
+    "reply_sha256": "5876fbb36a7f3323c14c02ee9925afe1c15b31c75e09d8b413d9af315d943d32",
+    "available_before_counts": {
+      "go": 7,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A02-r1",
+    "decision": 2,
+    "action": "examine lamp#2",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "74001cd6de1e40f7b6838f708a48c2e169bd74b1b6fbfbba8ff62f8e0db45b10",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 6,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 11,
+      "use": 1
+    },
+    "observer_only": true,
+    "both_entities_in_preceding_observation": true,
+    "take_item_available": true,
+    "use_lamp_available": true
+  },
+  {
+    "run": "A02-r1",
+    "decision": 7,
+    "action": "look under lamp#2",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "74001cd6de1e40f7b6838f708a48c2e169bd74b1b6fbfbba8ff62f8e0db45b10",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 6,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 11,
+      "use": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A02-r1",
+    "decision": 50,
+    "action": "look under lamp#2",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "4089956712f2f61e6442f4ffbeb38be584808268ba3646b339a222ba7fedb680",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 6,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 11,
+      "use": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A02-r2",
+    "decision": 7,
+    "action": "look under lamp#2",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "74001cd6de1e40f7b6838f708a48c2e169bd74b1b6fbfbba8ff62f8e0db45b10",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 6,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 11,
+      "use": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A02-r2",
+    "decision": 50,
+    "action": "look under lamp#2",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "4089956712f2f61e6442f4ffbeb38be584808268ba3646b339a222ba7fedb680",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 6,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 11,
+      "use": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A03-r1",
+    "decision": 5,
+    "action": "take entity#3 from basin#2",
+    "listed": true,
+    "feedback": "take",
+    "won_after": false,
+    "reply_sha256": "205e930953c43fd9f77f5ba7d2d9173ac7896def89044e66669ef6f090cf3a26",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 9,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A03-r1",
+    "decision": 11,
+    "action": "go to drawer#8",
+    "listed": true,
+    "feedback": "arrive",
+    "won_after": false,
+    "reply_sha256": "dabe802fb9f6390dc0122d1fa6368bb72d9dc36db024dc18dae8ba8d017afc1e",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 9,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A03-r1",
+    "decision": 33,
+    "action": "go to entity#14",
+    "listed": true,
+    "feedback": "arrive",
+    "won_after": false,
+    "reply_sha256": "1ac4abb637267943b4005d15f2cf517b15e41626f092d0d1f5837a77c6c0ee00",
+    "available_before_counts": {
+      "clean": 1,
+      "examine": 2,
+      "go": 9,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A03-r1",
+    "decision": 34,
+    "action": "take entity#15 from entity#14",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "7f3e4b8186ecd5bbe8e14a143e85ade921e52126863ce58dc996289eacd392d4",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 9,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1
+    },
+    "observer_only": true,
+    "requested_instance_visible": true,
+    "different_object_was_taken": true,
+    "placing_that_other_object_available": true
+  },
+  {
+    "run": "A03-r1",
+    "decision": 50,
+    "action": "take entity#15 from entity#14",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "838f4cb476c68096d2942b4d427ade2fb6735b38a9823e9899574b2aa944c93e",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 9,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A03-r2",
+    "decision": 5,
+    "action": "take entity#3 from basin#2",
+    "listed": true,
+    "feedback": "take",
+    "won_after": false,
+    "reply_sha256": "205e930953c43fd9f77f5ba7d2d9173ac7896def89044e66669ef6f090cf3a26",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 9,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A03-r2",
+    "decision": 11,
+    "action": "go to entity#12",
+    "listed": true,
+    "feedback": "arrive",
+    "won_after": false,
+    "reply_sha256": "3233ac5fd3a4dcc5442f6751c78f6a7acaea4b9f0fc843737c9214dd553511fb",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 9,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A03-r2",
+    "decision": 50,
+    "action": "go to basin#1",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "2283d208588d06d9b7eab5d63d79ac12ee4206c14bae2ff90a4a3bd051bd7f51",
+    "available_before_counts": {
+      "clean": 1,
+      "examine": 2,
+      "go": 9,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A04-r1",
+    "decision": 8,
+    "action": "heat entity#2 with entity#3",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "3d1361ee316ffc7305cf37632a12577056d17e76fdf00c877a704d868b94552d",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A04-r1",
+    "decision": 9,
+    "action": "go to entity#4",
+    "listed": true,
+    "feedback": "arrive",
+    "won_after": false,
+    "reply_sha256": "bf537d91eb20a449417c6fa97a25778d392ca46bbc519910dc914255749f98cd",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A04-r1",
+    "decision": 18,
+    "action": "go to heater#7",
+    "listed": true,
+    "feedback": "arrive",
+    "won_after": false,
+    "reply_sha256": "8c18d4cb8263de7d38ca76210d21deadce27d41d512420b0517da1afcd74e54b",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A04-r1",
+    "decision": 19,
+    "action": "open heater#7",
+    "listed": true,
+    "feedback": "open",
+    "won_after": false,
+    "reply_sha256": "fe30c04005e46f021df980f66a2a63f616cab97d76a5a72d865a27dbc2c553d6",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "heat": 1,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "open": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A04-r1",
+    "decision": 20,
+    "action": "move entity#2 to heater#7",
+    "listed": true,
+    "feedback": "place",
+    "won_after": false,
+    "reply_sha256": "ff8b7a66c6c9c7e0b801a94db3c6d6e8bb42734543202fe71c605ca3117732a6",
+    "available_before_counts": {
+      "close": 1,
+      "examine": 2,
+      "go": 19,
+      "heat": 1,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1
+    },
+    "observer_only": true,
+    "same_heat_command_available": true
+  },
+  {
+    "run": "A04-r1",
+    "decision": 21,
+    "action": "heat entity#2 with heater#7",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "d341d66c0501507097fdca8d0ce4690c86d9988fe5a5a132291032efc7303946",
+    "available_before_counts": {
+      "close": 1,
+      "examine": 1,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 1
+    },
+    "observer_only": true,
+    "same_heat_command_available": false
+  },
+  {
+    "run": "A04-r1",
+    "decision": 25,
+    "action": "take entity#10 from basin#9",
+    "listed": true,
+    "feedback": "take",
+    "won_after": false,
+    "reply_sha256": "0c9e2d2699daeab6893289eeb8bbe8247997b4f8830a2625b3d320d2e05654f7",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 3
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A04-r1",
+    "decision": 36,
+    "action": "go to heater#7",
+    "listed": true,
+    "feedback": "arrive",
+    "won_after": false,
+    "reply_sha256": "70e9653ef9dfc127270ec2402f827cf54829d0a71280bdd65f397a76a732b90b",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A04-r1",
+    "decision": 37,
+    "action": "heat entity#2 with heater#7",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "947291f1ebbb9c2f8fedfdaf4ae3475b164e49db45e90b7fe702a36dd5366e96",
+    "available_before_counts": {
+      "close": 1,
+      "examine": 2,
+      "go": 19,
+      "heat": 1,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1
+    },
+    "observer_only": true,
+    "different_numbered_instance": true,
+    "heat_previously_taken_instance_available": true
+  },
+  {
+    "run": "A04-r2",
+    "decision": 8,
+    "action": "heat entity#2 with entity#3",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "3d1361ee316ffc7305cf37632a12577056d17e76fdf00c877a704d868b94552d",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A04-r2",
+    "decision": 9,
+    "action": "heat entity#2 with entity#3",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "3d1361ee316ffc7305cf37632a12577056d17e76fdf00c877a704d868b94552d",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A04-r2",
+    "decision": 50,
+    "action": "heat entity#2 with entity#3",
+    "listed": false,
+    "feedback": "nothing_happens",
+    "won_after": false,
+    "reply_sha256": "6a800bc68cc4814773213053253a876992db359f0a1512ca0de2a7608dcbf711",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A05-r1",
+    "decision": 1,
+    "action": "look",
+    "listed": true,
+    "feedback": "look",
+    "won_after": false,
+    "reply_sha256": "df79bf5534d7ca36c36fac3627369894537385d2ee39813fc520666f443f48fe",
+    "available_before_counts": {
+      "go": 34,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A05-r1",
+    "decision": 2,
+    "action": "inventory",
+    "listed": true,
+    "feedback": "other_official_text",
+    "won_after": false,
+    "reply_sha256": "7959e9b14c628972d0053c2d96605224e27c2dc6b83b5b3982e2d6edb143f91c",
+    "available_before_counts": {
+      "go": 34,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A05-r1",
+    "decision": 3,
+    "action": "look",
+    "listed": true,
+    "feedback": "look",
+    "won_after": false,
+    "reply_sha256": "df79bf5534d7ca36c36fac3627369894537385d2ee39813fc520666f443f48fe",
+    "available_before_counts": {
+      "go": 34,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A05-r1",
+    "decision": 4,
+    "action": "look",
+    "listed": true,
+    "feedback": "look",
+    "won_after": false,
+    "reply_sha256": "df79bf5534d7ca36c36fac3627369894537385d2ee39813fc520666f443f48fe",
+    "available_before_counts": {
+      "go": 34,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A05-r1",
+    "decision": 50,
+    "action": "look",
+    "listed": true,
+    "feedback": "look",
+    "won_after": false,
+    "reply_sha256": "f0ffafaad7983dee0bd0e12715f879d88cb5aab55e8d7605525b2c022cf0678d",
+    "available_before_counts": {
+      "go": 34,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A05-r2",
+    "decision": 4,
+    "action": "look",
+    "listed": true,
+    "feedback": "look",
+    "won_after": false,
+    "reply_sha256": "df79bf5534d7ca36c36fac3627369894537385d2ee39813fc520666f443f48fe",
+    "available_before_counts": {
+      "go": 34,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A05-r2",
+    "decision": 50,
+    "action": "look",
+    "listed": true,
+    "feedback": "look",
+    "won_after": false,
+    "reply_sha256": "f0ffafaad7983dee0bd0e12715f879d88cb5aab55e8d7605525b2c022cf0678d",
+    "available_before_counts": {
+      "go": 34,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A06-r1",
+    "decision": 3,
+    "action": "go to entity#1",
+    "listed": true,
+    "feedback": "arrive",
+    "won_after": false,
+    "reply_sha256": "d0ac1318e8474b3507fbdbf4e56ae6bd92fbbf7c62759b0c4cad8ad9f392ec0b",
+    "available_before_counts": {
+      "go": 20,
+      "help": 1,
+      "inventory": 1,
+      "look": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A06-r1",
+    "decision": 4,
+    "action": "take entity#2 from entity#1",
+    "listed": true,
+    "feedback": "take",
+    "won_after": false,
+    "reply_sha256": "c764921324a352df84bc303ace41bef7324973b0822bc159dabacb461306b2f3",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 7
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A06-r1",
+    "decision": 6,
+    "action": "move entity#2 to entity#3",
+    "listed": true,
+    "feedback": "place",
+    "won_after": false,
+    "reply_sha256": "bb91ff948678c5128fe503f8765e88de39fcaeb5b2837160c7baa7338333701a",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1,
+      "use": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A06-r1",
+    "decision": 7,
+    "action": "go to entity#1",
+    "listed": true,
+    "feedback": "arrive",
+    "won_after": false,
+    "reply_sha256": "b81777299ba4fe2d5557da4ff3109aa09db6a1bb43e0dd5212ed853eb65972d3",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 1,
+      "use": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A06-r1",
+    "decision": 8,
+    "action": "take entity#4 from entity#1",
+    "listed": true,
+    "feedback": "take",
+    "won_after": false,
+    "reply_sha256": "701a0024794a8e5a30bec7b71643f28f0d5a751a9e841c324196870e7eef254c",
+    "available_before_counts": {
+      "examine": 1,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "take": 6
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A06-r1",
+    "decision": 10,
+    "action": "move entity#4 to entity#3",
+    "listed": true,
+    "feedback": "place",
+    "won_after": true,
+    "reply_sha256": "288bea71dd596136c17ea872b10bdfb54334b31ef7f73db5dedb04d2c24e9500",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1,
+      "use": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A06-r2",
+    "decision": 6,
+    "action": "move entity#2 to entity#3",
+    "listed": true,
+    "feedback": "place",
+    "won_after": false,
+    "reply_sha256": "bb91ff948678c5128fe503f8765e88de39fcaeb5b2837160c7baa7338333701a",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1,
+      "use": 1
+    },
+    "observer_only": true
+  },
+  {
+    "run": "A06-r2",
+    "decision": 10,
+    "action": "move entity#4 to entity#3",
+    "listed": true,
+    "feedback": "place",
+    "won_after": true,
+    "reply_sha256": "288bea71dd596136c17ea872b10bdfb54334b31ef7f73db5dedb04d2c24e9500",
+    "available_before_counts": {
+      "examine": 2,
+      "go": 19,
+      "help": 1,
+      "inventory": 1,
+      "look": 1,
+      "move": 1,
+      "use": 1
+    },
+    "observer_only": true
+  }
+]

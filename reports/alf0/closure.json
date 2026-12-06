@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-06T13:17:06.937098+00:00",
+  "outcomes": {
+    "won": 4,
+    "budget_exhausted": 8
+  },
+  "completed_evaluable": 12,
+  "technical_unknown": 0,
+  "not_started": 0,
+  "closure_after_independent_replay": true,
+  "private_seal_sha256": "8a73298a5ba5a4b7970c9a337b33b2f6d2d48426505dcaa100da5b4849fdb349",
+  "model_receipts": 447,
+  "owned_active_model_or_retriever_ports": [],
+  "owned_remaining_containers": [],
+  "remote_model_requests": 0,
+  "remote_api_usd": 0,
+  "optional_menu_diagnostic_calls": 0,
+  "alf1_started": false,
+  "historical_results_modified": false
+}

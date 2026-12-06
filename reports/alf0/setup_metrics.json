@@ -1,0 +1,25 @@
+{
+  "method": "Install boundaries from original host NTFS creation/last-write timestamps. Intervals overlap and include gaps; no GPU attribution for installation.",
+  "workspace_created_utc": "2026-12-06T12:49:59.349724+00:00",
+  "frozen_utc": "2026-12-06T13:03:02.921484+00:00",
+  "setup_to_freeze_span_s": 783.572,
+  "dependency_build_failed_log_span_s": 30.612,
+  "completed_image_build_log_span_s": 143.835,
+  "archive_ready_utc": "2026-12-06T12:53:00.577512+00:00",
+  "catalog_completed_utc": "2026-12-06T12:59:16.511654+00:00",
+  "docker_image_bytes": 1322010931,
+  "upstream_archive_bytes": 143407869,
+  "uncompressed_archive_member_bytes": 2118092385,
+  "unique_archive_files": 18409,
+  "placement_candidate_server_seconds": 39.545603,
+  "placement_load_seconds": 16.30667479999829,
+  "placement_http_s": 20.8337,
+  "live_smoke_http_s": 0.4147,
+  "live_smoke_load_s": 3.9071731999865733,
+  "during_setup": [
+    "The upstream dockerignore excluded the build inputs; the project-specific build context includes only the required text files.",
+    "Jericho's native dependency required make; build-essential and cmake were installed inside the new image.",
+    "The initial container temporary filesystem rejected the official native planner library mapping; the worker uses isolated executable tmpfs with nosuid,nodev, all Linux capabilities dropped and no network. All corrections preceded formal tasks."
+  ],
+  "validation_games_executed": 0
+}

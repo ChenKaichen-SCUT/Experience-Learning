@@ -1,0 +1,1 @@
+{"additional_model_generations_in_unit_tests":0,"checks":{"episode_isolation":true,"history_exact":true,"invalid_format_budget":true,"no_hidden_info":true,"no_remote_fallback":true,"one_action_only":true,"receipt_resume":true,"reset_identity":true,"win_on_last_step":true,"won_vs_done":true},"passed":true}

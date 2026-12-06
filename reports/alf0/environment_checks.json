@@ -1,0 +1,15 @@
+{
+  "real_official_win": true,
+  "winning_steps": 5,
+  "held_separate": true,
+  "smoke_game_hash": "addc9494136db57daa27dcb6f66e993d03e608dbd7f04c7f05dbd188ee6c0eeb",
+  "expert_free_replay_all_steps": true,
+  "independent_process_replay_steps": 4,
+  "identical_reset": true,
+  "bad_command_delivered": true,
+  "negative_steps": 50,
+  "negative_done": true,
+  "negative_won": false,
+  "negative_score": 0.0,
+  "private_control_sha256": "93065cf3607cf6bc1217b2c6eb30b65bdb11d0e01c65691df0adc9da9ce82712"
+}
