@@ -1,0 +1,42 @@
+dataset: ALF1 core r1-r3
+test_split: eligible valid_unseen
+stage1: import sealed ALF1 receipts
+folds: fixed external history, one extraction
+expel_commit: e41ec9a24823e7b560c561ab191441b56d9bcefc
+project_base_commit: 2c560ae5341a4cb84f9009960082388e27c89fe0
+model: Qwen3-8B-Q4_K_M
+thinking: false
+greedy: true
+seed: 42
+world_seed: 1729
+n_ctx: 40960
+max_new_tokens: -1
+temperature: 0
+top_k: 1
+top_p: 1
+min_p: 0
+repeat_penalty: 1
+output_limit: EOS or native context; actor also uses official newline stops
+long_context_fallback: null
+kv_cache: q4_0 K and V
+max_num_rules: 10
+remove_strength_threshold: 15
+success_critique_num: 8
+embedding: sentence-transformers/all-mpnet-base-v2
+embedding_revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
+backend: FAISS IndexFlatL2
+fewshot_strategy: task_similarity
+num_fewshots: 2
+buffer_retrieve_ratio: 4
+reranker: none
+max_fewshot_tokens: null
+actor_history_token_budget: null
+critique_truncation: null
+max_env_steps: 20
+attempts_per_game: 1
+arms:
+  E0: no_learning
+  E1: retrieve_only
+  E2: insights_only
+  E3: full_expel
+test_time_learning: false

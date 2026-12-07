@@ -1,0 +1,17 @@
+{
+  "sampled_utc": "2026-12-07T15:52:24.091771+00:00",
+  "arm": "E2",
+  "task_id": "U041",
+  "call": 6,
+  "request_sha256": "0975eb51da7a6ea81253ae53101706be14bb454270295622588a9ccf17dd513a",
+  "n_ctx": 40960,
+  "is_processing": true,
+  "next_token": [
+    {
+      "has_next_token": true,
+      "has_new_line": false,
+      "n_remain": -1,
+      "n_decoded": 13143
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sampled_utc": "2026-12-07T15:21:58.055642+00:00",
+  "point_sample_mib_and_percent": {
+    "total_mib": 8188,
+    "used_mib": 7865,
+    "free_mib": 85,
+    "utilization_percent": 99
+  },
+  "receipt_examples": [
+    {
+      "task": "E0/U001",
+      "median_decode_tokens_per_second": 33.09075968111538
+    },
+    {
+      "task": "E0/U130",
+      "median_decode_tokens_per_second": 39.977612536979294
+    },
+    {
+      "task": "E1/U130",
+      "median_decode_tokens_per_second": 38.009405216157376
+    },
+    {
+      "task": "E2/U001",
+      "median_decode_tokens_per_second": 38.65452852060399
+    },
+    {
+      "task": "E2/U020",
+      "median_decode_tokens_per_second": 46.46101601769796
+    },
+    {
+      "task": "E2/U030",
+      "median_decode_tokens_per_second": 8.041517624447968
+    }
+  ],
+  "scope": "Point sample during E2; elapsed time is unadjusted shared-workstation time."
+}
