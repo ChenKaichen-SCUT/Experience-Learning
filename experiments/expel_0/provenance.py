@@ -2,6 +2,7 @@
 
 import importlib.metadata as metadata
 import platform
+import struct
 import subprocess
 import sys
 import yaml
@@ -24,6 +25,33 @@ from expel_paths import (
 )
 import upstream as official
 from alf0_env import Worker
+
+
+def gguf_context():
+    from alf0_model import WEIGHTS
+
+    with WEIGHTS.open("rb") as source:
+        assert source.read(4) == b"GGUF"
+        version, _, entries = struct.unpack("<IQQ", source.read(20))
+        assert version == 3
+
+        def read_string():
+            return source.read(struct.unpack("<Q", source.read(8))[0]).decode()
+
+        for _ in range(entries):
+            key = read_string()
+            kind = struct.unpack("<I", source.read(4))[0]
+            if kind == 8:
+                read_string()
+            elif kind == 4:
+                value = struct.unpack("<I", source.read(4))[0]
+                if key == "qwen3.context_length":
+                    return value
+            else:
+                raise ValueError(
+                    f"Unexpected prefix in pinned GGUF metadata: {key}, {kind}"
+                )
+    raise ValueError("Missing qwen3.context_length")
 
 
 def grammar_smoke():
@@ -142,6 +170,14 @@ def machine_info():
             llama_cpp_commit=read(ROOT / "protocol/alf1/model.lock.json")[
                 "llama_commit"
             ],
+            context_provenance=dict(
+                gguf_qwen3_context_length=gguf_context(),
+                backend_slot=CONTEXT,
+                model_card_native=32768,
+                model_card_yarn_extended=131072,
+                yarn_enabled=False,
+                model_card="https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/7c41481f57cb95916b40956ab2f0b139b296d974/README.md",
+            ),
             embedding=dict(
                 revision=EMBED_REV,
                 max_sequence_length=encoder_max,
@@ -177,7 +213,7 @@ def machine_info():
         top_p=1,
         min_p=0,
         repeat_penalty=1,
-        output_limit="EOS or native context; actor also uses official newline stops",
+        output_limit="EOS or the full 40960-token GGUF backend slot; actor also uses official newline stops",
         long_context_fallback=None,
         kv_cache="q4_0 K and V",
         max_num_rules=10,

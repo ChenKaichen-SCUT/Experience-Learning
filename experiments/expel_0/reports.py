@@ -2,7 +2,7 @@
 
 import csv
 
-from expel_paths import ARMS, OUT, lines, read, write
+from expel_paths import ARMS, OUT, filehash, lines, read, write
 from audit import audit
 
 ARM_NAMES = {
@@ -59,6 +59,8 @@ def reports():
     e = audit()
     data = read(OUT / "dataset_summary.json")
     diag = read(OUT / "diagnostics/summary.json")
+    recount = read(OUT / "diagnostics/token_recount.json")
+    filter_check = read(OUT / "diagnostics/original_filter_comparison.json")
     rules = read(OUT / "final_rules.json")["rules"]
     md(
         OUT / "final_rules.md",
@@ -97,7 +99,7 @@ def reports():
         "每次成功均来自环境 won。测试不更新规则或索引。[方法、源码及适配](../reproduction_notes.md) · [配置](resolved_config.yaml)",
         "上游代码固定为 `e41ec9a`。本地用 90 条封存轨迹替代上游采集，使用固定历史池替代交叉验证。"
         "官方提示、规则解析更新与 ReAct 单步均直接取自该版本。采用可通过本机语法独立复核的放置命令映射，"
-        "并取消旧 GPT 的固定长度筛选。四组模型原生窗口均为 40,960。"
+        "并取消旧 GPT 的固定长度筛选。四组使用相同的 40,960 token 后端窗口。"
         "[官方源码](https://github.com/LeapLabTHU/ExpeL/tree/e41ec9a24823e7b560c561ab191441b56d9bcefc) · [放置命令复核](grammar_smoke.json)",
         "## 历史数据与经验提炼",
         f"90 条轨迹来自 30 个官方训练游戏，{data['successes']} 胜、{data['failures']} 败。"
@@ -128,7 +130,8 @@ def reports():
         "## 新任务与四组结果",
         f"筛选前有 134 个可执行的 valid_unseen 游戏。冻结后计划 {g0['scheduled']} 个，覆盖六类。"
         f"四组共执行 {sum(v['executed'] for v in groups.values())} 个游戏尝试，未完成基础设施异常共 {sum(v['exceptions'] for v in groups.values())} 个。"
-        "所有均值按游戏计算；输入与输出 token 为同题全部生成调用之和。总耗时为各题从 reset 到终局的墙钟之和，包含推理、环境和逐步写盘。"
+        "所有均值按游戏计算。输入与输出 token 为同题全部生成调用之和。通常从 reset 计时至终局，包含推理、环境和逐步写盘。"
+        "若后端因窗口耗尽结束，则用第一份原请求到容量回执的实际时间，另在轨迹中标明计时起点。"
         "[完整测试清单](test_manifest.json) · [计数、分母与时长](metrics_summary.json)",
         table(
             [
@@ -230,6 +233,41 @@ def reports():
         f"取消官方 953 token 长度筛选实际改变 {s['retrieval']['length_filter_changed']} 个查询的示例选择。"
         f"四组推理提示按旧 GPT 编码超过 15,800 的调用共 {sum(v['over_official_15800'] for v in s['inference_token_audit'].values())} 次。"
         "[完整候选、距离与原阈值对照](retrieval_trace.jsonl) · [冻结索引目录](index/)",
+        f"在四组主实验结束后，对示例发生变化的 {filter_check['reruns']} 题恢复官方长度筛选，按 E3 配置重新执行。"
+        f"其余 {filter_check['reused']} 题的有序示例逐字相同，沿用主实验原始记录。恢复筛选后完整方法完成 "
+        f"{rate(filter_check['filtered_wins'], filter_check['n'])}，相对本轮主设置有 {len(filter_check['gains'])} 题转为成功、{len(filter_check['losses'])} 题转为失败。"
+        "[逐题筛选设置对照](diagnostics/original_filter_comparison.json) · [实际复跑](diagnostics/original_filter_episodes.jsonl)",
+        f"将提炼及执行的原始请求按相同的 Qwen 聊天模板重新分词，共核对 {sum(v['calls'] for v in recount['groups'].values()):,} 份调用回执。"
+        f"完整输入长度与后端回执不符的有 {sum(len(v['mismatches']) for v in recount['groups'].values()):,} 份。"
+        "下表给出各组后端报告的生成吞吐分位数。各组先后运行，总耗时受当时 GPU 负载影响。"
+        "[独立 token 复算](diagnostics/token_recount.json)"
+        + (
+            " · [共享 GPU 实测](diagnostics/runtime_observation.json)"
+            if (OUT / "diagnostics/runtime_observation.json").exists()
+            else ""
+        ),
+        table(
+            [
+                "组",
+                "请求耗时合计 s",
+                "后端处理提示 s",
+                "后端生成 s",
+                "生成速度 P10 / P50 / P90（token/s）",
+            ],
+            [
+                [
+                    a,
+                    f"{c['model_http_seconds']:.1f}",
+                    f"{c['llama_prefill_seconds']:.1f}",
+                    f"{c['llama_decode_seconds']:.1f}",
+                    " / ".join(
+                        f"{v:.1f}" for v in c["decode_tokens_per_second_p10_p50_p90"]
+                    ),
+                ]
+                for a, group in groups.items()
+                for c in [group["recorded_cost"]]
+            ],
+        ),
         "## 解释边界与交接",
         f"结果限于当前模型、量化、单次解码及 ALF1 的 30 个来源游戏。E1/E2 可估计在本测试集加入某类上下文后的成绩差异，"
         "单条经验的因果效应仍需逐规则干预。按题型划分后样本较少，同一测试分布的布局也可能相关。"
@@ -237,11 +275,20 @@ def reports():
         "该替代规则表仅用于提炼稳定性复核。"
         "[缺陷调查与案例](EXPEL_0_FAILURE_INVESTIGATION.md) · [独立诊断](diagnostics/summary.json) · [复现命令](../run_commands.md)",
     ]
+    review = OUT / "reviewed_issues.json"
+    notes = read(review) if review.exists() else {}
+    if notes and (
+        notes["outcome_patterns"] != s["outcome_patterns_E0_E1_E2_E3"]
+        or notes["evaluation_sha256"]
+        != {a: filehash(OUT / f"eval_{name}.jsonl") for a, name in ARMS.items()}
+    ):
+        raise ValueError("Notes refer to a different set of scored episodes")
+    main.extend(notes.get("main_sections", []))
     md(OUT / "EXPEL_0_REPORT.md", main)
-    investigate(s, e, diag)
+    investigate(s, e, diag, notes)
 
 
-def investigate(s, e, diag):
+def investigate(s, e, diag, notes):
     stages = e["learning_stages"]
     parts = [
         "# ExpeL-0 真实缺陷调查",
@@ -354,9 +401,5 @@ def investigate(s, e, diag):
                 ),
             ]
         )
-    review = OUT / "reviewed_issues.json"
-    if review.exists():
-        notes = read(review)
-        if notes["outcome_patterns"] == s["outcome_patterns_E0_E1_E2_E3"]:
-            parts.extend(notes["sections"])
+    parts.extend(notes.get("sections", []))
     md(OUT / "EXPEL_0_FAILURE_INVESTIGATION.md", parts)

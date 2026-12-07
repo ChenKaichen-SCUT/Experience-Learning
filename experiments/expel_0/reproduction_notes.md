@@ -20,7 +20,9 @@
 
 ALFWorld 0.5.0 的普通放置命令为 `move OBJECT to RECEPTACLE`。在独立的 ALF0 训练 smoke 中，两次重置后执行相同取物前缀，官方 ExpeL 的 `put alarmclock 1 in/on shelf 1` 收到 `Nothing happens.`，本机等义命令得到 won。四组对已解析成 `put 编号物品 in/on 编号容器` 的命令使用相同的纯语法映射。映射不读取菜单、位置或其他状态。每步同时保存上游动作、本机动作、原始环境回包与 Agent 可见反馈。[语法实测](outputs/grammar_smoke.json)
 
-生成服务复用 ALF0 使用的 GGUF 权重、聊天模板、llama.cpp 构建和回环接口。Qwen3-8B 权重采用 Q4_K_M，原生上下文为 40,960。为在 8 GiB 显卡保留整个窗口，本次 K/V 缓存采用 q4_0。主实验每个游戏第一调用冷启动提示缓存，后续仅复用相同前缀。四组均设 temperature 0、seed 42，环境种子 1729。ALF1 采集使用 temperature 0.7、16,384 上下文、50 个决策机会及另一套动作协议，故其 27/90 仅描述经验来源。[模型运行参数](outputs/model_runtime.json) · [四组配置](outputs/resolved_config.yaml)
+生成服务复用 ALF0 使用的 GGUF 权重、聊天模板、llama.cpp 构建和回环接口。Qwen3-8B 使用 Q4_K_M 权重，K/V 缓存采用 q4_0。主实验每个游戏第一调用冷启动提示缓存，后续仅复用相同前缀。四组均设 temperature 0、seed 42，环境种子 1729。ALF1 采集使用 temperature 0.7、16,384 上下文、50 个决策机会及另一套动作协议，故其 27/90 仅描述经验来源。[模型运行参数](outputs/model_runtime.json) · [四组配置](outputs/resolved_config.yaml)
+
+固定 GGUF 文件头中的 `qwen3.context_length` 实测为 40,960，llama.cpp 的实际 slot 也是 40,960。`model_runtime.json` 的 `native_context` 字段表示这个本机 GGUF 配置。官方模型卡把 Qwen3 的原生支持长度列为 32,768，另列出启用 YaRN 后的 131,072。本实验使用模型卡所示的 40,960 大小的 llama.cpp 窗口，四组均未额外启用 YaRN。[固定版本模型卡](https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/7c41481f57cb95916b40956ab2f0b139b296d974/README.md) · [文件头与实际配置](outputs/environment_info.json)
 
 任务相似度模式在每一步使用同一个原始任务文本。一次性冻结各题的检索结果与同一查询逐步重复检索等价。分型索引的实际字节和所有候选、分数、短轨迹选择、排除理由均已保存。当前任务身份和重复身份按带后缀的任务键判断。所有独立测试使用此前未进入规则或索引的游戏；协议检查路径、文件内容、初始事实及目标、旧实验题目与基础示例的可见布局和目标。[测试清单及排除记录](outputs/test_manifest.json) · [真实 reset 记录](outputs/test_resets.json) · [检索日志](outputs/retrieval_trace.jsonl)
 
@@ -34,3 +36,7 @@ ALFWorld 0.5.0 的普通放置命令为 `move OBJECT to RECEPTACLE`。在独立�
 | `long_context_llm` | 本次只使用本地 40,960 窗口，关闭 context shift，输出由自然结束或后端真实容量决定。没有手册或提炼输出长度预算。HTTP 错误、完整原请求和实际 token 会保存在对应调用目录。 |
 
 每次规则更新写入独立 checkpoint，恢复时核对计划、输入、旧规则的组合哈希。逐题评估保存每次请求、响应及环境步骤，重启时在新环境复放已确认的模型输出，逐步对照环境回执，再继续尚未完成的调用。内部工程 smoke、主实验、同题新进程复核和换序提炼分别记账。下游可以从正式记录重算成功率和配对统计。[复现命令](run_commands.md) · [官方核心源码](https://github.com/LeapLabTHU/ExpeL/blob/e41ec9a24823e7b560c561ab191441b56d9bcefc/agent/expel.py)
+
+四组适用相同的容量处理。有后端真实容量回执时保留原请求、已生成文本、用量与终止原因，按最后一次实际环境回包计分。复核时从相同开局重放已经派发的命令，逐条核对原回包，终止处额外模型调用数为零。对这类轨迹，首个请求至容量回执的时间可恢复，重启前每一步环境处理耗时记为缺失。[容量处理实现](capacity.py)
+
+长度筛选的执行对照在四组全部封存后进行。对恢复官方 953-token 筛选会改变有序示例的每个游戏，用相同 E3 设置、同一份规则和相同初始状态重跑一次。示例顺序和内容都未变的游戏沿用已记录的 E3 输出。原始四组和这次单因素对照分别保存。[原设置下的检索选择](outputs/retrieval_trace.jsonl) · [复核实现](diagnostics.py)

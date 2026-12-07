@@ -180,6 +180,63 @@ def verify():
         assert math.isclose(
             summary["contrasts"][name]["pp"], 100 * delta / len(games), abs_tol=1e-12
         )
+    filtered = read(OUT / "diagnostics/original_filter_comparison.json")
+    assert filtered["frozen_e3_sha256"] == filehash(OUT / "eval_full_expel.jsonl")
+    changed = [tid for tid in test_ids if retrieval[tid]["length_filter_changed"]]
+    fresh = {
+        r["task_id"]: r
+        for r in lines(OUT / "diagnostics/original_filter_episodes.jsonl")
+    }
+    assert filtered["n"] == len(games) and filtered["reruns"] == len(changed)
+    assert list(fresh) == changed and filtered["reused"] == len(games) - len(changed)
+    assert [r["task_id"] for r in filtered["games"]] == test_ids
+    for tid, r, baseline in zip(test_ids, filtered["games"], wins["E3"], strict=True):
+        q = retrieval[tid]
+        assert r["primary_won"] == baseline and r["rerun"] == (tid in fresh)
+        assert (
+            r["primary_ids"] == q["selected_trajectory_ids"]
+            and r["filtered_ids"] == q["original_length_filter_selected"]
+        )
+        if tid in fresh:
+            episode = fresh[tid]
+            assert (
+                episode["freeze_id"] == freeze_id
+                and episode["arm"] == "E3"
+                and episode["used_rules"]
+            )
+            assert (
+                episode["selected_ids"] == r["filtered_ids"]
+                and sha(packed(episode["initial"])) == resets[tid]["reset_sha256"]
+            )
+            assert (
+                r["filtered_won"]
+                == episode["success"]
+                == (
+                    episode["trajectory"][-1]["environment"]
+                    if episode["trajectory"]
+                    else episode["initial"]
+                )["won"]
+            )
+            for call in episode["model_calls"]:
+                prompt = call["request"]["messages"][0]["content"]
+                assert manual in prompt and all(
+                    examples[t] in prompt for t in r["filtered_ids"]
+                )
+        else:
+            assert r["filtered_won"] == baseline
+    assert filtered["gains"] == [
+        r["task_id"]
+        for r in filtered["games"]
+        if r["filtered_won"] and not r["primary_won"]
+    ]
+    assert filtered["losses"] == [
+        r["task_id"]
+        for r in filtered["games"]
+        if r["primary_won"] and not r["filtered_won"]
+    ]
+    assert filtered["primary_wins"] == e3 and filtered["filtered_wins"] == e3 + len(
+        filtered["gains"]
+    ) - len(filtered["losses"])
     b, c = paired[False, True], paired[True, False]
     exact = min(
         1, 2 * sum(math.comb(b + c, k) for k in range(min(b, c) + 1)) / 2 ** (b + c)

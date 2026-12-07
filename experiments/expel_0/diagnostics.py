@@ -1,6 +1,6 @@
 """Post-baseline confirmations, kept outside the four main-arm result files."""
 
-from expel_paths import ARMS, OUT, WORK, jsonl, lines, packed, read, save, sha
+from expel_paths import ARMS, OUT, WORK, filehash, jsonl, lines, packed, read, save, sha
 from environment import UnseenWorker
 from evaluate import freeze
 from capacity import repeat_episode
@@ -47,6 +47,78 @@ def recount_inputs():
     save(
         OUT / "diagnostics/token_recount.json",
         dict(groups=results, distinct_inputs=len(cache), model_generations=0),
+    )
+
+
+def check_original_filter(games, resets, rules, queries, original, signature):
+    catalog = read(OUT / "retrieval_catalog.json")
+    examples = {
+        d["shortest_id"]: d["task"] + "\n" + d["shortest"] for d in catalog["docs"]
+    }
+    reruns = []
+    rows = []
+    with UnseenWorker("official-length-filter") as worker:
+        for tid, game in games.items():
+            q = queries[tid]
+            filtered = q["original_length_filter_selected"]
+            baseline = original[tid]
+            changed = filtered != baseline["selected_ids"]
+            assert changed == q["length_filter_changed"]
+            if changed:
+                query = dict(
+                    q,
+                    selected_trajectory_ids=filtered,
+                    selected_trajectory_contents=[examples[i] for i in filtered],
+                )
+                row = repeat_episode(
+                    worker,
+                    game,
+                    resets[tid],
+                    "E3",
+                    rules,
+                    query,
+                    signature,
+                    WORK / "diagnostics/original-length-filter",
+                )
+                assert (
+                    row["selected_ids"] == filtered
+                    and row["initial"] == baseline["initial"]
+                )
+                reruns.append(row)
+            else:
+                row = baseline
+            rows.append(
+                dict(
+                    task_id=tid,
+                    task_type=game["task_type"],
+                    rerun=changed,
+                    primary_won=baseline["success"],
+                    filtered_won=row["success"],
+                    primary_ids=baseline["selected_ids"],
+                    filtered_ids=filtered,
+                )
+            )
+    jsonl(OUT / "diagnostics/original_filter_episodes.jsonl", reruns)
+    save(
+        OUT / "diagnostics/original_filter_comparison.json",
+        dict(
+            reference="Frozen E3, same greedy model, manual, test order, resets and backend; only the official candidate length filter changes.",
+            maximum_gpt_fewshot_tokens=catalog["max_fewshot_tokens_auto"],
+            no_change_source="Unchanged ordered examples reuse the original E3 record.",
+            frozen_e3_sha256=filehash(OUT / "eval_full_expel.jsonl"),
+            n=len(rows),
+            reruns=len(reruns),
+            reused=len(rows) - len(reruns),
+            primary_wins=sum(r["primary_won"] for r in rows),
+            filtered_wins=sum(r["filtered_won"] for r in rows),
+            gains=[
+                r["task_id"] for r in rows if not r["primary_won"] and r["filtered_won"]
+            ],
+            losses=[
+                r["task_id"] for r in rows if r["primary_won"] and not r["filtered_won"]
+            ],
+            games=rows,
+        ),
     )
 
 
@@ -157,4 +229,5 @@ def diagnose():
             alternate_rules_evaluated_on_holdout=False,
         ),
     )
+    check_original_filter(games, resets, rules, queries, primary["E3"], signature)
     recount_inputs()
