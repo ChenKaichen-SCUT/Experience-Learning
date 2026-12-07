@@ -1,0 +1,41 @@
+{
+  "files": {
+    "test_manifest.json": "142ff00af0d7f159e8eb56e8619601d67797bb6e94fefa674f6b53d7afbc2ef7",
+    "test_resets.json": "2a2165961224f3076bdd03e55d382f26f99ff034fa7f0dbabf682d74ba493b5d",
+    "experience_pool.jsonl": "f4c83ff5a20d7d5368d160efa08b9522777f8658dd942e4b78330f9a108e62f8",
+    "learning_plan.json": "60a8c85505a8e62d89fd6a716906dd8f2031fb35b61478b09bcc53757314e7ee",
+    "final_rules.json": "020c8e67550d502709f9161f771362cbead7e93eb65f88b99992740e063744d1",
+    "learning_trace.jsonl": "63c1c87a7893f28e7a8a538fba675fb3b2bf0ee2b991b2dca4be90e3a43455d6",
+    "retrieval_catalog.json": "d35e1aa1de52ec4c72cd877704a1f038e5e3072dc110b1f1d293e2e17c2c39d1",
+    "retrieval_trace.jsonl": "6391a940a43e72976dcfbbb6c1f683c40c6383031a8665db85afdeefd192714e",
+    "model_runtime.json": "3980f1ba7e4f46bbfa405cc04d90cb0ea0e8c1c3be9185c88766304e23564e74",
+    "grammar_smoke.json": "b60eb6904bd13529592d564671ccf7d146d80529b5d5ffa1b2a9cb5abc1c1db6",
+    "index/look_at_obj.faiss.gz": "ec5fd46998fb8ae6b104a000493fcebd61dad4b116b2525d82e85742886d1303",
+    "index/pick_and_place.faiss.gz": "a486748c65774f5985679d63d9abcc5ea185f1c9774dacb2d7ab8874ce35aadd",
+    "index/pick_clean_then_place.faiss.gz": "f9768e2af74ae738a07f6721313f3c426a6c2bf2aed6e618dbf6b4de6ddb511a",
+    "index/pick_cool_then_place.faiss.gz": "9148ab4da53e7cc21a5982c6082e137d583c523820630d28c99317fcbee2d7b4",
+    "index/pick_heat_then_place.faiss.gz": "56adfde119a805d191b869330a6467a9d8693c51957e20a146a9f57b675e600c",
+    "index/pick_two_obj.faiss.gz": "8337dbae69a4c415e0ee392a67718b4de37a28abda9b00e9441c301dac5d73dd"
+  },
+  "source_files": {
+    "data.py": "8540236eb4f984bc948e50abb6d3509b4df9b5f6e4faf8147f9d3b97300c189d",
+    "learn.py": "031e36084fcbc46a6f424d986b4d842242e31dff5bf24f5b18f232beaeaef320",
+    "retrieval.py": "220354e817f5e493a161f353c852b0ba5d15ba6234ee2ab733cd78770f587ce4",
+    "upstream.py": "ec679e1c023bf6699ce6fb01ecc92f7f430b4e24cd509437c03a401246395f3b",
+    "model.py": "86b9e8ff4e95909cc9c104a1b65d764ac3cb1faf8fa857879f3e9e21b19f2bac",
+    "environment.py": "90d48163bed1ca540355a6c239def8bfc8b123ef73c28b5c31dc590ca52b8026",
+    "world_worker.py": "3b576ce576489655879b81258e30f5ae9407c8630688f8ad6f36e313543f95e1",
+    "evaluate.py": "5d85b6b3299419b572083cfe574e0c1da9cce217f58584be7a8fdff81c4b1c56",
+    "expel_paths.py": "acd11ed11afe6373892db35a3bb3d363554bb676e6f8122e2f9e92f8de18cc36"
+  },
+  "arms": {
+    "E0": "no_learning",
+    "E1": "retrieve_only",
+    "E2": "insights_only",
+    "E3": "full_expel"
+  },
+  "task_order": "official manifest order in all arms",
+  "world_seed": 1729,
+  "decoding_seed": 42,
+  "learning_seed": 42
+}

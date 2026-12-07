@@ -1,0 +1,861 @@
+{
+  "trajectories": 90,
+  "games": 30,
+  "successes": 27,
+  "failures": 63,
+  "game_outcomes": {
+    "mixed": 9,
+    "success_only": 5,
+    "failure_only": 16
+  },
+  "by_task_type": {
+    "pick_and_place": {
+      "games": 5,
+      "trajectories": 15,
+      "successes": 8
+    },
+    "pick_clean_then_place": {
+      "games": 5,
+      "trajectories": 15,
+      "successes": 1
+    },
+    "pick_heat_then_place": {
+      "games": 5,
+      "trajectories": 15,
+      "successes": 0
+    },
+    "pick_cool_then_place": {
+      "games": 5,
+      "trajectories": 15,
+      "successes": 2
+    },
+    "look_at_obj": {
+      "games": 5,
+      "trajectories": 15,
+      "successes": 5
+    },
+    "pick_two_obj": {
+      "games": 5,
+      "trajectories": 15,
+      "successes": 11
+    }
+  },
+  "missing_fields": {
+    "reward": "Only cumulative environment score is exposed.",
+    "thought": "ALF1 action-only, thinking disabled. Missing thoughts are null."
+  },
+  "unparsed_source_decisions": 98,
+  "invalid_records": [],
+  "per_trajectory": [
+    {
+      "trajectory_id": "B01-r1",
+      "game_alias": "B01",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 624,
+      "source_input_tokens": 47662,
+      "source_output_tokens": 389
+    },
+    {
+      "trajectory_id": "B01-r2",
+      "game_alias": "B01",
+      "success": false,
+      "env_steps": 28,
+      "trajectory_tokens": 1564,
+      "source_input_tokens": 64243,
+      "source_output_tokens": 479
+    },
+    {
+      "trajectory_id": "B01-r3",
+      "game_alias": "B01",
+      "success": true,
+      "env_steps": 38,
+      "trajectory_tokens": 960,
+      "source_input_tokens": 37180,
+      "source_output_tokens": 318
+    },
+    {
+      "trajectory_id": "B02-r1",
+      "game_alias": "B02",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 260,
+      "source_input_tokens": 5158,
+      "source_output_tokens": 87
+    },
+    {
+      "trajectory_id": "B02-r2",
+      "game_alias": "B02",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 260,
+      "source_input_tokens": 5158,
+      "source_output_tokens": 87
+    },
+    {
+      "trajectory_id": "B02-r3",
+      "game_alias": "B02",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 260,
+      "source_input_tokens": 5158,
+      "source_output_tokens": 87
+    },
+    {
+      "trajectory_id": "B03-r1",
+      "game_alias": "B03",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1203,
+      "source_input_tokens": 58978,
+      "source_output_tokens": 552
+    },
+    {
+      "trajectory_id": "B03-r2",
+      "game_alias": "B03",
+      "success": false,
+      "env_steps": 28,
+      "trajectory_tokens": 1429,
+      "source_input_tokens": 59751,
+      "source_output_tokens": 484
+    },
+    {
+      "trajectory_id": "B03-r3",
+      "game_alias": "B03",
+      "success": true,
+      "env_steps": 13,
+      "trajectory_tokens": 377,
+      "source_input_tokens": 7785,
+      "source_output_tokens": 122
+    },
+    {
+      "trajectory_id": "B04-r1",
+      "game_alias": "B04",
+      "success": true,
+      "env_steps": 18,
+      "trajectory_tokens": 432,
+      "source_input_tokens": 15071,
+      "source_output_tokens": 138
+    },
+    {
+      "trajectory_id": "B04-r2",
+      "game_alias": "B04",
+      "success": true,
+      "env_steps": 18,
+      "trajectory_tokens": 432,
+      "source_input_tokens": 15071,
+      "source_output_tokens": 138
+    },
+    {
+      "trajectory_id": "B04-r3",
+      "game_alias": "B04",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1359,
+      "source_input_tokens": 72967,
+      "source_output_tokens": 401
+    },
+    {
+      "trajectory_id": "B05-r1",
+      "game_alias": "B05",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1164,
+      "source_input_tokens": 57252,
+      "source_output_tokens": 411
+    },
+    {
+      "trajectory_id": "B05-r2",
+      "game_alias": "B05",
+      "success": true,
+      "env_steps": 22,
+      "trajectory_tokens": 579,
+      "source_input_tokens": 15931,
+      "source_output_tokens": 189
+    },
+    {
+      "trajectory_id": "B05-r3",
+      "game_alias": "B05",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1038,
+      "source_input_tokens": 55549,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B06-r1",
+      "game_alias": "B06",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 396,
+      "source_input_tokens": 39053,
+      "source_output_tokens": 296
+    },
+    {
+      "trajectory_id": "B06-r2",
+      "game_alias": "B06",
+      "success": true,
+      "env_steps": 15,
+      "trajectory_tokens": 284,
+      "source_input_tokens": 8167,
+      "source_output_tokens": 131
+    },
+    {
+      "trajectory_id": "B06-r3",
+      "game_alias": "B06",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 808,
+      "source_input_tokens": 50418,
+      "source_output_tokens": 358
+    },
+    {
+      "trajectory_id": "B07-r1",
+      "game_alias": "B07",
+      "success": true,
+      "env_steps": 48,
+      "trajectory_tokens": 1057,
+      "source_input_tokens": 53016,
+      "source_output_tokens": 374
+    },
+    {
+      "trajectory_id": "B07-r2",
+      "game_alias": "B07",
+      "success": true,
+      "env_steps": 43,
+      "trajectory_tokens": 1006,
+      "source_input_tokens": 44801,
+      "source_output_tokens": 333
+    },
+    {
+      "trajectory_id": "B07-r3",
+      "game_alias": "B07",
+      "success": true,
+      "env_steps": 45,
+      "trajectory_tokens": 1026,
+      "source_input_tokens": 47861,
+      "source_output_tokens": 349
+    },
+    {
+      "trajectory_id": "B08-r1",
+      "game_alias": "B08",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 245,
+      "source_input_tokens": 5259,
+      "source_output_tokens": 83
+    },
+    {
+      "trajectory_id": "B08-r2",
+      "game_alias": "B08",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1021,
+      "source_input_tokens": 57546,
+      "source_output_tokens": 288
+    },
+    {
+      "trajectory_id": "B08-r3",
+      "game_alias": "B08",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 676,
+      "source_input_tokens": 48837,
+      "source_output_tokens": 329
+    },
+    {
+      "trajectory_id": "B09-r1",
+      "game_alias": "B09",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 641,
+      "source_input_tokens": 47549,
+      "source_output_tokens": 489
+    },
+    {
+      "trajectory_id": "B09-r2",
+      "game_alias": "B09",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 639,
+      "source_input_tokens": 47449,
+      "source_output_tokens": 487
+    },
+    {
+      "trajectory_id": "B09-r3",
+      "game_alias": "B09",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 417,
+      "source_input_tokens": 42051,
+      "source_output_tokens": 317
+    },
+    {
+      "trajectory_id": "B10-r1",
+      "game_alias": "B10",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 748,
+      "source_input_tokens": 47427,
+      "source_output_tokens": 379
+    },
+    {
+      "trajectory_id": "B10-r2",
+      "game_alias": "B10",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 748,
+      "source_input_tokens": 47427,
+      "source_output_tokens": 379
+    },
+    {
+      "trajectory_id": "B10-r3",
+      "game_alias": "B10",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 553,
+      "source_input_tokens": 42732,
+      "source_output_tokens": 407
+    },
+    {
+      "trajectory_id": "B11-r1",
+      "game_alias": "B11",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1038,
+      "source_input_tokens": 60749,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B11-r2",
+      "game_alias": "B11",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1038,
+      "source_input_tokens": 60749,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B11-r3",
+      "game_alias": "B11",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1038,
+      "source_input_tokens": 60749,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B12-r1",
+      "game_alias": "B12",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1038,
+      "source_input_tokens": 58299,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B12-r2",
+      "game_alias": "B12",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 2042,
+      "source_input_tokens": 77350,
+      "source_output_tokens": 483
+    },
+    {
+      "trajectory_id": "B12-r3",
+      "game_alias": "B12",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 935,
+      "source_input_tokens": 55582,
+      "source_output_tokens": 370
+    },
+    {
+      "trajectory_id": "B13-r1",
+      "game_alias": "B13",
+      "success": true,
+      "env_steps": 15,
+      "trajectory_tokens": 349,
+      "source_input_tokens": 12052,
+      "source_output_tokens": 122
+    },
+    {
+      "trajectory_id": "B13-r2",
+      "game_alias": "B13",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 771,
+      "source_input_tokens": 64902,
+      "source_output_tokens": 386
+    },
+    {
+      "trajectory_id": "B13-r3",
+      "game_alias": "B13",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 771,
+      "source_input_tokens": 64902,
+      "source_output_tokens": 386
+    },
+    {
+      "trajectory_id": "B14-r1",
+      "game_alias": "B14",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1038,
+      "source_input_tokens": 60749,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B14-r2",
+      "game_alias": "B14",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1038,
+      "source_input_tokens": 60749,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B14-r3",
+      "game_alias": "B14",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1038,
+      "source_input_tokens": 60749,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B15-r1",
+      "game_alias": "B15",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1461,
+      "source_input_tokens": 68205,
+      "source_output_tokens": 423
+    },
+    {
+      "trajectory_id": "B15-r2",
+      "game_alias": "B15",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1252,
+      "source_input_tokens": 62472,
+      "source_output_tokens": 387
+    },
+    {
+      "trajectory_id": "B15-r3",
+      "game_alias": "B15",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1533,
+      "source_input_tokens": 74075,
+      "source_output_tokens": 499
+    },
+    {
+      "trajectory_id": "B16-r1",
+      "game_alias": "B16",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 866,
+      "source_input_tokens": 58866,
+      "source_output_tokens": 567
+    },
+    {
+      "trajectory_id": "B16-r2",
+      "game_alias": "B16",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1038,
+      "source_input_tokens": 60799,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B16-r3",
+      "game_alias": "B16",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1038,
+      "source_input_tokens": 60799,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B17-r1",
+      "game_alias": "B17",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1128,
+      "source_input_tokens": 62240,
+      "source_output_tokens": 502
+    },
+    {
+      "trajectory_id": "B17-r2",
+      "game_alias": "B17",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1117,
+      "source_input_tokens": 61314,
+      "source_output_tokens": 429
+    },
+    {
+      "trajectory_id": "B17-r3",
+      "game_alias": "B17",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1053,
+      "source_input_tokens": 63454,
+      "source_output_tokens": 514
+    },
+    {
+      "trajectory_id": "B18-r1",
+      "game_alias": "B18",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1197,
+      "source_input_tokens": 62021,
+      "source_output_tokens": 491
+    },
+    {
+      "trajectory_id": "B18-r2",
+      "game_alias": "B18",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 863,
+      "source_input_tokens": 56006,
+      "source_output_tokens": 615
+    },
+    {
+      "trajectory_id": "B18-r3",
+      "game_alias": "B18",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1238,
+      "source_input_tokens": 61691,
+      "source_output_tokens": 508
+    },
+    {
+      "trajectory_id": "B19-r1",
+      "game_alias": "B19",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1004,
+      "source_input_tokens": 61700,
+      "source_output_tokens": 360
+    },
+    {
+      "trajectory_id": "B19-r2",
+      "game_alias": "B19",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 677,
+      "source_input_tokens": 57335,
+      "source_output_tokens": 373
+    },
+    {
+      "trajectory_id": "B19-r3",
+      "game_alias": "B19",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 987,
+      "source_input_tokens": 61499,
+      "source_output_tokens": 356
+    },
+    {
+      "trajectory_id": "B20-r1",
+      "game_alias": "B20",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1101,
+      "source_input_tokens": 63108,
+      "source_output_tokens": 455
+    },
+    {
+      "trajectory_id": "B20-r2",
+      "game_alias": "B20",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1101,
+      "source_input_tokens": 63108,
+      "source_output_tokens": 455
+    },
+    {
+      "trajectory_id": "B20-r3",
+      "game_alias": "B20",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1101,
+      "source_input_tokens": 63108,
+      "source_output_tokens": 455
+    },
+    {
+      "trajectory_id": "B21-r1",
+      "game_alias": "B21",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 872,
+      "source_input_tokens": 56832,
+      "source_output_tokens": 461
+    },
+    {
+      "trajectory_id": "B21-r2",
+      "game_alias": "B21",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 884,
+      "source_input_tokens": 56895,
+      "source_output_tokens": 473
+    },
+    {
+      "trajectory_id": "B21-r3",
+      "game_alias": "B21",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 872,
+      "source_input_tokens": 56837,
+      "source_output_tokens": 461
+    },
+    {
+      "trajectory_id": "B22-r1",
+      "game_alias": "B22",
+      "success": true,
+      "env_steps": 30,
+      "trajectory_tokens": 749,
+      "source_input_tokens": 25385,
+      "source_output_tokens": 230
+    },
+    {
+      "trajectory_id": "B22-r2",
+      "game_alias": "B22",
+      "success": true,
+      "env_steps": 37,
+      "trajectory_tokens": 932,
+      "source_input_tokens": 35425,
+      "source_output_tokens": 292
+    },
+    {
+      "trajectory_id": "B22-r3",
+      "game_alias": "B22",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1277,
+      "source_input_tokens": 64622,
+      "source_output_tokens": 381
+    },
+    {
+      "trajectory_id": "B23-r1",
+      "game_alias": "B23",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 814,
+      "source_input_tokens": 57593,
+      "source_output_tokens": 600
+    },
+    {
+      "trajectory_id": "B23-r2",
+      "game_alias": "B23",
+      "success": false,
+      "env_steps": 9,
+      "trajectory_tokens": 1492,
+      "source_input_tokens": 64314,
+      "source_output_tokens": 240
+    },
+    {
+      "trajectory_id": "B23-r3",
+      "game_alias": "B23",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 693,
+      "source_input_tokens": 55161,
+      "source_output_tokens": 481
+    },
+    {
+      "trajectory_id": "B24-r1",
+      "game_alias": "B24",
+      "success": false,
+      "env_steps": 49,
+      "trajectory_tokens": 1344,
+      "source_input_tokens": 68416,
+      "source_output_tokens": 401
+    },
+    {
+      "trajectory_id": "B24-r2",
+      "game_alias": "B24",
+      "success": false,
+      "env_steps": 49,
+      "trajectory_tokens": 1344,
+      "source_input_tokens": 68416,
+      "source_output_tokens": 401
+    },
+    {
+      "trajectory_id": "B24-r3",
+      "game_alias": "B24",
+      "success": false,
+      "env_steps": 49,
+      "trajectory_tokens": 1344,
+      "source_input_tokens": 68416,
+      "source_output_tokens": 401
+    },
+    {
+      "trajectory_id": "B25-r1",
+      "game_alias": "B25",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1381,
+      "source_input_tokens": 70239,
+      "source_output_tokens": 518
+    },
+    {
+      "trajectory_id": "B25-r2",
+      "game_alias": "B25",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1365,
+      "source_input_tokens": 70695,
+      "source_output_tokens": 505
+    },
+    {
+      "trajectory_id": "B25-r3",
+      "game_alias": "B25",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1365,
+      "source_input_tokens": 70695,
+      "source_output_tokens": 505
+    },
+    {
+      "trajectory_id": "B26-r1",
+      "game_alias": "B26",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 305,
+      "source_input_tokens": 5340,
+      "source_output_tokens": 84
+    },
+    {
+      "trajectory_id": "B26-r2",
+      "game_alias": "B26",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 305,
+      "source_input_tokens": 5340,
+      "source_output_tokens": 84
+    },
+    {
+      "trajectory_id": "B26-r3",
+      "game_alias": "B26",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 305,
+      "source_input_tokens": 5340,
+      "source_output_tokens": 84
+    },
+    {
+      "trajectory_id": "B27-r1",
+      "game_alias": "B27",
+      "success": false,
+      "env_steps": 50,
+      "trajectory_tokens": 1050,
+      "source_input_tokens": 53725,
+      "source_output_tokens": 200
+    },
+    {
+      "trajectory_id": "B27-r2",
+      "game_alias": "B27",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 364,
+      "source_input_tokens": 5051,
+      "source_output_tokens": 88
+    },
+    {
+      "trajectory_id": "B27-r3",
+      "game_alias": "B27",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 364,
+      "source_input_tokens": 5051,
+      "source_output_tokens": 88
+    },
+    {
+      "trajectory_id": "B28-r1",
+      "game_alias": "B28",
+      "success": true,
+      "env_steps": 38,
+      "trajectory_tokens": 955,
+      "source_input_tokens": 37476,
+      "source_output_tokens": 330
+    },
+    {
+      "trajectory_id": "B28-r2",
+      "game_alias": "B28",
+      "success": true,
+      "env_steps": 39,
+      "trajectory_tokens": 968,
+      "source_input_tokens": 39100,
+      "source_output_tokens": 341
+    },
+    {
+      "trajectory_id": "B28-r3",
+      "game_alias": "B28",
+      "success": true,
+      "env_steps": 12,
+      "trajectory_tokens": 421,
+      "source_input_tokens": 6986,
+      "source_output_tokens": 103
+    },
+    {
+      "trajectory_id": "B29-r1",
+      "game_alias": "B29",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 320,
+      "source_input_tokens": 5326,
+      "source_output_tokens": 90
+    },
+    {
+      "trajectory_id": "B29-r2",
+      "game_alias": "B29",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 320,
+      "source_input_tokens": 5326,
+      "source_output_tokens": 90
+    },
+    {
+      "trajectory_id": "B29-r3",
+      "game_alias": "B29",
+      "success": true,
+      "env_steps": 10,
+      "trajectory_tokens": 320,
+      "source_input_tokens": 5326,
+      "source_output_tokens": 90
+    },
+    {
+      "trajectory_id": "B30-r1",
+      "game_alias": "B30",
+      "success": false,
+      "env_steps": 46,
+      "trajectory_tokens": 1218,
+      "source_input_tokens": 62109,
+      "source_output_tokens": 398
+    },
+    {
+      "trajectory_id": "B30-r2",
+      "game_alias": "B30",
+      "success": false,
+      "env_steps": 49,
+      "trajectory_tokens": 1179,
+      "source_input_tokens": 62059,
+      "source_output_tokens": 390
+    },
+    {
+      "trajectory_id": "B30-r3",
+      "game_alias": "B30",
+      "success": false,
+      "env_steps": 45,
+      "trajectory_tokens": 1295,
+      "source_input_tokens": 62250,
+      "source_output_tokens": 531
+    }
+  ]
+}

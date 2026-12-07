@@ -1,0 +1,12 @@
+{
+  "verified_source_trajectories": 90,
+  "replayed_rule_updates": 20,
+  "identical_official_resets": 134,
+  "test_instances": 134,
+  "successful_candidate_ids": 39,
+  "checked_arm_switches": 4,
+  "thought_then_action": true,
+  "put_mapping_verified_on_alf0": true,
+  "initial_model_state": "no learned rules",
+  "test_time_updates": false
+}

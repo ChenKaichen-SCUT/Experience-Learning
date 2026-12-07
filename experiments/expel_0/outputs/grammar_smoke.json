@@ -1,0 +1,66 @@
+{
+  "source": "ALF0 training smoke, outside both experiment sets",
+  "prefix": [
+    "look",
+    "go to sidetable 1",
+    "take alarmclock 1 from sidetable 1",
+    "go to shelf 1"
+  ],
+  "results": [
+    {
+      "command": "put alarmclock 1 in/on shelf 1",
+      "result": {
+        "observation": "Nothing happens.",
+        "admissible": [
+          "examine alarmclock 1",
+          "examine cabinet 3",
+          "examine shelf 1",
+          "go to bed 1",
+          "go to cabinet 1",
+          "go to cabinet 2",
+          "go to cabinet 4",
+          "go to desk 1",
+          "go to drawer 1",
+          "go to drawer 2",
+          "go to garbagecan 1",
+          "go to sidetable 1",
+          "help",
+          "inventory",
+          "look",
+          "move alarmclock 1 to shelf 1",
+          "open cabinet 3"
+        ],
+        "won": false,
+        "score": 0.0,
+        "done": false
+      }
+    },
+    {
+      "command": "move alarmclock 1 to shelf 1",
+      "result": {
+        "observation": "You move the alarmclock 1 to the shelf 1.",
+        "admissible": [
+          "examine cabinet 3",
+          "examine shelf 1",
+          "go to bed 1",
+          "go to cabinet 1",
+          "go to cabinet 2",
+          "go to cabinet 4",
+          "go to desk 1",
+          "go to drawer 1",
+          "go to drawer 2",
+          "go to garbagecan 1",
+          "go to sidetable 1",
+          "help",
+          "inventory",
+          "look",
+          "open cabinet 3",
+          "take alarmclock 1 from shelf 1"
+        ],
+        "won": true,
+        "score": 1.0,
+        "done": true
+      }
+    }
+  ]
+}

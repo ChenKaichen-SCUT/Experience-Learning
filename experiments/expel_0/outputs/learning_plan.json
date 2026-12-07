@@ -1,0 +1,637 @@
+{
+  "seed": 42,
+  "calls": [
+    {
+      "stage": "compare",
+      "game_alias": "B01",
+      "trajectory_ids": [
+        "B01-r3",
+        "B01-r1"
+      ],
+      "call_id": "L001"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B01",
+      "trajectory_ids": [
+        "B01-r3",
+        "B01-r2"
+      ],
+      "call_id": "L002"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B03",
+      "trajectory_ids": [
+        "B03-r3",
+        "B03-r1"
+      ],
+      "call_id": "L003"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B03",
+      "trajectory_ids": [
+        "B03-r3",
+        "B03-r2"
+      ],
+      "call_id": "L004"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B04",
+      "trajectory_ids": [
+        "B04-r1",
+        "B04-r3"
+      ],
+      "call_id": "L005"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B04",
+      "trajectory_ids": [
+        "B04-r2",
+        "B04-r3"
+      ],
+      "call_id": "L006"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B05",
+      "trajectory_ids": [
+        "B05-r2",
+        "B05-r1"
+      ],
+      "call_id": "L007"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B05",
+      "trajectory_ids": [
+        "B05-r2",
+        "B05-r3"
+      ],
+      "call_id": "L008"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B06",
+      "trajectory_ids": [
+        "B06-r2",
+        "B06-r1"
+      ],
+      "call_id": "L009"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B06",
+      "trajectory_ids": [
+        "B06-r2",
+        "B06-r3"
+      ],
+      "call_id": "L010"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B08",
+      "trajectory_ids": [
+        "B08-r1",
+        "B08-r2"
+      ],
+      "call_id": "L011"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B08",
+      "trajectory_ids": [
+        "B08-r1",
+        "B08-r3"
+      ],
+      "call_id": "L012"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B13",
+      "trajectory_ids": [
+        "B13-r1",
+        "B13-r2"
+      ],
+      "call_id": "L013"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B13",
+      "trajectory_ids": [
+        "B13-r1",
+        "B13-r3"
+      ],
+      "call_id": "L014"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B22",
+      "trajectory_ids": [
+        "B22-r1",
+        "B22-r3"
+      ],
+      "call_id": "L015"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B22",
+      "trajectory_ids": [
+        "B22-r2",
+        "B22-r3"
+      ],
+      "call_id": "L016"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B27",
+      "trajectory_ids": [
+        "B27-r2",
+        "B27-r1"
+      ],
+      "call_id": "L017"
+    },
+    {
+      "stage": "compare",
+      "game_alias": "B27",
+      "trajectory_ids": [
+        "B27-r3",
+        "B27-r1"
+      ],
+      "call_id": "L018"
+    },
+    {
+      "stage": "success",
+      "trajectory_ids": [
+        "B06-r2",
+        "B04-r1",
+        "B28-r1",
+        "B22-r1",
+        "B03-r3",
+        "B29-r1",
+        "B26-r1"
+      ],
+      "call_id": "L019"
+    },
+    {
+      "stage": "success",
+      "trajectory_ids": [
+        "B27-r2",
+        "B07-r1",
+        "B02-r1",
+        "B01-r3",
+        "B05-r2",
+        "B08-r1",
+        "B13-r1"
+      ],
+      "call_id": "L020"
+    }
+  ],
+  "trajectory_participation": {
+    "B01-r1": {
+      "learning_calls": [
+        "L001"
+      ],
+      "retrieval_candidate": false
+    },
+    "B01-r2": {
+      "learning_calls": [
+        "L002"
+      ],
+      "retrieval_candidate": false
+    },
+    "B01-r3": {
+      "learning_calls": [
+        "L001",
+        "L002",
+        "L020"
+      ],
+      "retrieval_candidate": true
+    },
+    "B02-r1": {
+      "learning_calls": [
+        "L020"
+      ],
+      "retrieval_candidate": true
+    },
+    "B02-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": true
+    },
+    "B02-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": true
+    },
+    "B03-r1": {
+      "learning_calls": [
+        "L003"
+      ],
+      "retrieval_candidate": false
+    },
+    "B03-r2": {
+      "learning_calls": [
+        "L004"
+      ],
+      "retrieval_candidate": false
+    },
+    "B03-r3": {
+      "learning_calls": [
+        "L003",
+        "L004",
+        "L019"
+      ],
+      "retrieval_candidate": true
+    },
+    "B04-r1": {
+      "learning_calls": [
+        "L005",
+        "L019"
+      ],
+      "retrieval_candidate": true
+    },
+    "B04-r2": {
+      "learning_calls": [
+        "L006"
+      ],
+      "retrieval_candidate": true
+    },
+    "B04-r3": {
+      "learning_calls": [
+        "L005",
+        "L006"
+      ],
+      "retrieval_candidate": false
+    },
+    "B05-r1": {
+      "learning_calls": [
+        "L007"
+      ],
+      "retrieval_candidate": false
+    },
+    "B05-r2": {
+      "learning_calls": [
+        "L007",
+        "L008",
+        "L020"
+      ],
+      "retrieval_candidate": true
+    },
+    "B05-r3": {
+      "learning_calls": [
+        "L008"
+      ],
+      "retrieval_candidate": false
+    },
+    "B06-r1": {
+      "learning_calls": [
+        "L009"
+      ],
+      "retrieval_candidate": false
+    },
+    "B06-r2": {
+      "learning_calls": [
+        "L009",
+        "L010",
+        "L019"
+      ],
+      "retrieval_candidate": true
+    },
+    "B06-r3": {
+      "learning_calls": [
+        "L010"
+      ],
+      "retrieval_candidate": false
+    },
+    "B07-r1": {
+      "learning_calls": [
+        "L020"
+      ],
+      "retrieval_candidate": true
+    },
+    "B07-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": true
+    },
+    "B07-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": true
+    },
+    "B08-r1": {
+      "learning_calls": [
+        "L011",
+        "L012",
+        "L020"
+      ],
+      "retrieval_candidate": true
+    },
+    "B08-r2": {
+      "learning_calls": [
+        "L011"
+      ],
+      "retrieval_candidate": false
+    },
+    "B08-r3": {
+      "learning_calls": [
+        "L012"
+      ],
+      "retrieval_candidate": false
+    },
+    "B09-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B09-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B09-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B10-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B10-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B10-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B11-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B11-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B11-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B12-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B12-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B12-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B13-r1": {
+      "learning_calls": [
+        "L013",
+        "L014",
+        "L020"
+      ],
+      "retrieval_candidate": true
+    },
+    "B13-r2": {
+      "learning_calls": [
+        "L013"
+      ],
+      "retrieval_candidate": false
+    },
+    "B13-r3": {
+      "learning_calls": [
+        "L014"
+      ],
+      "retrieval_candidate": false
+    },
+    "B14-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B14-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B14-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B15-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B15-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B15-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B16-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B16-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B16-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B17-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B17-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B17-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B18-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B18-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B18-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B19-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B19-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B19-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B20-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B20-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B20-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B21-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B21-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B21-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B22-r1": {
+      "learning_calls": [
+        "L015",
+        "L019"
+      ],
+      "retrieval_candidate": true
+    },
+    "B22-r2": {
+      "learning_calls": [
+        "L016"
+      ],
+      "retrieval_candidate": true
+    },
+    "B22-r3": {
+      "learning_calls": [
+        "L015",
+        "L016"
+      ],
+      "retrieval_candidate": false
+    },
+    "B23-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B23-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B23-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B24-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B24-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B24-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B25-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B25-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B25-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B26-r1": {
+      "learning_calls": [
+        "L019"
+      ],
+      "retrieval_candidate": true
+    },
+    "B26-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": true
+    },
+    "B26-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": true
+    },
+    "B27-r1": {
+      "learning_calls": [
+        "L017",
+        "L018"
+      ],
+      "retrieval_candidate": false
+    },
+    "B27-r2": {
+      "learning_calls": [
+        "L017",
+        "L020"
+      ],
+      "retrieval_candidate": true
+    },
+    "B27-r3": {
+      "learning_calls": [
+        "L018"
+      ],
+      "retrieval_candidate": true
+    },
+    "B28-r1": {
+      "learning_calls": [
+        "L019"
+      ],
+      "retrieval_candidate": true
+    },
+    "B28-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": true
+    },
+    "B28-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": true
+    },
+    "B29-r1": {
+      "learning_calls": [
+        "L019"
+      ],
+      "retrieval_candidate": true
+    },
+    "B29-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": true
+    },
+    "B29-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": true
+    },
+    "B30-r1": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B30-r2": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    },
+    "B30-r3": {
+      "learning_calls": [],
+      "retrieval_candidate": false
+    }
+  }
+}
