@@ -1,0 +1,16 @@
+{
+  "checked_fields_and_source_bindings": 20316,
+  "coverage": {
+    "records": 1967,
+    "parsed_goal": 1967,
+    "holding_known": 1119,
+    "location_known": 1967,
+    "targets_known": 692,
+    "placements_known": 307,
+    "treatments_known": 11,
+    "lamps_known": 30
+  },
+  "errors": [],
+  "missing_detectable": [],
+  "scope": "separate receipt/metadata logic after sealing; missing and unconfirmed are distinct, not a full hidden-state estimate"
+}

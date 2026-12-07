@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-07T03:25:10.137774+00:00",
+  "legacy_verification": true,
+  "tests": {
+    "test_alf3_state.py": 8,
+    "test_alf3_public.py": 8,
+    "test_alf3_analysis.py": 4,
+    "test_alf1.py": 16,
+    "test_alf2*.py": 14,
+    "test_recovery_alf2r.py": 8
+  },
+  "private_fixture_roundtrip": "5a4471d05d41ccf8de57dace1df4218c623740c4cee677b07d2ec93bfe5fbac8",
+  "preflight_test_amendment": "One test inspected the wrapper instead of the endpoint helper. Replaced with actual local URL, foreign host rejection and redirect behavior checks. No actor, state renderer, endpoint or sampling settings changed.",
+  "private_scan": {
+    "game_paths": 85,
+    "full_task_sentences": 78,
+    "distinct_private_observations": 843,
+    "private_T_checked": true
+  },
+  "chronological_freeze_probe_reset_holdout_seal_replay": true,
+  "offline_rebuilt_wires": 3826,
+  "asserted_full_official_transitions": {
+    "probe": {
+      "decisions": 16,
+      "steps": 16,
+      "replayed_prefix_steps": 156,
+      "state_blocks": 8
+    },
+    "formal": {
+      "decisions": 3810,
+      "steps": 3788,
+      "replayed_prefix_steps": 0,
+      "state_blocks": 1967
+    }
+  },
+  "source_assertions": 75,
+  "online_factual_checks": 20316,
+  "online_flagged_snapshots": 0,
+  "no_shared_processes": true,
+  "individually_attested_processes": 113,
+  "max_simultaneous_generators": 1,
+  "archived_T_hash_matches": true
+}

@@ -1,0 +1,84 @@
+{
+  "utc": "2026-12-07T02:35:00.527679+00:00",
+  "arms": [
+    "O",
+    "T",
+    "S",
+    "ST"
+  ],
+  "prefixes": [
+    {
+      "probe": "P01",
+      "source": "C10-T",
+      "case": "C10",
+      "decision": 9,
+      "prior_steps": 8,
+      "remaining_decisions": 42,
+      "remaining_steps": 42,
+      "reset_sha256": "ba22c7e0db0fe4d0a121b89031defeec710d18532739576b29bb20d3af768d95",
+      "ordinary_sha256": "5e2320ba6d03804d28ba6dd4820ab64b19b042af3467d8042bd059df81eaeaa0",
+      "before_sha256": "0368d3dd7f0e09ff911d40fbf255a5f3ac6054c2507e7f96082e7e78254eebef",
+      "state_sha256": "82f4812f38b2422c0992462a7db9a74af5c52c1c50d40d33f7b542ec4078d077",
+      "last_source": "233ab3677e4dfc2a48e10329d2ce1c28b55953560bbe1a75ea01add83d5b0995",
+      "seed": {
+        "raw": 4071705141,
+        "actual": 1924221494
+      }
+    },
+    {
+      "probe": "P02",
+      "source": "C11-T",
+      "case": "C11",
+      "decision": 12,
+      "prior_steps": 11,
+      "remaining_decisions": 39,
+      "remaining_steps": 39,
+      "reset_sha256": "8bf91efd80460deb770319f4cdd26890f003a764169966bebcde3b049aeba8fb",
+      "ordinary_sha256": "f00c74fb92919b83962d608de0a7136ce2e98f2b7ae2c77ab7b7193ea87dd93d",
+      "before_sha256": "798e73795110f013e965fe33abf25ae620cbe4915bacb92b7c5e763dbeeece0c",
+      "state_sha256": "e6553690a0b289e72dda4215cb6683190baf6402da7eca5bf4a914bb9dc2c24d",
+      "last_source": "3cda06f7c5de12f509c38da5b6f70ec2a3ed32b3375a62e9c6022fd3927d3be3",
+      "seed": {
+        "raw": 4215795063,
+        "actual": 2068311416
+      }
+    },
+    {
+      "probe": "P03",
+      "source": "C24-T",
+      "case": "C24",
+      "decision": 18,
+      "prior_steps": 17,
+      "remaining_decisions": 33,
+      "remaining_steps": 33,
+      "reset_sha256": "cafe0b6d55644a822b4ed719321fc39da4e131f9c1ed2e2b1d9425d8b622b94c",
+      "ordinary_sha256": "68af48d46c4e61144654eed5debe89702bbadce551eaa21d3561d17247aff480",
+      "before_sha256": "85d25c013af071a299855e709839537e9703e1cf9b084baccec81c0d16891f85",
+      "state_sha256": "decefb45d581b2bff958f499839793f044db91051db6f22d5bb6e1aced9954c9",
+      "last_source": "1848eddaccd29ab6dfac1b19ad162d32abcda7df61bfc7368a17c5184652feac",
+      "seed": {
+        "raw": 402209247,
+        "actual": 402209247
+      }
+    },
+    {
+      "probe": "P04",
+      "source": "C08-T",
+      "case": "C08",
+      "decision": 4,
+      "prior_steps": 3,
+      "remaining_decisions": 47,
+      "remaining_steps": 47,
+      "reset_sha256": "49e79f141731f0e16f8189e9badbe9383077cfcc4a21f96e57c82ce2fe5d6611",
+      "ordinary_sha256": "449eae7358998fe526ce9ef370f9ba19ffb7a3f8a520cbe36ae1498433757a74",
+      "before_sha256": "ac4584f35a05b30d25d41921c803623c3a75f10ad1e2610bb3dad720f5337175",
+      "state_sha256": "271920df0e90f2b8aed9e71fb96f35f2544442d5545f775943b8da4987da589d",
+      "last_source": "28ad0c0f64ecae706b90ab6aa2ecbfd68799ea81cf924606593849f59b067f2a",
+      "seed": {
+        "raw": 1304515815,
+        "actual": 1304515815
+      }
+    }
+  ],
+  "gate": "Only authenticity and engineering; local choices cannot gate the holdout."
+}

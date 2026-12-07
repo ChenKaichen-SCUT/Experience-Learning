@@ -1,0 +1,88 @@
+{
+  "scope": "actor prefixes in archived natural and formal receipts; unconfirmed means no recorded fact",
+  "counts": {
+    "prefixes": 6791,
+    "goal_known": 6791,
+    "target_instance_unconfirmed": 4485,
+    "location_known": 6791,
+    "holding_unconfirmed": 2118,
+    "treatment_unconfirmed": 6665,
+    "placement_unconfirmed": 5658,
+    "lamp_unconfirmed": 6738,
+    "holding_known": 4673,
+    "placement_known": 1133,
+    "target_instance_known": 2306,
+    "lamp_known": 53,
+    "treatment_known": 126
+  },
+  "feedback": {
+    "reset": 162,
+    "observation": 1946,
+    "inventory": 133,
+    "arrival": 1328,
+    "refused": 2836,
+    "pickup": 144,
+    "placed": 72,
+    "format": 149,
+    "unparsed": 10,
+    "toggle": 2,
+    "treatment": 9
+  },
+  "longest_by_bytes": {
+    "run": "C22-G",
+    "bytes": 762,
+    "local_tokens": 206
+  },
+  "max_byte_bound": 12010,
+  "exact_capacity_checks": [
+    {
+      "run": "B12-r2",
+      "prefix": 49,
+      "byte_bound": 12010,
+      "actual_input": 3360
+    },
+    {
+      "run": "B12-r2",
+      "prefix": 48,
+      "byte_bound": 11833,
+      "actual_input": 3305
+    },
+    {
+      "run": "B12-r2",
+      "prefix": 47,
+      "byte_bound": 11727,
+      "actual_input": 3284
+    },
+    {
+      "run": "B23-r2",
+      "prefix": 49,
+      "byte_bound": 11403,
+      "actual_input": 2509
+    },
+    {
+      "run": "B12-r2",
+      "prefix": 46,
+      "byte_bound": 11320,
+      "actual_input": 3140
+    },
+    {
+      "run": "B23-r2",
+      "prefix": 48,
+      "byte_bound": 11234,
+      "actual_input": 2477
+    },
+    {
+      "run": "B12-r2",
+      "prefix": 45,
+      "byte_bound": 11215,
+      "actual_input": 3120
+    },
+    {
+      "run": "B01-r2",
+      "prefix": 49,
+      "byte_bound": 11186,
+      "actual_input": 2640
+    }
+  ],
+  "mean_incremental_update_ms": 0.006519422865444072
+}

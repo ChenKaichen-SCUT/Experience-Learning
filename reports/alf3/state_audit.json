@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-07T02:35:00.509161+00:00",
+  "archived_runs": 162,
+  "archived_decisions": 6791,
+  "critical_positions": 29,
+  "field_assertions": 75,
+  "field_failures": 0,
+  "incremental_and_full_equal": 6791,
+  "raw_source_bindings_verified": true,
+  "source_semantics_scope": "independent hand-keyed receipts, plus all-prefix provenance and unchanged-on-refusal checks; no exhaustive semantic gold for every historical noun",
+  "new_model_generations": 0,
+  "new_environment_steps": 0,
+  "wall_s": 8.50896470004227
+}

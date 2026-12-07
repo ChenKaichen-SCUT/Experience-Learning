@@ -1,0 +1,1478 @@
+{
+  "scope": "exploratory post-seal paired presence/absence, not an independently randomized event; historical sequence definition unchanged from ALF2-R",
+  "motif_by_arm": {
+    "O": {
+      "travel_events": 34,
+      "games_with_completed_sequence": 4
+    },
+    "T": {
+      "travel_events": 26,
+      "games_with_completed_sequence": 3
+    },
+    "S": {
+      "travel_events": 26,
+      "games_with_completed_sequence": 4
+    },
+    "ST": {
+      "travel_events": 19,
+      "games_with_completed_sequence": 4
+    }
+  },
+  "per_run_motif": {
+    "D01-O": [],
+    "D01-T": [],
+    "D01-S": [],
+    "D01-ST": [],
+    "D05-T": [],
+    "D05-S": [],
+    "D05-ST": [],
+    "D05-O": [],
+    "D09-S": [],
+    "D09-ST": [
+      {
+        "refusal": 10,
+        "new_travel": 11,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "50a15e4f26a4c43d3b24a186d4589ba0f82880a956944203b9c9abd4bd2cb65f"
+      }
+    ],
+    "D09-O": [],
+    "D09-T": [],
+    "D13-ST": [],
+    "D13-O": [
+      {
+        "refusal": 9,
+        "new_travel": 10,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "38571c38ecc0522203669eb7249ede50562de12e9ef0f97f97e72efed6aa1223"
+      },
+      {
+        "refusal": 22,
+        "new_travel": 23,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "0d66b9e29706a9a8d3c5a71dd3c1acdd0002c9f633d1eef4c56a21e0f2150da3"
+      },
+      {
+        "refusal": 25,
+        "new_travel": 26,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "c3520651f8a57e7e73bd27315d81da8f0689aa1eefaa93ec58d0dc271fc2e6fc"
+      },
+      {
+        "refusal": 29,
+        "new_travel": 30,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "d6b84670736ff22b0acd9040460135889d2f1e315a3523a0fd84b06b28e5dfe5"
+      },
+      {
+        "refusal": 35,
+        "new_travel": 36,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "ecbf0f52dd4e240c96036eaac2fa7bab913bda4a9508cb56b054df3688f66212"
+      },
+      {
+        "refusal": 37,
+        "new_travel": 38,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "51af8603b7c5fda53c488ca1d656b66eac671fd9e93fc59ef1cc7443fa9f707a"
+      },
+      {
+        "refusal": 39,
+        "new_travel": 40,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "792f502ae474d3a5eb89a8eb56f74920c422bb88cb2c585a6836628ceda7762d"
+      },
+      {
+        "refusal": 44,
+        "new_travel": 45,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "9e37f3c0b09597c685308ea2a348a90e9a83f48a5a03b450f642c574737da21a"
+      },
+      {
+        "refusal": 46,
+        "new_travel": 47,
+        "following_target_pickups": [],
+        "future_available": 4,
+        "receipt": "cb3fd3c6ca621b3ea494e7abecf94dbe7524fa2724854068bf5d5392f4bda813"
+      }
+    ],
+    "D13-T": [
+      {
+        "refusal": 7,
+        "new_travel": 8,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "8e0dfe2772fd0819c4dbf1dc9d5ab7118a683b5426e14ce08022f15e09392a5a"
+      },
+      {
+        "refusal": 10,
+        "new_travel": 11,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "9930e3c54ae738ba90d5cd55a32542cbaf59649df199cf4759be3e49feb39fdd"
+      },
+      {
+        "refusal": 15,
+        "new_travel": 16,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "44baf341f7255cde2ea2e0634b19f6e0abb619209339b675a97f303746acfec6"
+      },
+      {
+        "refusal": 18,
+        "new_travel": 19,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "5597ac2d700c128932a6556cdbbdbfdc2274e83b5ad61428cbe91a3370667d9e"
+      },
+      {
+        "refusal": 24,
+        "new_travel": 25,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "fa3884557c45454c7558bdd50e0fa5233eec10513d58159ff9ce7e42107b96a2"
+      },
+      {
+        "refusal": 47,
+        "new_travel": 48,
+        "following_target_pickups": [],
+        "future_available": 3,
+        "receipt": "23bec6e587526f3cb0732d54460976e41fd1b5b8e86b6e850b5800b5d4880fa5"
+      }
+    ],
+    "D13-S": [],
+    "D17-O": [
+      {
+        "refusal": 10,
+        "new_travel": 11,
+        "following_target_pickups": [
+          12
+        ],
+        "future_available": 5,
+        "receipt": "1bcf55e82cb2516eb3e7b488429bddb85b36ca3bada637e4339ac1d07fd78bc9"
+      },
+      {
+        "refusal": 15,
+        "new_travel": 16,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "f56c45720941a178ea06f9e30c3eb6ae23f51ba9686395638ea2136beb3f9555"
+      }
+    ],
+    "D17-T": [
+      {
+        "refusal": 20,
+        "new_travel": 21,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "a8ee43442f1fde00c174b079d0c140dca5ace50b3eb03d4aa25a781576156307"
+      }
+    ],
+    "D17-S": [],
+    "D17-ST": [],
+    "D21-T": [
+      {
+        "refusal": 6,
+        "new_travel": 7,
+        "following_target_pickups": [
+          11
+        ],
+        "future_available": 5,
+        "receipt": "fcb5d677406552bf11361f52b88087d923b9051eae82b2789391683f57dfe72b"
+      }
+    ],
+    "D21-S": [
+      {
+        "refusal": 7,
+        "new_travel": 8,
+        "following_target_pickups": [
+          12
+        ],
+        "future_available": 5,
+        "receipt": "b721afdc9c01fb40a6dbcff1b04348a27c769f75cf6f06d51279e5cbf9d81962"
+      },
+      {
+        "refusal": 9,
+        "new_travel": 10,
+        "following_target_pickups": [
+          12
+        ],
+        "future_available": 5,
+        "receipt": "d439b32cd00954362afbb235efb4f74afa35e6b69411e3e121884358309575fd"
+      }
+    ],
+    "D21-ST": [],
+    "D21-O": [],
+    "D02-S": [],
+    "D02-ST": [],
+    "D02-O": [],
+    "D02-T": [],
+    "D06-ST": [
+      {
+        "refusal": 8,
+        "new_travel": 9,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "4a4d29ed0cf1cd9165d4adaf6f8c365884dc9a80f9cbf889a3a6a8056f4bf9ae"
+      }
+    ],
+    "D06-O": [
+      {
+        "refusal": 20,
+        "new_travel": 21,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "8bfe66f0e95ab8b8168d222aeed460008486bc7c0f82eeacd306998220f498b2"
+      }
+    ],
+    "D06-T": [],
+    "D06-S": [
+      {
+        "refusal": 12,
+        "new_travel": 13,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "bae5b28b7d427e33296f36561b636533d058ce7e772352b9a07d0ac2f6c4bd4b"
+      },
+      {
+        "refusal": 17,
+        "new_travel": 18,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "154681f47587d4209035b631b4868dbfc21b95a53d89019f74c149c4fc0927b3"
+      }
+    ],
+    "D10-O": [],
+    "D10-T": [],
+    "D10-S": [
+      {
+        "refusal": 8,
+        "new_travel": 9,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "c0fe316dc4821022ead97d42b51e42f19781cb0c337e9b20e2b72168336a1a2b"
+      },
+      {
+        "refusal": 12,
+        "new_travel": 13,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "3008492101a8909cf36676afb05ca11156215fce7de7de62edc385c76e9173b0"
+      },
+      {
+        "refusal": 16,
+        "new_travel": 17,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "dd7a2070feae9cef74582e21b0d079f1ecfe8b24769e77dcb08f408dc3229fd8"
+      }
+    ],
+    "D10-ST": [],
+    "D14-T": [
+      {
+        "refusal": 5,
+        "new_travel": 6,
+        "following_target_pickups": [
+          9
+        ],
+        "future_available": 5,
+        "receipt": "3409a5dba7e1b5d9fbe97ebdbd00d89f1d218d8b2b4db6ac9ddb7869745afde4"
+      },
+      {
+        "refusal": 11,
+        "new_travel": 12,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "1557c5f1e7e30b0ceddefe0d108086c7e767c80c0d3f4860b37fa2140a816fb9"
+      },
+      {
+        "refusal": 15,
+        "new_travel": 16,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "091fa712ed4de9910ddb537ec0a86f8891ef2725d284e9446b85f4ffdcfe5fea"
+      },
+      {
+        "refusal": 22,
+        "new_travel": 23,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "ba9a975cd27e7a64dffb9b82a808c2c9ff18b9362e54ce7916ac840a8550ac66"
+      },
+      {
+        "refusal": 30,
+        "new_travel": 31,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "b27af3c93c77038ad5269b1fcaa9b7e77fb11a51bed39e87c058da98a16a7924"
+      }
+    ],
+    "D14-S": [
+      {
+        "refusal": 15,
+        "new_travel": 16,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "590ecda738ded5906906496ac3664f36db6cfd00f537d5cf19b2a67882badcdb"
+      },
+      {
+        "refusal": 18,
+        "new_travel": 19,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "1e3de9883537812b02762af7d045368345f8b22f970d56ff4deeb1c082c4828c"
+      },
+      {
+        "refusal": 20,
+        "new_travel": 21,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "165f9f15938c839c3ec6fdf3aaa3ed52ab762cc093ec91bf76e988b391bbdad4"
+      }
+    ],
+    "D14-ST": [
+      {
+        "refusal": 15,
+        "new_travel": 16,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "1a7e6e07b15d45510a6e3ba43f8e37e6de72e7480bd120decf81d9d95467cdeb"
+      }
+    ],
+    "D14-O": [
+      {
+        "refusal": 10,
+        "new_travel": 11,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "66b76ebdee1c30e9734b059d859248e0ffdec2c5761a563d7fee764b665c51b5"
+      },
+      {
+        "refusal": 17,
+        "new_travel": 18,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "13c335630c3e2cc5158ded325001a7ee6ae01df969c04c9f6b7c4ef1b298f823"
+      }
+    ],
+    "D18-S": [],
+    "D18-ST": [],
+    "D18-O": [],
+    "D18-T": [],
+    "D22-ST": [
+      {
+        "refusal": 6,
+        "new_travel": 7,
+        "following_target_pickups": [
+          8
+        ],
+        "future_available": 5,
+        "receipt": "3e581d84607241ffb89764046e577a8b51b4637560f3fcdc5b71ebfbf4af6cb9"
+      },
+      {
+        "refusal": 9,
+        "new_travel": 10,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "bc36f93b45270c39c9a174de31842b4ef20ccc51eed2d78a11e335f1aa1f4890"
+      }
+    ],
+    "D22-O": [
+      {
+        "refusal": 7,
+        "new_travel": 8,
+        "following_target_pickups": [
+          9
+        ],
+        "future_available": 5,
+        "receipt": "d46780220529879b2c388be9fbad47eaaf2a5921515b85b8815bccd230260990"
+      },
+      {
+        "refusal": 10,
+        "new_travel": 11,
+        "following_target_pickups": [
+          15
+        ],
+        "future_available": 5,
+        "receipt": "1f1b8b6b26a3568ad63a7fb69c42c4e9cf74a25fe08d38e575bb175bff6e91d1"
+      }
+    ],
+    "D22-T": [
+      {
+        "refusal": 6,
+        "new_travel": 7,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "e8545fe487349652d6c87644bd9499b9869ab97b6ee940981826eabdd3c22a9e"
+      }
+    ],
+    "D22-S": [
+      {
+        "refusal": 10,
+        "new_travel": 11,
+        "following_target_pickups": [
+          12
+        ],
+        "future_available": 5,
+        "receipt": "be2644f449faab1c4e67336f9d77f35f26c9b54a1a5e3ffa0fdd1df4a42dfe9f"
+      },
+      {
+        "refusal": 13,
+        "new_travel": 14,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "0eac009e07c76c9cdac4bea55661b01eb5e505602616647bbefa48c4eddff1f5"
+      }
+    ],
+    "D03-O": [],
+    "D03-T": [],
+    "D03-S": [],
+    "D03-ST": [],
+    "D07-T": [],
+    "D07-S": [],
+    "D07-ST": [
+      {
+        "refusal": 18,
+        "new_travel": 19,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "5cd18189e0542a990aa8e6ef9756f78f3b5b31949e9b49f7de7b57664bd4cc9d"
+      }
+    ],
+    "D07-O": [
+      {
+        "refusal": 5,
+        "new_travel": 6,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "4ec32a4758ee1333ac6168aa9ce435afd103498f787c76287122baf319ef06fb"
+      },
+      {
+        "refusal": 16,
+        "new_travel": 17,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "24ebe145681a7d6cad4bfcdadc4885ba95a8e656c175761637394505cc5b5213"
+      }
+    ],
+    "D11-S": [],
+    "D11-ST": [
+      {
+        "refusal": 13,
+        "new_travel": 14,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "a2cd12126e7ccf9a83ab960fe838d914a5281b166a33804294e769ea364d808e"
+      },
+      {
+        "refusal": 17,
+        "new_travel": 18,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "eab402a62deb7ec85c2f0854c017e3900bd6e05a8a75e317e1bfbde9f5b76f37"
+      }
+    ],
+    "D11-O": [],
+    "D11-T": [
+      {
+        "refusal": 6,
+        "new_travel": 7,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "3e23a5385309430b8ce78dc030a5ab9fe2f8d46438c5c371cd67cd4ad0d92077"
+      },
+      {
+        "refusal": 13,
+        "new_travel": 14,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "396759a308424646302eeb71c06d7aa5587fca5e4d6974d80231372bb34a590a"
+      },
+      {
+        "refusal": 25,
+        "new_travel": 26,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "28876a1b01b6ab85125fc9a8ff1460c6c8c9608b7441089c634328bd4a2ac125"
+      }
+    ],
+    "D15-ST": [
+      {
+        "refusal": 14,
+        "new_travel": 15,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "e39520a3c0571fe2a29ac1eac79576ee1cadcdd66fd8957f6889fe2095515a7d"
+      }
+    ],
+    "D15-O": [
+      {
+        "refusal": 8,
+        "new_travel": 9,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "6c82b627f2c2f1030b5ca6528f25d8f7252763cdfea8842a277073ba2b79d773"
+      },
+      {
+        "refusal": 12,
+        "new_travel": 13,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "a3669358ed076d1ad86cafa46a2a76a04477a443e01a2e8f511659dcf6346471"
+      },
+      {
+        "refusal": 25,
+        "new_travel": 26,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "835d5294bcd7cd1eaf03bd885f7407ac7e24ef89cc9e0690e5b9b52e7ccb8f40"
+      }
+    ],
+    "D15-T": [],
+    "D15-S": [],
+    "D19-O": [
+      {
+        "refusal": 6,
+        "new_travel": 7,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "2e11c493b4e11fb86c8d516b2d80f1366e680e30d3f65bb4184b8ae21ba13bf8"
+      },
+      {
+        "refusal": 20,
+        "new_travel": 21,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "db55d31cd38c2e0e20f133e17b72488c35ea9f42cd0c4266775381a329aa49e7"
+      },
+      {
+        "refusal": 31,
+        "new_travel": 32,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "236c191b73a3d6adcd868b4d4f845a51d808291514a6e2deb4326f5a1b246129"
+      },
+      {
+        "refusal": 35,
+        "new_travel": 36,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "f59a8f80cecf6643f4f1b9c9b5a5be2a6863ffcff4efe92b3f0cf9362b025430"
+      },
+      {
+        "refusal": 49,
+        "new_travel": 50,
+        "following_target_pickups": [],
+        "future_available": 1,
+        "receipt": "8f3c7747c7c0448be6b73e82a7a35458dca8809fc8e104e6495bd291bf4a2455"
+      }
+    ],
+    "D19-T": [],
+    "D19-S": [],
+    "D19-ST": [
+      {
+        "refusal": 28,
+        "new_travel": 29,
+        "following_target_pickups": [
+          30
+        ],
+        "future_available": 5,
+        "receipt": "111d924db700859c7591e521cafd427f0692664ef9f75a912c6daaf02a4a7cfa"
+      }
+    ],
+    "D23-T": [
+      {
+        "refusal": 13,
+        "new_travel": 14,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "f28b51131f51a0966b942dbc76ce25caf28e6d67b0d9c5ec4b40c0fe11de7384"
+      }
+    ],
+    "D23-S": [
+      {
+        "refusal": 7,
+        "new_travel": 8,
+        "following_target_pickups": [
+          9
+        ],
+        "future_available": 5,
+        "receipt": "ffbd99c1a5d6e572a1b4b35955c152fd1f0b58d387ac020d8a48e9015046e631"
+      },
+      {
+        "refusal": 18,
+        "new_travel": 19,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "051b8a6b6f2e508f5304a9745d283814bebd6fd5ee51339cc62177f5d0606a07"
+      },
+      {
+        "refusal": 22,
+        "new_travel": 23,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "c672aceafd891c669ac112dda8b27ebd17916718aa8e52a248aadd0bcef7a9c5"
+      },
+      {
+        "refusal": 31,
+        "new_travel": 32,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "c77944465586131426bc38983fad5ccf79c1fb18b3446c6d7011dd69a640824f"
+      },
+      {
+        "refusal": 36,
+        "new_travel": 37,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "e416deff50801cf3ec466bf347b42f8af287247dea921cb09115ad7c5338dcc1"
+      },
+      {
+        "refusal": 41,
+        "new_travel": 42,
+        "following_target_pickups": [
+          45
+        ],
+        "future_available": 5,
+        "receipt": "191a5ef3561aac865a56b61ebde12e6a3a183b0e5fd36909b7d8d8b5a7bf9234"
+      },
+      {
+        "refusal": 43,
+        "new_travel": 44,
+        "following_target_pickups": [
+          45
+        ],
+        "future_available": 4,
+        "receipt": "601472e267d4b7c20ce6f527e6c29f84dd9fe4adea220df02965539bf73cdebb"
+      }
+    ],
+    "D23-ST": [
+      {
+        "refusal": 23,
+        "new_travel": 24,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "77e4914d0c046cc793cfccb6d48b49d1eaf96fc9c75c1c8b4c7e19e0bfe28c5e"
+      },
+      {
+        "refusal": 35,
+        "new_travel": 36,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "4ed6aa66410b66d12fc7815d74c521d17073bb78538096d087f4ee8e50dbd7c5"
+      },
+      {
+        "refusal": 47,
+        "new_travel": 48,
+        "following_target_pickups": [],
+        "future_available": 3,
+        "receipt": "b40d55484f68f9fe1386391ee1124c505b191981da4dca32c08e7c1dccdfa267"
+      }
+    ],
+    "D23-O": [],
+    "D04-S": [
+      {
+        "refusal": 8,
+        "new_travel": 9,
+        "following_target_pickups": [
+          12
+        ],
+        "future_available": 5,
+        "receipt": "db55b357cbe510bb1c1ffbd64c8f2b1fc0cdc0d8ee2d468ebd0bd58c99cd85e7"
+      }
+    ],
+    "D04-ST": [
+      {
+        "refusal": 14,
+        "new_travel": 15,
+        "following_target_pickups": [
+          18
+        ],
+        "future_available": 5,
+        "receipt": "1c9de4348c42471a7cff56a7257a3dede4074acb059e1dced067d5212109420e"
+      }
+    ],
+    "D04-O": [
+      {
+        "refusal": 8,
+        "new_travel": 9,
+        "following_target_pickups": [
+          12
+        ],
+        "future_available": 5,
+        "receipt": "7005cf3e146fdb28ba54da208e6043943240780f4d7e1d1dba5b1f39ada04adc"
+      }
+    ],
+    "D04-T": [
+      {
+        "refusal": 6,
+        "new_travel": 7,
+        "following_target_pickups": [
+          10
+        ],
+        "future_available": 5,
+        "receipt": "79894c8eea2f22cda44765716349603901270aa7d3b0041a64b218fdb1f0fc5c"
+      }
+    ],
+    "D08-ST": [
+      {
+        "refusal": 3,
+        "new_travel": 4,
+        "following_target_pickups": [
+          5
+        ],
+        "future_available": 5,
+        "receipt": "88dc74254a64ddbcb4d42938aa406cd1e39bc1bd56bff1471b074907db7c95da"
+      }
+    ],
+    "D08-O": [],
+    "D08-T": [],
+    "D08-S": [],
+    "D12-O": [
+      {
+        "refusal": 18,
+        "new_travel": 19,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "3d44c37253dad6cd8b7152bfb5398fd5e176eda487a986edeb99e0e9c17f6356"
+      }
+    ],
+    "D12-T": [
+      {
+        "refusal": 18,
+        "new_travel": 19,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "f1804da0dc11edca0c8e2b0d60d30ae88cdb049b3106af42898c2043e2db55f8"
+      }
+    ],
+    "D12-S": [
+      {
+        "refusal": 18,
+        "new_travel": 19,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "ae3bf39de18145a3595339bc767771e6ab7c4daf0ccb931cff741db4b0d53d44"
+      }
+    ],
+    "D12-ST": [
+      {
+        "refusal": 11,
+        "new_travel": 12,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "f8cdfdb5e1f738df6ecf8e0dc801e6743450a87a093a4eb1a37d52bdd06b4097"
+      }
+    ],
+    "D16-T": [
+      {
+        "refusal": 5,
+        "new_travel": 6,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "710a5b754cbf19e392b1ab22d368a99a7ede7e9864e84e7d549da50cd0dbb2b3"
+      },
+      {
+        "refusal": 9,
+        "new_travel": 10,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "4615e1658a4f13f3b42e8b2332f3d089e52e9a7334ed2c7026a92be5b5003e3b"
+      },
+      {
+        "refusal": 12,
+        "new_travel": 13,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "a87c7e58b06c0646af1ba023ab87d0909822e9d000a0f4eaff8c8dac5940c77d"
+      },
+      {
+        "refusal": 16,
+        "new_travel": 17,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "6c9966201c3d2d104562860370d4df5184779af0da043494f6af4998d9d7217e"
+      },
+      {
+        "refusal": 18,
+        "new_travel": 19,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "76721af0f00102869df94adb22d1b204feaeb63435f2259114b8dc4b74a14f92"
+      }
+    ],
+    "D16-S": [
+      {
+        "refusal": 9,
+        "new_travel": 10,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "f9179964aaa2977560f4e5a75bcd5af0b1841f9b4578616d38d49750b7a2a0d8"
+      },
+      {
+        "refusal": 15,
+        "new_travel": 16,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "9d644ac6e627edaa9f01ff3cb62a4cae6f9cb296f80937b65b56c982aed469dd"
+      },
+      {
+        "refusal": 18,
+        "new_travel": 19,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "c52e7a9174fff511bd4e9e0f3895ec51e0a8f3b135214bc4a43a8df5e235df43"
+      },
+      {
+        "refusal": 20,
+        "new_travel": 21,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "a0b30bd1887ce319863e79e354a2df145e30cd9e7c3edf0aa92aed0bafeb7e8e"
+      }
+    ],
+    "D16-ST": [
+      {
+        "refusal": 14,
+        "new_travel": 15,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "db7ae93aad0dc16f60097f700223294be3cafb29ffe7f60f0a8ef0f0eec3b095"
+      },
+      {
+        "refusal": 27,
+        "new_travel": 28,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "2c3ab6d3e407f455e9a620bca2eae8bb2d4ba26821304e1ff9b14d79a7e66396"
+      }
+    ],
+    "D16-O": [
+      {
+        "refusal": 9,
+        "new_travel": 10,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "f2bf68342e0412ca9743a909a361d305e451d76f05a746d4da6376bbb86614a3"
+      },
+      {
+        "refusal": 13,
+        "new_travel": 14,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "22e5857c041db8f7b8c4cf8ef27d379472e4ca639cd3eb7230e7663ca94f1bb1"
+      },
+      {
+        "refusal": 16,
+        "new_travel": 17,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "7a4d22e952afd65a3e1867829a428671b55783f005e2d085f5eed68f4d1dc204"
+      },
+      {
+        "refusal": 20,
+        "new_travel": 21,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "de4cbcbdf752c5a4ab1a4a6d84f58e1b9d3191f2abcc2bc3e8007064c434da96"
+      },
+      {
+        "refusal": 22,
+        "new_travel": 23,
+        "following_target_pickups": [
+          26
+        ],
+        "future_available": 5,
+        "receipt": "4c44e30437e66e6470f5dbc01b42f3ecbb3f892a6872ae8d64922f219093c73b"
+      },
+      {
+        "refusal": 24,
+        "new_travel": 25,
+        "following_target_pickups": [
+          26
+        ],
+        "future_available": 5,
+        "receipt": "bba8d0854ebfeb0c2667d85ad434c386da79fbe7d75152fc9d9277d5b5df2d2c"
+      }
+    ],
+    "D20-S": [],
+    "D20-ST": [],
+    "D20-O": [],
+    "D20-T": [
+      {
+        "refusal": 3,
+        "new_travel": 4,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "92a2a989c6c19e2929136bae1e2ae453d845b28204b0a23b8a3e23a4ba22c853"
+      }
+    ],
+    "D24-ST": [
+      {
+        "refusal": 8,
+        "new_travel": 9,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "2397d98768792bf5203a7a68c201d08e1015d93607780340121e10d597b9a86c"
+      }
+    ],
+    "D24-O": [],
+    "D24-T": [],
+    "D24-S": [
+      {
+        "refusal": 5,
+        "new_travel": 6,
+        "following_target_pickups": [],
+        "future_available": 5,
+        "receipt": "90d4fa676f738ca34ae9f4f562930446ceb0a24e00d2e009802a2080ef5c8eba"
+      }
+    ]
+  },
+  "paired_incidence": {
+    "wrong_pickup": {
+      "ST-S": {
+        "stopped_appearing": [
+          "D10"
+        ],
+        "began_appearing": [
+          "D11",
+          "D15"
+        ],
+        "both_present": [
+          "D12",
+          "D24"
+        ]
+      },
+      "T-O": {
+        "stopped_appearing": [
+          "D13",
+          "D14",
+          "D24"
+        ],
+        "began_appearing": [
+          "D11",
+          "D20"
+        ],
+        "both_present": [
+          "D12",
+          "D15"
+        ]
+      },
+      "S-O": {
+        "stopped_appearing": [
+          "D13",
+          "D14",
+          "D15"
+        ],
+        "began_appearing": [
+          "D10"
+        ],
+        "both_present": [
+          "D12",
+          "D24"
+        ]
+      },
+      "ST-T": {
+        "stopped_appearing": [
+          "D20"
+        ],
+        "began_appearing": [
+          "D24"
+        ],
+        "both_present": [
+          "D11",
+          "D12",
+          "D15"
+        ]
+      },
+      "ST-O": {
+        "stopped_appearing": [
+          "D13",
+          "D14"
+        ],
+        "began_appearing": [
+          "D11"
+        ],
+        "both_present": [
+          "D12",
+          "D15",
+          "D24"
+        ]
+      }
+    },
+    "wrong_treatment": {
+      "ST-S": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "T-O": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "S-O": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "ST-T": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "ST-O": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      }
+    },
+    "wrong_delivery": {
+      "ST-S": {
+        "stopped_appearing": [
+          "D10"
+        ],
+        "began_appearing": [
+          "D15"
+        ],
+        "both_present": [
+          "D24"
+        ]
+      },
+      "T-O": {
+        "stopped_appearing": [
+          "D24"
+        ],
+        "began_appearing": [
+          "D20"
+        ],
+        "both_present": []
+      },
+      "S-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D10"
+        ],
+        "both_present": [
+          "D24"
+        ]
+      },
+      "ST-T": {
+        "stopped_appearing": [
+          "D20"
+        ],
+        "began_appearing": [
+          "D15",
+          "D24"
+        ],
+        "both_present": []
+      },
+      "ST-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D15"
+        ],
+        "both_present": [
+          "D24"
+        ]
+      }
+    },
+    "same_instance_redelivery": {
+      "ST-S": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "T-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D24"
+        ],
+        "both_present": []
+      },
+      "S-O": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "ST-T": {
+        "stopped_appearing": [
+          "D24"
+        ],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "ST-O": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      }
+    },
+    "pickup_after_delivery": {
+      "ST-S": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "T-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D24"
+        ],
+        "both_present": []
+      },
+      "S-O": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "ST-T": {
+        "stopped_appearing": [
+          "D24"
+        ],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "ST-O": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      }
+    },
+    "target_pickup": {
+      "ST-S": {
+        "stopped_appearing": [
+          "D14"
+        ],
+        "began_appearing": [
+          "D02",
+          "D03",
+          "D08",
+          "D09",
+          "D19",
+          "D20"
+        ],
+        "both_present": [
+          "D01",
+          "D04",
+          "D13",
+          "D16",
+          "D17",
+          "D21",
+          "D22",
+          "D23"
+        ]
+      },
+      "T-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D02",
+          "D08",
+          "D09",
+          "D13",
+          "D14",
+          "D19",
+          "D21",
+          "D24"
+        ],
+        "both_present": [
+          "D01",
+          "D03",
+          "D04",
+          "D16",
+          "D17",
+          "D18",
+          "D20",
+          "D22",
+          "D23"
+        ]
+      },
+      "S-O": {
+        "stopped_appearing": [
+          "D03",
+          "D18",
+          "D20"
+        ],
+        "began_appearing": [
+          "D13",
+          "D14",
+          "D21"
+        ],
+        "both_present": [
+          "D01",
+          "D04",
+          "D16",
+          "D17",
+          "D22",
+          "D23"
+        ]
+      },
+      "ST-T": {
+        "stopped_appearing": [
+          "D14",
+          "D18",
+          "D24"
+        ],
+        "began_appearing": [],
+        "both_present": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D08",
+          "D09",
+          "D13",
+          "D16",
+          "D17",
+          "D19",
+          "D20",
+          "D21",
+          "D22",
+          "D23"
+        ]
+      },
+      "ST-O": {
+        "stopped_appearing": [
+          "D18"
+        ],
+        "began_appearing": [
+          "D02",
+          "D08",
+          "D09",
+          "D13",
+          "D19",
+          "D21"
+        ],
+        "both_present": [
+          "D01",
+          "D03",
+          "D04",
+          "D16",
+          "D17",
+          "D20",
+          "D22",
+          "D23"
+        ]
+      }
+    },
+    "target_treatment": {
+      "ST-S": {
+        "stopped_appearing": [
+          "D14",
+          "D16"
+        ],
+        "began_appearing": [
+          "D09",
+          "D19"
+        ],
+        "both_present": []
+      },
+      "T-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D09",
+          "D16"
+        ],
+        "both_present": []
+      },
+      "S-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D14",
+          "D16"
+        ],
+        "both_present": []
+      },
+      "ST-T": {
+        "stopped_appearing": [
+          "D16"
+        ],
+        "began_appearing": [
+          "D19"
+        ],
+        "both_present": [
+          "D09"
+        ]
+      },
+      "ST-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D09",
+          "D19"
+        ],
+        "both_present": []
+      }
+    },
+    "treated_instance_delivery": {
+      "ST-S": {
+        "stopped_appearing": [
+          "D14",
+          "D16"
+        ],
+        "began_appearing": [
+          "D09",
+          "D19"
+        ],
+        "both_present": []
+      },
+      "T-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D09",
+          "D16"
+        ],
+        "both_present": []
+      },
+      "S-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D14",
+          "D16"
+        ],
+        "both_present": []
+      },
+      "ST-T": {
+        "stopped_appearing": [
+          "D16"
+        ],
+        "began_appearing": [
+          "D19"
+        ],
+        "both_present": [
+          "D09"
+        ]
+      },
+      "ST-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D09",
+          "D19"
+        ],
+        "both_present": []
+      }
+    },
+    "old_unseen_rejected": {
+      "ST-S": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D05",
+          "D06",
+          "D07"
+        ],
+        "both_present": []
+      },
+      "T-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D06"
+        ],
+        "both_present": []
+      },
+      "S-O": {
+        "stopped_appearing": [],
+        "began_appearing": [],
+        "both_present": []
+      },
+      "ST-T": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D05",
+          "D07"
+        ],
+        "both_present": [
+          "D06"
+        ]
+      },
+      "ST-O": {
+        "stopped_appearing": [],
+        "began_appearing": [
+          "D05",
+          "D06",
+          "D07"
+        ],
+        "both_present": []
+      }
+    },
+    "refusal_then_new_travel_then_pickup": {
+      "ST-S": {
+        "stopped_appearing": [
+          "D21",
+          "D23"
+        ],
+        "began_appearing": [
+          "D08",
+          "D19"
+        ],
+        "both_present": [
+          "D04",
+          "D22"
+        ]
+      },
+      "T-O": {
+        "stopped_appearing": [
+          "D16",
+          "D17",
+          "D22"
+        ],
+        "began_appearing": [
+          "D14",
+          "D21"
+        ],
+        "both_present": [
+          "D04"
+        ]
+      },
+      "S-O": {
+        "stopped_appearing": [
+          "D16",
+          "D17"
+        ],
+        "began_appearing": [
+          "D21",
+          "D23"
+        ],
+        "both_present": [
+          "D04",
+          "D22"
+        ]
+      },
+      "ST-T": {
+        "stopped_appearing": [
+          "D14",
+          "D21"
+        ],
+        "began_appearing": [
+          "D08",
+          "D19",
+          "D22"
+        ],
+        "both_present": [
+          "D04"
+        ]
+      },
+      "ST-O": {
+        "stopped_appearing": [
+          "D16",
+          "D17"
+        ],
+        "began_appearing": [
+          "D08",
+          "D19"
+        ],
+        "both_present": [
+          "D04",
+          "D22"
+        ]
+      }
+    }
+  }
+}

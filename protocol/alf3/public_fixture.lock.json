@@ -1,0 +1,7 @@
+{
+  "original": "tests/test_alf3_state.py",
+  "frozen_sha256": "5a4471d05d41ccf8de57dace1df4218c623740c4cee677b07d2ec93bfe5fbac8",
+  "published": "tests/test_alf3_public.py",
+  "published_sha256": "eda32fb71cf2e2e1d7b0eb533e2a8f94845e328813c5103b797a2300855da68d",
+  "explanation": "The original preflight included one synthetic sentence identical to an archived task. Its exact test bytes stay local. The publication copy substitutes fictional object nouns. The frozen parser, actor wires, engineering checks and experiments are unchanged."
+}

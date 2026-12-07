@@ -1,0 +1,314 @@
+{
+  "utc": "2026-12-07T02:32:09.434073+00:00",
+  "method": "Human review of original ordinary messages before implementation or execution of the state parser; private indexed values, public digests.",
+  "keys": [
+    {
+      "run": "C10-T",
+      "d": 8,
+      "file": "233ab3677e4dfc2a48e10329d2ce1c28b55953560bbe1a75ea01add83d5b0995",
+      "fields": [
+        "target",
+        "holding",
+        "treats",
+        "feedback"
+      ],
+      "expected_sha256": "f39c27f2948f972309ab49a476faaf7c967409e3585cb298d31ee526eafae733"
+    },
+    {
+      "run": "C10-T",
+      "d": 9,
+      "file": "24e4b599c0d283ab9e30d73a92ae72bff490b9f1dadb2390f874111bfcde880a",
+      "fields": [
+        "treats",
+        "holding"
+      ],
+      "expected_sha256": "6176067a4053283c306bb43e37c9adc5cf34ca2f506960540febf6ed79225136"
+    },
+    {
+      "run": "C10-T",
+      "d": 11,
+      "file": "3b4be71272e2680b7a76e04197738a22395ed5ad8a91783c3a91cd43975d7a63",
+      "fields": [
+        "current",
+        "treats"
+      ],
+      "expected_sha256": "daa416b9b9ac3661044fb5babe63591ee5fc1101dfebc190f2a532d038f030c6"
+    },
+    {
+      "run": "C11-T",
+      "d": 10,
+      "file": "9a5df8f3c8b25036bbe3268ac401a048773d83e54567e1c16bed81a5752b3376",
+      "fields": [
+        "target",
+        "holding",
+        "treats"
+      ],
+      "expected_sha256": "468317fff8df35b2a216c7135372df6a7c34533e1285c026f98b37de717c244f"
+    },
+    {
+      "run": "C11-T",
+      "d": 12,
+      "file": "aa5a2a7b30a17402d16201e1532104035a1d8eefd84a43ce7cefe00f58ab21ec",
+      "fields": [
+        "target",
+        "holding",
+        "treats"
+      ],
+      "expected_sha256": "cc47a3780137f82913a42e9409336278af1201f7693f99bf01753d666b112b52"
+    },
+    {
+      "run": "C24-T",
+      "d": 9,
+      "file": "96cb5ff10dad3937a2e95cc4dddc43325b6d22ada5f23e6241ea140f1086cd03",
+      "fields": [
+        "quantity",
+        "current",
+        "destination_deliveries"
+      ],
+      "expected_sha256": "7fe90fbcf96b6048d33c558f433897dd79bbf958ad1e2d4b0dba873df9e53907"
+    },
+    {
+      "run": "C24-T",
+      "d": 18,
+      "file": "59f042fcb8303e53caf765fecdcf8223bc6ad33bf8aef436a698d04f6288ca5f",
+      "fields": [
+        "quantity",
+        "current",
+        "destination_deliveries"
+      ],
+      "expected_sha256": "dd241d6d45f9bca70186716de3c1871d318c860d964f7c1ba519eaa58b613726"
+    },
+    {
+      "run": "C24-T",
+      "d": 29,
+      "file": "a6c879cb27e5c70ae7155a7622d276dc822bbfa924be5900e6f982bbfb52512a",
+      "fields": [
+        "quantity",
+        "current",
+        "destination_deliveries"
+      ],
+      "expected_sha256": "4d19a1b4db99a13c86c6f6cafc317fec49070272455e1e4894a0c02ead391811"
+    },
+    {
+      "run": "C24-T",
+      "d": 34,
+      "file": "4903eebbba79448c1c9b8ed9c280b9f321e01268fd2c9c5fca9e67f21d60b8a6",
+      "fields": [
+        "quantity",
+        "current",
+        "destination_deliveries"
+      ],
+      "expected_sha256": "48af29a8176c7eae8f57ce0687ee0964709d575b122b2c6462b17e36ff09fe28"
+    },
+    {
+      "run": "C24-T",
+      "d": 46,
+      "file": "55e2dbca65339b484d1ac0fbec2207d70b32c0ac78f9c69373b8a1774b5aef5a",
+      "fields": [
+        "quantity",
+        "current",
+        "destination_deliveries"
+      ],
+      "expected_sha256": "057541d48cd7764f05b58ead9714827b1966a85d146a0350cd113745fdb7f18b"
+    },
+    {
+      "run": "C24-G",
+      "d": 8,
+      "file": "31efcc5dd604cc8f7df97f60905e87f984ca444edf71b282953a5cf0c5642643",
+      "fields": [
+        "current",
+        "quantity"
+      ],
+      "expected_sha256": "dd71b62f51a5f637c9d55954b3f033a9cea4fd51dea611c5dc94964272de6de5"
+    },
+    {
+      "run": "C24-G",
+      "d": 25,
+      "file": "96c9862c923c9e46196db43153df25538954ad4def7935258a0dbaeeb8df4631",
+      "fields": [
+        "current"
+      ],
+      "expected_sha256": "7d7a7ac9bdd6b4e2596b800268e46dc08470a26e49ca4459ec2ccdeb99b0ac80"
+    },
+    {
+      "run": "C08-T",
+      "d": 3,
+      "file": "28ad0c0f64ecae706b90ab6aa2ecbfd68799ea81cf924606593849f59b067f2a",
+      "fields": [
+        "target",
+        "holding",
+        "location",
+        "not_seen"
+      ],
+      "expected_sha256": "f2137404739204953e2b9e3846af3d0000040a819d4bfb24f34d9ca080bf4b37"
+    },
+    {
+      "run": "C08-T",
+      "d": 4,
+      "file": "2326b16e1c9b115a69b8125cc1d009c6922adc48634a24cf728f592733eda67c",
+      "fields": [
+        "location",
+        "not_seen",
+        "feedback"
+      ],
+      "expected_sha256": "279cbae560a194649594c3c0eb86cc51e27c154703930ff6973a5dd48063c5a6"
+    },
+    {
+      "run": "C06-T",
+      "d": 6,
+      "file": "72d4e96ed5a0428625ff9e5b1a65684b6d96c15d5fa58d937fe3e04bbd6e7570",
+      "fields": [
+        "holding",
+        "location",
+        "not_seen",
+        "feedback"
+      ],
+      "expected_sha256": "210a56bb96b27d4f74f57a6d00949782931acfa628de5a4764030ca27d43b4f9"
+    },
+    {
+      "run": "C05-T",
+      "d": 6,
+      "file": "1449b50f53131b90d298cf01edfe8d5a3e4b0708a32621db01a1b3c5954222b2",
+      "fields": [
+        "lamps"
+      ],
+      "expected_sha256": "1846913d11eee144d1025b6aea699315a9a3090f212916c933c53027f11a1b3c"
+    },
+    {
+      "run": "C05-T",
+      "d": 18,
+      "file": "cef54e36724181ae807094d44c9362c0e3ccf7d4ce3f73131a05bbce06837fef",
+      "fields": [
+        "lamps",
+        "holding"
+      ],
+      "expected_sha256": "7b26c1d51ef5981ecd78df00467e260326df4a1468ca07f3acdb3347d28b5a45"
+    },
+    {
+      "run": "C05-T",
+      "d": 19,
+      "file": "e1b05271290a6eb2c6446d2a6c75a1c3e10ca32f97986ceffdb56c848d801852",
+      "fields": [
+        "lamps",
+        "holding",
+        "location",
+        "official_win"
+      ],
+      "expected_sha256": "6b50cc6f65f6a682a495cce086f33c7f1b6c912e28ab970048d6f03bc29dddc0"
+    },
+    {
+      "run": "C05-G",
+      "d": 19,
+      "file": "375662ce29feeb9ac2c2e484b24e7e8c5e00109cec45e44216c9cf80d8df9a07",
+      "fields": [
+        "holding",
+        "lamps"
+      ],
+      "expected_sha256": "cac7584331fe6ae8a9d4f173b3e4d35ee336280457c71dd0c994c0ea8da47be0"
+    },
+    {
+      "run": "C05-G",
+      "d": 22,
+      "file": "b8a783bb27ded1fbd50535fb80ce13f0751d08582c8b69409d54a45b4f788e27",
+      "fields": [
+        "holding",
+        "lamps",
+        "official_win"
+      ],
+      "expected_sha256": "0cec0cc88e92d03dfea5373d244d1b090ce3a68d9cd84524eff0c024171ff779"
+    },
+    {
+      "run": "C22-T",
+      "d": 5,
+      "file": "47323a8fe743065ee4e0f27723a4a63b5d8842423068014ca5d105dc553c2f49",
+      "fields": [
+        "current"
+      ],
+      "expected_sha256": "21cfb4619c9914ce7031c7a095b69337c50637a2de0c571b791564e0ac984b65"
+    },
+    {
+      "run": "C22-T",
+      "d": 9,
+      "file": "bc8a7a863e1e68e6394594bd24148194e5a46ef46aca459f8276a993695ab74e",
+      "fields": [
+        "current"
+      ],
+      "expected_sha256": "f9f60054376f9d7cf45d6649557897dcd77abe749118da5545c0fb0c0f5d34fd"
+    },
+    {
+      "run": "B27-r2",
+      "d": 7,
+      "file": "cecd8fd62b03d6b4b952963228ecccbc83d11d42b7507cf8071fd21ff3ab428d",
+      "fields": [
+        "location",
+        "current"
+      ],
+      "expected_sha256": "5759df0248f19154254334168aaa1939d91363d3626220e003062d9436987c6c"
+    },
+    {
+      "run": "B27-r2",
+      "d": 10,
+      "file": "05a914c108e8282af561c6ab1ab78beba80cb0f32745650fc871e24598fd7683",
+      "fields": [
+        "current"
+      ],
+      "expected_sha256": "db58a421b88cf40785e580e01eba22fa29904e8ee2eb6a4e5d34f8befa564e2f"
+    },
+    {
+      "run": "B13-r1",
+      "d": 0,
+      "file": "9ab91be352b6af0e9308955c29e85ae3c9c7e4d8ff4e606786efceedee6bcf0d",
+      "fields": [
+        "target",
+        "holding",
+        "current",
+        "treats",
+        "unknown_target_position"
+      ],
+      "expected_sha256": "a4892c4e22f55af4005c866a95e7de4a6328be72ca2eea5f3b55b015637b4219"
+    },
+    {
+      "run": "B20-r1",
+      "d": 0,
+      "file": "3791677be2d1c9d5554e0ab02022240ba84ee44931fe5eaaa086583a9adf98e3",
+      "fields": [
+        "target",
+        "holding",
+        "current",
+        "treats",
+        "unknown_target_position"
+      ],
+      "expected_sha256": "a4892c4e22f55af4005c866a95e7de4a6328be72ca2eea5f3b55b015637b4219"
+    },
+    {
+      "run": "C10-O",
+      "d": 8,
+      "file": "289c6613280eaace3be8da48ca0461dae8c49021558e4916b1e3b668d2a5adbe",
+      "fields": [
+        "feedback",
+        "holding",
+        "treats"
+      ],
+      "expected_sha256": "3061cc79251406a28c4b0494d33206f00fe5ef49eb5aca956e5cb43a23b82c8b"
+    },
+    {
+      "run": "C10-O",
+      "d": 15,
+      "file": "18b9e368386cc44752c26310cfffe27a4c2c04831aa2ec9e34feb6820f75b2b4",
+      "fields": [
+        "feedback"
+      ],
+      "expected_sha256": "3dbdf62f72ab9bf3de5c9e02148334897fd78b4f0dac88c910db3f56a016fca0"
+    },
+    {
+      "run": "C10-O",
+      "d": 16,
+      "file": "1bf52f967b0d206c75b571b7733e0c9ac86a419f5875a1c939f9076631e7add8",
+      "fields": [
+        "feedback"
+      ],
+      "expected_sha256": "1ae8476972bbd9ee54d276919cfdf2c70362272445876d405fefe52f08f2aef4"
+    }
+  ],
+  "private_sha256": "c08274b70182223999c81526b2f5f7a708b4e0af70df8f11a9bc97b7364cd807"
+}

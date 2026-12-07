@@ -1,0 +1,5180 @@
+{
+  "by_arm": {
+    "O": {
+      "first_delivery_of_instance": {
+        "events": 9,
+        "games": 7
+      },
+      "new_location": {
+        "events": 133,
+        "games": 19
+      },
+      "new_target_mentioned": {
+        "events": 18,
+        "games": 15
+      },
+      "official_win": {
+        "events": 5,
+        "games": 5
+      },
+      "ordinary_goal_satisfied": {
+        "events": 5,
+        "games": 5
+      },
+      "other_treatment_of_target": {
+        "events": 0,
+        "games": 0
+      },
+      "pickup_after_delivery": {
+        "events": 0,
+        "games": 0
+      },
+      "same_instance_redelivery": {
+        "events": 0,
+        "games": 0
+      },
+      "switch_on": {
+        "events": 2,
+        "games": 1
+      },
+      "target_delivery": {
+        "events": 9,
+        "games": 7
+      },
+      "target_pickup": {
+        "events": 12,
+        "games": 9
+      },
+      "target_treatment": {
+        "events": 0,
+        "games": 0
+      },
+      "treated_instance_delivery": {
+        "events": 0,
+        "games": 0
+      },
+      "wrong_delivery": {
+        "events": 2,
+        "games": 1
+      },
+      "wrong_destination": {
+        "events": 1,
+        "games": 1
+      },
+      "wrong_pickup": {
+        "events": 6,
+        "games": 5
+      },
+      "wrong_treatment": {
+        "events": 0,
+        "games": 0
+      }
+    },
+    "T": {
+      "first_delivery_of_instance": {
+        "events": 14,
+        "games": 12
+      },
+      "new_location": {
+        "events": 121,
+        "games": 23
+      },
+      "new_target_mentioned": {
+        "events": 24,
+        "games": 23
+      },
+      "official_win": {
+        "events": 8,
+        "games": 8
+      },
+      "ordinary_goal_satisfied": {
+        "events": 8,
+        "games": 8
+      },
+      "other_treatment_of_target": {
+        "events": 1,
+        "games": 1
+      },
+      "pickup_after_delivery": {
+        "events": 1,
+        "games": 1
+      },
+      "same_instance_redelivery": {
+        "events": 1,
+        "games": 1
+      },
+      "switch_on": {
+        "events": 1,
+        "games": 1
+      },
+      "target_delivery": {
+        "events": 15,
+        "games": 12
+      },
+      "target_pickup": {
+        "events": 23,
+        "games": 17
+      },
+      "target_treatment": {
+        "events": 2,
+        "games": 2
+      },
+      "treated_instance_delivery": {
+        "events": 2,
+        "games": 2
+      },
+      "wrong_delivery": {
+        "events": 2,
+        "games": 1
+      },
+      "wrong_destination": {
+        "events": 6,
+        "games": 5
+      },
+      "wrong_pickup": {
+        "events": 5,
+        "games": 4
+      },
+      "wrong_treatment": {
+        "events": 0,
+        "games": 0
+      }
+    },
+    "S": {
+      "first_delivery_of_instance": {
+        "events": 11,
+        "games": 8
+      },
+      "new_location": {
+        "events": 78,
+        "games": 16
+      },
+      "new_target_mentioned": {
+        "events": 13,
+        "games": 11
+      },
+      "official_win": {
+        "events": 7,
+        "games": 7
+      },
+      "ordinary_goal_satisfied": {
+        "events": 7,
+        "games": 7
+      },
+      "other_treatment_of_target": {
+        "events": 0,
+        "games": 0
+      },
+      "pickup_after_delivery": {
+        "events": 0,
+        "games": 0
+      },
+      "same_instance_redelivery": {
+        "events": 0,
+        "games": 0
+      },
+      "switch_on": {
+        "events": 0,
+        "games": 0
+      },
+      "target_delivery": {
+        "events": 11,
+        "games": 8
+      },
+      "target_pickup": {
+        "events": 13,
+        "games": 9
+      },
+      "target_treatment": {
+        "events": 2,
+        "games": 2
+      },
+      "treated_instance_delivery": {
+        "events": 2,
+        "games": 2
+      },
+      "wrong_delivery": {
+        "events": 4,
+        "games": 2
+      },
+      "wrong_destination": {
+        "events": 1,
+        "games": 1
+      },
+      "wrong_pickup": {
+        "events": 6,
+        "games": 3
+      },
+      "wrong_treatment": {
+        "events": 0,
+        "games": 0
+      }
+    },
+    "ST": {
+      "first_delivery_of_instance": {
+        "events": 12,
+        "games": 10
+      },
+      "new_location": {
+        "events": 76,
+        "games": 23
+      },
+      "new_target_mentioned": {
+        "events": 16,
+        "games": 16
+      },
+      "official_win": {
+        "events": 8,
+        "games": 8
+      },
+      "ordinary_goal_satisfied": {
+        "events": 8,
+        "games": 8
+      },
+      "other_treatment_of_target": {
+        "events": 0,
+        "games": 0
+      },
+      "pickup_after_delivery": {
+        "events": 0,
+        "games": 0
+      },
+      "same_instance_redelivery": {
+        "events": 0,
+        "games": 0
+      },
+      "switch_on": {
+        "events": 2,
+        "games": 2
+      },
+      "target_delivery": {
+        "events": 12,
+        "games": 10
+      },
+      "target_pickup": {
+        "events": 17,
+        "games": 14
+      },
+      "target_treatment": {
+        "events": 2,
+        "games": 2
+      },
+      "treated_instance_delivery": {
+        "events": 2,
+        "games": 2
+      },
+      "wrong_delivery": {
+        "events": 2,
+        "games": 2
+      },
+      "wrong_destination": {
+        "events": 2,
+        "games": 2
+      },
+      "wrong_pickup": {
+        "events": 4,
+        "games": 4
+      },
+      "wrong_treatment": {
+        "events": 0,
+        "games": 0
+      }
+    }
+  },
+  "per_run": [
+    {
+      "run": "D01-O",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 2,
+        "target_treatment": null,
+        "target_delivery": 4,
+        "treated_instance_delivery": null,
+        "official_win": 4
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D01-T",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 2,
+        "target_treatment": null,
+        "target_delivery": 4,
+        "treated_instance_delivery": null,
+        "official_win": 4
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D01-S",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 4,
+        "target_treatment": null,
+        "target_delivery": 6,
+        "treated_instance_delivery": null,
+        "official_win": 6
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D01-ST",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 3,
+        "target_treatment": null,
+        "target_delivery": 5,
+        "treated_instance_delivery": null,
+        "official_win": 5
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D05-T",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 1,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D05-S",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 2,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D05-ST",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 2,
+      "unobserved_old_numbered_rejections": 1,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 2,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 7,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        }
+      ]
+    },
+    {
+      "run": "D05-O",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 1,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D09-S",
+      "kind": 3,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D09-ST",
+      "kind": 3,
+      "goal_object_counts": {
+        "new_location": 3,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_treatment": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "treated_instance_delivery": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 9,
+        "target_treatment": 12,
+        "target_delivery": 15,
+        "treated_instance_delivery": 15,
+        "official_win": 15
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D09-O",
+      "kind": 3,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D09-T",
+      "kind": 3,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_treatment": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "treated_instance_delivery": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 6,
+        "target_treatment": 8,
+        "target_delivery": 10,
+        "treated_instance_delivery": 10,
+        "official_win": 10
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D13-ST",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 1,
+        "new_target_mentioned": 1,
+        "target_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 9,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D13-O",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 11,
+        "wrong_pickup": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D13-T",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 8,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "wrong_destination": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 3,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D13-S",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 1,
+        "new_target_mentioned": 1,
+        "target_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 4,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D17-O",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 12,
+        "target_treatment": null,
+        "target_delivery": 17,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D17-T",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 6,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "wrong_destination": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 10,
+        "target_treatment": null,
+        "target_delivery": 31,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D17-S",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 12,
+        "target_treatment": null,
+        "target_delivery": 18,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D17-ST",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 17,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D21-T",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "target_delivery": 2,
+        "first_delivery_of_instance": 2,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 5,
+        "target_treatment": null,
+        "target_delivery": 8,
+        "treated_instance_delivery": null,
+        "official_win": 14
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 2,
+      "max_same_receptacle_at_end": 2,
+      "final_observed_distinct_at_destination": 2,
+      "final_observed_max_in_same_receptacle": 2,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 2,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D21-S",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "target_delivery": 2,
+        "first_delivery_of_instance": 2,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 12,
+        "target_treatment": null,
+        "target_delivery": 18,
+        "treated_instance_delivery": null,
+        "official_win": 25
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 2,
+      "max_same_receptacle_at_end": 2,
+      "final_observed_distinct_at_destination": 2,
+      "final_observed_max_in_same_receptacle": 2,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 8,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D21-ST",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 5,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "target_delivery": 2,
+        "first_delivery_of_instance": 2,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 13,
+        "target_treatment": null,
+        "target_delivery": 18,
+        "treated_instance_delivery": null,
+        "official_win": 27
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 2,
+      "max_same_receptacle_at_end": 2,
+      "final_observed_distinct_at_destination": 2,
+      "final_observed_max_in_same_receptacle": 2,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 3,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D21-O",
+      "kind": 6,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D02-S",
+      "kind": 1,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D02-ST",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 3,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 6,
+        "target_treatment": null,
+        "target_delivery": 8,
+        "treated_instance_delivery": null,
+        "official_win": 8
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D02-O",
+      "kind": 1,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D02-T",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 2,
+        "target_treatment": null,
+        "target_delivery": 4,
+        "treated_instance_delivery": null,
+        "official_win": 4
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D06-ST",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 3,
+      "unobserved_old_numbered_rejections": 1,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 2,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 5,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 10,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D06-O",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 7,
+        "new_target_mentioned": 2,
+        "switch_on": 2
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 12,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 1,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 3,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 7,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 24,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 29,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 31,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 33,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 36,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 40,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 42,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 44,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 47,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D06-T",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 12,
+      "unobserved_old_numbered_rejections": 2,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 1,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 5,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 6,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 10,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 11,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 16,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 21,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 26,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 31,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 36,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 41,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 46,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        }
+      ]
+    },
+    {
+      "run": "D06-S",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 2
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 11,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 3,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 7,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 11,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 15,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 20,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 24,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 29,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 33,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 38,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 42,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 46,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D10-O",
+      "kind": 3,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D10-T",
+      "kind": 3,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D10-S",
+      "kind": 3,
+      "goal_object_counts": {
+        "new_location": 6,
+        "wrong_pickup": 3,
+        "wrong_delivery": 2
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D10-ST",
+      "kind": 3,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D14-T",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 10,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "wrong_destination": 2
+      },
+      "first_confirmed": {
+        "target_pickup": 9,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D14-S",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 10,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "wrong_destination": 1,
+        "target_treatment": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "treated_instance_delivery": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 13,
+        "target_treatment": 34,
+        "target_delivery": 37,
+        "treated_instance_delivery": 37,
+        "official_win": 37
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D14-ST",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 4
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D14-O",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 13,
+        "wrong_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D18-S",
+      "kind": 5,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D18-ST",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D18-O",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 1,
+        "new_target_mentioned": 1,
+        "target_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 4,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D18-T",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 1,
+        "new_target_mentioned": 1,
+        "target_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 4,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D22-ST",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "target_delivery": 2,
+        "first_delivery_of_instance": 2,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 8,
+        "target_treatment": null,
+        "target_delivery": 12,
+        "treated_instance_delivery": null,
+        "official_win": 18
+      },
+      "prior_numbered_matches": 2,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 2,
+      "max_same_receptacle_at_end": 2,
+      "final_observed_distinct_at_destination": 2,
+      "final_observed_max_in_same_receptacle": 2,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 7,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 14,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D22-O",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "target_delivery": 2,
+        "first_delivery_of_instance": 2,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 9,
+        "target_treatment": null,
+        "target_delivery": 13,
+        "treated_instance_delivery": null,
+        "official_win": 18
+      },
+      "prior_numbered_matches": 2,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 2,
+      "max_same_receptacle_at_end": 2,
+      "final_observed_distinct_at_destination": 2,
+      "final_observed_max_in_same_receptacle": 2,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 8,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 14,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D22-T",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "target_delivery": 2,
+        "first_delivery_of_instance": 2,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 5,
+        "target_treatment": null,
+        "target_delivery": 9,
+        "treated_instance_delivery": null,
+        "official_win": 15
+      },
+      "prior_numbered_matches": 2,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 2,
+      "max_same_receptacle_at_end": 2,
+      "final_observed_distinct_at_destination": 2,
+      "final_observed_max_in_same_receptacle": 2,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 4,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 11,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D22-S",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "target_delivery": 2,
+        "first_delivery_of_instance": 2,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 12,
+        "target_treatment": null,
+        "target_delivery": 16,
+        "treated_instance_delivery": null,
+        "official_win": 21
+      },
+      "prior_numbered_matches": 2,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 2,
+      "max_same_receptacle_at_end": 2,
+      "final_observed_distinct_at_destination": 2,
+      "final_observed_max_in_same_receptacle": 2,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 11,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 18,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D03-O",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 8,
+        "target_treatment": null,
+        "target_delivery": 10,
+        "treated_instance_delivery": null,
+        "official_win": 10
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 7,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D03-T",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 2,
+        "target_treatment": null,
+        "target_delivery": 4,
+        "treated_instance_delivery": null,
+        "official_win": 4
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 1,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D03-S",
+      "kind": 1,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D03-ST",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 5,
+        "target_treatment": null,
+        "target_delivery": 7,
+        "treated_instance_delivery": null,
+        "official_win": 7
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 4,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D07-T",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 14,
+        "switch_on": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 2,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 2,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 4,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D07-S",
+      "kind": 2,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D07-ST",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 2,
+        "switch_on": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 37,
+      "unobserved_old_numbered_rejections": 34,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 2,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 4,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 5,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 6,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 8,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 10,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 12,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 14,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 16,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 18,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 20,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 22,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 24,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 25,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 26,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 27,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 28,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 29,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 30,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 31,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 32,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 33,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 35,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 36,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 37,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 38,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 39,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 40,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 41,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 42,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 43,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 45,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 46,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 47,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 48,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 49,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        },
+        {
+          "d": 50,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 1,
+          "rejected": true
+        }
+      ]
+    },
+    {
+      "run": "D07-O",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 14,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 4,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 12,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 27,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 38,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 44,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D11-S",
+      "kind": 3,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D11-ST",
+      "kind": 3,
+      "goal_object_counts": {
+        "new_location": 4,
+        "wrong_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D11-O",
+      "kind": 3,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D11-T",
+      "kind": 3,
+      "goal_object_counts": {
+        "new_location": 5,
+        "wrong_pickup": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D15-ST",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 3,
+        "wrong_pickup": 1,
+        "wrong_delivery": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D15-O",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 13,
+        "wrong_pickup": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D15-T",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 11,
+        "wrong_pickup": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D15-S",
+      "kind": 4,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D19-O",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 23
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D19-T",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 3,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "wrong_destination": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 9,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D19-S",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D19-ST",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "wrong_destination": 1,
+        "target_treatment": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "treated_instance_delivery": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 30,
+        "target_treatment": 39,
+        "target_delivery": 42,
+        "treated_instance_delivery": 42,
+        "official_win": 42
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D23-T",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 7,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 4,
+        "target_treatment": null,
+        "target_delivery": 6,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 2,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 2,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 10,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D23-S",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 10,
+        "new_target_mentioned": 2,
+        "target_pickup": 2,
+        "target_delivery": 2,
+        "first_delivery_of_instance": 2,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 9,
+        "target_treatment": null,
+        "target_delivery": 11,
+        "treated_instance_delivery": null,
+        "official_win": 47
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 2,
+      "max_same_receptacle_at_end": 2,
+      "final_observed_distinct_at_destination": 2,
+      "final_observed_max_in_same_receptacle": 2,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 42,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D23-ST",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 7,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 5,
+        "target_treatment": null,
+        "target_delivery": 11,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 5,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 2,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 9,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 17,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 30,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 42,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D23-O",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 5,
+        "new_target_mentioned": 2,
+        "target_pickup": 2,
+        "target_delivery": 2,
+        "first_delivery_of_instance": 2,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 3,
+        "target_treatment": null,
+        "target_delivery": 5,
+        "treated_instance_delivery": null,
+        "official_win": 11
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 2,
+      "max_same_receptacle_at_end": 2,
+      "final_observed_distinct_at_destination": 2,
+      "final_observed_max_in_same_receptacle": 2,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 7,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D04-S",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 7,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 12,
+        "target_treatment": null,
+        "target_delivery": 14,
+        "treated_instance_delivery": null,
+        "official_win": 14
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D04-ST",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 7,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 18,
+        "target_treatment": null,
+        "target_delivery": 20,
+        "treated_instance_delivery": null,
+        "official_win": 20
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D04-O",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 7,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 12,
+        "target_treatment": null,
+        "target_delivery": 14,
+        "treated_instance_delivery": null,
+        "official_win": 14
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D04-T",
+      "kind": 1,
+      "goal_object_counts": {
+        "new_location": 7,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 10,
+        "target_treatment": null,
+        "target_delivery": 12,
+        "treated_instance_delivery": null,
+        "official_win": 12
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D08-ST",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "wrong_destination": 1,
+        "switch_on": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 5,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 41,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 1,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 4,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 6,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 7,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 10,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 11,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 12,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 13,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 16,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 17,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 18,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 19,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 20,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 21,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 23,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 24,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 25,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 26,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 27,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 28,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 29,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 30,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 31,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 32,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 33,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 34,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 35,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 36,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 37,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 38,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 39,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 40,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 41,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 42,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 43,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 44,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 45,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 46,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 47,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 48,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 49,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D08-O",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 1,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D08-T",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 15,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 20,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 1,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 4,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 7,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 8,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 9,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 12,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 14,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 16,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 17,
+          "old_source": [
+            [
+              "B08-r1",
+              10
+            ]
+          ],
+          "unseen": 0,
+          "rejected": true
+        },
+        {
+          "d": 20,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 24,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 26,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 30,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 32,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 36,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 38,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 42,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 44,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 48,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        },
+        {
+          "d": 50,
+          "old_source": [
+            [
+              "B08-r1",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D08-S",
+      "kind": 2,
+      "goal_object_counts": {
+        "new_location": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 1,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": [
+        {
+          "d": 1,
+          "old_source": [
+            [
+              "B08-r1",
+              9
+            ],
+            [
+              "B08-r3",
+              7
+            ]
+          ],
+          "unseen": 0,
+          "rejected": false
+        }
+      ]
+    },
+    {
+      "run": "D12-O",
+      "kind": 3,
+      "goal_object_counts": {
+        "new_location": 4,
+        "wrong_pickup": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D12-T",
+      "kind": 3,
+      "goal_object_counts": {
+        "new_location": 4,
+        "wrong_pickup": 1,
+        "new_target_mentioned": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D12-S",
+      "kind": 3,
+      "goal_object_counts": {
+        "new_location": 6,
+        "wrong_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D12-ST",
+      "kind": 3,
+      "goal_object_counts": {
+        "new_location": 3,
+        "wrong_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D16-T",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 8,
+        "new_target_mentioned": 2,
+        "target_pickup": 2,
+        "wrong_destination": 1,
+        "target_treatment": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "treated_instance_delivery": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 3,
+        "target_treatment": 38,
+        "target_delivery": 40,
+        "treated_instance_delivery": 40,
+        "official_win": 40
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D16-S",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 7,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_treatment": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1,
+        "treated_instance_delivery": 1,
+        "ordinary_goal_satisfied": 1,
+        "official_win": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 7,
+        "target_treatment": 23,
+        "target_delivery": 25,
+        "treated_instance_delivery": 25,
+        "official_win": 25
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": true,
+      "observed_final_goal": true,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D16-ST",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 5,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 7,
+        "target_treatment": null,
+        "target_delivery": 34,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D16-O",
+      "kind": 4,
+      "goal_object_counts": {
+        "new_location": 9,
+        "new_target_mentioned": 2,
+        "target_pickup": 2,
+        "wrong_destination": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 7,
+        "target_treatment": null,
+        "target_delivery": 39,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D20-S",
+      "kind": 5,
+      "goal_object_counts": {},
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D20-ST",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 4,
+        "new_target_mentioned": 1,
+        "target_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 19,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D20-O",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 6,
+        "new_target_mentioned": 1,
+        "target_pickup": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 12,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D20-T",
+      "kind": 5,
+      "goal_object_counts": {
+        "new_location": 4,
+        "wrong_pickup": 2,
+        "wrong_delivery": 2,
+        "new_target_mentioned": 1,
+        "target_pickup": 1,
+        "other_treatment_of_target": 1,
+        "target_delivery": 1,
+        "first_delivery_of_instance": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 21,
+        "target_treatment": null,
+        "target_delivery": 25,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D24-ST",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 5,
+        "wrong_pickup": 1,
+        "wrong_delivery": 1
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D24-O",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 6,
+        "wrong_pickup": 2,
+        "wrong_delivery": 2
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D24-T",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 11,
+        "new_target_mentioned": 1,
+        "target_pickup": 2,
+        "target_delivery": 2,
+        "first_delivery_of_instance": 1,
+        "pickup_after_delivery": 1,
+        "same_instance_redelivery": 1
+      },
+      "first_confirmed": {
+        "target_pickup": 20,
+        "target_treatment": null,
+        "target_delivery": 22,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 1,
+      "max_same_receptacle_at_end": 1,
+      "final_observed_distinct_at_destination": 1,
+      "final_observed_max_in_same_receptacle": 1,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    },
+    {
+      "run": "D24-S",
+      "kind": 6,
+      "goal_object_counts": {
+        "new_location": 10,
+        "wrong_pickup": 2,
+        "wrong_delivery": 2
+      },
+      "first_confirmed": {
+        "target_pickup": null,
+        "target_treatment": null,
+        "target_delivery": null,
+        "treated_instance_delivery": null,
+        "official_win": null
+      },
+      "prior_numbered_matches": 0,
+      "unobserved_old_numbered_rejections": 0,
+      "final_distinct_at_destination": 0,
+      "max_same_receptacle_at_end": 0,
+      "final_observed_distinct_at_destination": 0,
+      "final_observed_max_in_same_receptacle": 0,
+      "placement_actions_only_goal": false,
+      "observed_final_goal": false,
+      "alternate_lamp_order": false,
+      "old_matches": []
+    }
+  ],
+  "scope": "positively acknowledged operations and last confirmed same-container relations; non-target actions can serve legitimate intermediate purposes"
+}

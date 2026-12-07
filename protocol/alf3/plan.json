@@ -1,0 +1,49 @@
+{
+  "study": "ALF3",
+  "base": "50ac2d847082ec1d397bf09b059e0f7733a6aff9",
+  "factors": {
+    "O": [],
+    "T": [
+      "immutable B08 example"
+    ],
+    "S": [
+      "current ordinary facts"
+    ],
+    "ST": [
+      "current ordinary facts",
+      "immutable B08 example"
+    ]
+  },
+  "scope": "official train only, 4 per each of six families, no new history collection, no redesign of published memory, no official validation",
+  "local_model": "original single-slot non-thinking Qwen3-8B-Q4_K_M, 16384 context and same samplers",
+  "budget": {
+    "decisions": 50,
+    "actions": 50,
+    "old_prefix_generations": 16,
+    "new_first_attempts": 96,
+    "new_proposal_generations": 0
+  },
+  "selection": "minimum-cost maximum flow, rank cost by SHA256(ALF3-v1|holdout| + relative path), strict exclusion then layout tiers; minimize historical floor reuse, then maximize distinct floors",
+  "primary": "ST-S",
+  "secondary": [
+    "T-O",
+    "S-O",
+    "ST-T",
+    "ST-O"
+  ],
+  "interaction": "(ST-S)-(T-O) on four observed outcomes from the same game; enumerate missing values for bounds",
+  "bootstrap": {
+    "seed": 130603,
+    "draws": 10000,
+    "unit": "four arms of each game within six families",
+    "additional": "resample whole floor clusters; report equal-floor weights"
+  },
+  "outcomes": "Official won with score and done, report all games and actual scored denominators. Environment refusal consumes action; format only a decision.",
+  "sensitivity": "Post-seal separately flag target initially at destination, multi-parent target, initially processed; alternate legal solution ordering remains in all non-anomalous samples.",
+  "case_selection": "All discordances ST-S, ST-T, T-O, all O wins lost to ST; first three concordant wins and failures ST-S and all initial anomalies or metric mismatches.",
+  "evidence": "E0 outcome, E1 receipt, E2 current prior ordinary facts/showing consistent with measured progress, E3-local only paired historical one-step; no mediated causal claims.",
+  "research_gate": "positive net ST vs S and T, at least two independent floor ST-S rescues with E2, outside shortcut or single old ID; report uncertainty and regressions",
+  "remote_model_requests_permitted": 0,
+  "paid_compute": 0,
+  "next_stage": "stop after ALF3"
+}

@@ -1,0 +1,175 @@
+{
+  "scope": "archived receipts only; independent of live S",
+  "assertions": [
+    {
+      "run": "C10-T",
+      "d": 8,
+      "field": "rejected",
+      "expected": true,
+      "verified": true,
+      "receipt": "233ab3677e4dfc2a48e10329d2ce1c28b55953560bbe1a75ea01add83d5b0995"
+    },
+    {
+      "run": "C10-T",
+      "d": 9,
+      "field": "tag",
+      "expected": "target_treatment",
+      "verified": true,
+      "receipt": "24e4b599c0d283ab9e30d73a92ae72bff490b9f1dadb2390f874111bfcde880a"
+    },
+    {
+      "run": "C10-T",
+      "d": 11,
+      "field": "tag",
+      "expected": "treated_instance_delivery",
+      "verified": true,
+      "receipt": "3b4be71272e2680b7a76e04197738a22395ed5ad8a91783c3a91cd43975d7a63"
+    },
+    {
+      "run": "C10-O",
+      "d": 12,
+      "field": "tag_absent",
+      "expected": "treated_instance_delivery",
+      "verified": true,
+      "receipt": "fc4bee971c1d13fd7dfebf42bf461461f28cd03b45e303fc7355039cb48eb5e8"
+    },
+    {
+      "run": "C11-T",
+      "d": 10,
+      "field": "tag",
+      "expected": "wrong_pickup",
+      "verified": true,
+      "receipt": "9a5df8f3c8b25036bbe3268ac401a048773d83e54567e1c16bed81a5752b3376"
+    },
+    {
+      "run": "C11-T",
+      "d": 12,
+      "field": "tag",
+      "expected": "wrong_treatment",
+      "verified": true,
+      "receipt": "aa5a2a7b30a17402d16201e1532104035a1d8eefd84a43ce7cefe00f58ab21ec"
+    },
+    {
+      "run": "C11-O",
+      "d": 19,
+      "field": "tag",
+      "expected": "target_treatment",
+      "verified": true,
+      "receipt": "5bfdc32849032c40f7963436e79dff5c4e58e3bf767a2024fa800d827f6d5d05"
+    },
+    {
+      "run": "C11-O",
+      "d": 22,
+      "field": "tag",
+      "expected": "treated_instance_delivery",
+      "verified": true,
+      "receipt": "018d572f50eda556df50aa4fc5947a0c7ca8138bc2b7aa619c9e903bab7df5e5"
+    },
+    {
+      "run": "C24-T",
+      "d": 9,
+      "field": "observed_max_in_same_receptacle",
+      "expected": 1,
+      "verified": true,
+      "receipt": "96cb5ff10dad3937a2e95cc4dddc43325b6d22ada5f23e6241ea140f1086cd03"
+    },
+    {
+      "run": "C24-T",
+      "d": 18,
+      "field": "observed_max_in_same_receptacle",
+      "expected": 0,
+      "verified": true,
+      "receipt": "59f042fcb8303e53caf765fecdcf8223bc6ad33bf8aef436a698d04f6288ca5f"
+    },
+    {
+      "run": "C24-T",
+      "d": 29,
+      "field": "tag",
+      "expected": "same_instance_redelivery",
+      "verified": true,
+      "receipt": "a6c879cb27e5c70ae7155a7622d276dc822bbfa924be5900e6f982bbfb52512a"
+    },
+    {
+      "run": "C24-T",
+      "d": 34,
+      "field": "tag",
+      "expected": "pickup_after_delivery",
+      "verified": true,
+      "receipt": "4903eebbba79448c1c9b8ed9c280b9f321e01268fd2c9c5fca9e67f21d60b8a6"
+    },
+    {
+      "run": "C24-T",
+      "d": 46,
+      "field": "observed_max_in_same_receptacle",
+      "expected": 1,
+      "verified": true,
+      "receipt": "55e2dbca65339b484d1ac0fbec2207d70b32c0ac78f9c69373b8a1774b5aef5a"
+    },
+    {
+      "run": "C24-G",
+      "d": 25,
+      "field": "observed_max_in_same_receptacle",
+      "expected": 2,
+      "verified": true,
+      "receipt": "96c9862c923c9e46196db43153df25538954ad4def7935258a0dbaeeb8df4631"
+    },
+    {
+      "run": "C05-T",
+      "d": 6,
+      "field": "tag",
+      "expected": "switch_on",
+      "verified": true,
+      "receipt": "1449b50f53131b90d298cf01edfe8d5a3e4b0708a32621db01a1b3c5954222b2"
+    },
+    {
+      "run": "C05-T",
+      "d": 19,
+      "field": "full_goal_from_observations",
+      "expected": true,
+      "verified": true,
+      "receipt": "e1b05271290a6eb2c6446d2a6c75a1c3e10ca32f97986ceffdb56c848d801852"
+    },
+    {
+      "run": "C05-G",
+      "d": 22,
+      "field": "full_goal_from_observations",
+      "expected": true,
+      "verified": true,
+      "receipt": "b8a783bb27ded1fbd50535fb80ce13f0751d08582c8b69409d54a45b4f788e27"
+    },
+    {
+      "run": "C08-T",
+      "d": 4,
+      "field": "old_unseen_rejected",
+      "expected": true,
+      "verified": true,
+      "receipt": "2326b16e1c9b115a69b8125cc1d009c6922adc48634a24cf728f592733eda67c"
+    },
+    {
+      "run": "C08-T",
+      "d": 8,
+      "field": "old_unseen_rejected",
+      "expected": true,
+      "verified": true,
+      "receipt": "af38f287cde069c5b51e90bfb77aebbbdb42af4c2e4c57534f92c0702fa7b074"
+    },
+    {
+      "run": "C06-T",
+      "d": 6,
+      "field": "old_unseen_rejected",
+      "expected": true,
+      "verified": true,
+      "receipt": "72d4e96ed5a0428625ff9e5b1a65684b6d96c15d5fa58d937fe3e04bbd6e7570"
+    },
+    {
+      "run": "C22-T",
+      "d": 9,
+      "field": "observed_max_in_same_receptacle",
+      "expected": 2,
+      "verified": true,
+      "receipt": "bc8a7a863e1e68e6394594bd24148194e5a46ef46aca459f8276a993695ab74e"
+    }
+  ],
+  "model_calls": 0,
+  "new_env_steps": 0
+}

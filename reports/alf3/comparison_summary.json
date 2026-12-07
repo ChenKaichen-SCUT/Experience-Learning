@@ -1,0 +1,1661 @@
+{
+  "rates": {
+    "O": {
+      "planned": 24,
+      "scored": 24,
+      "won": 5,
+      "lost": 19,
+      "unknown": 0,
+      "not_started": 0,
+      "planned_rate": 0.20833333333333334,
+      "scored_rate": 0.20833333333333334
+    },
+    "T": {
+      "planned": 24,
+      "scored": 24,
+      "won": 8,
+      "lost": 16,
+      "unknown": 0,
+      "not_started": 0,
+      "planned_rate": 0.3333333333333333,
+      "scored_rate": 0.3333333333333333
+    },
+    "S": {
+      "planned": 24,
+      "scored": 24,
+      "won": 7,
+      "lost": 17,
+      "unknown": 0,
+      "not_started": 0,
+      "planned_rate": 0.2916666666666667,
+      "scored_rate": 0.2916666666666667
+    },
+    "ST": {
+      "planned": 24,
+      "scored": 24,
+      "won": 8,
+      "lost": 16,
+      "unknown": 0,
+      "not_started": 0,
+      "planned_rate": 0.3333333333333333,
+      "scored_rate": 0.3333333333333333
+    }
+  },
+  "contrasts": {
+    "ST-S": {
+      "planned": 24,
+      "joint_scored": 24,
+      "unknown": 0,
+      "sum_observed": 1,
+      "difference": 0.041666666666666664,
+      "observed_sum_over_planned": 0.041666666666666664,
+      "equal_kind": 0.041666666666666664,
+      "equal_floor": 0.1,
+      "bound_over_planned": [
+        0.041666666666666664,
+        0.041666666666666664
+      ],
+      "rescues": [
+        "D02",
+        "D03",
+        "D09",
+        "D19"
+      ],
+      "regressions": [
+        "D14",
+        "D16",
+        "D23"
+      ],
+      "both_win": [
+        "D01",
+        "D04",
+        "D21",
+        "D22"
+      ],
+      "both_fail": [
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D15",
+        "D17",
+        "D18",
+        "D20",
+        "D24"
+      ],
+      "reference_wins": 7,
+      "both_win_step_delta": {
+        "D01": -1,
+        "D04": 6,
+        "D21": 2,
+        "D22": -3
+      }
+    },
+    "T-O": {
+      "planned": 24,
+      "joint_scored": 24,
+      "unknown": 0,
+      "sum_observed": 3,
+      "difference": 0.125,
+      "observed_sum_over_planned": 0.125,
+      "equal_kind": 0.125,
+      "equal_floor": 0.12222222222222222,
+      "bound_over_planned": [
+        0.125,
+        0.125
+      ],
+      "rescues": [
+        "D02",
+        "D09",
+        "D16",
+        "D21"
+      ],
+      "regressions": [
+        "D23"
+      ],
+      "both_win": [
+        "D01",
+        "D03",
+        "D04",
+        "D22"
+      ],
+      "both_fail": [
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D17",
+        "D18",
+        "D19",
+        "D20",
+        "D24"
+      ],
+      "reference_wins": 5,
+      "both_win_step_delta": {
+        "D01": 0,
+        "D03": -6,
+        "D04": -2,
+        "D22": -3
+      }
+    },
+    "S-O": {
+      "planned": 24,
+      "joint_scored": 24,
+      "unknown": 0,
+      "sum_observed": 2,
+      "difference": 0.08333333333333333,
+      "observed_sum_over_planned": 0.08333333333333333,
+      "equal_kind": 0.08333333333333333,
+      "equal_floor": 0.022222222222222223,
+      "bound_over_planned": [
+        0.08333333333333333,
+        0.08333333333333333
+      ],
+      "rescues": [
+        "D14",
+        "D16",
+        "D21"
+      ],
+      "regressions": [
+        "D03"
+      ],
+      "both_win": [
+        "D01",
+        "D04",
+        "D22",
+        "D23"
+      ],
+      "both_fail": [
+        "D02",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D15",
+        "D17",
+        "D18",
+        "D19",
+        "D20",
+        "D24"
+      ],
+      "reference_wins": 5,
+      "both_win_step_delta": {
+        "D01": 2,
+        "D04": 0,
+        "D22": 3,
+        "D23": 36
+      }
+    },
+    "ST-T": {
+      "planned": 24,
+      "joint_scored": 24,
+      "unknown": 0,
+      "sum_observed": 0,
+      "difference": 0,
+      "observed_sum_over_planned": 0.0,
+      "equal_kind": 0.0,
+      "equal_floor": 0,
+      "bound_over_planned": [
+        0,
+        0
+      ],
+      "rescues": [
+        "D19"
+      ],
+      "regressions": [
+        "D16"
+      ],
+      "both_win": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D09",
+        "D21",
+        "D22"
+      ],
+      "both_fail": [
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D17",
+        "D18",
+        "D20",
+        "D23",
+        "D24"
+      ],
+      "reference_wins": 8,
+      "both_win_step_delta": {
+        "D01": 1,
+        "D02": 4,
+        "D03": 3,
+        "D04": 8,
+        "D09": 5,
+        "D21": 13,
+        "D22": 3
+      }
+    },
+    "ST-O": {
+      "planned": 24,
+      "joint_scored": 24,
+      "unknown": 0,
+      "sum_observed": 3,
+      "difference": 0.125,
+      "observed_sum_over_planned": 0.125,
+      "equal_kind": 0.125,
+      "equal_floor": 0.12222222222222222,
+      "bound_over_planned": [
+        0.125,
+        0.125
+      ],
+      "rescues": [
+        "D02",
+        "D09",
+        "D19",
+        "D21"
+      ],
+      "regressions": [
+        "D23"
+      ],
+      "both_win": [
+        "D01",
+        "D03",
+        "D04",
+        "D22"
+      ],
+      "both_fail": [
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D18",
+        "D20",
+        "D24"
+      ],
+      "reference_wins": 5,
+      "both_win_step_delta": {
+        "D01": 1,
+        "D03": -3,
+        "D04": 6,
+        "D22": 0
+      }
+    },
+    "interaction": {
+      "planned": 24,
+      "joint_scored": 24,
+      "unknown": 0,
+      "sum_observed": -2,
+      "difference": -0.08333333333333333,
+      "observed_sum_over_planned": -0.08333333333333333,
+      "equal_kind": -0.08333333333333333,
+      "equal_floor": -0.022222222222222223,
+      "bound_over_planned": [
+        -0.08333333333333333,
+        -0.08333333333333333
+      ],
+      "per_game": {
+        "D01": 0,
+        "D02": 0,
+        "D03": 1,
+        "D04": 0,
+        "D05": 0,
+        "D06": 0,
+        "D07": 0,
+        "D08": 0,
+        "D09": 0,
+        "D10": 0,
+        "D11": 0,
+        "D12": 0,
+        "D13": 0,
+        "D14": -1,
+        "D15": 0,
+        "D16": -2,
+        "D17": 0,
+        "D18": 0,
+        "D19": 1,
+        "D20": 0,
+        "D21": -1,
+        "D22": 0,
+        "D23": 0,
+        "D24": 0
+      }
+    }
+  },
+  "floors": 18,
+  "floor_membership": {
+    "c0295b4df93e": [
+      "D01"
+    ],
+    "7db06a1154cb": [
+      "D02"
+    ],
+    "1c301fb941c9": [
+      "D03"
+    ],
+    "fba87dafacc1": [
+      "D04"
+    ],
+    "bb8caa73c2d2": [
+      "D05"
+    ],
+    "bec1dcc09f3a": [
+      "D06"
+    ],
+    "325e661ed86c": [
+      "D07"
+    ],
+    "57c32eec0f2f": [
+      "D08"
+    ],
+    "269e8b01b2ac": [
+      "D09"
+    ],
+    "e9aada3ab83a": [
+      "D10"
+    ],
+    "6b00837083bb": [
+      "D11"
+    ],
+    "7dd7eec9daa8": [
+      "D12"
+    ],
+    "3e3509eb6279": [
+      "D13",
+      "D14",
+      "D16",
+      "D17",
+      "D19"
+    ],
+    "5a620ef16917": [
+      "D15",
+      "D18",
+      "D20"
+    ],
+    "83c24589d018": [
+      "D21"
+    ],
+    "ab629d9dbca3": [
+      "D22"
+    ],
+    "1026a1e85f23": [
+      "D23"
+    ],
+    "b21b4d8059fb": [
+      "D24"
+    ]
+  },
+  "bootstrap95": {
+    "within_family_games": {
+      "ST-S": [
+        -0.125,
+        0.20833333333333334
+      ],
+      "T-O": [
+        -0.041666666666666664,
+        0.2916666666666667
+      ],
+      "S-O": [
+        -0.041666666666666664,
+        0.20833333333333334
+      ],
+      "ST-T": [
+        -0.08333333333333333,
+        0.08333333333333333
+      ],
+      "ST-O": [
+        -0.041666666666666664,
+        0.2916666666666667
+      ],
+      "interaction": [
+        -0.25,
+        0.08333333333333333
+      ]
+    },
+    "floor_cluster_games": {
+      "ST-S": [
+        -0.125,
+        0.2728535353535335
+      ],
+      "T-O": [
+        -0.05,
+        0.2916666666666667
+      ],
+      "S-O": [
+        -0.1111111111111111,
+        0.23333333333333334
+      ],
+      "ST-T": [
+        0.0,
+        0.0
+      ],
+      "ST-O": [
+        -0.05,
+        0.2916666666666667
+      ],
+      "interaction": [
+        -0.23333333333333334,
+        0.1111111111111111
+      ]
+    },
+    "equal_floor_clusters": {
+      "ST-S": [
+        -0.1111111111111111,
+        0.3222222222222222
+      ],
+      "T-O": [
+        -0.1,
+        0.34444444444444444
+      ],
+      "S-O": [
+        -0.14444444444444446,
+        0.18888888888888888
+      ],
+      "ST-T": [
+        0.0,
+        0.0
+      ],
+      "ST-O": [
+        -0.1,
+        0.34444444444444444
+      ],
+      "interaction": [
+        -0.18888888888888888,
+        0.14444444444444446
+      ]
+    }
+  },
+  "draws": 10000,
+  "bootstrap_seed": 130603,
+  "sensitivity": {
+    "initial_facts_excluded": {
+      "rates": {
+        "O": {
+          "planned": 20,
+          "scored": 20,
+          "won": 5,
+          "lost": 15,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.25,
+          "scored_rate": 0.25
+        },
+        "T": {
+          "planned": 20,
+          "scored": 20,
+          "won": 8,
+          "lost": 12,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.4,
+          "scored_rate": 0.4
+        },
+        "S": {
+          "planned": 20,
+          "scored": 20,
+          "won": 7,
+          "lost": 13,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.35,
+          "scored_rate": 0.35
+        },
+        "ST": {
+          "planned": 20,
+          "scored": 20,
+          "won": 7,
+          "lost": 13,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.35,
+          "scored_rate": 0.35
+        }
+      },
+      "contrasts": {
+        "ST-S": {
+          "planned": 20,
+          "joint_scored": 20,
+          "unknown": 0,
+          "sum_observed": 0,
+          "difference": 0,
+          "observed_sum_over_planned": 0.0,
+          "equal_kind": -0.08333333333333333,
+          "equal_floor": 0.07407407407407407,
+          "bound_over_planned": [
+            0,
+            0
+          ],
+          "rescues": [
+            "D02",
+            "D03",
+            "D09"
+          ],
+          "regressions": [
+            "D14",
+            "D16",
+            "D23"
+          ],
+          "both_win": [
+            "D01",
+            "D04",
+            "D21",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D17",
+            "D20",
+            "D24"
+          ],
+          "reference_wins": 7,
+          "both_win_step_delta": {
+            "D01": -1,
+            "D04": 6,
+            "D21": 2,
+            "D22": -3
+          }
+        },
+        "T-O": {
+          "planned": 20,
+          "joint_scored": 20,
+          "unknown": 0,
+          "sum_observed": 3,
+          "difference": 0.15,
+          "observed_sum_over_planned": 0.15,
+          "equal_kind": 0.16666666666666666,
+          "equal_floor": 0.12962962962962962,
+          "bound_over_planned": [
+            0.15,
+            0.15
+          ],
+          "rescues": [
+            "D02",
+            "D09",
+            "D16",
+            "D21"
+          ],
+          "regressions": [
+            "D23"
+          ],
+          "both_win": [
+            "D01",
+            "D03",
+            "D04",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D14",
+            "D17",
+            "D20",
+            "D24"
+          ],
+          "reference_wins": 5,
+          "both_win_step_delta": {
+            "D01": 0,
+            "D03": -6,
+            "D04": -2,
+            "D22": -3
+          }
+        },
+        "S-O": {
+          "planned": 20,
+          "joint_scored": 20,
+          "unknown": 0,
+          "sum_observed": 2,
+          "difference": 0.1,
+          "observed_sum_over_planned": 0.1,
+          "equal_kind": 0.16666666666666666,
+          "equal_floor": 0.037037037037037035,
+          "bound_over_planned": [
+            0.1,
+            0.1
+          ],
+          "rescues": [
+            "D14",
+            "D16",
+            "D21"
+          ],
+          "regressions": [
+            "D03"
+          ],
+          "both_win": [
+            "D01",
+            "D04",
+            "D22",
+            "D23"
+          ],
+          "both_fail": [
+            "D02",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D17",
+            "D20",
+            "D24"
+          ],
+          "reference_wins": 5,
+          "both_win_step_delta": {
+            "D01": 2,
+            "D04": 0,
+            "D22": 3,
+            "D23": 36
+          }
+        },
+        "ST-T": {
+          "planned": 20,
+          "joint_scored": 20,
+          "unknown": 0,
+          "sum_observed": -1,
+          "difference": -0.05,
+          "observed_sum_over_planned": -0.05,
+          "equal_kind": -0.08333333333333333,
+          "equal_floor": -0.018518518518518517,
+          "bound_over_planned": [
+            -0.05,
+            -0.05
+          ],
+          "rescues": [],
+          "regressions": [
+            "D16"
+          ],
+          "both_win": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D09",
+            "D21",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D14",
+            "D17",
+            "D20",
+            "D23",
+            "D24"
+          ],
+          "reference_wins": 8,
+          "both_win_step_delta": {
+            "D01": 1,
+            "D02": 4,
+            "D03": 3,
+            "D04": 8,
+            "D09": 5,
+            "D21": 13,
+            "D22": 3
+          }
+        },
+        "ST-O": {
+          "planned": 20,
+          "joint_scored": 20,
+          "unknown": 0,
+          "sum_observed": 2,
+          "difference": 0.1,
+          "observed_sum_over_planned": 0.1,
+          "equal_kind": 0.08333333333333333,
+          "equal_floor": 0.1111111111111111,
+          "bound_over_planned": [
+            0.1,
+            0.1
+          ],
+          "rescues": [
+            "D02",
+            "D09",
+            "D21"
+          ],
+          "regressions": [
+            "D23"
+          ],
+          "both_win": [
+            "D01",
+            "D03",
+            "D04",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D14",
+            "D16",
+            "D17",
+            "D20",
+            "D24"
+          ],
+          "reference_wins": 5,
+          "both_win_step_delta": {
+            "D01": 1,
+            "D03": -3,
+            "D04": 6,
+            "D22": 0
+          }
+        },
+        "interaction": {
+          "planned": 20,
+          "joint_scored": 20,
+          "unknown": 0,
+          "sum_observed": -3,
+          "difference": -0.15,
+          "observed_sum_over_planned": -0.15,
+          "equal_kind": -0.25,
+          "equal_floor": -0.05555555555555555,
+          "bound_over_planned": [
+            -0.15,
+            -0.15
+          ],
+          "per_game": {
+            "D01": 0,
+            "D02": 0,
+            "D03": 1,
+            "D04": 0,
+            "D05": 0,
+            "D06": 0,
+            "D07": 0,
+            "D08": 0,
+            "D09": 0,
+            "D10": 0,
+            "D11": 0,
+            "D12": 0,
+            "D14": -1,
+            "D16": -2,
+            "D17": 0,
+            "D20": 0,
+            "D21": -1,
+            "D22": 0,
+            "D23": 0,
+            "D24": 0
+          }
+        }
+      },
+      "floors": 18,
+      "floor_membership": {
+        "c0295b4df93e": [
+          "D01"
+        ],
+        "7db06a1154cb": [
+          "D02"
+        ],
+        "1c301fb941c9": [
+          "D03"
+        ],
+        "fba87dafacc1": [
+          "D04"
+        ],
+        "bb8caa73c2d2": [
+          "D05"
+        ],
+        "bec1dcc09f3a": [
+          "D06"
+        ],
+        "325e661ed86c": [
+          "D07"
+        ],
+        "57c32eec0f2f": [
+          "D08"
+        ],
+        "269e8b01b2ac": [
+          "D09"
+        ],
+        "e9aada3ab83a": [
+          "D10"
+        ],
+        "6b00837083bb": [
+          "D11"
+        ],
+        "7dd7eec9daa8": [
+          "D12"
+        ],
+        "3e3509eb6279": [
+          "D14",
+          "D16",
+          "D17"
+        ],
+        "5a620ef16917": [
+          "D20"
+        ],
+        "83c24589d018": [
+          "D21"
+        ],
+        "ab629d9dbca3": [
+          "D22"
+        ],
+        "1026a1e85f23": [
+          "D23"
+        ],
+        "b21b4d8059fb": [
+          "D24"
+        ]
+      }
+    },
+    "only_historically_new_floors": {
+      "rates": {
+        "O": {
+          "planned": 24,
+          "scored": 24,
+          "won": 5,
+          "lost": 19,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.20833333333333334,
+          "scored_rate": 0.20833333333333334
+        },
+        "T": {
+          "planned": 24,
+          "scored": 24,
+          "won": 8,
+          "lost": 16,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.3333333333333333,
+          "scored_rate": 0.3333333333333333
+        },
+        "S": {
+          "planned": 24,
+          "scored": 24,
+          "won": 7,
+          "lost": 17,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.2916666666666667,
+          "scored_rate": 0.2916666666666667
+        },
+        "ST": {
+          "planned": 24,
+          "scored": 24,
+          "won": 8,
+          "lost": 16,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.3333333333333333,
+          "scored_rate": 0.3333333333333333
+        }
+      },
+      "contrasts": {
+        "ST-S": {
+          "planned": 24,
+          "joint_scored": 24,
+          "unknown": 0,
+          "sum_observed": 1,
+          "difference": 0.041666666666666664,
+          "observed_sum_over_planned": 0.041666666666666664,
+          "equal_kind": 0.041666666666666664,
+          "equal_floor": 0.1,
+          "bound_over_planned": [
+            0.041666666666666664,
+            0.041666666666666664
+          ],
+          "rescues": [
+            "D02",
+            "D03",
+            "D09",
+            "D19"
+          ],
+          "regressions": [
+            "D14",
+            "D16",
+            "D23"
+          ],
+          "both_win": [
+            "D01",
+            "D04",
+            "D21",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D15",
+            "D17",
+            "D18",
+            "D20",
+            "D24"
+          ],
+          "reference_wins": 7,
+          "both_win_step_delta": {
+            "D01": -1,
+            "D04": 6,
+            "D21": 2,
+            "D22": -3
+          }
+        },
+        "T-O": {
+          "planned": 24,
+          "joint_scored": 24,
+          "unknown": 0,
+          "sum_observed": 3,
+          "difference": 0.125,
+          "observed_sum_over_planned": 0.125,
+          "equal_kind": 0.125,
+          "equal_floor": 0.12222222222222222,
+          "bound_over_planned": [
+            0.125,
+            0.125
+          ],
+          "rescues": [
+            "D02",
+            "D09",
+            "D16",
+            "D21"
+          ],
+          "regressions": [
+            "D23"
+          ],
+          "both_win": [
+            "D01",
+            "D03",
+            "D04",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14",
+            "D15",
+            "D17",
+            "D18",
+            "D19",
+            "D20",
+            "D24"
+          ],
+          "reference_wins": 5,
+          "both_win_step_delta": {
+            "D01": 0,
+            "D03": -6,
+            "D04": -2,
+            "D22": -3
+          }
+        },
+        "S-O": {
+          "planned": 24,
+          "joint_scored": 24,
+          "unknown": 0,
+          "sum_observed": 2,
+          "difference": 0.08333333333333333,
+          "observed_sum_over_planned": 0.08333333333333333,
+          "equal_kind": 0.08333333333333333,
+          "equal_floor": 0.022222222222222223,
+          "bound_over_planned": [
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "rescues": [
+            "D14",
+            "D16",
+            "D21"
+          ],
+          "regressions": [
+            "D03"
+          ],
+          "both_win": [
+            "D01",
+            "D04",
+            "D22",
+            "D23"
+          ],
+          "both_fail": [
+            "D02",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D15",
+            "D17",
+            "D18",
+            "D19",
+            "D20",
+            "D24"
+          ],
+          "reference_wins": 5,
+          "both_win_step_delta": {
+            "D01": 2,
+            "D04": 0,
+            "D22": 3,
+            "D23": 36
+          }
+        },
+        "ST-T": {
+          "planned": 24,
+          "joint_scored": 24,
+          "unknown": 0,
+          "sum_observed": 0,
+          "difference": 0,
+          "observed_sum_over_planned": 0.0,
+          "equal_kind": 0.0,
+          "equal_floor": 0,
+          "bound_over_planned": [
+            0,
+            0
+          ],
+          "rescues": [
+            "D19"
+          ],
+          "regressions": [
+            "D16"
+          ],
+          "both_win": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D09",
+            "D21",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14",
+            "D15",
+            "D17",
+            "D18",
+            "D20",
+            "D23",
+            "D24"
+          ],
+          "reference_wins": 8,
+          "both_win_step_delta": {
+            "D01": 1,
+            "D02": 4,
+            "D03": 3,
+            "D04": 8,
+            "D09": 5,
+            "D21": 13,
+            "D22": 3
+          }
+        },
+        "ST-O": {
+          "planned": 24,
+          "joint_scored": 24,
+          "unknown": 0,
+          "sum_observed": 3,
+          "difference": 0.125,
+          "observed_sum_over_planned": 0.125,
+          "equal_kind": 0.125,
+          "equal_floor": 0.12222222222222222,
+          "bound_over_planned": [
+            0.125,
+            0.125
+          ],
+          "rescues": [
+            "D02",
+            "D09",
+            "D19",
+            "D21"
+          ],
+          "regressions": [
+            "D23"
+          ],
+          "both_win": [
+            "D01",
+            "D03",
+            "D04",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14",
+            "D15",
+            "D16",
+            "D17",
+            "D18",
+            "D20",
+            "D24"
+          ],
+          "reference_wins": 5,
+          "both_win_step_delta": {
+            "D01": 1,
+            "D03": -3,
+            "D04": 6,
+            "D22": 0
+          }
+        },
+        "interaction": {
+          "planned": 24,
+          "joint_scored": 24,
+          "unknown": 0,
+          "sum_observed": -2,
+          "difference": -0.08333333333333333,
+          "observed_sum_over_planned": -0.08333333333333333,
+          "equal_kind": -0.08333333333333333,
+          "equal_floor": -0.022222222222222223,
+          "bound_over_planned": [
+            -0.08333333333333333,
+            -0.08333333333333333
+          ],
+          "per_game": {
+            "D01": 0,
+            "D02": 0,
+            "D03": 1,
+            "D04": 0,
+            "D05": 0,
+            "D06": 0,
+            "D07": 0,
+            "D08": 0,
+            "D09": 0,
+            "D10": 0,
+            "D11": 0,
+            "D12": 0,
+            "D13": 0,
+            "D14": -1,
+            "D15": 0,
+            "D16": -2,
+            "D17": 0,
+            "D18": 0,
+            "D19": 1,
+            "D20": 0,
+            "D21": -1,
+            "D22": 0,
+            "D23": 0,
+            "D24": 0
+          }
+        }
+      },
+      "floors": 18,
+      "floor_membership": {
+        "c0295b4df93e": [
+          "D01"
+        ],
+        "7db06a1154cb": [
+          "D02"
+        ],
+        "1c301fb941c9": [
+          "D03"
+        ],
+        "fba87dafacc1": [
+          "D04"
+        ],
+        "bb8caa73c2d2": [
+          "D05"
+        ],
+        "bec1dcc09f3a": [
+          "D06"
+        ],
+        "325e661ed86c": [
+          "D07"
+        ],
+        "57c32eec0f2f": [
+          "D08"
+        ],
+        "269e8b01b2ac": [
+          "D09"
+        ],
+        "e9aada3ab83a": [
+          "D10"
+        ],
+        "6b00837083bb": [
+          "D11"
+        ],
+        "7dd7eec9daa8": [
+          "D12"
+        ],
+        "3e3509eb6279": [
+          "D13",
+          "D14",
+          "D16",
+          "D17",
+          "D19"
+        ],
+        "5a620ef16917": [
+          "D15",
+          "D18",
+          "D20"
+        ],
+        "83c24589d018": [
+          "D21"
+        ],
+        "ab629d9dbca3": [
+          "D22"
+        ],
+        "1026a1e85f23": [
+          "D23"
+        ],
+        "b21b4d8059fb": [
+          "D24"
+        ]
+      }
+    },
+    "only_singleton_floors": {
+      "rates": {
+        "O": {
+          "planned": 16,
+          "scored": 16,
+          "won": 5,
+          "lost": 11,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.3125,
+          "scored_rate": 0.3125
+        },
+        "T": {
+          "planned": 16,
+          "scored": 16,
+          "won": 7,
+          "lost": 9,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.4375,
+          "scored_rate": 0.4375
+        },
+        "S": {
+          "planned": 16,
+          "scored": 16,
+          "won": 5,
+          "lost": 11,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.3125,
+          "scored_rate": 0.3125
+        },
+        "ST": {
+          "planned": 16,
+          "scored": 16,
+          "won": 7,
+          "lost": 9,
+          "unknown": 0,
+          "not_started": 0,
+          "planned_rate": 0.4375,
+          "scored_rate": 0.4375
+        }
+      },
+      "contrasts": {
+        "ST-S": {
+          "planned": 16,
+          "joint_scored": 16,
+          "unknown": 0,
+          "sum_observed": 2,
+          "difference": 0.125,
+          "observed_sum_over_planned": 0.125,
+          "equal_kind": 0.125,
+          "equal_floor": 0.125,
+          "bound_over_planned": [
+            0.125,
+            0.125
+          ],
+          "rescues": [
+            "D02",
+            "D03",
+            "D09"
+          ],
+          "regressions": [
+            "D23"
+          ],
+          "both_win": [
+            "D01",
+            "D04",
+            "D21",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D24"
+          ],
+          "reference_wins": 5,
+          "both_win_step_delta": {
+            "D01": -1,
+            "D04": 6,
+            "D21": 2,
+            "D22": -3
+          }
+        },
+        "T-O": {
+          "planned": 16,
+          "joint_scored": 16,
+          "unknown": 0,
+          "sum_observed": 2,
+          "difference": 0.125,
+          "observed_sum_over_planned": 0.125,
+          "equal_kind": 0.125,
+          "equal_floor": 0.125,
+          "bound_over_planned": [
+            0.125,
+            0.125
+          ],
+          "rescues": [
+            "D02",
+            "D09",
+            "D21"
+          ],
+          "regressions": [
+            "D23"
+          ],
+          "both_win": [
+            "D01",
+            "D03",
+            "D04",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D24"
+          ],
+          "reference_wins": 5,
+          "both_win_step_delta": {
+            "D01": 0,
+            "D03": -6,
+            "D04": -2,
+            "D22": -3
+          }
+        },
+        "S-O": {
+          "planned": 16,
+          "joint_scored": 16,
+          "unknown": 0,
+          "sum_observed": 0,
+          "difference": 0,
+          "observed_sum_over_planned": 0.0,
+          "equal_kind": 0.0,
+          "equal_floor": 0,
+          "bound_over_planned": [
+            0,
+            0
+          ],
+          "rescues": [
+            "D21"
+          ],
+          "regressions": [
+            "D03"
+          ],
+          "both_win": [
+            "D01",
+            "D04",
+            "D22",
+            "D23"
+          ],
+          "both_fail": [
+            "D02",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D24"
+          ],
+          "reference_wins": 5,
+          "both_win_step_delta": {
+            "D01": 2,
+            "D04": 0,
+            "D22": 3,
+            "D23": 36
+          }
+        },
+        "ST-T": {
+          "planned": 16,
+          "joint_scored": 16,
+          "unknown": 0,
+          "sum_observed": 0,
+          "difference": 0,
+          "observed_sum_over_planned": 0.0,
+          "equal_kind": 0,
+          "equal_floor": 0,
+          "bound_over_planned": [
+            0,
+            0
+          ],
+          "rescues": [],
+          "regressions": [],
+          "both_win": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D09",
+            "D21",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D23",
+            "D24"
+          ],
+          "reference_wins": 7,
+          "both_win_step_delta": {
+            "D01": 1,
+            "D02": 4,
+            "D03": 3,
+            "D04": 8,
+            "D09": 5,
+            "D21": 13,
+            "D22": 3
+          }
+        },
+        "ST-O": {
+          "planned": 16,
+          "joint_scored": 16,
+          "unknown": 0,
+          "sum_observed": 2,
+          "difference": 0.125,
+          "observed_sum_over_planned": 0.125,
+          "equal_kind": 0.125,
+          "equal_floor": 0.125,
+          "bound_over_planned": [
+            0.125,
+            0.125
+          ],
+          "rescues": [
+            "D02",
+            "D09",
+            "D21"
+          ],
+          "regressions": [
+            "D23"
+          ],
+          "both_win": [
+            "D01",
+            "D03",
+            "D04",
+            "D22"
+          ],
+          "both_fail": [
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D10",
+            "D11",
+            "D12",
+            "D24"
+          ],
+          "reference_wins": 5,
+          "both_win_step_delta": {
+            "D01": 1,
+            "D03": -3,
+            "D04": 6,
+            "D22": 0
+          }
+        },
+        "interaction": {
+          "planned": 16,
+          "joint_scored": 16,
+          "unknown": 0,
+          "sum_observed": 0,
+          "difference": 0,
+          "observed_sum_over_planned": 0.0,
+          "equal_kind": 0.0,
+          "equal_floor": 0,
+          "bound_over_planned": [
+            0,
+            0
+          ],
+          "per_game": {
+            "D01": 0,
+            "D02": 0,
+            "D03": 1,
+            "D04": 0,
+            "D05": 0,
+            "D06": 0,
+            "D07": 0,
+            "D08": 0,
+            "D09": 0,
+            "D10": 0,
+            "D11": 0,
+            "D12": 0,
+            "D21": -1,
+            "D22": 0,
+            "D23": 0,
+            "D24": 0
+          }
+        }
+      },
+      "floors": 16,
+      "floor_membership": {
+        "c0295b4df93e": [
+          "D01"
+        ],
+        "7db06a1154cb": [
+          "D02"
+        ],
+        "1c301fb941c9": [
+          "D03"
+        ],
+        "fba87dafacc1": [
+          "D04"
+        ],
+        "bb8caa73c2d2": [
+          "D05"
+        ],
+        "bec1dcc09f3a": [
+          "D06"
+        ],
+        "325e661ed86c": [
+          "D07"
+        ],
+        "57c32eec0f2f": [
+          "D08"
+        ],
+        "269e8b01b2ac": [
+          "D09"
+        ],
+        "e9aada3ab83a": [
+          "D10"
+        ],
+        "6b00837083bb": [
+          "D11"
+        ],
+        "7dd7eec9daa8": [
+          "D12"
+        ],
+        "83c24589d018": [
+          "D21"
+        ],
+        "ab629d9dbca3": [
+          "D22"
+        ],
+        "1026a1e85f23": [
+          "D23"
+        ],
+        "b21b4d8059fb": [
+          "D24"
+        ]
+      }
+    }
+  }
+}

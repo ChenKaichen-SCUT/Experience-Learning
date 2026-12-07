@@ -1,0 +1,5868 @@
+{
+  "utc": "2026-12-07T02:31:21.149730+00:00",
+  "split": "official train",
+  "catalog_sha256": "39ae675b234e9d07b4a6078f10c888944fe95add8c917a5b048b7ad083bcdf88",
+  "ranking": "ALF3-v1|holdout|",
+  "games": {
+    "D01": {
+      "kind": 1,
+      "key": "005f29262b4661cc7d7b0579827faca09556576b4eae568c2d75dd028d682a69",
+      "game_sha256": "5c2c3fdaa966398f2f6113733b5861dc5a4057f654c2021c21ab74da894e8219",
+      "metadata_sha256": "f74d3b53efdfa776dfac6c731d04942aa7d90c7bc787ca1fea292869708b67a0",
+      "initial_sha256": "4b9addf7f40a68e4a339e2a2ad1cccd2a3df1ce2a63ab60847d476c8d5db609f",
+      "floor_cluster": "c0295b4df93e",
+      "task_layout_cluster": "05fe9e8b6451",
+      "initial_goal_fingerprint": "5505e382521ddc585fbf512164a6ee99ef5b4700c81e0f109dd6619719e9d342"
+    },
+    "D02": {
+      "kind": 1,
+      "key": "01208e031474d7be7264a19e2d45dc061e8951f1ae00f1192133c2b04061c3cd",
+      "game_sha256": "a23a2a74eff21ca99e717da51bb7e0b7879e896972c6c3aa97969825bae9b302",
+      "metadata_sha256": "4710746c26d0a9854b490811f567320b141832c84a714b45abe5d494389974c7",
+      "initial_sha256": "ff2712813ae353886cdaa50c8dc99ee8eed0ef2ddab3082a2c6e65099d01f9db",
+      "floor_cluster": "7db06a1154cb",
+      "task_layout_cluster": "a4e9444afbdc",
+      "initial_goal_fingerprint": "b7579a4d81f4b09dd5a3463d41fca489efc1c1a67fa397cec7bac221fcf9336b"
+    },
+    "D03": {
+      "kind": 1,
+      "key": "030ffb6a8d791e92a5cb28f91befcd41be9bc06ce9e7433c435f8bdd195fc9c6",
+      "game_sha256": "3e635c5f7eb86d183ddf6265a9f85366d319e1589f0c68cf56c0f1f19ae7355b",
+      "metadata_sha256": "e81241a24e89dc29411de25b9074de982589b4325f76eccff96929c1c9536996",
+      "initial_sha256": "cd4dbfa1cc80818611fd98edb5d47f60b911c5ac70dc4cee1c1825fe72c8ef89",
+      "floor_cluster": "1c301fb941c9",
+      "task_layout_cluster": "b82d29af1a3f",
+      "initial_goal_fingerprint": "6a94defa6a730e13dc3e9cec7979b042537aedc9c121550b96fa5f4299d297fd"
+    },
+    "D04": {
+      "kind": 1,
+      "key": "03666dff7e4af7109ff88c2487c73dbbfd30dc419f6403bfb1a58b5f55818967",
+      "game_sha256": "a9a5a4e2f95fe4336b8460de7bb2fb004187fd835714a9d853499d1cf3676fd8",
+      "metadata_sha256": "c8345d5e34ae6d6371ef256b90ec566341c2ad14e9aa6e7fba9d88cdce29bd62",
+      "initial_sha256": "3ced44a93d66b50d9426e4f9ea453e12ee4dc05a604de1f912d02601bfc7e970",
+      "floor_cluster": "fba87dafacc1",
+      "task_layout_cluster": "7f0c41d0e6da",
+      "initial_goal_fingerprint": "4e3f23449ee9c98c2067574905a910077c2bc96b0fb9cd2467702bfd3d1b0d99"
+    },
+    "D05": {
+      "kind": 2,
+      "key": "0009e8e231c881440737e15f1808813feafd4dbfc5e11bfe2548be5b62b34d9d",
+      "game_sha256": "daab143d7776e03cbb0f195051f4dc7a0cb339de464d90759dd33c8d0e8e2e05",
+      "metadata_sha256": "5642eed816d3a5de55cde39ea80ca970016eb6dc36ccb45813d548eb50223381",
+      "initial_sha256": "01ea88e83876e93bcc6b24046920c76d5c50559ff1126942408ef48db48239af",
+      "floor_cluster": "bb8caa73c2d2",
+      "task_layout_cluster": "970df3dbf94e",
+      "initial_goal_fingerprint": "49f132473da4a305da6bd76ab5d4c033cc87eb7405e6b0c1a12482cc146da032"
+    },
+    "D06": {
+      "kind": 2,
+      "key": "045b44fd5b1c0cb3ad56a5259fc1e40fefe45536f0c87187cd5842e5e324748d",
+      "game_sha256": "838950259b14d587220919cdab881bf893bdf037acf08bc1b552519343520e35",
+      "metadata_sha256": "5f659686398acbef0d9d86afe1f1714ebc06c4ecf3d19b016d426158bad99513",
+      "initial_sha256": "8860e385759ea431f2cae76d3d5042b12aa103b31d6627e9d3c88ca0510354f9",
+      "floor_cluster": "bec1dcc09f3a",
+      "task_layout_cluster": "53ca124c856e",
+      "initial_goal_fingerprint": "5da9a0dffb037fe0a647b719a8edbf9804c3931993eac7587dba80719cff6739"
+    },
+    "D07": {
+      "kind": 2,
+      "key": "09a25eae928adf54c792c224771268621fd76ad4f88cf82b343dbc43f9e0f40c",
+      "game_sha256": "1feceb97c3eebe59ce33857cda89cdf08138e7567aa16fa3465307a4109827f0",
+      "metadata_sha256": "400db5d401e096a44ffe84952ccfd5e20d4510ca4e72c1fa9b643933dad39aca",
+      "initial_sha256": "f9914e1395a1029ffc55b244e3e502eafe0a93899a758862934ba81bd2d29899",
+      "floor_cluster": "325e661ed86c",
+      "task_layout_cluster": "d51369fc0bd0",
+      "initial_goal_fingerprint": "3b784574385a54e188acd7a94fd976ab1047b02aef28249cc963bf2465d07342"
+    },
+    "D08": {
+      "kind": 2,
+      "key": "0ad89bcc74b869c0c5ad9c23176e5e236a7410b9a12b40e3ad0fa9cef77c6b47",
+      "game_sha256": "b945713e7df114c4982757d83aa66abacbea782fa845e5c56d80eab3e84177ce",
+      "metadata_sha256": "a4fd4b03a549d99cda65bef8e1104564f22beb6c9d86c2b27c5c0d5741e470f4",
+      "initial_sha256": "46a42abb77da50838a859ed5e95cdac35be6d26eb58996bc7c83ceac38c0ecc9",
+      "floor_cluster": "57c32eec0f2f",
+      "task_layout_cluster": "07f66fc909ce",
+      "initial_goal_fingerprint": "89833dcc0b5a841d6b762709a5bb3da12a6a6cacef145b6a2f8e0ee221c425b2"
+    },
+    "D09": {
+      "kind": 3,
+      "key": "030f83876e19ae1f8f72ce57ffc45aa4f3abfafcf6e880210c58fbb188621b84",
+      "game_sha256": "541aa137ac3ce240acf7de819bb959af8a3ea5cb1dde17ac7e961a763b85cc5b",
+      "metadata_sha256": "b1ce1b5787ac8c4ef5a9da1517260785304f1294303ee4d1e47b586605aa8479",
+      "initial_sha256": "b33b8f70fd283a6588a18c5289b771a976a2f7ef42fc129c1da33644dcf46bdb",
+      "floor_cluster": "269e8b01b2ac",
+      "task_layout_cluster": "9800e7d7da58",
+      "initial_goal_fingerprint": "48d0fcdc99274e8b5f3e90457bf03047d7ea303d5ccf0de5a8ecc0e8a105fc68"
+    },
+    "D10": {
+      "kind": 3,
+      "key": "0585296e5b0621c070e2f0f2244d0f1ec32789c1ba3aa45a0f38fc1e43b171b8",
+      "game_sha256": "7e481b257b12286b354dadb133d04232a48092e87d8c5e7a28dfaef5becdcff1",
+      "metadata_sha256": "9b81a95b9ae7a2640795fec2c4a7c2fcf3d9240f967c8f86882e5c9c65163be6",
+      "initial_sha256": "21a6a1bc9334a86727be56c2c1e503d9104c67ba431171961beb2fefe1646379",
+      "floor_cluster": "e9aada3ab83a",
+      "task_layout_cluster": "bb30ba82d879",
+      "initial_goal_fingerprint": "c0cd3f617cc7d8ba808851f71b5e2905b0e6f1aa7c94d42b897392d992fb1225"
+    },
+    "D11": {
+      "kind": 3,
+      "key": "08d54bd1f31a73ba60e5aeabe69b090d4476cb9373778345b818af28012a7e1c",
+      "game_sha256": "8742fca5dfdaaac3fa409a0d66d068607026ec6a90c6ea94a80fedf116a4b493",
+      "metadata_sha256": "7da749f874d27bf7761b07a1c3dd65802e667355bf5811a4d4aa7440e3cdc0e5",
+      "initial_sha256": "086c4696db01bb611dd4c6a16ea9ca7a7d8d68827fe34c5f0e16bb010278bcd6",
+      "floor_cluster": "6b00837083bb",
+      "task_layout_cluster": "15417ea84ddd",
+      "initial_goal_fingerprint": "1d6725f5743d354bbeb4e988837c5093d0db5dcbb05a0c99ee762ba6d1bee9ba"
+    },
+    "D12": {
+      "kind": 3,
+      "key": "08e03a8f906220b2fce23e56f26818fd5cec310ac1f17d8b921f729618124654",
+      "game_sha256": "796e484ed84811c982733aef9624a83aa0024ab2032537e7ceef2dbe461dfdf8",
+      "metadata_sha256": "87ec1eb2d6146498dfede424abf68d608bd1e9b1dddb9c16f44074670e607c1a",
+      "initial_sha256": "d9d26984316a08ea9e03caa4b6f3cea071cbd448efde5bb102100822390bf7b2",
+      "floor_cluster": "7dd7eec9daa8",
+      "task_layout_cluster": "794e5292bd95",
+      "initial_goal_fingerprint": "2ab0d4e2bc3721f5bf553258b25a7a1bb5e673981a0feab134cc0041d5ffaaf2"
+    },
+    "D13": {
+      "kind": 4,
+      "key": "13144772be202e61be49f4f9fab0fd348dc0c9dbad5797e9003277a91b2aaf27",
+      "game_sha256": "27ac03e0392e98695c2fe5fc8ea8f20788ba042339309c832636933704b26bd7",
+      "metadata_sha256": "5f4cc15830f975f45deab3225bacf8f64913ba20c067268bc3ae0d2221dad024",
+      "initial_sha256": "f4dad054acc8e4f8e07cc2e20ab66d1a39c44b21fd80a00db8a1b6c134933349",
+      "floor_cluster": "3e3509eb6279",
+      "task_layout_cluster": "a3a632f467b2",
+      "initial_goal_fingerprint": "f043470b29efeaa0dc350362817e9683a14679f4e43d5bdac4e9dfbc241b7130"
+    },
+    "D14": {
+      "kind": 4,
+      "key": "15d65b1a1a0111c0be93ee8463e927ba261d402631c0442abda15ed1ec4cf8d5",
+      "game_sha256": "8e118cbf634bcf0f59688a4abf4eab69914eaade79d0e8dc10739c0e9580e8cc",
+      "metadata_sha256": "daf1384dd82cd28fb00de83f2990f7f01e5531e7ebf530001a62e408909fd941",
+      "initial_sha256": "7438ed6c83837d85160e76d48888108d38794edd6ef5457c62430b40e644f952",
+      "floor_cluster": "3e3509eb6279",
+      "task_layout_cluster": "777b9531087f",
+      "initial_goal_fingerprint": "84cc1c7e74902dfd68e82c0768c96ca8c7d462d2dec29c1fa5cfc62491f5e64d"
+    },
+    "D15": {
+      "kind": 4,
+      "key": "2b049fdd545103f07a4d53fec2df994a5f4691cca8c66cef6cbab51c579e8d21",
+      "game_sha256": "8df130afc88281e3cf5b34eb50bc14d2b6ad9ad1765a4cf1431a9ae290927dce",
+      "metadata_sha256": "a2ff8693d47a6cebb40fd6a94a00a3220f8cf0b28b88203dde0f46845f385a4b",
+      "initial_sha256": "307d32cdc1708eb8097dfe0f2ababae48dc7e08f2e9cbc64b9b5a552230d775f",
+      "floor_cluster": "5a620ef16917",
+      "task_layout_cluster": "c0ab11c63d38",
+      "initial_goal_fingerprint": "98adfec35fd5caedf70ba0feef6a82adb65284ed7b3b1adc192b5907c42f3f16"
+    },
+    "D16": {
+      "kind": 4,
+      "key": "2cddb853deaf747c12e091b311a7ebfbaa06c7c88f589456f204e7cfe96cf8a0",
+      "game_sha256": "7e6f0d279aa0c3ecdca83892732d3076f2c6e0cbe8e12da9080a5c1bb62e2dae",
+      "metadata_sha256": "498163b1fca3d1c1390b19b643ce2e403ad6e0df9a5111484ec7ab78e428bd32",
+      "initial_sha256": "e347d4ead8ba1ce151d24aa9939707c725f12c5e6fa09f1421bb53588d938641",
+      "floor_cluster": "3e3509eb6279",
+      "task_layout_cluster": "0426e58c47e5",
+      "initial_goal_fingerprint": "791a3ae3af1df68f67028ef070c59f103770641da7250a2af6ef62cb2cb0b0f0"
+    },
+    "D17": {
+      "kind": 5,
+      "key": "023ac1933289b3354d4e8949c41f8b409604a5198c1e48887c325381e8023060",
+      "game_sha256": "46eaa1708cad68b8554f74a871f771f46ea88f67369b46c2537d13231a72b5a4",
+      "metadata_sha256": "4d293ed65fb827af606014cea9425f60c7690734d068789b26904e9af2af9bad",
+      "initial_sha256": "0272126828496d0fdfc29f6c594c2ab179c20f429ffae7291d60f7f19bb3c319",
+      "floor_cluster": "3e3509eb6279",
+      "task_layout_cluster": "bd935f413206",
+      "initial_goal_fingerprint": "39df491b6f802cba661ac1689bacb93bb2b33755760aeb626d0bbc4186c52d4c"
+    },
+    "D18": {
+      "kind": 5,
+      "key": "0341cab1822fd8c2ec649cdf97dc3b91e0039416f6ce6be5a31d67f429eb74d3",
+      "game_sha256": "7f4c85455578b6b0737081899a080fea9d9ae9571dfed737bd3bb5777970988f",
+      "metadata_sha256": "0ee81580d8bd28190ba7cffdfe6b312e0b3ac29c4ae5220f8d103741dfe425f4",
+      "initial_sha256": "e90f75882fa3f4aa112d7b6b563401f54d1abb723bce3b98a14d0061955bbe5d",
+      "floor_cluster": "5a620ef16917",
+      "task_layout_cluster": "d5efd663fc8c",
+      "initial_goal_fingerprint": "92480ead26daae495570c8f33ca991968227cb8bf24c5e449ff9f79d9ff0b9fb"
+    },
+    "D19": {
+      "kind": 5,
+      "key": "06b36cf7df664ea95f470bfd97fab8a89f24e6afc9b72778561cffb3cb163d08",
+      "game_sha256": "45d176e4d0fe618b3036a6d4f6cac4df32ad9f1ebb10363f8caf3dfd2d6ecc71",
+      "metadata_sha256": "807a94cea03f909b1c1aa1d93bfd3b6b4803aec83a297f8d77bf1079f10b19e9",
+      "initial_sha256": "157a04b8b2335307a4a2410c735ec2ce083948496d005003768c799df2ad77d2",
+      "floor_cluster": "3e3509eb6279",
+      "task_layout_cluster": "d4e7aa0a5bc6",
+      "initial_goal_fingerprint": "caa7b85e5d961b9ce8410cac45d47d625081b98781c77dcf65d1b79e2f861764"
+    },
+    "D20": {
+      "kind": 5,
+      "key": "082a2946e8bd22af4e88d3e57391c94f05dff11c436b23eef682d65aab10124a",
+      "game_sha256": "de92e001ccf5f17b5b5efaa45abdf6e978fcf27ddbbb001d3c3bc46abd9e2dc1",
+      "metadata_sha256": "a0a3ceb7a825d4ab0edefa97d7b2054db040f3814cd079ebf83c9ed951eae0fb",
+      "initial_sha256": "c96374d5257503bc90a5eac141c5c38c90e77abd953cf1e80b1114a2287a67e8",
+      "floor_cluster": "5a620ef16917",
+      "task_layout_cluster": "ad3fe9b7191d",
+      "initial_goal_fingerprint": "b3d2330fc65a55ac69cf73144f6d899d0a306956a81529ccc5e8555fd28677b5"
+    },
+    "D21": {
+      "kind": 6,
+      "key": "01bd5b8687bbbf29ffdecd3b9076d93b4005a5524ec6a8ea9e675ffa83401caf",
+      "game_sha256": "d607a89545f1fb5c43506cb6a610bdc70b175c277e606b58210d885d8c882486",
+      "metadata_sha256": "e69474593cbf7721f0134df704d893b069a3065039b74b51e1f8ec09aefa1c71",
+      "initial_sha256": "07168946406083bedd763d904650cb509c8e45472558a8ce3f3bda19c0f429b6",
+      "floor_cluster": "83c24589d018",
+      "task_layout_cluster": "f0234172d2e3",
+      "initial_goal_fingerprint": "46cd708274ea9fbd3a8571d3722dcd2c2b538acde3207853f2dfb2c7a263b5ec"
+    },
+    "D22": {
+      "kind": 6,
+      "key": "025f8c05b4a7fb9d2359821b23e4bee0ba00166c89db068c563e0b7944b8d285",
+      "game_sha256": "e992569b9afa52ba5ec35b716da129e3da67d98d21add9964a43e377b633fe78",
+      "metadata_sha256": "985dd03954a444d3c1d9373ad3d48cbc80af135b5d09ab55c0e355ecc5821cd0",
+      "initial_sha256": "6f410877235cecf892e08321917f4c97831edc41db36fc3e639ed00dd026a2ef",
+      "floor_cluster": "ab629d9dbca3",
+      "task_layout_cluster": "f0d5eee77a40",
+      "initial_goal_fingerprint": "1132062c955fe7af78760b7f700577163870d1a85f515ea4726a73acf1813c53"
+    },
+    "D23": {
+      "kind": 6,
+      "key": "02e89b7d46b6d85cbe5bf690f874db1a6e726f249525b9277458ec75638e0ca0",
+      "game_sha256": "7a11e3c8a9facbf55e789ce59196f9e7f761c3b6c2b66ba58d91af71a262bb44",
+      "metadata_sha256": "ea16fbb0d3ea71bd160fdefd123c245829b43dbe3923cdd384b3fc7504244c3d",
+      "initial_sha256": "38679aac50defeebc230e4544f45f792e59cc25f36a6585bc9264988f26fa238",
+      "floor_cluster": "1026a1e85f23",
+      "task_layout_cluster": "1e2d7bfe267a",
+      "initial_goal_fingerprint": "3ab048a86c2e5fe9d1c25b3ebde78079b52c35372c73572ba1c8d16d1c5b4e7e"
+    },
+    "D24": {
+      "kind": 6,
+      "key": "02f9e7d014e27432906428ffb9d98b6454bca9b8caa641167344b9dcd2d3f1ed",
+      "game_sha256": "c7babdf3ef034a5382b7c1fa6c5cdd024dedb5b612573f345e09153bf52dfb1e",
+      "metadata_sha256": "68a85f73b170806a7c6bc301ec945bf3fe70eadaac73b8684e35594ec6d1828f",
+      "initial_sha256": "6fd24fbdd24e93ab370d9cfe1280a69b1284033f66925257b4ff62eaf7136fa5",
+      "floor_cluster": "b21b4d8059fb",
+      "task_layout_cluster": "71af358e3228",
+      "initial_goal_fingerprint": "8545444c22054d93dbf4e62118768c39ab4d1407b348f3ff343705c1d02c7dc0"
+    }
+  },
+  "paired_seeds": {
+    "D01": [
+      {
+        "raw": 28468932,
+        "actual": 28468932
+      },
+      {
+        "raw": 4054252598,
+        "actual": 1906768951
+      },
+      {
+        "raw": 2038957606,
+        "actual": 2038957606
+      },
+      {
+        "raw": 769352433,
+        "actual": 769352433
+      },
+      {
+        "raw": 3992383130,
+        "actual": 1844899483
+      },
+      {
+        "raw": 2264206983,
+        "actual": 116723336
+      },
+      {
+        "raw": 3219125104,
+        "actual": 1071641457
+      },
+      {
+        "raw": 2448055812,
+        "actual": 300572165
+      },
+      {
+        "raw": 311959268,
+        "actual": 311959268
+      },
+      {
+        "raw": 3075067286,
+        "actual": 927583639
+      },
+      {
+        "raw": 1080170754,
+        "actual": 1080170754
+      },
+      {
+        "raw": 1469680698,
+        "actual": 1469680698
+      },
+      {
+        "raw": 389281181,
+        "actual": 389281181
+      },
+      {
+        "raw": 3797671383,
+        "actual": 1650187736
+      },
+      {
+        "raw": 1162913123,
+        "actual": 1162913123
+      },
+      {
+        "raw": 1934991638,
+        "actual": 1934991638
+      },
+      {
+        "raw": 820034940,
+        "actual": 820034940
+      },
+      {
+        "raw": 2725811626,
+        "actual": 578327979
+      },
+      {
+        "raw": 437567795,
+        "actual": 437567795
+      },
+      {
+        "raw": 3536368052,
+        "actual": 1388884405
+      },
+      {
+        "raw": 3668469161,
+        "actual": 1520985514
+      },
+      {
+        "raw": 3870505875,
+        "actual": 1723022228
+      },
+      {
+        "raw": 1065115330,
+        "actual": 1065115330
+      },
+      {
+        "raw": 2691688964,
+        "actual": 544205317
+      },
+      {
+        "raw": 1522294238,
+        "actual": 1522294238
+      },
+      {
+        "raw": 1514963859,
+        "actual": 1514963859
+      },
+      {
+        "raw": 2084421414,
+        "actual": 2084421414
+      },
+      {
+        "raw": 1714212275,
+        "actual": 1714212275
+      },
+      {
+        "raw": 1517768021,
+        "actual": 1517768021
+      },
+      {
+        "raw": 1127293025,
+        "actual": 1127293025
+      },
+      {
+        "raw": 423782643,
+        "actual": 423782643
+      },
+      {
+        "raw": 1109191221,
+        "actual": 1109191221
+      },
+      {
+        "raw": 2508692085,
+        "actual": 361208438
+      },
+      {
+        "raw": 54153685,
+        "actual": 54153685
+      },
+      {
+        "raw": 1398803556,
+        "actual": 1398803556
+      },
+      {
+        "raw": 2481945392,
+        "actual": 334461745
+      },
+      {
+        "raw": 270066319,
+        "actual": 270066319
+      },
+      {
+        "raw": 1523119909,
+        "actual": 1523119909
+      },
+      {
+        "raw": 2453006019,
+        "actual": 305522372
+      },
+      {
+        "raw": 1250639874,
+        "actual": 1250639874
+      },
+      {
+        "raw": 3177460880,
+        "actual": 1029977233
+      },
+      {
+        "raw": 1846313198,
+        "actual": 1846313198
+      },
+      {
+        "raw": 2867884451,
+        "actual": 720400804
+      },
+      {
+        "raw": 1728519594,
+        "actual": 1728519594
+      },
+      {
+        "raw": 2408211716,
+        "actual": 260728069
+      },
+      {
+        "raw": 4066281805,
+        "actual": 1918798158
+      },
+      {
+        "raw": 1600060246,
+        "actual": 1600060246
+      },
+      {
+        "raw": 1841917534,
+        "actual": 1841917534
+      },
+      {
+        "raw": 2389562781,
+        "actual": 242079134
+      },
+      {
+        "raw": 3250419756,
+        "actual": 1102936109
+      }
+    ],
+    "D02": [
+      {
+        "raw": 1104691462,
+        "actual": 1104691462
+      },
+      {
+        "raw": 3799543604,
+        "actual": 1652059957
+      },
+      {
+        "raw": 1250740884,
+        "actual": 1250740884
+      },
+      {
+        "raw": 3282478993,
+        "actual": 1134995346
+      },
+      {
+        "raw": 4105603375,
+        "actual": 1958119728
+      },
+      {
+        "raw": 1307000829,
+        "actual": 1307000829
+      },
+      {
+        "raw": 3882852350,
+        "actual": 1735368703
+      },
+      {
+        "raw": 2579898090,
+        "actual": 432414443
+      },
+      {
+        "raw": 2828892669,
+        "actual": 681409022
+      },
+      {
+        "raw": 1899275128,
+        "actual": 1899275128
+      },
+      {
+        "raw": 2500824442,
+        "actual": 353340795
+      },
+      {
+        "raw": 3027329668,
+        "actual": 879846021
+      },
+      {
+        "raw": 997622570,
+        "actual": 997622570
+      },
+      {
+        "raw": 1094973137,
+        "actual": 1094973137
+      },
+      {
+        "raw": 180961981,
+        "actual": 180961981
+      },
+      {
+        "raw": 2107703731,
+        "actual": 2107703731
+      },
+      {
+        "raw": 2645818827,
+        "actual": 498335180
+      },
+      {
+        "raw": 1244885781,
+        "actual": 1244885781
+      },
+      {
+        "raw": 1679492046,
+        "actual": 1679492046
+      },
+      {
+        "raw": 3600290022,
+        "actual": 1452806375
+      },
+      {
+        "raw": 3429467366,
+        "actual": 1281983719
+      },
+      {
+        "raw": 238714396,
+        "actual": 238714396
+      },
+      {
+        "raw": 1603255480,
+        "actual": 1603255480
+      },
+      {
+        "raw": 4137121209,
+        "actual": 1989637562
+      },
+      {
+        "raw": 3239267061,
+        "actual": 1091783414
+      },
+      {
+        "raw": 437524546,
+        "actual": 437524546
+      },
+      {
+        "raw": 2593256973,
+        "actual": 445773326
+      },
+      {
+        "raw": 2605258428,
+        "actual": 457774781
+      },
+      {
+        "raw": 1512837715,
+        "actual": 1512837715
+      },
+      {
+        "raw": 2148732956,
+        "actual": 1249309
+      },
+      {
+        "raw": 833935434,
+        "actual": 833935434
+      },
+      {
+        "raw": 4131659408,
+        "actual": 1984175761
+      },
+      {
+        "raw": 4191471398,
+        "actual": 2043987751
+      },
+      {
+        "raw": 3694925588,
+        "actual": 1547441941
+      },
+      {
+        "raw": 4163573753,
+        "actual": 2016090106
+      },
+      {
+        "raw": 1074180273,
+        "actual": 1074180273
+      },
+      {
+        "raw": 4198254617,
+        "actual": 2050770970
+      },
+      {
+        "raw": 1101005094,
+        "actual": 1101005094
+      },
+      {
+        "raw": 445029766,
+        "actual": 445029766
+      },
+      {
+        "raw": 1402806707,
+        "actual": 1402806707
+      },
+      {
+        "raw": 1295060770,
+        "actual": 1295060770
+      },
+      {
+        "raw": 1239084204,
+        "actual": 1239084204
+      },
+      {
+        "raw": 2564636618,
+        "actual": 417152971
+      },
+      {
+        "raw": 1935519379,
+        "actual": 1935519379
+      },
+      {
+        "raw": 2478813621,
+        "actual": 331329974
+      },
+      {
+        "raw": 4111077682,
+        "actual": 1963594035
+      },
+      {
+        "raw": 2313340610,
+        "actual": 165856963
+      },
+      {
+        "raw": 3104225566,
+        "actual": 956741919
+      },
+      {
+        "raw": 3673796972,
+        "actual": 1526313325
+      },
+      {
+        "raw": 1290785263,
+        "actual": 1290785263
+      }
+    ],
+    "D03": [
+      {
+        "raw": 575578792,
+        "actual": 575578792
+      },
+      {
+        "raw": 3580348367,
+        "actual": 1432864720
+      },
+      {
+        "raw": 643240912,
+        "actual": 643240912
+      },
+      {
+        "raw": 14109425,
+        "actual": 14109425
+      },
+      {
+        "raw": 4278092497,
+        "actual": 2130608850
+      },
+      {
+        "raw": 1155841906,
+        "actual": 1155841906
+      },
+      {
+        "raw": 299537072,
+        "actual": 299537072
+      },
+      {
+        "raw": 846559211,
+        "actual": 846559211
+      },
+      {
+        "raw": 263300852,
+        "actual": 263300852
+      },
+      {
+        "raw": 1905172176,
+        "actual": 1905172176
+      },
+      {
+        "raw": 3660579717,
+        "actual": 1513096070
+      },
+      {
+        "raw": 1771433970,
+        "actual": 1771433970
+      },
+      {
+        "raw": 3351361690,
+        "actual": 1203878043
+      },
+      {
+        "raw": 922275109,
+        "actual": 922275109
+      },
+      {
+        "raw": 3590086147,
+        "actual": 1442602500
+      },
+      {
+        "raw": 738185770,
+        "actual": 738185770
+      },
+      {
+        "raw": 733114841,
+        "actual": 733114841
+      },
+      {
+        "raw": 3085401921,
+        "actual": 937918274
+      },
+      {
+        "raw": 3943329500,
+        "actual": 1795845853
+      },
+      {
+        "raw": 412435435,
+        "actual": 412435435
+      },
+      {
+        "raw": 2703704456,
+        "actual": 556220809
+      },
+      {
+        "raw": 4187758860,
+        "actual": 2040275213
+      },
+      {
+        "raw": 2469253636,
+        "actual": 321769989
+      },
+      {
+        "raw": 3589656287,
+        "actual": 1442172640
+      },
+      {
+        "raw": 4195546451,
+        "actual": 2048062804
+      },
+      {
+        "raw": 806271766,
+        "actual": 806271766
+      },
+      {
+        "raw": 2405831926,
+        "actual": 258348279
+      },
+      {
+        "raw": 345116217,
+        "actual": 345116217
+      },
+      {
+        "raw": 3607813421,
+        "actual": 1460329774
+      },
+      {
+        "raw": 3046582896,
+        "actual": 899099249
+      },
+      {
+        "raw": 1948629480,
+        "actual": 1948629480
+      },
+      {
+        "raw": 1752015767,
+        "actual": 1752015767
+      },
+      {
+        "raw": 308000537,
+        "actual": 308000537
+      },
+      {
+        "raw": 960947175,
+        "actual": 960947175
+      },
+      {
+        "raw": 1530609709,
+        "actual": 1530609709
+      },
+      {
+        "raw": 2145203966,
+        "actual": 2145203966
+      },
+      {
+        "raw": 1580147516,
+        "actual": 1580147516
+      },
+      {
+        "raw": 2880922984,
+        "actual": 733439337
+      },
+      {
+        "raw": 2010824079,
+        "actual": 2010824079
+      },
+      {
+        "raw": 2787028017,
+        "actual": 639544370
+      },
+      {
+        "raw": 3925457271,
+        "actual": 1777973624
+      },
+      {
+        "raw": 2324742127,
+        "actual": 177258480
+      },
+      {
+        "raw": 3240918627,
+        "actual": 1093434980
+      },
+      {
+        "raw": 227969658,
+        "actual": 227969658
+      },
+      {
+        "raw": 3436797090,
+        "actual": 1289313443
+      },
+      {
+        "raw": 3926291136,
+        "actual": 1778807489
+      },
+      {
+        "raw": 4240862586,
+        "actual": 2093378939
+      },
+      {
+        "raw": 610614592,
+        "actual": 610614592
+      },
+      {
+        "raw": 935966304,
+        "actual": 935966304
+      },
+      {
+        "raw": 3210243770,
+        "actual": 1062760123
+      }
+    ],
+    "D04": [
+      {
+        "raw": 2995983346,
+        "actual": 848499699
+      },
+      {
+        "raw": 3878421042,
+        "actual": 1730937395
+      },
+      {
+        "raw": 176415287,
+        "actual": 176415287
+      },
+      {
+        "raw": 2293624652,
+        "actual": 146141005
+      },
+      {
+        "raw": 2072068499,
+        "actual": 2072068499
+      },
+      {
+        "raw": 2407417862,
+        "actual": 259934215
+      },
+      {
+        "raw": 3127996945,
+        "actual": 980513298
+      },
+      {
+        "raw": 2444484500,
+        "actual": 297000853
+      },
+      {
+        "raw": 1884057170,
+        "actual": 1884057170
+      },
+      {
+        "raw": 139490045,
+        "actual": 139490045
+      },
+      {
+        "raw": 1143063658,
+        "actual": 1143063658
+      },
+      {
+        "raw": 2193579385,
+        "actual": 46095738
+      },
+      {
+        "raw": 3003824290,
+        "actual": 856340643
+      },
+      {
+        "raw": 3957823303,
+        "actual": 1810339656
+      },
+      {
+        "raw": 3675151302,
+        "actual": 1527667655
+      },
+      {
+        "raw": 208230596,
+        "actual": 208230596
+      },
+      {
+        "raw": 1373518543,
+        "actual": 1373518543
+      },
+      {
+        "raw": 3729721175,
+        "actual": 1582237528
+      },
+      {
+        "raw": 355577802,
+        "actual": 355577802
+      },
+      {
+        "raw": 3428407287,
+        "actual": 1280923640
+      },
+      {
+        "raw": 2017960218,
+        "actual": 2017960218
+      },
+      {
+        "raw": 1452186954,
+        "actual": 1452186954
+      },
+      {
+        "raw": 3423085779,
+        "actual": 1275602132
+      },
+      {
+        "raw": 2710195984,
+        "actual": 562712337
+      },
+      {
+        "raw": 3868450302,
+        "actual": 1720966655
+      },
+      {
+        "raw": 1021529618,
+        "actual": 1021529618
+      },
+      {
+        "raw": 3524709349,
+        "actual": 1377225702
+      },
+      {
+        "raw": 2023302569,
+        "actual": 2023302569
+      },
+      {
+        "raw": 2862956936,
+        "actual": 715473289
+      },
+      {
+        "raw": 477592372,
+        "actual": 477592372
+      },
+      {
+        "raw": 2215647747,
+        "actual": 68164100
+      },
+      {
+        "raw": 2754153140,
+        "actual": 606669493
+      },
+      {
+        "raw": 256305734,
+        "actual": 256305734
+      },
+      {
+        "raw": 3478700682,
+        "actual": 1331217035
+      },
+      {
+        "raw": 248001090,
+        "actual": 248001090
+      },
+      {
+        "raw": 268139099,
+        "actual": 268139099
+      },
+      {
+        "raw": 3162005082,
+        "actual": 1014521435
+      },
+      {
+        "raw": 1168839376,
+        "actual": 1168839376
+      },
+      {
+        "raw": 1402214957,
+        "actual": 1402214957
+      },
+      {
+        "raw": 2362464549,
+        "actual": 214980902
+      },
+      {
+        "raw": 2336756238,
+        "actual": 189272591
+      },
+      {
+        "raw": 3627764533,
+        "actual": 1480280886
+      },
+      {
+        "raw": 2386870305,
+        "actual": 239386658
+      },
+      {
+        "raw": 3168278852,
+        "actual": 1020795205
+      },
+      {
+        "raw": 3326943762,
+        "actual": 1179460115
+      },
+      {
+        "raw": 1787797042,
+        "actual": 1787797042
+      },
+      {
+        "raw": 2354784481,
+        "actual": 207300834
+      },
+      {
+        "raw": 3679786232,
+        "actual": 1532302585
+      },
+      {
+        "raw": 738580858,
+        "actual": 738580858
+      },
+      {
+        "raw": 1125602922,
+        "actual": 1125602922
+      }
+    ],
+    "D05": [
+      {
+        "raw": 2854861146,
+        "actual": 707377499
+      },
+      {
+        "raw": 1632028124,
+        "actual": 1632028124
+      },
+      {
+        "raw": 3316961014,
+        "actual": 1169477367
+      },
+      {
+        "raw": 1468969746,
+        "actual": 1468969746
+      },
+      {
+        "raw": 3636216920,
+        "actual": 1488733273
+      },
+      {
+        "raw": 2668160605,
+        "actual": 520676958
+      },
+      {
+        "raw": 1404895758,
+        "actual": 1404895758
+      },
+      {
+        "raw": 2188108344,
+        "actual": 40624697
+      },
+      {
+        "raw": 808231962,
+        "actual": 808231962
+      },
+      {
+        "raw": 1992899323,
+        "actual": 1992899323
+      },
+      {
+        "raw": 1751029765,
+        "actual": 1751029765
+      },
+      {
+        "raw": 1372113713,
+        "actual": 1372113713
+      },
+      {
+        "raw": 3904147846,
+        "actual": 1756664199
+      },
+      {
+        "raw": 1621194260,
+        "actual": 1621194260
+      },
+      {
+        "raw": 1669892483,
+        "actual": 1669892483
+      },
+      {
+        "raw": 3129561286,
+        "actual": 982077639
+      },
+      {
+        "raw": 3677009446,
+        "actual": 1529525799
+      },
+      {
+        "raw": 1872752825,
+        "actual": 1872752825
+      },
+      {
+        "raw": 3709623299,
+        "actual": 1562139652
+      },
+      {
+        "raw": 305495353,
+        "actual": 305495353
+      },
+      {
+        "raw": 1304536981,
+        "actual": 1304536981
+      },
+      {
+        "raw": 2575679662,
+        "actual": 428196015
+      },
+      {
+        "raw": 169951089,
+        "actual": 169951089
+      },
+      {
+        "raw": 869544631,
+        "actual": 869544631
+      },
+      {
+        "raw": 911885832,
+        "actual": 911885832
+      },
+      {
+        "raw": 680781083,
+        "actual": 680781083
+      },
+      {
+        "raw": 1875572895,
+        "actual": 1875572895
+      },
+      {
+        "raw": 931912021,
+        "actual": 931912021
+      },
+      {
+        "raw": 668867519,
+        "actual": 668867519
+      },
+      {
+        "raw": 3478194575,
+        "actual": 1330710928
+      },
+      {
+        "raw": 329124911,
+        "actual": 329124911
+      },
+      {
+        "raw": 2288194204,
+        "actual": 140710557
+      },
+      {
+        "raw": 2647261296,
+        "actual": 499777649
+      },
+      {
+        "raw": 752795757,
+        "actual": 752795757
+      },
+      {
+        "raw": 3066061517,
+        "actual": 918577870
+      },
+      {
+        "raw": 213035296,
+        "actual": 213035296
+      },
+      {
+        "raw": 3540956402,
+        "actual": 1393472755
+      },
+      {
+        "raw": 304901602,
+        "actual": 304901602
+      },
+      {
+        "raw": 3103352258,
+        "actual": 955868611
+      },
+      {
+        "raw": 3913958162,
+        "actual": 1766474515
+      },
+      {
+        "raw": 3616958610,
+        "actual": 1469474963
+      },
+      {
+        "raw": 1431124129,
+        "actual": 1431124129
+      },
+      {
+        "raw": 3473528566,
+        "actual": 1326044919
+      },
+      {
+        "raw": 1723910276,
+        "actual": 1723910276
+      },
+      {
+        "raw": 2672486224,
+        "actual": 525002577
+      },
+      {
+        "raw": 3611655015,
+        "actual": 1464171368
+      },
+      {
+        "raw": 2093336783,
+        "actual": 2093336783
+      },
+      {
+        "raw": 880378483,
+        "actual": 880378483
+      },
+      {
+        "raw": 2436537330,
+        "actual": 289053683
+      },
+      {
+        "raw": 361027754,
+        "actual": 361027754
+      }
+    ],
+    "D06": [
+      {
+        "raw": 1477129254,
+        "actual": 1477129254
+      },
+      {
+        "raw": 457171347,
+        "actual": 457171347
+      },
+      {
+        "raw": 1077498723,
+        "actual": 1077498723
+      },
+      {
+        "raw": 3538983485,
+        "actual": 1391499838
+      },
+      {
+        "raw": 182020949,
+        "actual": 182020949
+      },
+      {
+        "raw": 661220935,
+        "actual": 661220935
+      },
+      {
+        "raw": 3891628753,
+        "actual": 1744145106
+      },
+      {
+        "raw": 3175055213,
+        "actual": 1027571566
+      },
+      {
+        "raw": 4054048351,
+        "actual": 1906564704
+      },
+      {
+        "raw": 3372205134,
+        "actual": 1224721487
+      },
+      {
+        "raw": 4071598442,
+        "actual": 1924114795
+      },
+      {
+        "raw": 2855471253,
+        "actual": 707987606
+      },
+      {
+        "raw": 3715172150,
+        "actual": 1567688503
+      },
+      {
+        "raw": 3836354942,
+        "actual": 1688871295
+      },
+      {
+        "raw": 2469860706,
+        "actual": 322377059
+      },
+      {
+        "raw": 3834289150,
+        "actual": 1686805503
+      },
+      {
+        "raw": 3056824348,
+        "actual": 909340701
+      },
+      {
+        "raw": 3058931999,
+        "actual": 911448352
+      },
+      {
+        "raw": 945544175,
+        "actual": 945544175
+      },
+      {
+        "raw": 4134517435,
+        "actual": 1987033788
+      },
+      {
+        "raw": 676127668,
+        "actual": 676127668
+      },
+      {
+        "raw": 2887626273,
+        "actual": 740142626
+      },
+      {
+        "raw": 774908117,
+        "actual": 774908117
+      },
+      {
+        "raw": 980908096,
+        "actual": 980908096
+      },
+      {
+        "raw": 2424746500,
+        "actual": 277262853
+      },
+      {
+        "raw": 2241172217,
+        "actual": 93688570
+      },
+      {
+        "raw": 1297273113,
+        "actual": 1297273113
+      },
+      {
+        "raw": 538938894,
+        "actual": 538938894
+      },
+      {
+        "raw": 2729076878,
+        "actual": 581593231
+      },
+      {
+        "raw": 4225243025,
+        "actual": 2077759378
+      },
+      {
+        "raw": 1765092655,
+        "actual": 1765092655
+      },
+      {
+        "raw": 137827461,
+        "actual": 137827461
+      },
+      {
+        "raw": 1916234627,
+        "actual": 1916234627
+      },
+      {
+        "raw": 2014862533,
+        "actual": 2014862533
+      },
+      {
+        "raw": 164334524,
+        "actual": 164334524
+      },
+      {
+        "raw": 2176298628,
+        "actual": 28814981
+      },
+      {
+        "raw": 1393608860,
+        "actual": 1393608860
+      },
+      {
+        "raw": 2195668044,
+        "actual": 48184397
+      },
+      {
+        "raw": 3892514838,
+        "actual": 1745031191
+      },
+      {
+        "raw": 35026598,
+        "actual": 35026598
+      },
+      {
+        "raw": 57678432,
+        "actual": 57678432
+      },
+      {
+        "raw": 1636789312,
+        "actual": 1636789312
+      },
+      {
+        "raw": 2289588062,
+        "actual": 142104415
+      },
+      {
+        "raw": 816809422,
+        "actual": 816809422
+      },
+      {
+        "raw": 1598798591,
+        "actual": 1598798591
+      },
+      {
+        "raw": 2425292456,
+        "actual": 277808809
+      },
+      {
+        "raw": 1709908176,
+        "actual": 1709908176
+      },
+      {
+        "raw": 3530864113,
+        "actual": 1383380466
+      },
+      {
+        "raw": 3468443845,
+        "actual": 1320960198
+      },
+      {
+        "raw": 1752075032,
+        "actual": 1752075032
+      }
+    ],
+    "D07": [
+      {
+        "raw": 1466170137,
+        "actual": 1466170137
+      },
+      {
+        "raw": 2947113811,
+        "actual": 799630164
+      },
+      {
+        "raw": 387713155,
+        "actual": 387713155
+      },
+      {
+        "raw": 2576533759,
+        "actual": 429050112
+      },
+      {
+        "raw": 2408748562,
+        "actual": 261264915
+      },
+      {
+        "raw": 2039268106,
+        "actual": 2039268106
+      },
+      {
+        "raw": 81084902,
+        "actual": 81084902
+      },
+      {
+        "raw": 1207902282,
+        "actual": 1207902282
+      },
+      {
+        "raw": 1999496936,
+        "actual": 1999496936
+      },
+      {
+        "raw": 551956983,
+        "actual": 551956983
+      },
+      {
+        "raw": 1749476327,
+        "actual": 1749476327
+      },
+      {
+        "raw": 3201046642,
+        "actual": 1053562995
+      },
+      {
+        "raw": 850241269,
+        "actual": 850241269
+      },
+      {
+        "raw": 3510198064,
+        "actual": 1362714417
+      },
+      {
+        "raw": 2995074414,
+        "actual": 847590767
+      },
+      {
+        "raw": 97036328,
+        "actual": 97036328
+      },
+      {
+        "raw": 3401151657,
+        "actual": 1253668010
+      },
+      {
+        "raw": 1293247683,
+        "actual": 1293247683
+      },
+      {
+        "raw": 2856606792,
+        "actual": 709123145
+      },
+      {
+        "raw": 409772238,
+        "actual": 409772238
+      },
+      {
+        "raw": 3338265490,
+        "actual": 1190781843
+      },
+      {
+        "raw": 542401631,
+        "actual": 542401631
+      },
+      {
+        "raw": 458421387,
+        "actual": 458421387
+      },
+      {
+        "raw": 3348020141,
+        "actual": 1200536494
+      },
+      {
+        "raw": 1948054267,
+        "actual": 1948054267
+      },
+      {
+        "raw": 3107476092,
+        "actual": 959992445
+      },
+      {
+        "raw": 1276447014,
+        "actual": 1276447014
+      },
+      {
+        "raw": 4082906167,
+        "actual": 1935422520
+      },
+      {
+        "raw": 3652092640,
+        "actual": 1504608993
+      },
+      {
+        "raw": 1297184803,
+        "actual": 1297184803
+      },
+      {
+        "raw": 1441819587,
+        "actual": 1441819587
+      },
+      {
+        "raw": 3832653668,
+        "actual": 1685170021
+      },
+      {
+        "raw": 3508525254,
+        "actual": 1361041607
+      },
+      {
+        "raw": 902595483,
+        "actual": 902595483
+      },
+      {
+        "raw": 1374316137,
+        "actual": 1374316137
+      },
+      {
+        "raw": 1891376562,
+        "actual": 1891376562
+      },
+      {
+        "raw": 4226316592,
+        "actual": 2078832945
+      },
+      {
+        "raw": 3143061142,
+        "actual": 995577495
+      },
+      {
+        "raw": 4263795889,
+        "actual": 2116312242
+      },
+      {
+        "raw": 2096287120,
+        "actual": 2096287120
+      },
+      {
+        "raw": 219425010,
+        "actual": 219425010
+      },
+      {
+        "raw": 1841432070,
+        "actual": 1841432070
+      },
+      {
+        "raw": 2251398696,
+        "actual": 103915049
+      },
+      {
+        "raw": 2262147626,
+        "actual": 114663979
+      },
+      {
+        "raw": 3605118752,
+        "actual": 1457635105
+      },
+      {
+        "raw": 335434689,
+        "actual": 335434689
+      },
+      {
+        "raw": 162981050,
+        "actual": 162981050
+      },
+      {
+        "raw": 4293150398,
+        "actual": 2145666751
+      },
+      {
+        "raw": 609645058,
+        "actual": 609645058
+      },
+      {
+        "raw": 2034078342,
+        "actual": 2034078342
+      }
+    ],
+    "D08": [
+      {
+        "raw": 881847523,
+        "actual": 881847523
+      },
+      {
+        "raw": 996567139,
+        "actual": 996567139
+      },
+      {
+        "raw": 3464773570,
+        "actual": 1317289923
+      },
+      {
+        "raw": 3249075479,
+        "actual": 1101591832
+      },
+      {
+        "raw": 1972092589,
+        "actual": 1972092589
+      },
+      {
+        "raw": 2313072131,
+        "actual": 165588484
+      },
+      {
+        "raw": 3219574199,
+        "actual": 1072090552
+      },
+      {
+        "raw": 251975906,
+        "actual": 251975906
+      },
+      {
+        "raw": 2775825330,
+        "actual": 628341683
+      },
+      {
+        "raw": 533241871,
+        "actual": 533241871
+      },
+      {
+        "raw": 3271459783,
+        "actual": 1123976136
+      },
+      {
+        "raw": 3362800552,
+        "actual": 1215316905
+      },
+      {
+        "raw": 3170473214,
+        "actual": 1022989567
+      },
+      {
+        "raw": 3182360905,
+        "actual": 1034877258
+      },
+      {
+        "raw": 2647186029,
+        "actual": 499702382
+      },
+      {
+        "raw": 903876851,
+        "actual": 903876851
+      },
+      {
+        "raw": 2555580401,
+        "actual": 408096754
+      },
+      {
+        "raw": 1214563533,
+        "actual": 1214563533
+      },
+      {
+        "raw": 3213471552,
+        "actual": 1065987905
+      },
+      {
+        "raw": 236141991,
+        "actual": 236141991
+      },
+      {
+        "raw": 4194600303,
+        "actual": 2047116656
+      },
+      {
+        "raw": 26315982,
+        "actual": 26315982
+      },
+      {
+        "raw": 4145797199,
+        "actual": 1998313552
+      },
+      {
+        "raw": 1627670547,
+        "actual": 1627670547
+      },
+      {
+        "raw": 2235670001,
+        "actual": 88186354
+      },
+      {
+        "raw": 1485408121,
+        "actual": 1485408121
+      },
+      {
+        "raw": 3882638626,
+        "actual": 1735154979
+      },
+      {
+        "raw": 1126043905,
+        "actual": 1126043905
+      },
+      {
+        "raw": 4289730851,
+        "actual": 2142247204
+      },
+      {
+        "raw": 3840270584,
+        "actual": 1692786937
+      },
+      {
+        "raw": 835147367,
+        "actual": 835147367
+      },
+      {
+        "raw": 3247994075,
+        "actual": 1100510428
+      },
+      {
+        "raw": 1432982898,
+        "actual": 1432982898
+      },
+      {
+        "raw": 1796269971,
+        "actual": 1796269971
+      },
+      {
+        "raw": 68760582,
+        "actual": 68760582
+      },
+      {
+        "raw": 4107163867,
+        "actual": 1959680220
+      },
+      {
+        "raw": 1541912770,
+        "actual": 1541912770
+      },
+      {
+        "raw": 459682980,
+        "actual": 459682980
+      },
+      {
+        "raw": 2438101285,
+        "actual": 290617638
+      },
+      {
+        "raw": 3723160344,
+        "actual": 1575676697
+      },
+      {
+        "raw": 3061818351,
+        "actual": 914334704
+      },
+      {
+        "raw": 186374023,
+        "actual": 186374023
+      },
+      {
+        "raw": 2430348709,
+        "actual": 282865062
+      },
+      {
+        "raw": 1801095042,
+        "actual": 1801095042
+      },
+      {
+        "raw": 2788517534,
+        "actual": 641033887
+      },
+      {
+        "raw": 3121302819,
+        "actual": 973819172
+      },
+      {
+        "raw": 4243559482,
+        "actual": 2096075835
+      },
+      {
+        "raw": 4058403714,
+        "actual": 1910920067
+      },
+      {
+        "raw": 718191939,
+        "actual": 718191939
+      },
+      {
+        "raw": 2649520407,
+        "actual": 502036760
+      }
+    ],
+    "D09": [
+      {
+        "raw": 853684202,
+        "actual": 853684202
+      },
+      {
+        "raw": 631415752,
+        "actual": 631415752
+      },
+      {
+        "raw": 3509501728,
+        "actual": 1362018081
+      },
+      {
+        "raw": 61599104,
+        "actual": 61599104
+      },
+      {
+        "raw": 2536717824,
+        "actual": 389234177
+      },
+      {
+        "raw": 3311503837,
+        "actual": 1164020190
+      },
+      {
+        "raw": 1252994617,
+        "actual": 1252994617
+      },
+      {
+        "raw": 3828970978,
+        "actual": 1681487331
+      },
+      {
+        "raw": 3814465533,
+        "actual": 1666981886
+      },
+      {
+        "raw": 3135228390,
+        "actual": 987744743
+      },
+      {
+        "raw": 768317575,
+        "actual": 768317575
+      },
+      {
+        "raw": 2994776688,
+        "actual": 847293041
+      },
+      {
+        "raw": 15904241,
+        "actual": 15904241
+      },
+      {
+        "raw": 3798820019,
+        "actual": 1651336372
+      },
+      {
+        "raw": 2875055081,
+        "actual": 727571434
+      },
+      {
+        "raw": 3965134957,
+        "actual": 1817651310
+      },
+      {
+        "raw": 3047772729,
+        "actual": 900289082
+      },
+      {
+        "raw": 474261436,
+        "actual": 474261436
+      },
+      {
+        "raw": 2028700165,
+        "actual": 2028700165
+      },
+      {
+        "raw": 1567793918,
+        "actual": 1567793918
+      },
+      {
+        "raw": 1693028777,
+        "actual": 1693028777
+      },
+      {
+        "raw": 1260191233,
+        "actual": 1260191233
+      },
+      {
+        "raw": 2621975749,
+        "actual": 474492102
+      },
+      {
+        "raw": 1140948110,
+        "actual": 1140948110
+      },
+      {
+        "raw": 1895917808,
+        "actual": 1895917808
+      },
+      {
+        "raw": 1580912171,
+        "actual": 1580912171
+      },
+      {
+        "raw": 3008563201,
+        "actual": 861079554
+      },
+      {
+        "raw": 3259176407,
+        "actual": 1111692760
+      },
+      {
+        "raw": 3612177667,
+        "actual": 1464694020
+      },
+      {
+        "raw": 864983601,
+        "actual": 864983601
+      },
+      {
+        "raw": 2508904111,
+        "actual": 361420464
+      },
+      {
+        "raw": 2037626758,
+        "actual": 2037626758
+      },
+      {
+        "raw": 698974155,
+        "actual": 698974155
+      },
+      {
+        "raw": 2463529661,
+        "actual": 316046014
+      },
+      {
+        "raw": 483802167,
+        "actual": 483802167
+      },
+      {
+        "raw": 2950407018,
+        "actual": 802923371
+      },
+      {
+        "raw": 3307369988,
+        "actual": 1159886341
+      },
+      {
+        "raw": 1197059383,
+        "actual": 1197059383
+      },
+      {
+        "raw": 3465885982,
+        "actual": 1318402335
+      },
+      {
+        "raw": 3583109269,
+        "actual": 1435625622
+      },
+      {
+        "raw": 2535570779,
+        "actual": 388087132
+      },
+      {
+        "raw": 3984071258,
+        "actual": 1836587611
+      },
+      {
+        "raw": 859013441,
+        "actual": 859013441
+      },
+      {
+        "raw": 2595382498,
+        "actual": 447898851
+      },
+      {
+        "raw": 909087945,
+        "actual": 909087945
+      },
+      {
+        "raw": 1097074806,
+        "actual": 1097074806
+      },
+      {
+        "raw": 2060734959,
+        "actual": 2060734959
+      },
+      {
+        "raw": 1730198269,
+        "actual": 1730198269
+      },
+      {
+        "raw": 3986444790,
+        "actual": 1838961143
+      },
+      {
+        "raw": 1657853863,
+        "actual": 1657853863
+      }
+    ],
+    "D10": [
+      {
+        "raw": 1905104767,
+        "actual": 1905104767
+      },
+      {
+        "raw": 2370429647,
+        "actual": 222946000
+      },
+      {
+        "raw": 982966585,
+        "actual": 982966585
+      },
+      {
+        "raw": 1080591738,
+        "actual": 1080591738
+      },
+      {
+        "raw": 1115947305,
+        "actual": 1115947305
+      },
+      {
+        "raw": 3239865229,
+        "actual": 1092381582
+      },
+      {
+        "raw": 814448667,
+        "actual": 814448667
+      },
+      {
+        "raw": 4075737956,
+        "actual": 1928254309
+      },
+      {
+        "raw": 341923568,
+        "actual": 341923568
+      },
+      {
+        "raw": 924869176,
+        "actual": 924869176
+      },
+      {
+        "raw": 2441629353,
+        "actual": 294145706
+      },
+      {
+        "raw": 4277482724,
+        "actual": 2129999077
+      },
+      {
+        "raw": 1074763411,
+        "actual": 1074763411
+      },
+      {
+        "raw": 4002979222,
+        "actual": 1855495575
+      },
+      {
+        "raw": 3273007458,
+        "actual": 1125523811
+      },
+      {
+        "raw": 3960891714,
+        "actual": 1813408067
+      },
+      {
+        "raw": 2134299536,
+        "actual": 2134299536
+      },
+      {
+        "raw": 324786646,
+        "actual": 324786646
+      },
+      {
+        "raw": 150384954,
+        "actual": 150384954
+      },
+      {
+        "raw": 4122971468,
+        "actual": 1975487821
+      },
+      {
+        "raw": 963542123,
+        "actual": 963542123
+      },
+      {
+        "raw": 655392000,
+        "actual": 655392000
+      },
+      {
+        "raw": 4025784813,
+        "actual": 1878301166
+      },
+      {
+        "raw": 1285644351,
+        "actual": 1285644351
+      },
+      {
+        "raw": 2853760928,
+        "actual": 706277281
+      },
+      {
+        "raw": 3056477779,
+        "actual": 908994132
+      },
+      {
+        "raw": 829474743,
+        "actual": 829474743
+      },
+      {
+        "raw": 1006828344,
+        "actual": 1006828344
+      },
+      {
+        "raw": 2762696341,
+        "actual": 615212694
+      },
+      {
+        "raw": 835783727,
+        "actual": 835783727
+      },
+      {
+        "raw": 3126040923,
+        "actual": 978557276
+      },
+      {
+        "raw": 1700293095,
+        "actual": 1700293095
+      },
+      {
+        "raw": 3846173108,
+        "actual": 1698689461
+      },
+      {
+        "raw": 2069774651,
+        "actual": 2069774651
+      },
+      {
+        "raw": 1515279870,
+        "actual": 1515279870
+      },
+      {
+        "raw": 2442935033,
+        "actual": 295451386
+      },
+      {
+        "raw": 1153366733,
+        "actual": 1153366733
+      },
+      {
+        "raw": 3247751860,
+        "actual": 1100268213
+      },
+      {
+        "raw": 1545154724,
+        "actual": 1545154724
+      },
+      {
+        "raw": 1931849324,
+        "actual": 1931849324
+      },
+      {
+        "raw": 470979716,
+        "actual": 470979716
+      },
+      {
+        "raw": 877689515,
+        "actual": 877689515
+      },
+      {
+        "raw": 182132659,
+        "actual": 182132659
+      },
+      {
+        "raw": 4094997961,
+        "actual": 1947514314
+      },
+      {
+        "raw": 1620309554,
+        "actual": 1620309554
+      },
+      {
+        "raw": 3601817936,
+        "actual": 1454334289
+      },
+      {
+        "raw": 3031079063,
+        "actual": 883595416
+      },
+      {
+        "raw": 3213473363,
+        "actual": 1065989716
+      },
+      {
+        "raw": 3655110820,
+        "actual": 1507627173
+      },
+      {
+        "raw": 354849761,
+        "actual": 354849761
+      }
+    ],
+    "D11": [
+      {
+        "raw": 1022398265,
+        "actual": 1022398265
+      },
+      {
+        "raw": 2927951584,
+        "actual": 780467937
+      },
+      {
+        "raw": 2009052089,
+        "actual": 2009052089
+      },
+      {
+        "raw": 502492351,
+        "actual": 502492351
+      },
+      {
+        "raw": 1579113167,
+        "actual": 1579113167
+      },
+      {
+        "raw": 790611603,
+        "actual": 790611603
+      },
+      {
+        "raw": 1460389145,
+        "actual": 1460389145
+      },
+      {
+        "raw": 3695594966,
+        "actual": 1548111319
+      },
+      {
+        "raw": 1551287410,
+        "actual": 1551287410
+      },
+      {
+        "raw": 918397191,
+        "actual": 918397191
+      },
+      {
+        "raw": 4164567358,
+        "actual": 2017083711
+      },
+      {
+        "raw": 3784960937,
+        "actual": 1637477290
+      },
+      {
+        "raw": 3215776875,
+        "actual": 1068293228
+      },
+      {
+        "raw": 1786378673,
+        "actual": 1786378673
+      },
+      {
+        "raw": 1275354276,
+        "actual": 1275354276
+      },
+      {
+        "raw": 2062039347,
+        "actual": 2062039347
+      },
+      {
+        "raw": 527627562,
+        "actual": 527627562
+      },
+      {
+        "raw": 1960830848,
+        "actual": 1960830848
+      },
+      {
+        "raw": 1108531903,
+        "actual": 1108531903
+      },
+      {
+        "raw": 2725886695,
+        "actual": 578403048
+      },
+      {
+        "raw": 2529047027,
+        "actual": 381563380
+      },
+      {
+        "raw": 1197337038,
+        "actual": 1197337038
+      },
+      {
+        "raw": 2851459348,
+        "actual": 703975701
+      },
+      {
+        "raw": 1178393490,
+        "actual": 1178393490
+      },
+      {
+        "raw": 2609096533,
+        "actual": 461612886
+      },
+      {
+        "raw": 922597988,
+        "actual": 922597988
+      },
+      {
+        "raw": 416091075,
+        "actual": 416091075
+      },
+      {
+        "raw": 351436658,
+        "actual": 351436658
+      },
+      {
+        "raw": 2499485903,
+        "actual": 352002256
+      },
+      {
+        "raw": 1809251589,
+        "actual": 1809251589
+      },
+      {
+        "raw": 3167092443,
+        "actual": 1019608796
+      },
+      {
+        "raw": 2633683617,
+        "actual": 486199970
+      },
+      {
+        "raw": 3519557216,
+        "actual": 1372073569
+      },
+      {
+        "raw": 2164686193,
+        "actual": 17202546
+      },
+      {
+        "raw": 2839185296,
+        "actual": 691701649
+      },
+      {
+        "raw": 1149526936,
+        "actual": 1149526936
+      },
+      {
+        "raw": 3236466798,
+        "actual": 1088983151
+      },
+      {
+        "raw": 2234265281,
+        "actual": 86781634
+      },
+      {
+        "raw": 1115144678,
+        "actual": 1115144678
+      },
+      {
+        "raw": 523319346,
+        "actual": 523319346
+      },
+      {
+        "raw": 318488536,
+        "actual": 318488536
+      },
+      {
+        "raw": 1110125949,
+        "actual": 1110125949
+      },
+      {
+        "raw": 1309020701,
+        "actual": 1309020701
+      },
+      {
+        "raw": 2389593821,
+        "actual": 242110174
+      },
+      {
+        "raw": 559589537,
+        "actual": 559589537
+      },
+      {
+        "raw": 294900991,
+        "actual": 294900991
+      },
+      {
+        "raw": 1224440542,
+        "actual": 1224440542
+      },
+      {
+        "raw": 4231054988,
+        "actual": 2083571341
+      },
+      {
+        "raw": 3820634727,
+        "actual": 1673151080
+      },
+      {
+        "raw": 660250267,
+        "actual": 660250267
+      }
+    ],
+    "D12": [
+      {
+        "raw": 4195873905,
+        "actual": 2048390258
+      },
+      {
+        "raw": 2456810232,
+        "actual": 309326585
+      },
+      {
+        "raw": 3151985086,
+        "actual": 1004501439
+      },
+      {
+        "raw": 762551199,
+        "actual": 762551199
+      },
+      {
+        "raw": 716712165,
+        "actual": 716712165
+      },
+      {
+        "raw": 1468082385,
+        "actual": 1468082385
+      },
+      {
+        "raw": 1676075164,
+        "actual": 1676075164
+      },
+      {
+        "raw": 2501584961,
+        "actual": 354101314
+      },
+      {
+        "raw": 4211366959,
+        "actual": 2063883312
+      },
+      {
+        "raw": 4141350343,
+        "actual": 1993866696
+      },
+      {
+        "raw": 1340313456,
+        "actual": 1340313456
+      },
+      {
+        "raw": 973582670,
+        "actual": 973582670
+      },
+      {
+        "raw": 1804983120,
+        "actual": 1804983120
+      },
+      {
+        "raw": 191466193,
+        "actual": 191466193
+      },
+      {
+        "raw": 3665436910,
+        "actual": 1517953263
+      },
+      {
+        "raw": 3104794710,
+        "actual": 957311063
+      },
+      {
+        "raw": 1355539688,
+        "actual": 1355539688
+      },
+      {
+        "raw": 2751960874,
+        "actual": 604477227
+      },
+      {
+        "raw": 3913239004,
+        "actual": 1765755357
+      },
+      {
+        "raw": 3873229690,
+        "actual": 1725746043
+      },
+      {
+        "raw": 454020243,
+        "actual": 454020243
+      },
+      {
+        "raw": 133971195,
+        "actual": 133971195
+      },
+      {
+        "raw": 2996356165,
+        "actual": 848872518
+      },
+      {
+        "raw": 563196104,
+        "actual": 563196104
+      },
+      {
+        "raw": 2944347229,
+        "actual": 796863582
+      },
+      {
+        "raw": 2947198462,
+        "actual": 799714815
+      },
+      {
+        "raw": 2906616604,
+        "actual": 759132957
+      },
+      {
+        "raw": 895215531,
+        "actual": 895215531
+      },
+      {
+        "raw": 2614695540,
+        "actual": 467211893
+      },
+      {
+        "raw": 1531178062,
+        "actual": 1531178062
+      },
+      {
+        "raw": 3632234798,
+        "actual": 1484751151
+      },
+      {
+        "raw": 1760951914,
+        "actual": 1760951914
+      },
+      {
+        "raw": 549936956,
+        "actual": 549936956
+      },
+      {
+        "raw": 1669622882,
+        "actual": 1669622882
+      },
+      {
+        "raw": 1290047700,
+        "actual": 1290047700
+      },
+      {
+        "raw": 1894823026,
+        "actual": 1894823026
+      },
+      {
+        "raw": 2931629585,
+        "actual": 784145938
+      },
+      {
+        "raw": 1290059267,
+        "actual": 1290059267
+      },
+      {
+        "raw": 1551630017,
+        "actual": 1551630017
+      },
+      {
+        "raw": 79684043,
+        "actual": 79684043
+      },
+      {
+        "raw": 3405355115,
+        "actual": 1257871468
+      },
+      {
+        "raw": 2035527369,
+        "actual": 2035527369
+      },
+      {
+        "raw": 474397898,
+        "actual": 474397898
+      },
+      {
+        "raw": 1283740364,
+        "actual": 1283740364
+      },
+      {
+        "raw": 3466144481,
+        "actual": 1318660834
+      },
+      {
+        "raw": 2229355027,
+        "actual": 81871380
+      },
+      {
+        "raw": 1709244548,
+        "actual": 1709244548
+      },
+      {
+        "raw": 3753916119,
+        "actual": 1606432472
+      },
+      {
+        "raw": 2785006210,
+        "actual": 637522563
+      },
+      {
+        "raw": 3409864383,
+        "actual": 1262380736
+      }
+    ],
+    "D13": [
+      {
+        "raw": 2066102009,
+        "actual": 2066102009
+      },
+      {
+        "raw": 1135368276,
+        "actual": 1135368276
+      },
+      {
+        "raw": 1315736078,
+        "actual": 1315736078
+      },
+      {
+        "raw": 1879963473,
+        "actual": 1879963473
+      },
+      {
+        "raw": 3470788898,
+        "actual": 1323305251
+      },
+      {
+        "raw": 1051884349,
+        "actual": 1051884349
+      },
+      {
+        "raw": 4190037312,
+        "actual": 2042553665
+      },
+      {
+        "raw": 1500525914,
+        "actual": 1500525914
+      },
+      {
+        "raw": 3580765138,
+        "actual": 1433281491
+      },
+      {
+        "raw": 882789218,
+        "actual": 882789218
+      },
+      {
+        "raw": 2371160479,
+        "actual": 223676832
+      },
+      {
+        "raw": 1294915725,
+        "actual": 1294915725
+      },
+      {
+        "raw": 1983675690,
+        "actual": 1983675690
+      },
+      {
+        "raw": 1775920834,
+        "actual": 1775920834
+      },
+      {
+        "raw": 2970864268,
+        "actual": 823380621
+      },
+      {
+        "raw": 1375884417,
+        "actual": 1375884417
+      },
+      {
+        "raw": 2916352681,
+        "actual": 768869034
+      },
+      {
+        "raw": 3186358235,
+        "actual": 1038874588
+      },
+      {
+        "raw": 2062969045,
+        "actual": 2062969045
+      },
+      {
+        "raw": 2467201538,
+        "actual": 319717891
+      },
+      {
+        "raw": 2147592942,
+        "actual": 109295
+      },
+      {
+        "raw": 3189559564,
+        "actual": 1042075917
+      },
+      {
+        "raw": 3216646481,
+        "actual": 1069162834
+      },
+      {
+        "raw": 1610204765,
+        "actual": 1610204765
+      },
+      {
+        "raw": 213677596,
+        "actual": 213677596
+      },
+      {
+        "raw": 2751763643,
+        "actual": 604279996
+      },
+      {
+        "raw": 1941874545,
+        "actual": 1941874545
+      },
+      {
+        "raw": 3768775604,
+        "actual": 1621291957
+      },
+      {
+        "raw": 3681104446,
+        "actual": 1533620799
+      },
+      {
+        "raw": 813553185,
+        "actual": 813553185
+      },
+      {
+        "raw": 4131952840,
+        "actual": 1984469193
+      },
+      {
+        "raw": 1087029885,
+        "actual": 1087029885
+      },
+      {
+        "raw": 965959076,
+        "actual": 965959076
+      },
+      {
+        "raw": 1443210303,
+        "actual": 1443210303
+      },
+      {
+        "raw": 3806106486,
+        "actual": 1658622839
+      },
+      {
+        "raw": 3039792297,
+        "actual": 892308650
+      },
+      {
+        "raw": 327610636,
+        "actual": 327610636
+      },
+      {
+        "raw": 2028966673,
+        "actual": 2028966673
+      },
+      {
+        "raw": 53557453,
+        "actual": 53557453
+      },
+      {
+        "raw": 2619199303,
+        "actual": 471715656
+      },
+      {
+        "raw": 4275741533,
+        "actual": 2128257886
+      },
+      {
+        "raw": 2332678877,
+        "actual": 185195230
+      },
+      {
+        "raw": 3674209048,
+        "actual": 1526725401
+      },
+      {
+        "raw": 2581288284,
+        "actual": 433804637
+      },
+      {
+        "raw": 2019702703,
+        "actual": 2019702703
+      },
+      {
+        "raw": 3264317891,
+        "actual": 1116834244
+      },
+      {
+        "raw": 4286145879,
+        "actual": 2138662232
+      },
+      {
+        "raw": 297842360,
+        "actual": 297842360
+      },
+      {
+        "raw": 4064530010,
+        "actual": 1917046363
+      },
+      {
+        "raw": 1911296879,
+        "actual": 1911296879
+      }
+    ],
+    "D14": [
+      {
+        "raw": 2754537540,
+        "actual": 607053893
+      },
+      {
+        "raw": 2385133355,
+        "actual": 237649708
+      },
+      {
+        "raw": 87466671,
+        "actual": 87466671
+      },
+      {
+        "raw": 880665545,
+        "actual": 880665545
+      },
+      {
+        "raw": 1937082695,
+        "actual": 1937082695
+      },
+      {
+        "raw": 4257676579,
+        "actual": 2110192932
+      },
+      {
+        "raw": 84693525,
+        "actual": 84693525
+      },
+      {
+        "raw": 3897779458,
+        "actual": 1750295811
+      },
+      {
+        "raw": 2901210432,
+        "actual": 753726785
+      },
+      {
+        "raw": 3317324122,
+        "actual": 1169840475
+      },
+      {
+        "raw": 2548023490,
+        "actual": 400539843
+      },
+      {
+        "raw": 2520812204,
+        "actual": 373328557
+      },
+      {
+        "raw": 1018467885,
+        "actual": 1018467885
+      },
+      {
+        "raw": 2986643331,
+        "actual": 839159684
+      },
+      {
+        "raw": 3304006435,
+        "actual": 1156522788
+      },
+      {
+        "raw": 4026119665,
+        "actual": 1878636018
+      },
+      {
+        "raw": 986010454,
+        "actual": 986010454
+      },
+      {
+        "raw": 3116918547,
+        "actual": 969434900
+      },
+      {
+        "raw": 2048692400,
+        "actual": 2048692400
+      },
+      {
+        "raw": 949846957,
+        "actual": 949846957
+      },
+      {
+        "raw": 2768438598,
+        "actual": 620954951
+      },
+      {
+        "raw": 974073287,
+        "actual": 974073287
+      },
+      {
+        "raw": 3382015403,
+        "actual": 1234531756
+      },
+      {
+        "raw": 951342668,
+        "actual": 951342668
+      },
+      {
+        "raw": 1788647926,
+        "actual": 1788647926
+      },
+      {
+        "raw": 266395860,
+        "actual": 266395860
+      },
+      {
+        "raw": 894032930,
+        "actual": 894032930
+      },
+      {
+        "raw": 3634159135,
+        "actual": 1486675488
+      },
+      {
+        "raw": 3305498891,
+        "actual": 1158015244
+      },
+      {
+        "raw": 323838457,
+        "actual": 323838457
+      },
+      {
+        "raw": 4183946830,
+        "actual": 2036463183
+      },
+      {
+        "raw": 2104676823,
+        "actual": 2104676823
+      },
+      {
+        "raw": 3285655251,
+        "actual": 1138171604
+      },
+      {
+        "raw": 3778337100,
+        "actual": 1630853453
+      },
+      {
+        "raw": 871664916,
+        "actual": 871664916
+      },
+      {
+        "raw": 741840182,
+        "actual": 741840182
+      },
+      {
+        "raw": 4138736511,
+        "actual": 1991252864
+      },
+      {
+        "raw": 2508984260,
+        "actual": 361500613
+      },
+      {
+        "raw": 989746993,
+        "actual": 989746993
+      },
+      {
+        "raw": 3761705658,
+        "actual": 1614222011
+      },
+      {
+        "raw": 759726283,
+        "actual": 759726283
+      },
+      {
+        "raw": 4219831658,
+        "actual": 2072348011
+      },
+      {
+        "raw": 3403244703,
+        "actual": 1255761056
+      },
+      {
+        "raw": 2004467683,
+        "actual": 2004467683
+      },
+      {
+        "raw": 2308377444,
+        "actual": 160893797
+      },
+      {
+        "raw": 2668390535,
+        "actual": 520906888
+      },
+      {
+        "raw": 1768028932,
+        "actual": 1768028932
+      },
+      {
+        "raw": 2799496289,
+        "actual": 652012642
+      },
+      {
+        "raw": 3441993676,
+        "actual": 1294510029
+      },
+      {
+        "raw": 3763129006,
+        "actual": 1615645359
+      }
+    ],
+    "D15": [
+      {
+        "raw": 2861552008,
+        "actual": 714068361
+      },
+      {
+        "raw": 590779294,
+        "actual": 590779294
+      },
+      {
+        "raw": 1652279838,
+        "actual": 1652279838
+      },
+      {
+        "raw": 3583165861,
+        "actual": 1435682214
+      },
+      {
+        "raw": 885304875,
+        "actual": 885304875
+      },
+      {
+        "raw": 1849844691,
+        "actual": 1849844691
+      },
+      {
+        "raw": 314969908,
+        "actual": 314969908
+      },
+      {
+        "raw": 3643874833,
+        "actual": 1496391186
+      },
+      {
+        "raw": 2710117953,
+        "actual": 562634306
+      },
+      {
+        "raw": 2107072635,
+        "actual": 2107072635
+      },
+      {
+        "raw": 1721622027,
+        "actual": 1721622027
+      },
+      {
+        "raw": 364597547,
+        "actual": 364597547
+      },
+      {
+        "raw": 3190082769,
+        "actual": 1042599122
+      },
+      {
+        "raw": 2185966558,
+        "actual": 38482911
+      },
+      {
+        "raw": 2203453570,
+        "actual": 55969923
+      },
+      {
+        "raw": 112668660,
+        "actual": 112668660
+      },
+      {
+        "raw": 4171658044,
+        "actual": 2024174397
+      },
+      {
+        "raw": 1532962650,
+        "actual": 1532962650
+      },
+      {
+        "raw": 1260994280,
+        "actual": 1260994280
+      },
+      {
+        "raw": 1443704944,
+        "actual": 1443704944
+      },
+      {
+        "raw": 2182412006,
+        "actual": 34928359
+      },
+      {
+        "raw": 3601207278,
+        "actual": 1453723631
+      },
+      {
+        "raw": 2016879425,
+        "actual": 2016879425
+      },
+      {
+        "raw": 2736211965,
+        "actual": 588728318
+      },
+      {
+        "raw": 1575781633,
+        "actual": 1575781633
+      },
+      {
+        "raw": 2046844409,
+        "actual": 2046844409
+      },
+      {
+        "raw": 2985168671,
+        "actual": 837685024
+      },
+      {
+        "raw": 404928844,
+        "actual": 404928844
+      },
+      {
+        "raw": 4164722786,
+        "actual": 2017239139
+      },
+      {
+        "raw": 415727015,
+        "actual": 415727015
+      },
+      {
+        "raw": 2001892784,
+        "actual": 2001892784
+      },
+      {
+        "raw": 3574306892,
+        "actual": 1426823245
+      },
+      {
+        "raw": 1814499,
+        "actual": 1814499
+      },
+      {
+        "raw": 875546776,
+        "actual": 875546776
+      },
+      {
+        "raw": 3819208277,
+        "actual": 1671724630
+      },
+      {
+        "raw": 2456266868,
+        "actual": 308783221
+      },
+      {
+        "raw": 1751245738,
+        "actual": 1751245738
+      },
+      {
+        "raw": 1204424253,
+        "actual": 1204424253
+      },
+      {
+        "raw": 2386846127,
+        "actual": 239362480
+      },
+      {
+        "raw": 2361237410,
+        "actual": 213753763
+      },
+      {
+        "raw": 93809351,
+        "actual": 93809351
+      },
+      {
+        "raw": 3797511661,
+        "actual": 1650028014
+      },
+      {
+        "raw": 2747658056,
+        "actual": 600174409
+      },
+      {
+        "raw": 688587453,
+        "actual": 688587453
+      },
+      {
+        "raw": 1138409832,
+        "actual": 1138409832
+      },
+      {
+        "raw": 3742402841,
+        "actual": 1594919194
+      },
+      {
+        "raw": 2097223550,
+        "actual": 2097223550
+      },
+      {
+        "raw": 3230188151,
+        "actual": 1082704504
+      },
+      {
+        "raw": 2404267450,
+        "actual": 256783803
+      },
+      {
+        "raw": 3031150926,
+        "actual": 883667279
+      }
+    ],
+    "D16": [
+      {
+        "raw": 84526815,
+        "actual": 84526815
+      },
+      {
+        "raw": 710662503,
+        "actual": 710662503
+      },
+      {
+        "raw": 3361169149,
+        "actual": 1213685502
+      },
+      {
+        "raw": 700392739,
+        "actual": 700392739
+      },
+      {
+        "raw": 342752716,
+        "actual": 342752716
+      },
+      {
+        "raw": 592427323,
+        "actual": 592427323
+      },
+      {
+        "raw": 4165976966,
+        "actual": 2018493319
+      },
+      {
+        "raw": 2785137962,
+        "actual": 637654315
+      },
+      {
+        "raw": 2150780371,
+        "actual": 3296724
+      },
+      {
+        "raw": 3352465817,
+        "actual": 1204982170
+      },
+      {
+        "raw": 4190942492,
+        "actual": 2043458845
+      },
+      {
+        "raw": 337268363,
+        "actual": 337268363
+      },
+      {
+        "raw": 2329723687,
+        "actual": 182240040
+      },
+      {
+        "raw": 1824127045,
+        "actual": 1824127045
+      },
+      {
+        "raw": 4261922441,
+        "actual": 2114438794
+      },
+      {
+        "raw": 1420600306,
+        "actual": 1420600306
+      },
+      {
+        "raw": 2336627708,
+        "actual": 189144061
+      },
+      {
+        "raw": 1066679623,
+        "actual": 1066679623
+      },
+      {
+        "raw": 1273399837,
+        "actual": 1273399837
+      },
+      {
+        "raw": 4188256593,
+        "actual": 2040772946
+      },
+      {
+        "raw": 1638036329,
+        "actual": 1638036329
+      },
+      {
+        "raw": 2241413480,
+        "actual": 93929833
+      },
+      {
+        "raw": 3399860048,
+        "actual": 1252376401
+      },
+      {
+        "raw": 4254207368,
+        "actual": 2106723721
+      },
+      {
+        "raw": 3938795599,
+        "actual": 1791311952
+      },
+      {
+        "raw": 149193851,
+        "actual": 149193851
+      },
+      {
+        "raw": 3492778205,
+        "actual": 1345294558
+      },
+      {
+        "raw": 3034554982,
+        "actual": 887071335
+      },
+      {
+        "raw": 1523482777,
+        "actual": 1523482777
+      },
+      {
+        "raw": 4195395187,
+        "actual": 2047911540
+      },
+      {
+        "raw": 1652205617,
+        "actual": 1652205617
+      },
+      {
+        "raw": 4052594940,
+        "actual": 1905111293
+      },
+      {
+        "raw": 437807001,
+        "actual": 437807001
+      },
+      {
+        "raw": 3322895000,
+        "actual": 1175411353
+      },
+      {
+        "raw": 3005458295,
+        "actual": 857974648
+      },
+      {
+        "raw": 3057957393,
+        "actual": 910473746
+      },
+      {
+        "raw": 3323775340,
+        "actual": 1176291693
+      },
+      {
+        "raw": 3637293399,
+        "actual": 1489809752
+      },
+      {
+        "raw": 3989936274,
+        "actual": 1842452627
+      },
+      {
+        "raw": 2915578855,
+        "actual": 768095208
+      },
+      {
+        "raw": 1299499084,
+        "actual": 1299499084
+      },
+      {
+        "raw": 2288644363,
+        "actual": 141160716
+      },
+      {
+        "raw": 2152659458,
+        "actual": 5175811
+      },
+      {
+        "raw": 2832346228,
+        "actual": 684862581
+      },
+      {
+        "raw": 722852780,
+        "actual": 722852780
+      },
+      {
+        "raw": 1791610125,
+        "actual": 1791610125
+      },
+      {
+        "raw": 3896920291,
+        "actual": 1749436644
+      },
+      {
+        "raw": 1128927163,
+        "actual": 1128927163
+      },
+      {
+        "raw": 1306650415,
+        "actual": 1306650415
+      },
+      {
+        "raw": 1590853490,
+        "actual": 1590853490
+      }
+    ],
+    "D17": [
+      {
+        "raw": 4212909231,
+        "actual": 2065425584
+      },
+      {
+        "raw": 502523332,
+        "actual": 502523332
+      },
+      {
+        "raw": 1194094959,
+        "actual": 1194094959
+      },
+      {
+        "raw": 4228935991,
+        "actual": 2081452344
+      },
+      {
+        "raw": 1948673709,
+        "actual": 1948673709
+      },
+      {
+        "raw": 2296084553,
+        "actual": 148600906
+      },
+      {
+        "raw": 4091664410,
+        "actual": 1944180763
+      },
+      {
+        "raw": 3116656104,
+        "actual": 969172457
+      },
+      {
+        "raw": 350234824,
+        "actual": 350234824
+      },
+      {
+        "raw": 3436579523,
+        "actual": 1289095876
+      },
+      {
+        "raw": 1562174516,
+        "actual": 1562174516
+      },
+      {
+        "raw": 3237685943,
+        "actual": 1090202296
+      },
+      {
+        "raw": 1884443520,
+        "actual": 1884443520
+      },
+      {
+        "raw": 2917280134,
+        "actual": 769796487
+      },
+      {
+        "raw": 2051625176,
+        "actual": 2051625176
+      },
+      {
+        "raw": 2838872975,
+        "actual": 691389328
+      },
+      {
+        "raw": 3122535828,
+        "actual": 975052181
+      },
+      {
+        "raw": 3261756182,
+        "actual": 1114272535
+      },
+      {
+        "raw": 771229291,
+        "actual": 771229291
+      },
+      {
+        "raw": 2205022128,
+        "actual": 57538481
+      },
+      {
+        "raw": 1151482796,
+        "actual": 1151482796
+      },
+      {
+        "raw": 48987049,
+        "actual": 48987049
+      },
+      {
+        "raw": 2549408884,
+        "actual": 401925237
+      },
+      {
+        "raw": 3724246146,
+        "actual": 1576762499
+      },
+      {
+        "raw": 4146467147,
+        "actual": 1998983500
+      },
+      {
+        "raw": 216194846,
+        "actual": 216194846
+      },
+      {
+        "raw": 2371600114,
+        "actual": 224116467
+      },
+      {
+        "raw": 3299857124,
+        "actual": 1152373477
+      },
+      {
+        "raw": 1124827889,
+        "actual": 1124827889
+      },
+      {
+        "raw": 2408194613,
+        "actual": 260710966
+      },
+      {
+        "raw": 462543616,
+        "actual": 462543616
+      },
+      {
+        "raw": 570967291,
+        "actual": 570967291
+      },
+      {
+        "raw": 1617287213,
+        "actual": 1617287213
+      },
+      {
+        "raw": 2911862173,
+        "actual": 764378526
+      },
+      {
+        "raw": 3618940387,
+        "actual": 1471456740
+      },
+      {
+        "raw": 3329335904,
+        "actual": 1181852257
+      },
+      {
+        "raw": 3937678160,
+        "actual": 1790194513
+      },
+      {
+        "raw": 1843194600,
+        "actual": 1843194600
+      },
+      {
+        "raw": 3278220913,
+        "actual": 1130737266
+      },
+      {
+        "raw": 1696057189,
+        "actual": 1696057189
+      },
+      {
+        "raw": 4162945280,
+        "actual": 2015461633
+      },
+      {
+        "raw": 2223659893,
+        "actual": 76176246
+      },
+      {
+        "raw": 2097362579,
+        "actual": 2097362579
+      },
+      {
+        "raw": 4272297125,
+        "actual": 2124813478
+      },
+      {
+        "raw": 3566912674,
+        "actual": 1419429027
+      },
+      {
+        "raw": 2492342468,
+        "actual": 344858821
+      },
+      {
+        "raw": 602521532,
+        "actual": 602521532
+      },
+      {
+        "raw": 3186553367,
+        "actual": 1039069720
+      },
+      {
+        "raw": 2718151552,
+        "actual": 570667905
+      },
+      {
+        "raw": 668660733,
+        "actual": 668660733
+      }
+    ],
+    "D18": [
+      {
+        "raw": 2699811055,
+        "actual": 552327408
+      },
+      {
+        "raw": 421000399,
+        "actual": 421000399
+      },
+      {
+        "raw": 3061024200,
+        "actual": 913540553
+      },
+      {
+        "raw": 2318154085,
+        "actual": 170670438
+      },
+      {
+        "raw": 1602956132,
+        "actual": 1602956132
+      },
+      {
+        "raw": 837693272,
+        "actual": 837693272
+      },
+      {
+        "raw": 682475326,
+        "actual": 682475326
+      },
+      {
+        "raw": 1891415206,
+        "actual": 1891415206
+      },
+      {
+        "raw": 2966425335,
+        "actual": 818941688
+      },
+      {
+        "raw": 3966376034,
+        "actual": 1818892387
+      },
+      {
+        "raw": 1403079727,
+        "actual": 1403079727
+      },
+      {
+        "raw": 2447422563,
+        "actual": 299938916
+      },
+      {
+        "raw": 4269183839,
+        "actual": 2121700192
+      },
+      {
+        "raw": 840444357,
+        "actual": 840444357
+      },
+      {
+        "raw": 3388855066,
+        "actual": 1241371419
+      },
+      {
+        "raw": 2265222022,
+        "actual": 117738375
+      },
+      {
+        "raw": 391925965,
+        "actual": 391925965
+      },
+      {
+        "raw": 764260520,
+        "actual": 764260520
+      },
+      {
+        "raw": 1876924037,
+        "actual": 1876924037
+      },
+      {
+        "raw": 373985901,
+        "actual": 373985901
+      },
+      {
+        "raw": 2269676880,
+        "actual": 122193233
+      },
+      {
+        "raw": 226608315,
+        "actual": 226608315
+      },
+      {
+        "raw": 1050891894,
+        "actual": 1050891894
+      },
+      {
+        "raw": 1021929809,
+        "actual": 1021929809
+      },
+      {
+        "raw": 1826144124,
+        "actual": 1826144124
+      },
+      {
+        "raw": 1895489513,
+        "actual": 1895489513
+      },
+      {
+        "raw": 544821885,
+        "actual": 544821885
+      },
+      {
+        "raw": 793866408,
+        "actual": 793866408
+      },
+      {
+        "raw": 3374659785,
+        "actual": 1227176138
+      },
+      {
+        "raw": 3210452608,
+        "actual": 1062968961
+      },
+      {
+        "raw": 2756948495,
+        "actual": 609464848
+      },
+      {
+        "raw": 3663929442,
+        "actual": 1516445795
+      },
+      {
+        "raw": 2172028237,
+        "actual": 24544590
+      },
+      {
+        "raw": 1869628291,
+        "actual": 1869628291
+      },
+      {
+        "raw": 1319746772,
+        "actual": 1319746772
+      },
+      {
+        "raw": 582080319,
+        "actual": 582080319
+      },
+      {
+        "raw": 1517366198,
+        "actual": 1517366198
+      },
+      {
+        "raw": 4241285626,
+        "actual": 2093801979
+      },
+      {
+        "raw": 1825882303,
+        "actual": 1825882303
+      },
+      {
+        "raw": 1583727180,
+        "actual": 1583727180
+      },
+      {
+        "raw": 905449410,
+        "actual": 905449410
+      },
+      {
+        "raw": 26465484,
+        "actual": 26465484
+      },
+      {
+        "raw": 2399999715,
+        "actual": 252516068
+      },
+      {
+        "raw": 692813132,
+        "actual": 692813132
+      },
+      {
+        "raw": 910247801,
+        "actual": 910247801
+      },
+      {
+        "raw": 2864116552,
+        "actual": 716632905
+      },
+      {
+        "raw": 2256762180,
+        "actual": 109278533
+      },
+      {
+        "raw": 2874498702,
+        "actual": 727015055
+      },
+      {
+        "raw": 628611993,
+        "actual": 628611993
+      },
+      {
+        "raw": 1286461820,
+        "actual": 1286461820
+      }
+    ],
+    "D19": [
+      {
+        "raw": 3238940487,
+        "actual": 1091456840
+      },
+      {
+        "raw": 253031566,
+        "actual": 253031566
+      },
+      {
+        "raw": 3410202949,
+        "actual": 1262719302
+      },
+      {
+        "raw": 2596770155,
+        "actual": 449286508
+      },
+      {
+        "raw": 4050723038,
+        "actual": 1903239391
+      },
+      {
+        "raw": 2302417838,
+        "actual": 154934191
+      },
+      {
+        "raw": 3539501501,
+        "actual": 1392017854
+      },
+      {
+        "raw": 4247628695,
+        "actual": 2100145048
+      },
+      {
+        "raw": 852853932,
+        "actual": 852853932
+      },
+      {
+        "raw": 2680758825,
+        "actual": 533275178
+      },
+      {
+        "raw": 568864112,
+        "actual": 568864112
+      },
+      {
+        "raw": 559202947,
+        "actual": 559202947
+      },
+      {
+        "raw": 2968333159,
+        "actual": 820849512
+      },
+      {
+        "raw": 1316919251,
+        "actual": 1316919251
+      },
+      {
+        "raw": 1097275476,
+        "actual": 1097275476
+      },
+      {
+        "raw": 3624602623,
+        "actual": 1477118976
+      },
+      {
+        "raw": 2462329811,
+        "actual": 314846164
+      },
+      {
+        "raw": 475981073,
+        "actual": 475981073
+      },
+      {
+        "raw": 2770767292,
+        "actual": 623283645
+      },
+      {
+        "raw": 3240764071,
+        "actual": 1093280424
+      },
+      {
+        "raw": 4256614786,
+        "actual": 2109131139
+      },
+      {
+        "raw": 2167126319,
+        "actual": 19642672
+      },
+      {
+        "raw": 255031337,
+        "actual": 255031337
+      },
+      {
+        "raw": 2812218919,
+        "actual": 664735272
+      },
+      {
+        "raw": 1043498803,
+        "actual": 1043498803
+      },
+      {
+        "raw": 724518019,
+        "actual": 724518019
+      },
+      {
+        "raw": 2491348436,
+        "actual": 343864789
+      },
+      {
+        "raw": 2057728853,
+        "actual": 2057728853
+      },
+      {
+        "raw": 3174842172,
+        "actual": 1027358525
+      },
+      {
+        "raw": 799500536,
+        "actual": 799500536
+      },
+      {
+        "raw": 3906506884,
+        "actual": 1759023237
+      },
+      {
+        "raw": 3095466700,
+        "actual": 947983053
+      },
+      {
+        "raw": 1319919597,
+        "actual": 1319919597
+      },
+      {
+        "raw": 31623487,
+        "actual": 31623487
+      },
+      {
+        "raw": 3270904947,
+        "actual": 1123421300
+      },
+      {
+        "raw": 1702864557,
+        "actual": 1702864557
+      },
+      {
+        "raw": 2963844380,
+        "actual": 816360733
+      },
+      {
+        "raw": 2581287661,
+        "actual": 433804014
+      },
+      {
+        "raw": 593846488,
+        "actual": 593846488
+      },
+      {
+        "raw": 563617104,
+        "actual": 563617104
+      },
+      {
+        "raw": 2552941687,
+        "actual": 405458040
+      },
+      {
+        "raw": 3721301317,
+        "actual": 1573817670
+      },
+      {
+        "raw": 2940522977,
+        "actual": 793039330
+      },
+      {
+        "raw": 2712322985,
+        "actual": 564839338
+      },
+      {
+        "raw": 1780988840,
+        "actual": 1780988840
+      },
+      {
+        "raw": 3995171884,
+        "actual": 1847688237
+      },
+      {
+        "raw": 2389922569,
+        "actual": 242438922
+      },
+      {
+        "raw": 905549006,
+        "actual": 905549006
+      },
+      {
+        "raw": 1897059743,
+        "actual": 1897059743
+      },
+      {
+        "raw": 3234653881,
+        "actual": 1087170234
+      }
+    ],
+    "D20": [
+      {
+        "raw": 623562999,
+        "actual": 623562999
+      },
+      {
+        "raw": 1303072051,
+        "actual": 1303072051
+      },
+      {
+        "raw": 3498642000,
+        "actual": 1351158353
+      },
+      {
+        "raw": 1043038632,
+        "actual": 1043038632
+      },
+      {
+        "raw": 1701432298,
+        "actual": 1701432298
+      },
+      {
+        "raw": 660731229,
+        "actual": 660731229
+      },
+      {
+        "raw": 3562899948,
+        "actual": 1415416301
+      },
+      {
+        "raw": 3305556512,
+        "actual": 1158072865
+      },
+      {
+        "raw": 3523576972,
+        "actual": 1376093325
+      },
+      {
+        "raw": 982877075,
+        "actual": 982877075
+      },
+      {
+        "raw": 4017156592,
+        "actual": 1869672945
+      },
+      {
+        "raw": 3072771407,
+        "actual": 925287760
+      },
+      {
+        "raw": 1535259537,
+        "actual": 1535259537
+      },
+      {
+        "raw": 511705777,
+        "actual": 511705777
+      },
+      {
+        "raw": 3541181921,
+        "actual": 1393698274
+      },
+      {
+        "raw": 2697892252,
+        "actual": 550408605
+      },
+      {
+        "raw": 1101270185,
+        "actual": 1101270185
+      },
+      {
+        "raw": 4117029611,
+        "actual": 1969545964
+      },
+      {
+        "raw": 2667830290,
+        "actual": 520346643
+      },
+      {
+        "raw": 2650410059,
+        "actual": 502926412
+      },
+      {
+        "raw": 1574222520,
+        "actual": 1574222520
+      },
+      {
+        "raw": 3739379968,
+        "actual": 1591896321
+      },
+      {
+        "raw": 285206869,
+        "actual": 285206869
+      },
+      {
+        "raw": 1064018585,
+        "actual": 1064018585
+      },
+      {
+        "raw": 29636019,
+        "actual": 29636019
+      },
+      {
+        "raw": 2955544360,
+        "actual": 808060713
+      },
+      {
+        "raw": 3497514286,
+        "actual": 1350030639
+      },
+      {
+        "raw": 3386847430,
+        "actual": 1239363783
+      },
+      {
+        "raw": 1627917926,
+        "actual": 1627917926
+      },
+      {
+        "raw": 2126528717,
+        "actual": 2126528717
+      },
+      {
+        "raw": 2602715814,
+        "actual": 455232167
+      },
+      {
+        "raw": 861857348,
+        "actual": 861857348
+      },
+      {
+        "raw": 3355669951,
+        "actual": 1208186304
+      },
+      {
+        "raw": 969281965,
+        "actual": 969281965
+      },
+      {
+        "raw": 969615278,
+        "actual": 969615278
+      },
+      {
+        "raw": 1421754772,
+        "actual": 1421754772
+      },
+      {
+        "raw": 28619192,
+        "actual": 28619192
+      },
+      {
+        "raw": 2354936181,
+        "actual": 207452534
+      },
+      {
+        "raw": 1134589992,
+        "actual": 1134589992
+      },
+      {
+        "raw": 1696924919,
+        "actual": 1696924919
+      },
+      {
+        "raw": 2131117521,
+        "actual": 2131117521
+      },
+      {
+        "raw": 1194333493,
+        "actual": 1194333493
+      },
+      {
+        "raw": 4131939828,
+        "actual": 1984456181
+      },
+      {
+        "raw": 2002001345,
+        "actual": 2002001345
+      },
+      {
+        "raw": 343653060,
+        "actual": 343653060
+      },
+      {
+        "raw": 2491817262,
+        "actual": 344333615
+      },
+      {
+        "raw": 3679213575,
+        "actual": 1531729928
+      },
+      {
+        "raw": 2954954277,
+        "actual": 807470630
+      },
+      {
+        "raw": 4098136581,
+        "actual": 1950652934
+      },
+      {
+        "raw": 1308946774,
+        "actual": 1308946774
+      }
+    ],
+    "D21": [
+      {
+        "raw": 3217233872,
+        "actual": 1069750225
+      },
+      {
+        "raw": 3585224832,
+        "actual": 1437741185
+      },
+      {
+        "raw": 1675540210,
+        "actual": 1675540210
+      },
+      {
+        "raw": 2772166098,
+        "actual": 624682451
+      },
+      {
+        "raw": 2133493515,
+        "actual": 2133493515
+      },
+      {
+        "raw": 3008467032,
+        "actual": 860983385
+      },
+      {
+        "raw": 2419631815,
+        "actual": 272148168
+      },
+      {
+        "raw": 3367850462,
+        "actual": 1220366815
+      },
+      {
+        "raw": 70807203,
+        "actual": 70807203
+      },
+      {
+        "raw": 1599470313,
+        "actual": 1599470313
+      },
+      {
+        "raw": 3931662002,
+        "actual": 1784178355
+      },
+      {
+        "raw": 1579210948,
+        "actual": 1579210948
+      },
+      {
+        "raw": 3650500464,
+        "actual": 1503016817
+      },
+      {
+        "raw": 3964279883,
+        "actual": 1816796236
+      },
+      {
+        "raw": 3204689285,
+        "actual": 1057205638
+      },
+      {
+        "raw": 3837129261,
+        "actual": 1689645614
+      },
+      {
+        "raw": 2049532533,
+        "actual": 2049532533
+      },
+      {
+        "raw": 3228628888,
+        "actual": 1081145241
+      },
+      {
+        "raw": 2630047202,
+        "actual": 482563555
+      },
+      {
+        "raw": 4212201131,
+        "actual": 2064717484
+      },
+      {
+        "raw": 2203324216,
+        "actual": 55840569
+      },
+      {
+        "raw": 1098125267,
+        "actual": 1098125267
+      },
+      {
+        "raw": 572268194,
+        "actual": 572268194
+      },
+      {
+        "raw": 1174912538,
+        "actual": 1174912538
+      },
+      {
+        "raw": 2810824680,
+        "actual": 663341033
+      },
+      {
+        "raw": 1414113140,
+        "actual": 1414113140
+      },
+      {
+        "raw": 239881452,
+        "actual": 239881452
+      },
+      {
+        "raw": 538037326,
+        "actual": 538037326
+      },
+      {
+        "raw": 4200543732,
+        "actual": 2053060085
+      },
+      {
+        "raw": 445678269,
+        "actual": 445678269
+      },
+      {
+        "raw": 1091873470,
+        "actual": 1091873470
+      },
+      {
+        "raw": 2561650933,
+        "actual": 414167286
+      },
+      {
+        "raw": 1794378445,
+        "actual": 1794378445
+      },
+      {
+        "raw": 3562376409,
+        "actual": 1414892762
+      },
+      {
+        "raw": 3977181614,
+        "actual": 1829697967
+      },
+      {
+        "raw": 1247908353,
+        "actual": 1247908353
+      },
+      {
+        "raw": 2205887785,
+        "actual": 58404138
+      },
+      {
+        "raw": 2754858873,
+        "actual": 607375226
+      },
+      {
+        "raw": 4241065912,
+        "actual": 2093582265
+      },
+      {
+        "raw": 4281018596,
+        "actual": 2133534949
+      },
+      {
+        "raw": 2197857183,
+        "actual": 50373536
+      },
+      {
+        "raw": 394428852,
+        "actual": 394428852
+      },
+      {
+        "raw": 2957598642,
+        "actual": 810114995
+      },
+      {
+        "raw": 2107961360,
+        "actual": 2107961360
+      },
+      {
+        "raw": 604795565,
+        "actual": 604795565
+      },
+      {
+        "raw": 3242128619,
+        "actual": 1094644972
+      },
+      {
+        "raw": 3342934518,
+        "actual": 1195450871
+      },
+      {
+        "raw": 2391464974,
+        "actual": 243981327
+      },
+      {
+        "raw": 12209502,
+        "actual": 12209502
+      },
+      {
+        "raw": 4260782619,
+        "actual": 2113298972
+      }
+    ],
+    "D22": [
+      {
+        "raw": 1503474588,
+        "actual": 1503474588
+      },
+      {
+        "raw": 1959639950,
+        "actual": 1959639950
+      },
+      {
+        "raw": 771915949,
+        "actual": 771915949
+      },
+      {
+        "raw": 4124435430,
+        "actual": 1976951783
+      },
+      {
+        "raw": 1222328316,
+        "actual": 1222328316
+      },
+      {
+        "raw": 3765827942,
+        "actual": 1618344295
+      },
+      {
+        "raw": 102726096,
+        "actual": 102726096
+      },
+      {
+        "raw": 1531381169,
+        "actual": 1531381169
+      },
+      {
+        "raw": 1617882062,
+        "actual": 1617882062
+      },
+      {
+        "raw": 1109227793,
+        "actual": 1109227793
+      },
+      {
+        "raw": 2534508025,
+        "actual": 387024378
+      },
+      {
+        "raw": 2064045443,
+        "actual": 2064045443
+      },
+      {
+        "raw": 335733579,
+        "actual": 335733579
+      },
+      {
+        "raw": 3444031464,
+        "actual": 1296547817
+      },
+      {
+        "raw": 3525422121,
+        "actual": 1377938474
+      },
+      {
+        "raw": 393436193,
+        "actual": 393436193
+      },
+      {
+        "raw": 1107591247,
+        "actual": 1107591247
+      },
+      {
+        "raw": 1959645951,
+        "actual": 1959645951
+      },
+      {
+        "raw": 426991150,
+        "actual": 426991150
+      },
+      {
+        "raw": 3148269078,
+        "actual": 1000785431
+      },
+      {
+        "raw": 1926646382,
+        "actual": 1926646382
+      },
+      {
+        "raw": 2138526001,
+        "actual": 2138526001
+      },
+      {
+        "raw": 2624266764,
+        "actual": 476783117
+      },
+      {
+        "raw": 4021544999,
+        "actual": 1874061352
+      },
+      {
+        "raw": 1679701588,
+        "actual": 1679701588
+      },
+      {
+        "raw": 2263562357,
+        "actual": 116078710
+      },
+      {
+        "raw": 806976975,
+        "actual": 806976975
+      },
+      {
+        "raw": 41606472,
+        "actual": 41606472
+      },
+      {
+        "raw": 3744563718,
+        "actual": 1597080071
+      },
+      {
+        "raw": 2235094647,
+        "actual": 87611000
+      },
+      {
+        "raw": 440449926,
+        "actual": 440449926
+      },
+      {
+        "raw": 2738855757,
+        "actual": 591372110
+      },
+      {
+        "raw": 508433861,
+        "actual": 508433861
+      },
+      {
+        "raw": 3668502167,
+        "actual": 1521018520
+      },
+      {
+        "raw": 375728181,
+        "actual": 375728181
+      },
+      {
+        "raw": 1440418718,
+        "actual": 1440418718
+      },
+      {
+        "raw": 114227455,
+        "actual": 114227455
+      },
+      {
+        "raw": 1735042408,
+        "actual": 1735042408
+      },
+      {
+        "raw": 2287206134,
+        "actual": 139722487
+      },
+      {
+        "raw": 327928688,
+        "actual": 327928688
+      },
+      {
+        "raw": 1718488542,
+        "actual": 1718488542
+      },
+      {
+        "raw": 1547928753,
+        "actual": 1547928753
+      },
+      {
+        "raw": 625374658,
+        "actual": 625374658
+      },
+      {
+        "raw": 3922812208,
+        "actual": 1775328561
+      },
+      {
+        "raw": 3185340814,
+        "actual": 1037857167
+      },
+      {
+        "raw": 1544680355,
+        "actual": 1544680355
+      },
+      {
+        "raw": 1336184995,
+        "actual": 1336184995
+      },
+      {
+        "raw": 2580438177,
+        "actual": 432954530
+      },
+      {
+        "raw": 48741460,
+        "actual": 48741460
+      },
+      {
+        "raw": 604644071,
+        "actual": 604644071
+      }
+    ],
+    "D23": [
+      {
+        "raw": 2812784030,
+        "actual": 665300383
+      },
+      {
+        "raw": 2476845844,
+        "actual": 329362197
+      },
+      {
+        "raw": 3661907048,
+        "actual": 1514423401
+      },
+      {
+        "raw": 808758410,
+        "actual": 808758410
+      },
+      {
+        "raw": 1001565024,
+        "actual": 1001565024
+      },
+      {
+        "raw": 3169743478,
+        "actual": 1022259831
+      },
+      {
+        "raw": 1182428303,
+        "actual": 1182428303
+      },
+      {
+        "raw": 3011774454,
+        "actual": 864290807
+      },
+      {
+        "raw": 2672409209,
+        "actual": 524925562
+      },
+      {
+        "raw": 1299387829,
+        "actual": 1299387829
+      },
+      {
+        "raw": 1612505652,
+        "actual": 1612505652
+      },
+      {
+        "raw": 328624980,
+        "actual": 328624980
+      },
+      {
+        "raw": 3422764063,
+        "actual": 1275280416
+      },
+      {
+        "raw": 2096219945,
+        "actual": 2096219945
+      },
+      {
+        "raw": 3234549527,
+        "actual": 1087065880
+      },
+      {
+        "raw": 3317121005,
+        "actual": 1169637358
+      },
+      {
+        "raw": 1290018649,
+        "actual": 1290018649
+      },
+      {
+        "raw": 1080953410,
+        "actual": 1080953410
+      },
+      {
+        "raw": 3386955559,
+        "actual": 1239471912
+      },
+      {
+        "raw": 2822290799,
+        "actual": 674807152
+      },
+      {
+        "raw": 24613562,
+        "actual": 24613562
+      },
+      {
+        "raw": 3626755996,
+        "actual": 1479272349
+      },
+      {
+        "raw": 2413721285,
+        "actual": 266237638
+      },
+      {
+        "raw": 2264848486,
+        "actual": 117364839
+      },
+      {
+        "raw": 309948920,
+        "actual": 309948920
+      },
+      {
+        "raw": 2696510328,
+        "actual": 549026681
+      },
+      {
+        "raw": 506102621,
+        "actual": 506102621
+      },
+      {
+        "raw": 1260556966,
+        "actual": 1260556966
+      },
+      {
+        "raw": 428968882,
+        "actual": 428968882
+      },
+      {
+        "raw": 3458071042,
+        "actual": 1310587395
+      },
+      {
+        "raw": 1670436719,
+        "actual": 1670436719
+      },
+      {
+        "raw": 2449367094,
+        "actual": 301883447
+      },
+      {
+        "raw": 3490743881,
+        "actual": 1343260234
+      },
+      {
+        "raw": 541001981,
+        "actual": 541001981
+      },
+      {
+        "raw": 3906749944,
+        "actual": 1759266297
+      },
+      {
+        "raw": 3266685396,
+        "actual": 1119201749
+      },
+      {
+        "raw": 2103210007,
+        "actual": 2103210007
+      },
+      {
+        "raw": 1328231320,
+        "actual": 1328231320
+      },
+      {
+        "raw": 152171228,
+        "actual": 152171228
+      },
+      {
+        "raw": 4029669612,
+        "actual": 1882185965
+      },
+      {
+        "raw": 3464244406,
+        "actual": 1316760759
+      },
+      {
+        "raw": 1151449744,
+        "actual": 1151449744
+      },
+      {
+        "raw": 4155015797,
+        "actual": 2007532150
+      },
+      {
+        "raw": 690586363,
+        "actual": 690586363
+      },
+      {
+        "raw": 2254127539,
+        "actual": 106643892
+      },
+      {
+        "raw": 4177041010,
+        "actual": 2029557363
+      },
+      {
+        "raw": 1547175368,
+        "actual": 1547175368
+      },
+      {
+        "raw": 1564155694,
+        "actual": 1564155694
+      },
+      {
+        "raw": 2887833175,
+        "actual": 740349528
+      },
+      {
+        "raw": 490681409,
+        "actual": 490681409
+      }
+    ],
+    "D24": [
+      {
+        "raw": 1245283987,
+        "actual": 1245283987
+      },
+      {
+        "raw": 217813256,
+        "actual": 217813256
+      },
+      {
+        "raw": 1313116765,
+        "actual": 1313116765
+      },
+      {
+        "raw": 2539018882,
+        "actual": 391535235
+      },
+      {
+        "raw": 3812639708,
+        "actual": 1665156061
+      },
+      {
+        "raw": 3517727352,
+        "actual": 1370243705
+      },
+      {
+        "raw": 3898177829,
+        "actual": 1750694182
+      },
+      {
+        "raw": 1568743411,
+        "actual": 1568743411
+      },
+      {
+        "raw": 478248215,
+        "actual": 478248215
+      },
+      {
+        "raw": 4101375348,
+        "actual": 1953891701
+      },
+      {
+        "raw": 1526814096,
+        "actual": 1526814096
+      },
+      {
+        "raw": 530141865,
+        "actual": 530141865
+      },
+      {
+        "raw": 878240031,
+        "actual": 878240031
+      },
+      {
+        "raw": 3043663733,
+        "actual": 896180086
+      },
+      {
+        "raw": 2994207755,
+        "actual": 846724108
+      },
+      {
+        "raw": 2166996018,
+        "actual": 19512371
+      },
+      {
+        "raw": 2259803973,
+        "actual": 112320326
+      },
+      {
+        "raw": 3359703768,
+        "actual": 1212220121
+      },
+      {
+        "raw": 1526648601,
+        "actual": 1526648601
+      },
+      {
+        "raw": 2869140753,
+        "actual": 721657106
+      },
+      {
+        "raw": 2172226735,
+        "actual": 24743088
+      },
+      {
+        "raw": 3070668922,
+        "actual": 923185275
+      },
+      {
+        "raw": 3511342831,
+        "actual": 1363859184
+      },
+      {
+        "raw": 3237789763,
+        "actual": 1090306116
+      },
+      {
+        "raw": 900063915,
+        "actual": 900063915
+      },
+      {
+        "raw": 2549235176,
+        "actual": 401751529
+      },
+      {
+        "raw": 2973687100,
+        "actual": 826203453
+      },
+      {
+        "raw": 3429637813,
+        "actual": 1282154166
+      },
+      {
+        "raw": 114203421,
+        "actual": 114203421
+      },
+      {
+        "raw": 3222837038,
+        "actual": 1075353391
+      },
+      {
+        "raw": 2080394518,
+        "actual": 2080394518
+      },
+      {
+        "raw": 1720765450,
+        "actual": 1720765450
+      },
+      {
+        "raw": 3455392949,
+        "actual": 1307909302
+      },
+      {
+        "raw": 1246381577,
+        "actual": 1246381577
+      },
+      {
+        "raw": 793986002,
+        "actual": 793986002
+      },
+      {
+        "raw": 1456811514,
+        "actual": 1456811514
+      },
+      {
+        "raw": 767470138,
+        "actual": 767470138
+      },
+      {
+        "raw": 2029180809,
+        "actual": 2029180809
+      },
+      {
+        "raw": 959351687,
+        "actual": 959351687
+      },
+      {
+        "raw": 2807464981,
+        "actual": 659981334
+      },
+      {
+        "raw": 3802170475,
+        "actual": 1654686828
+      },
+      {
+        "raw": 1967105219,
+        "actual": 1967105219
+      },
+      {
+        "raw": 658574679,
+        "actual": 658574679
+      },
+      {
+        "raw": 2707868655,
+        "actual": 560385008
+      },
+      {
+        "raw": 3974144402,
+        "actual": 1826660755
+      },
+      {
+        "raw": 77917912,
+        "actual": 77917912
+      },
+      {
+        "raw": 3095446910,
+        "actual": 947963263
+      },
+      {
+        "raw": 625190225,
+        "actual": 625190225
+      },
+      {
+        "raw": 3854432219,
+        "actual": 1706948572
+      },
+      {
+        "raw": 2495269075,
+        "actual": 347785428
+      }
+    ]
+  },
+  "queue": [
+    {
+      "run": "D01-O",
+      "case": "D01",
+      "arm": "O",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D01-T",
+      "case": "D01",
+      "arm": "T",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D01-S",
+      "case": "D01",
+      "arm": "S",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D01-ST",
+      "case": "D01",
+      "arm": "ST",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D05-T",
+      "case": "D05",
+      "arm": "T",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D05-S",
+      "case": "D05",
+      "arm": "S",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D05-ST",
+      "case": "D05",
+      "arm": "ST",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D05-O",
+      "case": "D05",
+      "arm": "O",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D09-S",
+      "case": "D09",
+      "arm": "S",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D09-ST",
+      "case": "D09",
+      "arm": "ST",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D09-O",
+      "case": "D09",
+      "arm": "O",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D09-T",
+      "case": "D09",
+      "arm": "T",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D13-ST",
+      "case": "D13",
+      "arm": "ST",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D13-O",
+      "case": "D13",
+      "arm": "O",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D13-T",
+      "case": "D13",
+      "arm": "T",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D13-S",
+      "case": "D13",
+      "arm": "S",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D17-O",
+      "case": "D17",
+      "arm": "O",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D17-T",
+      "case": "D17",
+      "arm": "T",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D17-S",
+      "case": "D17",
+      "arm": "S",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D17-ST",
+      "case": "D17",
+      "arm": "ST",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D21-T",
+      "case": "D21",
+      "arm": "T",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D21-S",
+      "case": "D21",
+      "arm": "S",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D21-ST",
+      "case": "D21",
+      "arm": "ST",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D21-O",
+      "case": "D21",
+      "arm": "O",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D02-S",
+      "case": "D02",
+      "arm": "S",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D02-ST",
+      "case": "D02",
+      "arm": "ST",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D02-O",
+      "case": "D02",
+      "arm": "O",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D02-T",
+      "case": "D02",
+      "arm": "T",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D06-ST",
+      "case": "D06",
+      "arm": "ST",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D06-O",
+      "case": "D06",
+      "arm": "O",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D06-T",
+      "case": "D06",
+      "arm": "T",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D06-S",
+      "case": "D06",
+      "arm": "S",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D10-O",
+      "case": "D10",
+      "arm": "O",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D10-T",
+      "case": "D10",
+      "arm": "T",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D10-S",
+      "case": "D10",
+      "arm": "S",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D10-ST",
+      "case": "D10",
+      "arm": "ST",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D14-T",
+      "case": "D14",
+      "arm": "T",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D14-S",
+      "case": "D14",
+      "arm": "S",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D14-ST",
+      "case": "D14",
+      "arm": "ST",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D14-O",
+      "case": "D14",
+      "arm": "O",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D18-S",
+      "case": "D18",
+      "arm": "S",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D18-ST",
+      "case": "D18",
+      "arm": "ST",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D18-O",
+      "case": "D18",
+      "arm": "O",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D18-T",
+      "case": "D18",
+      "arm": "T",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D22-ST",
+      "case": "D22",
+      "arm": "ST",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D22-O",
+      "case": "D22",
+      "arm": "O",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D22-T",
+      "case": "D22",
+      "arm": "T",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D22-S",
+      "case": "D22",
+      "arm": "S",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D03-O",
+      "case": "D03",
+      "arm": "O",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D03-T",
+      "case": "D03",
+      "arm": "T",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D03-S",
+      "case": "D03",
+      "arm": "S",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D03-ST",
+      "case": "D03",
+      "arm": "ST",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D07-T",
+      "case": "D07",
+      "arm": "T",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D07-S",
+      "case": "D07",
+      "arm": "S",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D07-ST",
+      "case": "D07",
+      "arm": "ST",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D07-O",
+      "case": "D07",
+      "arm": "O",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D11-S",
+      "case": "D11",
+      "arm": "S",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D11-ST",
+      "case": "D11",
+      "arm": "ST",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D11-O",
+      "case": "D11",
+      "arm": "O",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D11-T",
+      "case": "D11",
+      "arm": "T",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D15-ST",
+      "case": "D15",
+      "arm": "ST",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D15-O",
+      "case": "D15",
+      "arm": "O",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D15-T",
+      "case": "D15",
+      "arm": "T",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D15-S",
+      "case": "D15",
+      "arm": "S",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D19-O",
+      "case": "D19",
+      "arm": "O",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D19-T",
+      "case": "D19",
+      "arm": "T",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D19-S",
+      "case": "D19",
+      "arm": "S",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D19-ST",
+      "case": "D19",
+      "arm": "ST",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D23-T",
+      "case": "D23",
+      "arm": "T",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D23-S",
+      "case": "D23",
+      "arm": "S",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D23-ST",
+      "case": "D23",
+      "arm": "ST",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D23-O",
+      "case": "D23",
+      "arm": "O",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D04-S",
+      "case": "D04",
+      "arm": "S",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D04-ST",
+      "case": "D04",
+      "arm": "ST",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D04-O",
+      "case": "D04",
+      "arm": "O",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D04-T",
+      "case": "D04",
+      "arm": "T",
+      "kind": 1,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D08-ST",
+      "case": "D08",
+      "arm": "ST",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D08-O",
+      "case": "D08",
+      "arm": "O",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D08-T",
+      "case": "D08",
+      "arm": "T",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D08-S",
+      "case": "D08",
+      "arm": "S",
+      "kind": 2,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D12-O",
+      "case": "D12",
+      "arm": "O",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D12-T",
+      "case": "D12",
+      "arm": "T",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D12-S",
+      "case": "D12",
+      "arm": "S",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D12-ST",
+      "case": "D12",
+      "arm": "ST",
+      "kind": 3,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D16-T",
+      "case": "D16",
+      "arm": "T",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D16-S",
+      "case": "D16",
+      "arm": "S",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D16-ST",
+      "case": "D16",
+      "arm": "ST",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D16-O",
+      "case": "D16",
+      "arm": "O",
+      "kind": 4,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D20-S",
+      "case": "D20",
+      "arm": "S",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D20-ST",
+      "case": "D20",
+      "arm": "ST",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D20-O",
+      "case": "D20",
+      "arm": "O",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D20-T",
+      "case": "D20",
+      "arm": "T",
+      "kind": 5,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D24-ST",
+      "case": "D24",
+      "arm": "ST",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D24-O",
+      "case": "D24",
+      "arm": "O",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D24-T",
+      "case": "D24",
+      "arm": "T",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    },
+    {
+      "run": "D24-S",
+      "case": "D24",
+      "arm": "S",
+      "kind": 6,
+      "phase": "formal",
+      "repeat": 1
+    }
+  ]
+}

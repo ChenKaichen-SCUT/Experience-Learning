@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "inputs": [
+    "reset ordinary observation",
+    "this run's prior ordinary turn subtype, submitted command and returned feedback only"
+  ],
+  "online_fields": [
+    "verbatim goal, optional explicit target/count/treatment/destination or lamp",
+    "last confirmed location",
+    "last confirmed holding, unknown without evidence",
+    "observed target IDs, last mention and separate evidence for relation",
+    "positive treatment events per instance and operation",
+    "positive placement events and surviving relations, revoked on removal or contradictory sighting",
+    "explicit lamp switch state with last observed location",
+    "latest ordinary return class and faithful first sentence"
+  ],
+  "source_custody": "Decision 0 = reset, later decision indexes map to SHA256 of ordinary returns. Raw receipts, state snapshots, updates and past invalidations stay private.",
+  "render": "Ephemeral suffix on latest ordinary user message only in S/ST. Blocks are reconstructed for every prefix, never appended to the persisted ordinary journal. Unknown is unconfirmed. No advice, action selection or hidden menu.",
+  "example": "Synthetic only: placing item A into location X twice with a confirmed pickup between leaves one distinct last-confirmed item at X."
+}

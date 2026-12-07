@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-07T02:31:18.078064+00:00",
+  "base": "50ac2d847082ec1d397bf09b059e0f7733a6aff9",
+  "legacy_manifests": {
+    "alf0": "464603557ee5d6b98b5c96e8280a4a5d072ffa050476ca33640f1f85b4159dee",
+    "alf1": "14b90f246ac9b2a40e018a91f3e0b4c2808c3517a3e2e1d78b8c1402a22edf5b",
+    "alf2": "a71d2907ae851c038c77227662d79d5a818efa35a186967e9cfbde139a03397f",
+    "alf2_r": "d7a7797078e07e0f793a1b4f196b27a2389f57daa3f8c34be10827bed561d57f"
+  },
+  "image": "local/alf0-text:aaba687",
+  "model_attested": true,
+  "smoke_steps": 55,
+  "smoke_won": true,
+  "negative_won": false,
+  "history": "0e247f4c6f9be477e0eb7bb8e1f30620db1bd6fcf7d78c59afd8754e3328de91",
+  "wall_s": 15.24087330000475,
+  "smoke_model_calls": 0
+}
