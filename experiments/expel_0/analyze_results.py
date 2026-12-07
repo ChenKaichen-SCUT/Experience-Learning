@@ -135,6 +135,40 @@ def analyze():
             max_cached_on_first_call=max(first_cached),
         )
         calls = [c for r in rows for c in r["model_calls"]]
+        reported_reasoning = [
+            details["reasoning_tokens"]
+            for c in calls
+            for details in [
+                c["response"]["usage"].get("completion_tokens_details") or {}
+            ]
+            if details.get("reasoning_tokens") is not None
+        ]
+        usage_audit[arm].update(
+            finish_reasons=Counter(
+                c["response"]["choices"][0]["finish_reason"] for c in calls
+            ),
+            reasoning_tokens_sum=sum(reported_reasoning)
+            if reported_reasoning
+            else None,
+            responses_with_reported_reasoning_tokens=len(reported_reasoning),
+            responses_with_separate_reasoning_text=sum(
+                bool(c["response"]["choices"][0]["message"].get("reasoning_content"))
+                for c in calls
+            ),
+            native_capacity_events=[
+                dict(
+                    task_id=r["task_id"],
+                    env_steps=r["env_steps"],
+                    input_tokens=r["native_capacity_receipt"]["input_tokens"],
+                    response_usage=(r["native_capacity_receipt"]["response"] or {}).get(
+                        "usage"
+                    ),
+                    request_sha256=r["native_capacity_receipt"]["request_sha256"],
+                )
+                for r in rows
+                if "native_capacity_receipt" in r
+            ],
+        )
         speeds = [
             c["response"]["timings"]["predicted_per_second"]
             for c in calls
