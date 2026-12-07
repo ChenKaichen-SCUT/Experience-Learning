@@ -82,6 +82,12 @@ def audit():
                 stop["terminated_on_repeated_rejection"].append(tid)
             if any(s["official_action"] == "N/A" for s in steps):
                 stop["at_least_one_NA"].append(tid)
+            if (
+                r["termination_reason"] == "repeated_action"
+                and steps[-1]["dispatched"] == "look"
+            ):
+                assert steps[-2]["dispatched"] == "look"
+                stop["terminal_consecutive_bare_look"].append(tid)
             if any(s["official_action"] != s["dispatched"] for s in steps):
                 stop["uses_put_alias"].append(tid)
             if not r["success"] and any(
@@ -157,6 +163,42 @@ def audit():
         identical_prompt_controls=dict(contexts),
         actor=actor,
         cases=cases,
+    )
+    filtered_path = OUT / "diagnostics/original_filter_comparison.json"
+    if filtered_path.exists():
+        from math import comb
+        import numpy as np
+
+        filtered = read(filtered_path)["games"]
+        comparisons = {}
+        draw = np.random.default_rng(42).integers(
+            len(filtered), size=(10000, len(filtered))
+        )
+        for label in ("E0", "E3"):
+            difference = np.array(
+                [
+                    int(r["filtered_won"]) - int(paired[r["task_id"]][label]["success"])
+                    for r in filtered
+                ]
+            )
+            gain, loss = int(sum(difference == 1)), int(sum(difference == -1))
+            comparisons[label] = dict(
+                gain=gain,
+                loss=loss,
+                pp=100 * difference.mean(),
+                paired_bootstrap_95_pp=np.percentile(
+                    100 * difference[draw].mean(axis=1), [2.5, 97.5]
+                ).tolist(),
+                exact_mcnemar_two_sided=min(
+                    1,
+                    2
+                    * sum(comb(gain + loss, k) for k in range(min(gain, loss) + 1))
+                    / 2 ** (gain + loss),
+                ),
+            )
+        result["original_filter_vs_primary_arm"] = comparisons
+    result["distinct_visible_initial_queries"] = len(
+        {q["query_text"] for q in queries.values()}
     )
     save(OUT / "investigation_evidence.json", result)
     return result

@@ -1,0 +1,2034 @@
+{
+  "reference": "Frozen E3, same greedy model, manual, test order, resets and backend; only the official candidate length filter changes.",
+  "maximum_gpt_fewshot_tokens": 953,
+  "no_change_source": "Unchanged ordered examples reuse the original E3 record.",
+  "frozen_e3_sha256": "f646cd6a30e28c1667774d6695c2d610ab1533f4e61395ec5b977c24afb1e7e2",
+  "n": 134,
+  "reruns": 16,
+  "reused": 118,
+  "primary_wins": 61,
+  "filtered_wins": 66,
+  "gains": [
+    "U010",
+    "U028",
+    "U100",
+    "U101",
+    "U106",
+    "U124"
+  ],
+  "losses": [
+    "U039"
+  ],
+  "games": [
+    {
+      "task_id": "U001",
+      "task_type": "look_at_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ]
+    },
+    {
+      "task_id": "U002",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ]
+    },
+    {
+      "task_id": "U003",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U004",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U005",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U006",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U007",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U008",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U009",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U010",
+      "task_type": "pick_and_place",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": true,
+      "primary_ids": [
+        "B01-r3",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/0"
+      ]
+    },
+    {
+      "task_id": "U011",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U012",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U013",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U014",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U015",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U016",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U017",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U018",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U019",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U020",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U021",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U022",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U023",
+      "task_type": "look_at_obj",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/look_at_obj/0",
+        "B08-r1"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B08-r1"
+      ]
+    },
+    {
+      "task_id": "U024",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U025",
+      "task_type": "pick_and_place",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B04-r1",
+        "B01-r3"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U026",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U027",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ]
+    },
+    {
+      "task_id": "U028",
+      "task_type": "pick_and_place",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": true,
+      "primary_ids": [
+        "B01-r3",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/0"
+      ]
+    },
+    {
+      "task_id": "U029",
+      "task_type": "pick_and_place",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B01-r3",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/0"
+      ]
+    },
+    {
+      "task_id": "U030",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U031",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ]
+    },
+    {
+      "task_id": "U032",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U033",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U034",
+      "task_type": "look_at_obj",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B07-r2",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "B06-r2",
+        "static/look_at_obj/0"
+      ]
+    },
+    {
+      "task_id": "U035",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U036",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ]
+    },
+    {
+      "task_id": "U037",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U038",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U039",
+      "task_type": "look_at_obj",
+      "rerun": true,
+      "primary_won": true,
+      "filtered_won": false,
+      "primary_ids": [
+        "B07-r2",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "B06-r2",
+        "B08-r1"
+      ]
+    },
+    {
+      "task_id": "U040",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U041",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U042",
+      "task_type": "look_at_obj",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ]
+    },
+    {
+      "task_id": "U043",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ]
+    },
+    {
+      "task_id": "U044",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B27-r2",
+        "B26-r1"
+      ],
+      "filtered_ids": [
+        "B27-r2",
+        "B26-r1"
+      ]
+    },
+    {
+      "task_id": "U045",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U046",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U047",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ]
+    },
+    {
+      "task_id": "U048",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B27-r2",
+        "B26-r1"
+      ],
+      "filtered_ids": [
+        "B27-r2",
+        "B26-r1"
+      ]
+    },
+    {
+      "task_id": "U049",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U050",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U051",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U052",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ]
+    },
+    {
+      "task_id": "U053",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U054",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "B26-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "B26-r1"
+      ]
+    },
+    {
+      "task_id": "U055",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U056",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ]
+    },
+    {
+      "task_id": "U057",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U058",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U059",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ]
+    },
+    {
+      "task_id": "U060",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U061",
+      "task_type": "look_at_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ]
+    },
+    {
+      "task_id": "U062",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U063",
+      "task_type": "look_at_obj",
+      "rerun": true,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B07-r2",
+        "B08-r1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ]
+    },
+    {
+      "task_id": "U064",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U065",
+      "task_type": "look_at_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ]
+    },
+    {
+      "task_id": "U066",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U067",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U068",
+      "task_type": "look_at_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ]
+    },
+    {
+      "task_id": "U069",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U070",
+      "task_type": "look_at_obj",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ]
+    },
+    {
+      "task_id": "U071",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ]
+    },
+    {
+      "task_id": "U072",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U073",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U074",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ]
+    },
+    {
+      "task_id": "U075",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U076",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U077",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U078",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U079",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U080",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U081",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U082",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ]
+    },
+    {
+      "task_id": "U083",
+      "task_type": "look_at_obj",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ]
+    },
+    {
+      "task_id": "U084",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U085",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U086",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B27-r2",
+        "static/pick_two_obj/0"
+      ],
+      "filtered_ids": [
+        "B27-r2",
+        "static/pick_two_obj/0"
+      ]
+    },
+    {
+      "task_id": "U087",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U088",
+      "task_type": "look_at_obj",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B07-r2",
+        "static/look_at_obj/0"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B08-r1"
+      ]
+    },
+    {
+      "task_id": "U089",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U090",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U091",
+      "task_type": "pick_and_place",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B01-r3",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/0"
+      ]
+    },
+    {
+      "task_id": "U092",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U093",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U094",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U095",
+      "task_type": "look_at_obj",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B07-r2",
+        "static/look_at_obj/0"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B08-r1"
+      ]
+    },
+    {
+      "task_id": "U096",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U097",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U098",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U099",
+      "task_type": "look_at_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ]
+    },
+    {
+      "task_id": "U100",
+      "task_type": "pick_and_place",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B01-r3"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ]
+    },
+    {
+      "task_id": "U101",
+      "task_type": "look_at_obj",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": true,
+      "primary_ids": [
+        "B07-r2",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "B06-r2",
+        "static/look_at_obj/0"
+      ]
+    },
+    {
+      "task_id": "U102",
+      "task_type": "look_at_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ]
+    },
+    {
+      "task_id": "U103",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ]
+    },
+    {
+      "task_id": "U104",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U105",
+      "task_type": "look_at_obj",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B07-r2",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "B06-r2",
+        "B08-r1"
+      ]
+    },
+    {
+      "task_id": "U106",
+      "task_type": "look_at_obj",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": true,
+      "primary_ids": [
+        "B07-r2",
+        "B08-r1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ]
+    },
+    {
+      "task_id": "U107",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U108",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U109",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ]
+    },
+    {
+      "task_id": "U110",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ]
+    },
+    {
+      "task_id": "U111",
+      "task_type": "pick_and_place",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B04-r1",
+        "B01-r3"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U112",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U113",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B27-r2",
+        "static/pick_two_obj/0"
+      ],
+      "filtered_ids": [
+        "B27-r2",
+        "static/pick_two_obj/0"
+      ]
+    },
+    {
+      "task_id": "U114",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U115",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ]
+    },
+    {
+      "task_id": "U116",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U117",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ]
+    },
+    {
+      "task_id": "U118",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U119",
+      "task_type": "pick_cool_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U120",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U121",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ]
+    },
+    {
+      "task_id": "U122",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U123",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B27-r2",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "B27-r2",
+        "static/pick_two_obj/1"
+      ]
+    },
+    {
+      "task_id": "U124",
+      "task_type": "pick_and_place",
+      "rerun": true,
+      "primary_won": false,
+      "filtered_won": true,
+      "primary_ids": [
+        "B04-r1",
+        "B01-r3"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U125",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "B29-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "B29-r1"
+      ]
+    },
+    {
+      "task_id": "U126",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U127",
+      "task_type": "pick_two_obj",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "B26-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "B26-r1"
+      ]
+    },
+    {
+      "task_id": "U128",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U129",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U130",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U131",
+      "task_type": "pick_heat_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ]
+    },
+    {
+      "task_id": "U132",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ]
+    },
+    {
+      "task_id": "U133",
+      "task_type": "pick_and_place",
+      "rerun": false,
+      "primary_won": false,
+      "filtered_won": false,
+      "primary_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ]
+    },
+    {
+      "task_id": "U134",
+      "task_type": "pick_clean_then_place",
+      "rerun": false,
+      "primary_won": true,
+      "filtered_won": true,
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ]
+    }
+  ]
+}

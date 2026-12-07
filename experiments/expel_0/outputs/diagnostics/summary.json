@@ -1,0 +1,94 @@
+{
+  "selection": "first manifest ID in each nonempty gain/loss/both_fail cell",
+  "repeats": [
+    {
+      "task_id": "U002",
+      "arm": "E0",
+      "selection": "gain",
+      "original_win": false,
+      "repeated_win": false,
+      "same_actions": true,
+      "same_parsed_messages": true,
+      "first_request_identical": true
+    },
+    {
+      "task_id": "U002",
+      "arm": "E3",
+      "selection": "gain",
+      "original_win": true,
+      "repeated_win": true,
+      "same_actions": true,
+      "same_parsed_messages": true,
+      "first_request_identical": true
+    },
+    {
+      "task_id": "U005",
+      "arm": "E0",
+      "selection": "loss",
+      "original_win": true,
+      "repeated_win": true,
+      "same_actions": true,
+      "same_parsed_messages": true,
+      "first_request_identical": true
+    },
+    {
+      "task_id": "U005",
+      "arm": "E3",
+      "selection": "loss",
+      "original_win": false,
+      "repeated_win": false,
+      "same_actions": true,
+      "same_parsed_messages": true,
+      "first_request_identical": true
+    },
+    {
+      "task_id": "U001",
+      "arm": "E0",
+      "selection": "both_fail",
+      "original_win": false,
+      "repeated_win": false,
+      "same_actions": true,
+      "same_parsed_messages": true,
+      "first_request_identical": true
+    },
+    {
+      "task_id": "U001",
+      "arm": "E3",
+      "selection": "both_fail",
+      "original_win": false,
+      "repeated_win": false,
+      "same_actions": true,
+      "same_parsed_messages": true,
+      "first_request_identical": true
+    }
+  ],
+  "alternate_seed": 43,
+  "shared_compare_checkpoint": "L018",
+  "shared_compare_sha256": "c9e2c2fc4fa586639183ead1db185aee71e337ba97408365177f3c5d77cc05aa",
+  "alternate_rules": [
+    [
+      "<NEW RULE 2>: If an object is not found in the expected location, systematically search all possible locations in the environment.",
+      4
+    ],
+    [
+      "<NEW RULE 4>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access.",
+      3
+    ],
+    [
+      "<NEW RULE 5>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access, and prioritize checking all relevant locations before giving up.",
+      2
+    ],
+    [
+      "<NEW RULE 5>: Always check the inventory to ensure you are carrying the correct object before attempting to place it in a new location.",
+      2
+    ]
+  ],
+  "original_rule_count": 6,
+  "exact_text_overlap": 3,
+  "common_rule_texts": [
+    "<NEW RULE 2>: If an object is not found in the expected location, systematically search all possible locations in the environment.",
+    "<NEW RULE 4>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access.",
+    "<NEW RULE 5>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access, and prioritize checking all relevant locations before giving up."
+  ],
+  "alternate_rules_evaluated_on_holdout": false
+}

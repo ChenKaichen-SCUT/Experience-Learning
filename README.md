@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+## ExpeL-0 · 本地冻结 Qwen3-8B 的 ALFWorld 经验学习
+
+用 ALF1 的 90 条历史轨迹提炼 6 条规则，在 134 个独立游戏上完成 536 次首次尝试。无学习、仅召回、仅规则、完整 ExpeL 分别成功 78、64、60、61 题。完整方法相对无学习下降 12.69 个百分点，22 题转胜、39 题转败。恢复官方示例长度筛选后，完整方法成功 66 题。调查追溯了 16 次未能写入规则的成败比较、重复观察导致的提前终止，以及一条环境确认获胜却省去放置步骤的清洗示例。[实验报告](experiments/expel_0/outputs/EXPEL_0_REPORT.md) · [真实缺陷调查](experiments/expel_0/outputs/EXPEL_0_FAILURE_INVESTIGATION.md) · [逐题结果](experiments/expel_0/outputs/task_comparison.csv) · [原始日志与复现入口](experiments/expel_0/README.md)
+
 ## FD7 诊断与修复一致性验证
 
 三条历史回复都因过早结束而漏发搜索。人工参考保住正常路径，并在两道封存题的真实续跑中恢复了有据的可见正确答案。针对同一个来源反复改进时，普通方法 B、旧显式诊断 D、新一致性方法 R 各有 0、5、2 个候选恢复了来源分发，通过全部保护检查的均为 0 个。三组都写出了真实可用的阅读工具；D 与 R 在两道阅读迁移题上都答对。按事前条件，新题首次执行未启动。FD7 已封存。[中文报告](reports/fd7/summary.md) · [逐案证据](reports/fd7/qualitative_cases.md) · [费用与用量](reports/fd7/cost_summary.json) · [复核入口](reports/fd7/README.md)

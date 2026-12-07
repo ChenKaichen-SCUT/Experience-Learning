@@ -210,6 +210,13 @@ def reports():
         ),
         "分题型的全部游戏与仅成功游戏的成本可从表格独立核算。[分类指标](metrics_by_task_type.csv)",
         "## 逐题配对与消融",
+        *(
+            [
+                "![六项同题成功率差的配对区间](paired_contrasts.png)\n\n点为同题成功率差，横线为 95% 配对 bootstrap 区间。虚线表示两种设置的成功率相同。"
+            ]
+            if (OUT / "paired_contrasts.png").exists()
+            else []
+        ),
         table(
             ["比较", "差值 pp", "95% 配对 bootstrap 区间 pp"],
             [
@@ -239,6 +246,7 @@ def reports():
         "[逐题筛选设置对照](diagnostics/original_filter_comparison.json) · [实际复跑](diagnostics/original_filter_episodes.jsonl)",
         f"将提炼及执行的原始请求按相同的 Qwen 聊天模板重新分词，共核对 {sum(v['calls'] for v in recount['groups'].values()):,} 份调用回执。"
         f"完整输入长度与后端回执不符的有 {sum(len(v['mismatches']) for v in recount['groups'].values()):,} 份。"
+        f"后端另列 reasoning token 数的执行回执有 {sum(v['responses_with_reported_reasoning_tokens'] for v in s['inference_token_audit'].values()):,} 份。ReAct 的显式 `think` 文本计入普通输出，单列推理 token 的缺失值在统计文件中保留为 null。"
         "下表给出各组后端报告的生成吞吐分位数。各组先后运行，总耗时受当时 GPU 负载影响。"
         "[独立 token 复算](diagnostics/token_recount.json)"
         + (
@@ -294,6 +302,7 @@ def investigate(s, e, diag, notes):
         "# ExpeL-0 真实缺陷调查",
         "以下证据来自已完成的四组主实验。每题的动作、模型原始输入输出、环境成败及终止原因可按相同题号复查。"
         "[逐题四组结果](task_comparison.csv) · [逐题对照证据](investigation_evidence.json)",
+        *notes.get("lead", []),
         "## 提炼过程与规则",
         table(
             [
@@ -376,6 +385,12 @@ def investigate(s, e, diag, notes):
         "复核从冻结开局重新运行模型并派发动作，使用相同贪心参数。另一个提炼种子只重排最后两个成功组，复用同一末次成败比较状态。"
         "[复核结论](diagnostics/summary.json) · [复核执行日志](diagnostics/episode_repeats.jsonl) · [换序提炼](diagnostics/learning_seed_43.jsonl)",
     ]
+    parts.extend(notes.get("sections", []))
+    for issue in notes.get("issues", []):
+        parts.append(f"## {issue['id']} · {issue['title']}")
+        parts.append(table(["调查项", "实测记录"], issue["fields"].items()))
+    parts.extend(notes.get("handoff", []))
+    parts.append("## 四种配对结局的完整动作对照")
     for key, ids in s["paired_task_ids"].items():
         if not ids:
             continue
@@ -401,5 +416,4 @@ def investigate(s, e, diag, notes):
                 ),
             ]
         )
-    parts.extend(notes.get("sections", []))
     md(OUT / "EXPEL_0_FAILURE_INVESTIGATION.md", parts)

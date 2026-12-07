@@ -1,0 +1,31 @@
+{
+  "groups": {
+    "learning": {
+      "calls": 20,
+      "largest_input": 5357,
+      "mismatches": []
+    },
+    "E0": {
+      "calls": 2893,
+      "largest_input": 2926,
+      "mismatches": []
+    },
+    "E1": {
+      "calls": 2347,
+      "largest_input": 2892,
+      "mismatches": []
+    },
+    "E2": {
+      "calls": 2836,
+      "largest_input": 3348,
+      "mismatches": []
+    },
+    "E3": {
+      "calls": 2275,
+      "largest_input": 3034,
+      "mismatches": []
+    }
+  },
+  "distinct_inputs": 8883,
+  "model_generations": 0
+}

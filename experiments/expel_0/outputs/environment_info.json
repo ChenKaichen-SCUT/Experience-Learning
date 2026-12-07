@@ -111,8 +111,19 @@
     "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
   },
   "llama_cpp_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+  "context_provenance": {
+    "gguf_qwen3_context_length": 40960,
+    "backend_slot": 40960,
+    "model_card_native": 32768,
+    "model_card_yarn_extended": 131072,
+    "yarn_enabled": false,
+    "model_card": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/7c41481f57cb95916b40956ab2f0b139b296d974/README.md"
+  },
   "embedding": {
     "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "max_sequence_length": 384,
+    "max_catalog_tokens": 128,
+    "catalog_keys_over_native_limit": 0,
     "files": {
       "1_Pooling/config.json": "a37f83ada23e7887be6b88f4998927dbeac0038af301553c7cd5461413bf1a56",
       "config.json": "d46a3e04ded82bba22528424480697d394eeda6a27484e08c5bb2bdf5906cfa0",

@@ -16,7 +16,8 @@ top_k: 1
 top_p: 1
 min_p: 0
 repeat_penalty: 1
-output_limit: EOS or native context; actor also uses official newline stops
+output_limit: EOS or the full 40960-token GGUF backend slot; actor also uses official
+  newline stops
 long_context_fallback: null
 kv_cache: q4_0 K and V
 max_num_rules: 10
@@ -25,6 +26,7 @@ success_critique_num: 8
 embedding: sentence-transformers/all-mpnet-base-v2
 embedding_revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
 backend: FAISS IndexFlatL2
+retriever: knn
 fewshot_strategy: task_similarity
 num_fewshots: 2
 buffer_retrieve_ratio: 4

@@ -1,0 +1,16 @@
+{
+  "arm": "E3",
+  "task_id": "U077",
+  "original_request_sha256": "3295ec835a7e77f5e90d47d29a30bbb1917e2c989aeeb58fd26d31bc4942548c",
+  "terminal_error_sha256": "ff63fcc88008a0bfaac53d77ebb646e19d49e57ba9d261f42fdef486cb1d187d",
+  "reconciler_sha256": "cb8a8fb4a74850eaa102cb60e567f09c3598356c35cff8915811b63f6955ab23",
+  "replayed_environment_steps": 7,
+  "additional_model_calls": 0,
+  "eligible_arms": [
+    "E0",
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "frozen_inputs_sha256": "f642d3b37a46270df7be71e34c5fbd2d36e129028b69a75fd50129ca08aa9818"
+}

@@ -6,6 +6,8 @@
 python experiments/expel_0/run.py verify
 ```
 
+报告中的配对区间图直接读取已发布的总体指标。在含 Matplotlib 的 Python 环境中运行 `python experiments/expel_0/figure.py` 即可重绘。
+
 ## 原工作站准备
 
 ALF0 的官方数据、Docker 镜像、Qwen3-8B GGUF 和 llama.cpp，以及 ALF1 的封存回执目录沿用原路径。原始 ALF1 重新导入需要本机 `.local/alf1/episodes` 和历史身份映射。公开的经验池保存全部 90 条轨迹及模型可见文本，可直接用于独立分析。[ALF0 环境安装](../../reports/alf0/README.md) · [ALF1 数据来源](../../reports/alf1/README.md) · [版本与文件哈希](outputs/environment_info.json)
@@ -64,6 +66,8 @@ foreach ($item in @('experience_pool.jsonl','dataset_summary.json','learning_pla
 & $py experiments/expel_0/run.py analyze --run-dir .local/expel0-repeat
 & $py experiments/expel_0/run.py diagnose --run-dir .local/expel0-repeat
 ```
+
+针对已发表的缺陷调查，`& $py experiments/expel_0/review_source.py` 从本机 ALF1 的 B13 初始状态重放游戏文件自带的四步解。它读取原训练游戏的 PDDL 和真实环境回包，把结果写到 `outputs/diagnostics/historical_clean_replay.json`，全程无需模型调用。
 
 ## 查看某道题的实际输入与环境反馈
 

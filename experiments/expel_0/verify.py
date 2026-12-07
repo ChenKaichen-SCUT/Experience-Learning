@@ -4,7 +4,19 @@ from collections import Counter
 import csv
 import math
 
-from expel_paths import ARMS, HERE, OUT, ROOT, filehash, lines, packed, read, save, sha
+from expel_paths import (
+    ARMS,
+    CONTEXT,
+    HERE,
+    OUT,
+    ROOT,
+    filehash,
+    lines,
+    packed,
+    read,
+    save,
+    sha,
+)
 
 
 def seal():
@@ -138,6 +150,11 @@ def verify():
                         j == len(row["model_calls"]) - 1
                         and c["response"] == row["native_capacity_receipt"]["response"]
                     )
+                    assert (
+                        c["response"]["usage"]["total_tokens"] >= CONTEXT - 1
+                        and sha(packed(req))
+                        == row["native_capacity_receipt"]["request_sha256"]
+                    )
                 ins += c["response"]["usage"]["prompt_tokens"]
                 outs += c["response"]["usage"]["completion_tokens"]
             assert (ins, outs) == (row["input_tokens"], row["output_tokens"])
@@ -237,6 +254,28 @@ def verify():
     assert filtered["primary_wins"] == e3 and filtered["filtered_wins"] == e3 + len(
         filtered["gains"]
     ) - len(filtered["losses"])
+    check = read(OUT / "diagnostics/token_recount.json")["groups"]
+    assert sum(check[a]["calls"] for a in ARMS) == calls and check["learning"][
+        "calls"
+    ] == len(learning)
+    source_check = OUT / "diagnostics/historical_clean_replay.json"
+    if source_check.exists():
+        replay = read(source_check)
+        src = ids[replay["source_trajectory"]]
+        assert (
+            replay["game_sha256"] == src["game_sha256"]
+            and replay["source_receipt_sha256"] == src["source_sha256"]
+        )
+        assert sha(packed(replay["reset"])) == src["reset_sha256"]
+        assert replay["original_actions"] == [
+            s["action"] for s in src["trajectory"] if s["action"]
+        ]
+        assert [s["command"] for s in replay["replay"]] == replay["walkthrough"]
+        assert (
+            all(not s["environment"]["won"] for s in replay["replay"][:-1])
+            and replay["replay"][-1]["environment"]["won"]
+        )
+        assert replay["model_calls"] == 0
     b, c = paired[False, True], paired[True, False]
     exact = min(
         1, 2 * sum(math.comb(b + c, k) for k in range(min(b, c) + 1)) / 2 ** (b + c)
@@ -253,6 +292,6 @@ def verify():
                 row["successes"]
             )
     print(
-        f"Verified {len(pool)} source trajectories, {len(learning)} rule updates, {len(games)} held-out games, "
+        f"Verified {len(pool)} source trajectories, {len(learning)} learning calls, {len(games)} held-out games, "
         f"{len(games) * len(ARMS)} official outcomes and {calls} actor requests."
     )
