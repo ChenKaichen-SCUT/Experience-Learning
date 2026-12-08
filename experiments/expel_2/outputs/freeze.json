@@ -1,0 +1,22 @@
+{
+  "baseline_commit": "299e247a9fb023a404d4cd3deac32bc628d13d82",
+  "baseline_manifests": {
+    "experiments/expel_0/outputs/release_manifest.json": "3513e751eb2d72e0dbf17d137ed597622d12938165e9151d98fc8ffe0a9df218",
+    "experiments/expel_1/outputs/release_manifest.json": "8b3b03b4924f34a129cc2186802adc9549825bf81ca641b4e66ee632895f9e1c"
+  },
+  "files": {
+    "intervention_manifest.json": "888ff49276b858bbde5f67adee67283f795cbb1a67eda6bd25a596af285da0a5",
+    "experience_target_catalog.jsonl": "154bd55c536223a3a9fd353bff0c160217516e178fcc7f9290838f08b48ee3a4",
+    "model_runtime.json": "3980f1ba7e4f46bbfa405cc04d90cb0ea0e8c1c3be9185c88766304e23564e74"
+  },
+  "code": {
+    "common2.py": "47d1114f6ba51cd2a0b8c5306266023f889dc27504ae5e76e6541da1b62f4feb",
+    "prepare_transfer.py": "af574ae106a47db7c7920516f3a972a7b1b8447fcc7a749c3edd86fdc76de74e",
+    "evaluate_interventions.py": "321bb3b41d0d3017dd8a59ca98314f42b8b746d3fad2156b53d88a0b43aa596b",
+    "analyze_experiences.py": "82b2c22d974adf9da3867503d473cf1f2620c6632758086083cafaaea365ebb8",
+    "blind_prompts.json": "309f0b59040a7f39ae11b8270d6813f745ec616b8c8636b7b614c65b94f02b85",
+    "design.json": "cdfe027c9ab1b50abb3b81f0d76758bf93478aa1480a598774ab71b72e59276e",
+    "resolved_config.yaml": "25ae8ec0e50fc58913c6ff9c466b231f11d1ee84940a19fcb9e8bf0fa6ec80eb",
+    "PROTOCOL.zh.md": "5952f2282bb0dfdb4119ac69bf8853dabfd5cb8b3aba8149c1bbb2b1537cd437"
+  }
+}

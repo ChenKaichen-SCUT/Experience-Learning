@@ -1,0 +1,20 @@
+{
+  "baseline": "299e247a9fb023a404d4cd3deac32bc628d13d82",
+  "cohorts": {
+    "U": "valid_unseen diagnostic",
+    "V": "valid_seen diagnostic"
+  },
+  "actor": "ExpeL-1 P1, fixed ordered rules with votes; original ReAct, decoding, worker, repeated action stop and 20 world steps.",
+  "learning": false,
+  "eligibility": "All successful ALF1 attempts in the original retrieval task family. Include visible-identical attempts as separate logical rows. No quality or length filter.",
+  "schedule": "Freeze plan and blind prompts, complete blind calls, then intervene in manifest order. No format retry or quality gate. A native-length or malformed analysis is retained as uncertain. No added token budget.",
+  "reuse": "Same target ID, game ID, reset proof, immutable actor configuration, exact ordered example contents and identical complete first HTTP body. Prefer native E2 for SS, E3 for dynamic, then published filter sensitivity; preserve all original identities. New executions cold-start. Blind judgments may share a receipt only for byte-identical full blind requests; all logical source and target identities stay in the output.",
+  "analysis_source": "Only public source description, unabridged actor-visible actions and observations, and terminal success.",
+  "analysis_target": "Only public source description and full source trajectory, target goal and initial visible observation. No scores, hidden fields, other outcomes, source-analysis output, IDs, or future text. No analysis passed to actor.",
+  "factorial": "SS, HS, SH, HH; additive interaction HH-HS-SH+SS. Single H uses complementary static in same position; compare matched SS versus native SS separately. Static-only ordering is a separate comparison.",
+  "rank": "Use archived exact IndexFlatL2 distances over every eligible document (each family fits within its original buffer of eight). Record original mixed-document order, competition rank among history source documents, ties and sibling identity.",
+  "signals": "Within target and slot: tie-aware rank correlations and pairwise concordance for negative distance, length, repeat/no-effect counts, source success count, blind coverage and compatibility. Include unknown/malformed abstentions. Top similarity and lower-ranked successes, equal embeddings across attempts, positions/companions and baseline strata. Compare equally weighted source games, target games, visible clusters and identical-text sensitivity. No fitted selector, composite scoring, multiplicity-adjusted or confirmatory claims.",
+  "inference": "For direct paired method contrasts within a cohort use target-game bootstrap 10000 draws seed 42, visible-text cluster sensitivity and exact two-sided McNemar. For candidate-dependent observations aggregate within target/slot before target resampling; also aggregate by source game. Oracle only descriptive.",
+  "feedback": "Historical no-effect feedback uses the environment response already counted by the ExpeL-0 audit (Nothing happens.); repeated actions are prior occurrences of the same literal action. These are descriptive covariates only. Static transcript environment action counts exclude official thoughts.",
+  "genericity": "The core constructs ordered substitutions and judges supplied visible source/target text. Another environment supplies its own adapter, existing candidate eligibility and feedback signals; no domain facts or actions are added to prompts, execution or selection."
+}

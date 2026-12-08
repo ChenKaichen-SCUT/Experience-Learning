@@ -1,0 +1,32 @@
+experiment: ExpeL-2
+baseline_commit: 299e247a9fb023a404d4cd3deac32bc628d13d82
+rules: ../expel_1/outputs/final_rules_p1.json
+rules_count: 17
+rules_relearning: false
+source: ../expel_0/outputs/experience_pool.jsonl
+retrieval: ../expel_0/outputs/retrieval_catalog.json
+retrieval_distance: original FAISS IndexFlatL2 squared Euclidean
+embedding_model: sentence-transformers/all-mpnet-base-v2
+embedding_revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
+candidate_eligibility: original same retrieval family, all successful attempts
+model: Qwen3-8B-Q4_K_M
+runtime: outputs/model_runtime.json
+context: 40960
+generation_max_tokens: -1
+temperature: 0
+top_k: 1
+top_p: 1
+min_p: 0
+repeat_penalty: 1
+enable_thinking: false
+seed: 42
+world_seed: 1729
+max_env_steps: 20
+parser_and_stops: ../expel_0/evaluate.py
+native_capacity: ../expel_0/capacity.py
+visible_analysis_prompts: blind_prompts.json
+format_retries: 0
+source_counts: {all: 90, successes: 27, successful_source_games: 14}
+diagnostic_cohorts: {valid_unseen: 134, valid_seen: 128}
+online_learning: false
+paired_bootstrap: {seed: 42, draws: 10000, units: [target_game, target_visible_text]}
