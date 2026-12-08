@@ -30,6 +30,16 @@ def label_counts(r):
     return f"{r['positive']} / {r['negative']} / {r['both_win']} / {r['both_fail']}"
 
 
+def estimate_text(estimate):
+    if estimate["mean"] is None:
+        return "不可估计"
+    return fmt(estimate["mean"]) + " " + ci(estimate["target_95"], 3)
+
+
+def label_distribution(counts):
+    return "、".join(f"{label} {n}" for label, n in counts.items())
+
+
 def ids(values):
     return "、".join(values) if values else "无"
 
@@ -226,12 +236,7 @@ def render(plan, a, targets, position_table, interactions):
                         (
                             [
                                 co[c]["within_target"][k]["spearman"]["targets"],
-                                fmt(co[c]["within_target"][k]["spearman"]["mean"])
-                                + " "
-                                + ci(
-                                    co[c]["within_target"][k]["spearman"]["target_95"],
-                                    3,
-                                ),
+                                estimate_text(co[c]["within_target"][k]["spearman"]),
                             ]
                             for c in COHORTS
                         ),
@@ -279,7 +284,7 @@ def render(plan, a, targets, position_table, interactions):
                 for c, v in co.items()
             ],
         ),
-        f"盲评覆盖 27 条来源和 1,167 个来源—目标组合。完整可见请求相同的记录共享同一原始回执，共 {ann['source']['unique']} 次来源判断和 {ann['compatibility']['unique']} 次适用性判断。来源覆盖标签为 {ann['source']['labels']}，适用性标签为 {ann['compatibility']['labels']}。每个判断的原文、确切引文核对、解析状态、原始请求和回复均已归档；执行器没有接收这些标注。[来源盲评](source_experience_analysis.jsonl) · [适用性盲评](target_compatibility_analysis.jsonl)",
+        f"盲评覆盖 27 条来源和 1,167 个来源—目标组合。完整可见请求相同的记录共享同一原始回执，共 {ann['source']['unique']} 次来源判断和 {ann['compatibility']['unique']} 次适用性判断。来源覆盖标签为 {label_distribution(ann['source']['labels'])}，适用性标签为 {label_distribution(ann['compatibility']['labels'])}。每个判断的原文、确切引文核对、解析状态、原始请求和回复均已归档；执行器没有接收这些标注。[来源盲评](source_experience_analysis.jsonl) · [适用性盲评](target_compatibility_analysis.jsonl)",
         "按冻结清单的原顺序，下面列出每种条件状态第一次出现时的原文。引文列为逐字匹配数 / 模型给出的引文数，0 / 0 表示模型没有给出该侧的引文。完整原文和字段出处可在盲评与统计记录中反查。",
         table(
             ["模型给出的状态", "来源 → 目标", "模型写下的条件", "源引文", "目标引文"],
@@ -327,8 +332,7 @@ def render(plan, a, targets, position_table, interactions):
         return p["counts"]["gain"] - p["counts"]["loss"]
 
     def estimate_for(k, c):
-        v = co[c]["within_target"][k]["spearman"]
-        return fmt(v["mean"]) + " " + ci(v["target_95"], 3)
+        return estimate_text(co[c]["within_target"][k]["spearman"])
 
     def across_cohorts(feature):
         intervals = [
@@ -362,8 +366,8 @@ def render(plan, a, targets, position_table, interactions):
             f"3. **同一成功轨迹的跨目标表现。** {len(opposite)}/27 条在不同目标上出现相反方向，{len(neg)} 条总体净负同时至少帮助过一题。按两个位置的平均增益统计，超过半数适格目标受益的来源有 {len(maj)} 条。",
             f"4. **相似度与实际收益。** 以较近为高分，U、V 的目标内 ρ 分别为 {estimate_for('similarity', 'U')}、{estimate_for('similarity', 'V')}。{across_cohorts('similarity')} 较低排名候选获胜而所有第一名失败的目标×位置分别有 {lower[0]}、{lower[1]} 个。",
             f"5. **同源、同 embedding 的不同过程。** 对有多种可见轨迹文本的同来源，在 {same[0]}、{same[1]} 个目标×位置×来源条件中分别有 {sib[0]}、{sib[1]} 个出现胜负差异。逐字相同的尝试获得相同执行回执。",
-            f"6. **本轮来源覆盖标签的可识别性有限。** {ann['source']['logical']} 个逻辑标签的分布为 {ann['source']['labels']}，对应目标内关联系数为 {estimate_for('coverage', 'U')} 和 {estimate_for('coverage', 'V')}。B13-r1 的独立检查见缺陷调查。",
-            f"7. **模型能提出适用条件，条件的真实性仍需证据。** 适用性盲评的条件状态计数为 {ann['compatibility']['condition_status_logical_counts']}。{ann['compatibility']['exact_quotes']}/{ann['compatibility']['evidence_quotes']} 段独立请求的引文可在可见输入中逐字找到。逐字匹配检验引文出处，不能证明推断正确。",
+            f"6. **本轮来源覆盖标签的可识别性有限。** {ann['source']['logical']} 个逻辑标签的分布为 {label_distribution(ann['source']['labels'])}，对应目标内关联系数为 {estimate_for('coverage', 'U')} 和 {estimate_for('coverage', 'V')}。B13-r1 的独立检查见缺陷调查。",
+            f"7. **模型能提出适用条件，条件的真实性仍需证据。** 适用性盲评的条件状态计数为 {label_distribution(ann['compatibility']['condition_status_logical_counts'])}。{ann['compatibility']['exact_quotes']}/{ann['compatibility']['evidence_quotes']} 段独立请求的引文可在可见输入中逐字找到。逐字匹配检验引文出处，不能证明推断正确。",
             f"8. **适用性判断的目标内实测关联**为 U {estimate_for('compatibility', 'U')}、V {estimate_for('compatibility', 'V')}。两个集合分别有 {co['U']['within_target']['compatibility']['informative_target_slots']} 和 {co['V']['within_target']['compatibility']['informative_target_slots']} 个位置既有明确标签差异又有实测胜负差异。判别范围受标签分布限制。",
             f"9. **后续研究依据。** B13-r1 的可见原文与盲评分歧支持调查逐项目标证据能否被自动核对。{variation} 后续正式方法需另行冻结，在新任务上评价。",
             f"10. **原假设受到的限制。** 覆盖标签在全部来源中只有一个取值；最高相似度能否选对经验的直接反例数为 U {lower[0]}、V {lower[1]}。适用性标签与收益的两组对比给出以下边界。{across_cohorts('compatibility')} 当前结论限于这些任务、条件和冻结模型。",
