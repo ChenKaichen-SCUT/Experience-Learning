@@ -13,6 +13,8 @@
 3. `origin=published` 的路径指向之前发布的原始 JSONL。新增执行按目标存为 `episodes/<任务>.jsonl.gz`，每行含 `execution_id` 和未经删改的 `episode`。后者包含完整 reset、每次模型请求与响应、动作、逐步环境回包、终止状态和时间。
 4. `intervention_manifest.json` 的 `matrix` 保留各来源身份，`executions` 列出有序示例文本的指纹、已发布可复用请求的全部来源。即使目标可见文字相同，不同游戏仍分开执行。
 
+请求、完整 episode、reset 和示例字符串的内容摘要采用 UTF-8 规范 JSON（键排序、紧凑分隔符、保留 Unicode），与前两轮相同。发布清单中的文件摘要直接对文件字节计算；分片文件摘要包含 gzip 封装。
+
 `trajectory_tokens` 是 Qwen 对原轨迹正文的 token 数，`rendered_example_tokens` 包含示例任务开头。运行统计汇总实际响应报告的输入和输出 token；输入超过物理窗口而被后端拒绝的请求单独保留错误回执和输入长度。时间为原始尝试的墙钟秒数，物理上下文终止沿用基线的原始时间计量。重复动作统计同一轨迹中再次出现的原文动作，`adjacent_repeats` 单列相邻重复。既有适配器标识的空效果反馈作为事后协变量。
 
 ## 分析与可迁移范围
