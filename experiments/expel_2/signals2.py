@@ -304,10 +304,25 @@ def source_balanced(rows):
 
 
 def analyze_annotations(src, judges):
+    import json
+
     out = {}
     for kind, rows in (("source", src), ("compatibility", judges)):
         unique = {r["request_sha256"]: r for r in rows}
         quotes = [e for r in unique.values() for e in r["evidence"]]
+        provenance = Counter()
+        for r in unique.values():
+            data = json.loads(r["request"]["messages"][1]["content"])
+            for e in r["evidence"]:
+                fields = sorted(
+                    k
+                    for k, text in data.items()
+                    if k.startswith(e["side"])
+                    and isinstance(text, str)
+                    and e["quote"]
+                    and e["quote"] in text
+                )
+                provenance[" + ".join(fields) if fields else "unmatched"] += 1
         usage = [(r.get("response") or {}).get("usage", {}) for r in unique.values()]
         out[kind] = dict(
             logical=len(rows),
@@ -320,15 +335,35 @@ def analyze_annotations(src, judges):
             ),
             evidence_quotes=len(quotes),
             exact_quotes=sum(e["exact"] for e in quotes),
+            exact_quote_fields=dict(provenance),
             prompt_tokens=sum(u.get("prompt_tokens", 0) for u in usage),
             completion_tokens=sum(u.get("completion_tokens", 0) for u in usage),
             seconds=sum(r["seconds"] for r in unique.values()),
         )
     statuses = Counter()
+    examples = {}
     for r in judges:
         if r["parse_status"] == "valid":
-            statuses.update(c["status"] for c in r["parsed"]["conditions"])
+            for condition in r["parsed"]["conditions"]:
+                status = condition["status"]
+                statuses[status] += 1
+                if status not in examples:
+                    exact = {(e["side"], e["quote"]): e["exact"] for e in r["evidence"]}
+                    examples[status] = dict(
+                        source_trajectory_id=r["source_trajectory_id"],
+                        target_task_id=r["target_task_id"],
+                        request_sha256=r["request_sha256"],
+                        judgment=r["label"],
+                        raw_condition=condition,
+                        **{
+                            side + "_exact": sum(
+                                exact[side, q] for q in condition[side + "_evidence"]
+                            )
+                            for side in ("source", "target")
+                        },
+                    )
     out["compatibility"]["condition_status_logical_counts"] = dict(statuses)
+    out["compatibility"]["first_condition_by_status"] = examples
     return out
 
 

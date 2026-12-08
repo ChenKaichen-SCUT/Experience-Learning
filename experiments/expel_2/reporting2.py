@@ -280,6 +280,20 @@ def render(plan, a, targets, position_table, interactions):
             ],
         ),
         f"盲评覆盖 27 条来源和 1,167 个来源—目标组合。完整可见请求相同的记录共享同一原始回执，共 {ann['source']['unique']} 次来源判断和 {ann['compatibility']['unique']} 次适用性判断。来源覆盖标签为 {ann['source']['labels']}，适用性标签为 {ann['compatibility']['labels']}。每个判断的原文、确切引文核对、解析状态、原始请求和回复均已归档；执行器没有接收这些标注。[来源盲评](source_experience_analysis.jsonl) · [适用性盲评](target_compatibility_analysis.jsonl)",
+        "按冻结清单的原顺序，下面列出每种条件状态第一次出现时的原文。引文列为逐字匹配数 / 模型给出的引文数，0 / 0 表示模型没有给出该侧的引文。完整原文和字段出处可在盲评与统计记录中反查。",
+        table(
+            ["模型给出的状态", "来源 → 目标", "模型写下的条件", "源引文", "目标引文"],
+            [
+                [
+                    k,
+                    v["source_trajectory_id"] + " → " + v["target_task_id"],
+                    v["raw_condition"]["condition"],
+                    f"{v['source_exact']} / {len(v['raw_condition']['source_evidence'])}",
+                    f"{v['target_exact']} / {len(v['raw_condition']['target_evidence'])}",
+                ]
+                for k, v in ann["compatibility"]["first_condition_by_status"].items()
+            ],
+        ),
         "另在同一目标、同一位置同时有“帮助”和有效“不确定”判断时，分别求两组候选的平均实测收益，再按目标等权。这衡量模型选择明确表态的候选是否更有效；不确定仍表示弃判。表内差值使用百分点。",
         table(
             [
