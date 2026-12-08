@@ -184,7 +184,7 @@ def failure_report(stats, shadow, old, metrics, cases, notes):
         "以下追踪从原始模型回复经过解析、更新和规则排序，一直连到两批新任务上的实际动作及环境回执。学习轨迹中的规则和编号均与当时模型看到的文本对应。[20 次原始重放](parser_replay.jsonl) · [20 次独立迭代提炼](learning_trace_p1.jsonl)",
         "## 旧格式错误从哪里开始",
         "L001 收到空规则表，输出一个 EDIT 和三个带整数前缀的 ADD。官方 parser 接受四行，updater 拒绝对空表的 EDIT，将带有字面标签的三个正文依次存入第 1、2、3 项。它们的标签整数依次为 2、3、4。这个首轮错误发生在任何旧规则进入提示词之前。",
-        "L002 读到这三项，原样输出 EDIT <NEW RULE 3>。标签 3 出现在当前第 2 项，第 3 项的正文带标签 4。将它解释成第 3 项会选择不同的正文。L003 至 L018 又出现同类写法。L007 是这一段中仍产生可解析操作的例外。当轮四行在操作名后给出整数，正文继续携带旧标签。[逐行原文、当时两个编号和解析结果](parser_replay.jsonl)",
+        "L002 读到这三项，原样输出 `EDIT <NEW RULE 3>:`。标签 3 出现在当前第 2 项，第 3 项的正文带标签 4。将它解释成第 3 项会选择不同的正文。L003 至 L018 又出现同类写法。L007 是这一段中仍产生可解析操作的例外。当轮四行在操作名后给出整数，正文继续携带旧标签。[逐行原文、当时两个编号和解析结果](parser_replay.jsonl)",
         table(
             ["旧提议的可观测属性", "行数", "判定依据"],
             [
@@ -462,6 +462,7 @@ def reports():
         "[冻结设计](../design.json) · [独立清单、排除和身份](independent_manifest.json) · [模型与执行冻结](execution_freeze.json)",
         "## 经验更新经过了哪些环节",
         table(["指标", "P0", "P1"], learning_rows(s)),
+        f"以全部同题提议为分母，实际写入率从 {s['P0']['compare']['actual_operations']/s['P0']['compare']['proposed_lines']:.2%} 升至 {s['P1']['compare']['actual_operations']/s['P1']['compare']['proposed_lines']:.2%}。"
         "提议以原始操作行计数，解析操作由上游正则返回，实际写入按官方更新器真实产生的加分、扣分、改写或新增事件计数。比较中发生变化的游戏按训练游戏去重。一个操作可以通过语法检查，然后因为空表、目标不存在、旧文本不匹配或重复而被更新器拒绝。"
         "[离线逐行重放](parser_replay.jsonl) · [逐操作应用、目标与计数](operation_audit.jsonl) · [最终规则及来源](learning_metrics.json)",
         "## 正式执行结果",
