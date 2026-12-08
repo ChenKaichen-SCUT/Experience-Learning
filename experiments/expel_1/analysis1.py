@@ -141,6 +141,24 @@ def contrast_name(new, ref):
     return new + " minus " + ref
 
 
+def initial_context_change(p1, p0):
+    def prompt_size(episode):
+        if episode["model_calls"]:
+            return episode["model_calls"][0]["response"]["usage"]["prompt_tokens"]
+        return episode["refused_requests"][0]["receipt"]["input_tokens"]
+
+    deltas = [
+        prompt_size(new) - prompt_size(old) for new, old in zip(p1, p0, strict=True)
+    ]
+    return dict(
+        minimum=min(deltas),
+        maximum=max(deltas),
+        mean=sum(deltas) / len(deltas),
+        number_of_game_pairs=len(deltas),
+        difference_counts=Counter(deltas),
+    )
+
+
 def analyze():
     learning = audit_learning()
     metrics = dict(
@@ -191,6 +209,10 @@ def analyze():
             groups={a: costs(v) for a, v in data.items()},
             contrasts=contrasts,
             negative_transfer_relative_to_E0=negative,
+            initial_prompt_token_change={
+                a: initial_context_change(data[a + "-P1"], data[a + "-P0"])
+                for a in ("E2", "E3")
+            },
         )
         for i, g in enumerate(games):
             row = dict(

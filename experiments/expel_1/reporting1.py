@@ -147,7 +147,7 @@ def learning_rows(stats):
     return rows
 
 
-def failure_report(stats, shadow, old, cases, notes):
+def failure_report(stats, shadow, old, metrics, cases, notes):
     p0, p1 = stats["P0"], stats["P1"]
     defects = stats["p0_malformed"]
     replay = lines(OUT / "parser_replay.jsonl")
@@ -254,7 +254,8 @@ def failure_report(stats, shadow, old, cases, notes):
             ],
         ),
         "## 规则的来源、改写与票数",
-        f"发生实际变化的同题比较来自 {len(p0['compare']['changed_mixed_games'])} → {len(p1['compare']['changed_mixed_games'])} 个不同训练游戏，覆盖 {len(p0['compare']['contributing_trajectory_ids'])} → {len(p1['compare']['contributing_trajectory_ids'])} 条不同的成败轨迹。计入两个成功批次后，发生变化的调用共见到 {len(p0['all']['contributing_trajectory_ids'])} → {len(p1['all']['contributing_trajectory_ids'])} 条不同轨迹。一次写入与一次调用中的数据关联，无法从联合输入中给每条轨迹分配单独贡献。",
+        "P1 在 L008 后达到 10 条，L009 起触发上游提示后缀，要求优先考虑 REMOVE、谨慎 ADD。该阈值改变提示措辞，条目仍由更新器照常写入。L018 后达到 15 条，L019 和 L020 的 REMOVE 各按上游满表逻辑扣 3 票。17 条最终规则由这个原始流程产生。",
+        f"同一份 90 条历史池按原学习计划选中了 32 条不同轨迹。18 次同题比较涉及其中 27 条，两个成功批次每批各 7 条。发生实际变化的同题比较来自 {len(p0['compare']['changed_mixed_games'])} → {len(p1['compare']['changed_mixed_games'])} 个不同训练游戏，覆盖 {len(p0['compare']['contributing_trajectory_ids'])} → {len(p1['compare']['contributing_trajectory_ids'])} 条不同的成败轨迹。计入两个成功批次后，发生变化的调用共见到 {len(p0['all']['contributing_trajectory_ids'])} → {len(p1['all']['contributing_trajectory_ids'])} 条不同轨迹。一次写入与一次调用中的数据关联，无法从联合输入中给每条轨迹分配单独贡献。",
         f"P0 保留 {p0['final']['count']} 条，P1 保留 {p1['final']['count']} 条，两表正文逐字相同的条目有 {p1['final']['exact_wording_overlap_other_learner']} 条。P0 的表涉及搜索、交互位置和检查容器。P1 的第 4、5、7、11、16 项多次表达对手持物或交互位置的确认。第 2、8、9、13、15 项涉及搜索顺序。第 1 和 6 项包含冷却条件。第 14 项关于重复 LOOK 的措辞来自 L018 训练比较。此处分类只用于读表。[P0 最终原文](../../expel_0/outputs/final_rules.md) · [P1 全部正文与计数](final_rules_p1.md)",
         "最终排在首位的条目在 L003 被加为一条关于搜索位置的规则。L004 将其改写为处理多个物体，后续多次获得加分。L014 后计数为 12。L015 在 B22-r1 与 B22-r3 的比较中，将其改为冷却条件并带入前面的计数，更新后为 13。L016 达到 14，两批成功轨迹 L019 与 L020 的 REMOVE 再扣为 11 和 8。这个 8 票包含不同措辞阶段的票数，不等于八次独立验证冷却规则成功。[逐次改写与投票来源](learning_metrics.json)",
         f"P1 格式说明里的英文 “in uppercase” 容许把大写要求读到正文。P1 最终 {p1['final']['all_uppercase_bodies']}/{p1['final']['count']} 条正文是全大写，P0 为 {p0['final']['all_uppercase_bodies']}/{p0['final']['count']}。官方正文匹配也区分大小写。数量、内容、排序和大小写随同一干预共同变化，当前游戏对照估计的是整套学习结果的变化。[实际提示差异](prompt_diff.patch)",
@@ -279,6 +280,43 @@ def failure_report(stats, shadow, old, cases, notes):
                 for r in p1["final"]["history"]["final"]
             ],
         ),
+        "## 正文长度、执行终止与行为",
+        "用第一条动作请求的后端 token 回执衡量实际注入长度。同题同组 P0 和 P1 首轮完整输入经过逐字核对，只有已生成的规则表发生变化。后续动作和环境反馈会分叉，故后续输入总量同时受轨迹长度影响。[全组成本与首轮差分](metrics_summary.json)",
+        table(
+            ["集合", "组", "P1−P0 首轮输入平均 token", "最小", "最大"],
+            [
+                [CO[co], name, f"{v['mean']:.2f}", v["minimum"], v["maximum"]]
+                for co, cell in metrics["cohorts"].items()
+                for name, v in cell["initial_prompt_token_change"].items()
+            ],
+        ),
+        table(
+            [
+                "集合",
+                "组",
+                "环境获胜",
+                "连续重复动作终止",
+                "其中重复 look",
+                "20 步终止",
+                "达到真实窗口",
+                "其他环境终止",
+            ],
+            [
+                [
+                    CO[co],
+                    name,
+                    v["successes"],
+                    v["endings"].get("repeated_action", 0),
+                    len(v["two_bare_look_stops"]),
+                    v["endings"].get("max_steps", 0),
+                    len(v["native_capacity_events"]),
+                    v["endings"].get("environment_done", 0),
+                ]
+                for co, cell in metrics["cohorts"].items()
+                for name, v in cell["groups"].items()
+            ],
+        ),
+        "重复 look 按最终实际派发的动作和原执行器的连续重复终止标记计数。原始 actor 的动作解析、步数与停机逻辑在所有组相同。各题后端容量回执和其前缀均随原始轨迹发布。",
         "## 同一游戏处于转胜、转败或共同失败时",
         "对两个集合的 E2 和 E3 各取清单顺序中的首个转胜、转败和共同失败游戏。缺少该类型时留空。每例保留全部实验组的动作、观察、终止、示例与首个分歧。下表的前缀长度按实际派发的环境动作计数。[完整动作与环境回执摘录](case_evidence.json) · [全体游戏胜负](task_comparison.csv)",
     ]
@@ -534,4 +572,4 @@ def reports():
         "[真实失败调查](EXPEL_1_FAILURE_INVESTIGATION.md) · [运行与核验命令](../run_commands.md)",
     ]
     write_md("EXPEL_1_REPORT.md", main)
-    failure_report(s, shadow, old, cases, notes)
+    failure_report(s, shadow, old, m, cases, notes)

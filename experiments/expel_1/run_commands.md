@@ -8,6 +8,8 @@ python experiments/expel_1/run.py verify
 
 ## 原工作站上从空实验目录重跑
 
+完整运行的 Git 检出需要包含 ExpeL-0 的固定提交。执行冻结会从该提交直接读取原始源码并按字节比对。默认分支的完整克隆含有相应历史。单纯核验发布结果时，浅克隆中保留两个实验目录以及 protocol/alf1 即可。
+
 完整实测复用 ExpeL-0 的官方源码克隆、冻结模型与同版 embedding、Docker 镜像、ALFWorld 数据、旧实验的游戏清单及 reset。旧实验身份用于独立集合的暴露审计。官方源码必须可以在本地读取固定提交。环境及依赖的准备步骤见上一轮。[ExpeL-0 准备命令](../expel_0/run_commands.md) · [本轮固定依赖](../expel_0/outputs/environment_info.json)
 
 ```powershell
