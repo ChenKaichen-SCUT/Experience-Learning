@@ -188,6 +188,17 @@
       "contains_placeholders": 4,
       "all_uppercase_bodies": 0,
       "exact_wording_overlap_other_learner": 0,
+      "retained_wordings_from_comparisons": 3,
+      "mixed_games_with_retained_wording": [
+        "B01",
+        "B05"
+      ],
+      "trajectories_in_retained_wording_comparisons": [
+        "B01-r1",
+        "B01-r3",
+        "B05-r1",
+        "B05-r2"
+      ],
       "history": {
         "final": [
           {
@@ -246,7 +257,16 @@
                 ],
                 "index": 1
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L001",
+              "stage": "compare",
+              "game_alias": "B01",
+              "trajectory_ids": [
+                "B01-r3",
+                "B01-r1"
+              ]
+            }
           },
           {
             "number": 2,
@@ -288,7 +308,16 @@
                 ],
                 "index": 2
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L001",
+              "stage": "compare",
+              "game_alias": "B01",
+              "trajectory_ids": [
+                "B01-r3",
+                "B01-r1"
+              ]
+            }
           },
           {
             "number": 3,
@@ -314,7 +343,21 @@
                 "before": null,
                 "index": 5
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L019",
+              "stage": "success",
+              "game_alias": null,
+              "trajectory_ids": [
+                "B06-r2",
+                "B04-r1",
+                "B28-r1",
+                "B22-r1",
+                "B03-r3",
+                "B29-r1",
+                "B26-r1"
+              ]
+            }
           },
           {
             "number": 4,
@@ -372,7 +415,21 @@
                 ],
                 "index": 5
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L020",
+              "stage": "success",
+              "game_alias": null,
+              "trajectory_ids": [
+                "B27-r2",
+                "B07-r1",
+                "B02-r1",
+                "B01-r3",
+                "B05-r2",
+                "B08-r1",
+                "B13-r1"
+              ]
+            }
           },
           {
             "number": 5,
@@ -398,7 +455,21 @@
                 "before": null,
                 "index": 6
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L020",
+              "stage": "success",
+              "game_alias": null,
+              "trajectory_ids": [
+                "B27-r2",
+                "B07-r1",
+                "B02-r1",
+                "B01-r3",
+                "B05-r2",
+                "B08-r1",
+                "B13-r1"
+              ]
+            }
           },
           {
             "number": 6,
@@ -440,7 +511,16 @@
                 ],
                 "index": 3
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L007",
+              "stage": "compare",
+              "game_alias": "B05",
+              "trajectory_ids": [
+                "B05-r2",
+                "B05-r1"
+              ]
+            }
           }
         ],
         "deleted": {}
@@ -686,6 +766,40 @@
       "contains_placeholders": 0,
       "all_uppercase_bodies": 12,
       "exact_wording_overlap_other_learner": 0,
+      "retained_wordings_from_comparisons": 15,
+      "mixed_games_with_retained_wording": [
+        "B01",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B08",
+        "B22",
+        "B27"
+      ],
+      "trajectories_in_retained_wording_comparisons": [
+        "B01-r2",
+        "B01-r3",
+        "B03-r2",
+        "B03-r3",
+        "B04-r1",
+        "B04-r2",
+        "B04-r3",
+        "B05-r1",
+        "B05-r2",
+        "B05-r3",
+        "B06-r1",
+        "B06-r2",
+        "B08-r1",
+        "B08-r2",
+        "B08-r3",
+        "B22-r1",
+        "B22-r2",
+        "B22-r3",
+        "B27-r1",
+        "B27-r2",
+        "B27-r3"
+      ],
       "history": {
         "final": [
           {
@@ -941,7 +1055,16 @@
                 ],
                 "index": 1
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L015",
+              "stage": "compare",
+              "game_alias": "B22",
+              "trajectory_ids": [
+                "B22-r1",
+                "B22-r3"
+              ]
+            }
           },
           {
             "number": 2,
@@ -1106,7 +1229,16 @@
                 ],
                 "index": 2
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L017",
+              "stage": "compare",
+              "game_alias": "B27",
+              "trajectory_ids": [
+                "B27-r2",
+                "B27-r1"
+              ]
+            }
           },
           {
             "number": 3,
@@ -1143,7 +1275,16 @@
                 ],
                 "index": 3
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L002",
+              "stage": "compare",
+              "game_alias": "B01",
+              "trajectory_ids": [
+                "B01-r3",
+                "B01-r2"
+              ]
+            }
           },
           {
             "number": 4,
@@ -1180,7 +1321,16 @@
                 ],
                 "index": 10
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L011",
+              "stage": "compare",
+              "game_alias": "B08",
+              "trajectory_ids": [
+                "B08-r1",
+                "B08-r2"
+              ]
+            }
           },
           {
             "number": 5,
@@ -1217,7 +1367,16 @@
                 ],
                 "index": 10
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L009",
+              "stage": "compare",
+              "game_alias": "B06",
+              "trajectory_ids": [
+                "B06-r2",
+                "B06-r1"
+              ]
+            }
           },
           {
             "number": 6,
@@ -1259,7 +1418,16 @@
                 ],
                 "index": 13
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L016",
+              "stage": "compare",
+              "game_alias": "B22",
+              "trajectory_ids": [
+                "B22-r2",
+                "B22-r3"
+              ]
+            }
           },
           {
             "number": 7,
@@ -1301,7 +1469,16 @@
                 ],
                 "index": 10
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L005",
+              "stage": "compare",
+              "game_alias": "B04",
+              "trajectory_ids": [
+                "B04-r1",
+                "B04-r3"
+              ]
+            }
           },
           {
             "number": 8,
@@ -1386,7 +1563,16 @@
                 ],
                 "index": 4
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L006",
+              "stage": "compare",
+              "game_alias": "B04",
+              "trajectory_ids": [
+                "B04-r2",
+                "B04-r3"
+              ]
+            }
           },
           {
             "number": 9,
@@ -1439,7 +1625,16 @@
                 ],
                 "index": 5
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L008",
+              "stage": "compare",
+              "game_alias": "B05",
+              "trajectory_ids": [
+                "B05-r2",
+                "B05-r3"
+              ]
+            }
           },
           {
             "number": 10,
@@ -1492,7 +1687,16 @@
                 ],
                 "index": 3
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L002",
+              "stage": "compare",
+              "game_alias": "B01",
+              "trajectory_ids": [
+                "B01-r3",
+                "B01-r2"
+              ]
+            }
           },
           {
             "number": 11,
@@ -1513,7 +1717,16 @@
                 "before": null,
                 "index": 9
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L007",
+              "stage": "compare",
+              "game_alias": "B05",
+              "trajectory_ids": [
+                "B05-r2",
+                "B05-r1"
+              ]
+            }
           },
           {
             "number": 12,
@@ -1566,7 +1779,16 @@
                 ],
                 "index": 12
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L004",
+              "stage": "compare",
+              "game_alias": "B03",
+              "trajectory_ids": [
+                "B03-r3",
+                "B03-r2"
+              ]
+            }
           },
           {
             "number": 13,
@@ -1587,7 +1809,16 @@
                 "before": null,
                 "index": 13
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L012",
+              "stage": "compare",
+              "game_alias": "B08",
+              "trajectory_ids": [
+                "B08-r1",
+                "B08-r3"
+              ]
+            }
           },
           {
             "number": 14,
@@ -1608,7 +1839,16 @@
                 "before": null,
                 "index": 15
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L018",
+              "stage": "compare",
+              "game_alias": "B27",
+              "trajectory_ids": [
+                "B27-r3",
+                "B27-r1"
+              ]
+            }
           },
           {
             "number": 15,
@@ -1634,7 +1874,21 @@
                 "before": null,
                 "index": 16
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L019",
+              "stage": "success",
+              "game_alias": null,
+              "trajectory_ids": [
+                "B06-r2",
+                "B04-r1",
+                "B28-r1",
+                "B22-r1",
+                "B03-r3",
+                "B29-r1",
+                "B26-r1"
+              ]
+            }
           },
           {
             "number": 16,
@@ -1660,7 +1914,21 @@
                 "before": null,
                 "index": 17
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L020",
+              "stage": "success",
+              "game_alias": null,
+              "trajectory_ids": [
+                "B27-r2",
+                "B07-r1",
+                "B02-r1",
+                "B01-r3",
+                "B05-r2",
+                "B08-r1",
+                "B13-r1"
+              ]
+            }
           },
           {
             "number": 17,
@@ -1697,7 +1965,16 @@
                 ],
                 "index": 13
               }
-            ]
+            ],
+            "retained_wording_source": {
+              "call_id": "L015",
+              "stage": "compare",
+              "game_alias": "B22",
+              "trajectory_ids": [
+                "B22-r1",
+                "B22-r3"
+              ]
+            }
           }
         ],
         "deleted": {

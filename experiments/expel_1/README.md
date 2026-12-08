@@ -19,6 +19,8 @@ ExpeL-0 的 18 次成败比较中有 16 次产生了操作提议，却没有一�
 
 已完成的仅规则组在已知 134 题诊断集上取得 83 胜，P0 为 60 胜，无学习组为 78 胜。相对 P0 为 34 题转胜、11 题转败，差值 +17.16 个百分点，游戏级配对 95% 区间 [+7.46, +26.87]。[P1 全部 134 份规则组原始执行记录](outputs/eval_insights_p1.jsonl)
 
+同一诊断集上，完整 ExpeL 的 P0 与 P1 各胜 61 题，11 题转胜与 11 题转败，净差 0 个百分点，游戏级配对 95% 区间 [−6.72, +6.72]。两份规则表配合同一有序检索结果进行逐题比较。[P1 全部 134 份完整组原始执行记录](outputs/eval_full_p1.jsonl) · [P0 对照](../expel_0/outputs/eval_full_expel.jsonl)
+
 - [格式差异](outputs/prompt_diff.patch)和[逐回复重放](outputs/parser_replay.jsonl)包含原编号、显示槽位和被拒绝的原始提议。
 - [完整 P1 学习轨迹](outputs/learning_trace_p1.jsonl)保存全部 20 次请求、回复和更新前后规则表。[最终机器可读规则](outputs/final_rules_p1.json) · [正文与计数](outputs/final_rules_p1.md)
 - [逐操作审计](outputs/operation_audit.jsonl)与[学习指标和规则沿革](outputs/learning_metrics.json)记录从提议到实际写入的过程。

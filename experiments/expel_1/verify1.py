@@ -110,6 +110,29 @@ def verify_learning():
     assert sha(packed(p1)) == read(OUT / "final_rules_p1.json")["trace_sha256"]
     metrics = read(OUT / "learning_metrics.json")
     for name, events in (("P0", p0), ("P1", p1)):
+        last_writer = {}
+        for event in events:
+            for change in event["changes"]:
+                before, after = change["before"], change["after"]
+                if after is not None and (before is None or before[0] != after[0]):
+                    last_writer[after[0]] = event
+        final = metrics[name]["final"]
+        sources = []
+        for (text, score), rule in zip(
+            events[-1]["rules_after"], final["history"]["final"], strict=True
+        ):
+            assert [rule["text"], rule["votes"]] == [text, score]
+            source = last_writer[text]
+            assert rule["retained_wording_source"] == {
+                k: source.get(k)
+                for k in ("call_id", "stage", "game_alias", "trajectory_ids")
+            }
+            if source["stage"] == "compare":
+                sources.append(source)
+        assert final["retained_wordings_from_comparisons"] == len(sources)
+        assert final["mixed_games_with_retained_wording"] == sorted(
+            {s["game_alias"] for s in sources}
+        )
         for label in ("all", "compare", "success"):
             rows = [e for e in events if label == "all" or e["stage"] == label]
             m = metrics[name][label]

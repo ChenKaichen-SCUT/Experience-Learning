@@ -118,11 +118,13 @@ def costs(rows):
                     response_usage=(e["response"] or {}).get("usage"),
                 )
             )
+    successes = sum(r["success"] for r in rows)
     return dict(
         scheduled=len(rows),
         executed=len(rows),
-        successes=sum(r["success"] for r in rows),
-        failures=sum(not r["success"] for r in rows),
+        successes=successes,
+        success_rate=successes / len(rows),
+        failures=len(rows) - successes,
         all=subgroup(rows),
         success_only=subgroup([r for r in rows if r["success"]]),
         endings=Counter(r["termination_reason"] for r in rows),
@@ -165,7 +167,16 @@ def analyze():
         complete=True,
         baseline_commit="214db5b7f7a2d014bb9da1df25ef45ef62d142d5",
         learning={
-            v: {k: learning[v][k] for k in ("all", "compare", "success")}
+            v: dict(
+                all=learning[v]["all"],
+                compare=learning[v]["compare"],
+                success=learning[v]["success"],
+                final={
+                    k: value
+                    for k, value in learning[v]["final"].items()
+                    if k != "history"
+                },
+            )
             for v in ("P0", "P1")
         },
         resampling=dict(

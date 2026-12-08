@@ -4,6 +4,8 @@
 
 ## 干预在哪里
 
+提示协议和对照设计先于 P1 学习推送。20 次真实提炼完成后，最终规则、独立验证清单、检索结果和执行代码在首个正式游戏前再次封存。两次固定提交把实验设计与随后新增的成绩按时间分开。[学习前的协议提交](https://github.com/ChenKaichen-SCUT/Experience-Learning/commit/065d8a45809bb7c5651897b2e7876b640ea94942) · [评估前的输入提交](https://github.com/ChenKaichen-SCUT/Experience-Learning/commit/709b63a38656a873deb48001daf1581fa49a2d13)
+
 上游版本为 `LeapLabTHU/ExpeL@e41ec9a24823e7b560c561ab191441b56d9bcefc`。P0 的基线实测、历史轨迹和源文件哈希来自 ExpeL-0。P1 从原函数构造的真实消息出发，仅替换通用操作格式块的首行与语法示例。四种操作的定义、每轮至多四项、空表初始化、全表提示后缀、原始规则正文、解析器、更新器与票数排序均沿用上游逻辑。三条有目标的操作使用显示编号，ADD 无需编号。测试用的 “First sentence.” 等文字只展示语法。每轮学习使用真实轨迹和此前实际生成的当前表。每次存盘前保留所有原始内容，含未解析及被拒绝的项。[完整提示词差异](outputs/prompt_diff.patch) · [实际模型输入输出](outputs/learning_trace_p1.jsonl)
 
 上游实现会把正文包含整条已有规则的 EDIT 转为 AGREE。AGREE 和 REMOVE 可按既存全文匹配目标，实际修改的行可能不同于模型写出的整数。重要性降至零后删除条目，随后按票数重新排序。票数、表长或可解析性均不用作新任务执行的准入条件。绝不使用串接修复过的旧回复来替代从空表运行的新学习轨迹。[逐操作审计](outputs/operation_audit.jsonl) · [冻结的官方上游代码](https://github.com/LeapLabTHU/ExpeL/blob/e41ec9a24823e7b560c561ab191441b56d9bcefc/agent/expel.py#L665)

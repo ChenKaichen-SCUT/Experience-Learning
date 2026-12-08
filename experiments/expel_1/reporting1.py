@@ -63,7 +63,7 @@ def question_answers(m, s, shadow):
     results = [
         f"**1. 占位符如何污染后续学习？** 原提示使用占位符。L001 把字面标签写入三个正文，L002 及后续比较开始在操作头复制这些标签。单独固定 P0 的 L002 和 L018 前状态时，原格式各解析 0 项，换用 P1 格式后分别解析 {'、'.join(parsed)} 项。记录支持格式模仿和后续上下文污染共同参与。两个固定前缀无法估计各自独立贡献。",
         f"**2. 最小修复能否减少格式错误？** 同题比较的未识别提议从 {old['compare']['unparsed_proposals']} 降到 {new['compare']['unparsed_proposals']}。P1 的 {new['all']['parsed_operations']} 个可解析操作中有 {new['all']['updater_rejections']} 个被更新器拒绝，格式与实际写入需要分开衡量。",
-        f"**3. 更多历史经验是否进入规则集合？** 产生实际变化的比较覆盖 {len(old['compare']['changed_mixed_games'])} → {len(new['compare']['changed_mixed_games'])} 个混合成败游戏、{len(old['compare']['contributing_trajectory_ids'])} → {len(new['compare']['contributing_trajectory_ids'])} 条不同输入轨迹。具体更新和它所对应的一对训练轨迹可逐轮核对。这些计数不代表每个建议都正确或保留到最后。",
+        f"**3. 更多历史经验是否进入规则集合？** 产生实际变化的比较覆盖 {len(old['compare']['changed_mixed_games'])} → {len(new['compare']['changed_mixed_games'])} 个混合成败游戏、{len(old['compare']['contributing_trajectory_ids'])} → {len(new['compare']['contributing_trajectory_ids'])} 条不同输入轨迹。进一步只追溯最终保留下来的正文，直接由同题比较最后写入的条目从 {old['final']['retained_wordings_from_comparisons']} 增到 {new['final']['retained_wordings_from_comparisons']} 条，其训练游戏从 {len(old['final']['mixed_games_with_retained_wording'])} 增到 {len(new['final']['mixed_games_with_retained_wording'])} 个。仅改变票数的调用不计入这项正文指标。",
         f"**4. 最终经验发生了什么变化？** P0 与 P1 分别保留 {old['final']['count']} 和 {new['final']['count']} 条，逐字重合 {new['final']['exact_wording_overlap_other_learner']} 条。P1 多次写出持有、位置和搜索条件，另出现冷却条件的专门规则。最高票规则在重写之前已累计了不同正文的票数。{new['final']['all_uppercase_bodies']} 条 P1 正文为全大写。[最终原文](final_rules_p1.md) · [来源与投票过程](learning_metrics.json)",
     ]
     transfer = []
@@ -137,6 +137,14 @@ def learning_rows(stats):
         lambda g: len(g["compare"]["contributing_trajectory_ids"]),
     )
     add("最终条目", lambda g: g["final"]["count"])
+    add(
+        "最终正文直接来自成败比较的条目",
+        lambda g: g["final"]["retained_wordings_from_comparisons"],
+    )
+    add(
+        "实际留下最终正文的混合游戏",
+        lambda g: f"{len(g['final']['mixed_games_with_retained_wording'])}/9",
+    )
     add("最终正文含占位符", lambda g: g["final"]["contains_placeholders"])
     add("学习输入 token", lambda g: f"{g['all']['input_tokens']:,}")
     add("学习输出 token", lambda g: f"{g['all']['output_tokens']:,}")
@@ -155,6 +163,22 @@ def failure_report(stats, shadow, old, metrics, cases, notes):
     flags = defects["flags"]
     proof = defects["add_only_single_line_check"]
     absent = next(l for l in replay[1]["lines"] if l["op"] == "EDIT")
+    absent_texts = {}
+    for call in replay:
+        for line in call["lines"]:
+            if (
+                line.get("integer_form") == "embedded_label"
+                and not line["parsed"]
+                and not line["wording_in_final_ignoring_leading_label"]
+                and line["proposed_body"].strip()
+                and "body_is_only_a_label" not in line["flags"]
+            ):
+                ref = f"{call['call_id']} 行 {line['line']} ({line['op']})"
+                absent_texts.setdefault(line["proposed_body"], []).append(ref)
+    absent_table = table(
+        ["原调用、行及操作", "模型提出但未进入 P0 最终表的正文"],
+        [["、".join(refs), txt] for txt, refs in absent_texts.items()],
+    )
     report = [
         "# ExpeL-1 · 经验写入与迁移失败调查",
         "以下追踪从原始模型回复经过解析、更新和规则排序，一直连到两批新任务上的实际动作及环境回执。学习轨迹中的规则和编号均与当时模型看到的文本对应。[20 次原始重放](parser_replay.jsonl) · [20 次独立迭代提炼](learning_trace_p1.jsonl)",
@@ -211,6 +235,7 @@ def failure_report(stats, shadow, old, metrics, cases, notes):
         "例如 L002 第一行提出的正文为 “"
         + absent["proposed_body"]
         + "”。P0 最终表中没有这段原文。缺失按字面核对，不能据此推断该提议能提高任务分数，也不能将它补进规则表。",
+        f"<details><summary>查看排除纯标签后全部 {len(absent_texts)} 种原文，合计 {sum(map(len, absent_texts.values()))} 次提议</summary>\n\n{absent_table}\n\n</details>",
         "## 在同一份已污染的前状态切换提示格式",
         "独立诊断取第一次受污染的下游比较 L002 和末次比较 L018 的 P0 规则表、相同成败轨迹及相同推理配置。分别重新生成一份只改变格式描述的回复，其后续状态止于本次诊断。主实验 P1 仍然完全以自己的实际前状态递推。[两个独立请求和原始回包](fixed_prefix_diagnostic.jsonl)",
         table(
@@ -264,6 +289,7 @@ def failure_report(stats, shadow, old, metrics, cases, notes):
                 "最终显示编号",
                 "首次产生的调用",
                 "当时输入轨迹",
+                "最后产生现存正文的调用",
                 "最后修改计数或正文",
                 "变动事件数",
                 "最终计数",
@@ -273,6 +299,7 @@ def failure_report(stats, shadow, old, metrics, cases, notes):
                     r["number"],
                     r["history"][0]["call_id"],
                     ", ".join(r["history"][0]["trajectory_ids"]),
+                    r["retained_wording_source"]["call_id"],
                     r["history"][-1]["call_id"],
                     len(r["history"]),
                     r["votes"],

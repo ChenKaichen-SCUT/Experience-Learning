@@ -163,6 +163,23 @@ def audit_learning():
             )
             for key in ("all", "compare", "success")
         }
+        ancestry = lineages(rows)
+        calls = {r["call_id"]: r for r in rows}
+        comparison_sources = []
+        for rule in ancestry["final"]:
+            last_wording = next(
+                e
+                for e in reversed(rule["history"])
+                if e["before"] is None or e["before"][0] != e["after"][0]
+            )
+            assert last_wording["after"][0] == rule["text"]
+            source = calls[last_wording["call_id"]]
+            rule["retained_wording_source"] = {
+                k: source.get(k)
+                for k in ("call_id", "stage", "game_alias", "trajectory_ids")
+            }
+            if source["stage"] == "compare":
+                comparison_sources.append(source)
         stats["final"] = dict(
             count=len(final),
             contains_placeholders=sum(
@@ -178,7 +195,14 @@ def audit_learning():
                     ]
                 }
             ),
-            history=lineages(rows),
+            retained_wordings_from_comparisons=len(comparison_sources),
+            mixed_games_with_retained_wording=sorted(
+                {r["game_alias"] for r in comparison_sources}
+            ),
+            trajectories_in_retained_wording_comparisons=sorted(
+                {t for r in comparison_sources for t in r["trajectory_ids"]}
+            ),
+            history=ancestry,
         )
         allstats[version] = stats
     p0lines = [
