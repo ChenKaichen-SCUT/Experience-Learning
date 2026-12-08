@@ -2,7 +2,7 @@
 
 ## ExpeL-1 · 经验更新协议与任务迁移
 
-在同一份历史数据上，把规则提炼提示里的格式占位符换成数字示例后，18 次成败比较中可解析的提议从 8/62 增到 65/65，实际写入从 6 项增到 55 项。已冻结原 134 题诊断集和另外 128 个官方 valid_seen 验证游戏，用于检验写入改善能否带来任务收益。[实验入口与学习记录](experiments/expel_1/README.md) · [独立验证清单](experiments/expel_1/outputs/independent_manifest.json) · [项目研究原则](AGENTS.md)
+在同一份历史数据上明确操作语法后，18 次成败比较中实际写入的提议从 6/62 增至 55/65。仅规则组在已知 134 题诊断集从 60 胜增至 83 胜，在独立 128 题 valid_seen 集从 74 胜变为 79 胜，后者配对区间跨零。完整 ExpeL 在两组游戏分别为 61 → 61 胜和 75 → 72 胜。本轮共新增 908 次正式游戏尝试。[实验报告](experiments/expel_1/outputs/EXPEL_1_REPORT.md) · [真实失败调查](experiments/expel_1/outputs/EXPEL_1_FAILURE_INVESTIGATION.md) · [逐题结果](experiments/expel_1/outputs/task_comparison.csv) · [复现与原始记录](experiments/expel_1/README.md) · [项目研究原则](AGENTS.md)
 
 ## ExpeL-0 · 本地冻结 Qwen3-8B 的 ALFWorld 经验学习
 

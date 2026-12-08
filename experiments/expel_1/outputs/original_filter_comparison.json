@@ -1,0 +1,2691 @@
+{
+  "source_p0_sha256": "5d47e65d532aa453a68d06a57d1cff7efe1a1ea3b6c6e4f433911fc9891438a6",
+  "source_main_p1_sha256": "eef2dbf1a90194ae09754e1bbbc7173b308f94110ec0560b0d1631f337c2494d",
+  "n": 134,
+  "reused": 118,
+  "rerun": 16,
+  "p0_wins": 66,
+  "p1_wins": 67,
+  "games": [
+    {
+      "task_id": "U001",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "ccc766578caf3b6f33dbff73297d2d8452424eb9033356d595bc33335105390b",
+      "filtered_first_request_sha256": "ccc766578caf3b6f33dbff73297d2d8452424eb9033356d595bc33335105390b",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": false,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U002",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "53e5f525db63c1395f30207b633ff9883c894d8f596ecb5d1df48454be2d73e8",
+      "filtered_first_request_sha256": "53e5f525db63c1395f30207b633ff9883c894d8f596ecb5d1df48454be2d73e8",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U003",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "5b3244708cbe992db52ca51721e49ead9697e8a48ba710ad00f92422c5f1a6b6",
+      "filtered_first_request_sha256": "5b3244708cbe992db52ca51721e49ead9697e8a48ba710ad00f92422c5f1a6b6",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U004",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "9aa531cddfd8c23e4f9735a0ef2887f84d97f3dafb5a15c429bf63a482baa09d",
+      "filtered_first_request_sha256": "9aa531cddfd8c23e4f9735a0ef2887f84d97f3dafb5a15c429bf63a482baa09d",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U005",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "b4817b20d66420e3d5f46321b8d9b7d7525d69045db2782b810957af1a626e3a",
+      "filtered_first_request_sha256": "b4817b20d66420e3d5f46321b8d9b7d7525d69045db2782b810957af1a626e3a",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U006",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "aa03bd125d139e1879022dc5dce32807c142c2193d1c790e2edc10145dfee566",
+      "filtered_first_request_sha256": "aa03bd125d139e1879022dc5dce32807c142c2193d1c790e2edc10145dfee566",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": false,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U007",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "7887cc26c9b261a0b5c8b9e8d1efbebe71ecba70ff21da17586fac79b41478ba",
+      "filtered_first_request_sha256": "7887cc26c9b261a0b5c8b9e8d1efbebe71ecba70ff21da17586fac79b41478ba",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U008",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "9aa531cddfd8c23e4f9735a0ef2887f84d97f3dafb5a15c429bf63a482baa09d",
+      "filtered_first_request_sha256": "9aa531cddfd8c23e4f9735a0ef2887f84d97f3dafb5a15c429bf63a482baa09d",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U009",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "d6d0a4d9355cd6e1bc722f5db9a39f5c31cb6a81a72643abf0f0af3e4e080a34",
+      "filtered_first_request_sha256": "d6d0a4d9355cd6e1bc722f5db9a39f5c31cb6a81a72643abf0f0af3e4e080a34",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U010",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B01-r3",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/0"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "823a51cebe912a81581d72139819a03f3fefbe68c9972d5828dae6280a4b6833",
+      "filtered_first_request_sha256": "d180072dbd8215bdac505eee788c63b3354337b19c4a81452f0dc8332b898154",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U011",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "913699210fdb59e433c9c396346eb1db0779376b0e67698654d93d1d5b205def",
+      "filtered_first_request_sha256": "913699210fdb59e433c9c396346eb1db0779376b0e67698654d93d1d5b205def",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U012",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "cfa7be1fc4cda5595ad5fba6f3f0e607765e7ad1dbecd536db4e94512dafa8a2",
+      "filtered_first_request_sha256": "cfa7be1fc4cda5595ad5fba6f3f0e607765e7ad1dbecd536db4e94512dafa8a2",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U013",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "0ef943e2b7655849c2f034528f8277e1aef05507894bcbd10eb1a8c21de9fcf5",
+      "filtered_first_request_sha256": "0ef943e2b7655849c2f034528f8277e1aef05507894bcbd10eb1a8c21de9fcf5",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U014",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "f49909c757a8db74f26954ed34711830a6a46f1290b179c8e2cf4622f40997ef",
+      "filtered_first_request_sha256": "f49909c757a8db74f26954ed34711830a6a46f1290b179c8e2cf4622f40997ef",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U015",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "4e0a61f928f9be9b18097731bd8f1b56d5b599cd4dbc285f95c11fd20f39fb57",
+      "filtered_first_request_sha256": "4e0a61f928f9be9b18097731bd8f1b56d5b599cd4dbc285f95c11fd20f39fb57",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U016",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "2d528d11c55e55904bb3d5b4a283179bf80af8264567769ffde4def042f73995",
+      "filtered_first_request_sha256": "2d528d11c55e55904bb3d5b4a283179bf80af8264567769ffde4def042f73995",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U017",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "8f06cbda7d7189af8f13a90d95770cdbc7c6061b12952f1921a82c5b842f01ee",
+      "filtered_first_request_sha256": "8f06cbda7d7189af8f13a90d95770cdbc7c6061b12952f1921a82c5b842f01ee",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U018",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "279c0b8c952f33b0d8792d91def091da586dbb46cbbd2051b2a111602e577f7e",
+      "filtered_first_request_sha256": "279c0b8c952f33b0d8792d91def091da586dbb46cbbd2051b2a111602e577f7e",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U019",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "84ed3e43952a2181b501ba7423dd439d12e9e715b9b39952bba1fe72b0ad64c9",
+      "filtered_first_request_sha256": "84ed3e43952a2181b501ba7423dd439d12e9e715b9b39952bba1fe72b0ad64c9",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U020",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "8f06cbda7d7189af8f13a90d95770cdbc7c6061b12952f1921a82c5b842f01ee",
+      "filtered_first_request_sha256": "8f06cbda7d7189af8f13a90d95770cdbc7c6061b12952f1921a82c5b842f01ee",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U021",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "3b3b0ec5b1f009866bcf1b5842d5520a82dae3d8223a0a908c7d91e1b55e2659",
+      "filtered_first_request_sha256": "3b3b0ec5b1f009866bcf1b5842d5520a82dae3d8223a0a908c7d91e1b55e2659",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U022",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "3ddb944d349554bb7453bdba7ac173713c9e2cfce4423fda78496e14f901f4e1",
+      "filtered_first_request_sha256": "3ddb944d349554bb7453bdba7ac173713c9e2cfce4423fda78496e14f901f4e1",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U023",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "static/look_at_obj/0",
+        "B08-r1"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B08-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "3bdb3a499d5a96b8b90f09c7aeccfcd47714f4f46ae5f9b0648e1b33086c4a3a",
+      "filtered_first_request_sha256": "3bdb3a499d5a96b8b90f09c7aeccfcd47714f4f46ae5f9b0648e1b33086c4a3a",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U024",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "93d2d68a8c6f838b2d46184c827eeee36037e314405691d6cc8e543e8ddbaa94",
+      "filtered_first_request_sha256": "93d2d68a8c6f838b2d46184c827eeee36037e314405691d6cc8e543e8ddbaa94",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U025",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B04-r1",
+        "B01-r3"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "49c9d60677323ef61550c1eb931ac66c53e366a1b0a8c885201b4efc66ca33c9",
+      "filtered_first_request_sha256": "0f73ef9777f651578b2d7901d34e9dee2e42b0d27fca0b5e34838b0d8bc207b6",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U026",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "24ad7a6a1882f14f86833ccf00c95f09cee71a23fea27ea033ae7ffcdbd755f1",
+      "filtered_first_request_sha256": "24ad7a6a1882f14f86833ccf00c95f09cee71a23fea27ea033ae7ffcdbd755f1",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U027",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "58291375a647efc71788a33f87393cb983f233f0fba6d33baf7f551e380a87cb",
+      "filtered_first_request_sha256": "58291375a647efc71788a33f87393cb983f233f0fba6d33baf7f551e380a87cb",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U028",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B01-r3",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/0"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "d458a0e44c4c829214a76c8790ddea52c074c80ce0f311937dddbf6fff70e20f",
+      "filtered_first_request_sha256": "dd7e0987242234600f0a75152ef9d54e5c375a6e3dd92708b7cc19749786c93b",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U029",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B01-r3",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/0"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "d458a0e44c4c829214a76c8790ddea52c074c80ce0f311937dddbf6fff70e20f",
+      "filtered_first_request_sha256": "dd7e0987242234600f0a75152ef9d54e5c375a6e3dd92708b7cc19749786c93b",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U030",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "49edd2f665a73a340ffaef56f90aff3e0f8cab8abda61f1895eaa0126a465fde",
+      "filtered_first_request_sha256": "49edd2f665a73a340ffaef56f90aff3e0f8cab8abda61f1895eaa0126a465fde",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U031",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "98d8c2f6696287ff220be0dd9a317dff4f0b245507eae10445e74d03137cf7e0",
+      "filtered_first_request_sha256": "98d8c2f6696287ff220be0dd9a317dff4f0b245507eae10445e74d03137cf7e0",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U032",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "f7138df923acd63e59f9324934718994783cffc0c5a82887131d8af6827340a7",
+      "filtered_first_request_sha256": "f7138df923acd63e59f9324934718994783cffc0c5a82887131d8af6827340a7",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U033",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "f7138df923acd63e59f9324934718994783cffc0c5a82887131d8af6827340a7",
+      "filtered_first_request_sha256": "f7138df923acd63e59f9324934718994783cffc0c5a82887131d8af6827340a7",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U034",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B07-r2",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "B06-r2",
+        "static/look_at_obj/0"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "1f2591c4b5be13aa74efda04e19ff303dcb3eac66c986373fca5fe8ca4cd4c17",
+      "filtered_first_request_sha256": "8b4d41dedd2a773fa2657533783da6d8f4a45f64354e7ea34654dd4435434b16",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U035",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "b4a57623d44850fd12f2a63a9ddc71b6acd36729f82ee3d1f7c6d8e213b3e527",
+      "filtered_first_request_sha256": "b4a57623d44850fd12f2a63a9ddc71b6acd36729f82ee3d1f7c6d8e213b3e527",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U036",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "8d7bfa5c04ec4f8f0440631acc5d9bedb0c25e9e7585c37c079718c5adba1408",
+      "filtered_first_request_sha256": "8d7bfa5c04ec4f8f0440631acc5d9bedb0c25e9e7585c37c079718c5adba1408",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U037",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "8f06cbda7d7189af8f13a90d95770cdbc7c6061b12952f1921a82c5b842f01ee",
+      "filtered_first_request_sha256": "8f06cbda7d7189af8f13a90d95770cdbc7c6061b12952f1921a82c5b842f01ee",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U038",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "8f12f11ecc7ae4c5021068108a10583a14e6e26d6c135e1451c0c4b51d370417",
+      "filtered_first_request_sha256": "8f12f11ecc7ae4c5021068108a10583a14e6e26d6c135e1451c0c4b51d370417",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U039",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B07-r2",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "B06-r2",
+        "B08-r1"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "e0ff20e76e82d469e60869649e13e70c829ec617ee571a6fb2f9bf3e5d9fc2fd",
+      "filtered_first_request_sha256": "0865dce1bb39f51723aa0d3ea21db798246d7022b9c3df314b6461d5d4fdec46",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U040",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "f49909c757a8db74f26954ed34711830a6a46f1290b179c8e2cf4622f40997ef",
+      "filtered_first_request_sha256": "f49909c757a8db74f26954ed34711830a6a46f1290b179c8e2cf4622f40997ef",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U041",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "ead1a76e8de38cb38b137e515a164927aec88f04984779e9324acf0620c00a84",
+      "filtered_first_request_sha256": "ead1a76e8de38cb38b137e515a164927aec88f04984779e9324acf0620c00a84",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U042",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "1a32b696e1ab7f1ceaab6917dda5fa75e49dbb88ddcb36d95e0000569e8066c8",
+      "filtered_first_request_sha256": "1a32b696e1ab7f1ceaab6917dda5fa75e49dbb88ddcb36d95e0000569e8066c8",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U043",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "2c44786cd3b34bf6c1a25babee48f5fbef98e5ced5bfed50a6d17fe2b8f4a573",
+      "filtered_first_request_sha256": "2c44786cd3b34bf6c1a25babee48f5fbef98e5ced5bfed50a6d17fe2b8f4a573",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U044",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "B27-r2",
+        "B26-r1"
+      ],
+      "filtered_ids": [
+        "B27-r2",
+        "B26-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "df328e7e4f2d5e49c17953d8a025814a77cc97765c0cfca531167f44987d9ce8",
+      "filtered_first_request_sha256": "df328e7e4f2d5e49c17953d8a025814a77cc97765c0cfca531167f44987d9ce8",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U045",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "8a9a99c19d44f96d9bd3fc9728866d064eae287c24e5985a1240eee25c2d5868",
+      "filtered_first_request_sha256": "8a9a99c19d44f96d9bd3fc9728866d064eae287c24e5985a1240eee25c2d5868",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U046",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "24ad7a6a1882f14f86833ccf00c95f09cee71a23fea27ea033ae7ffcdbd755f1",
+      "filtered_first_request_sha256": "24ad7a6a1882f14f86833ccf00c95f09cee71a23fea27ea033ae7ffcdbd755f1",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U047",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "c84831d45462d1f62ce8beea29ba3c0f811996c913e55765e64fe2c9646cb7cd",
+      "filtered_first_request_sha256": "c84831d45462d1f62ce8beea29ba3c0f811996c913e55765e64fe2c9646cb7cd",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U048",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "B27-r2",
+        "B26-r1"
+      ],
+      "filtered_ids": [
+        "B27-r2",
+        "B26-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "df328e7e4f2d5e49c17953d8a025814a77cc97765c0cfca531167f44987d9ce8",
+      "filtered_first_request_sha256": "df328e7e4f2d5e49c17953d8a025814a77cc97765c0cfca531167f44987d9ce8",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U049",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "86471769fd6a9c5502a445af20be0d0868c16d519740e5a8ad598037fd59a44e",
+      "filtered_first_request_sha256": "86471769fd6a9c5502a445af20be0d0868c16d519740e5a8ad598037fd59a44e",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U050",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "4e0a61f928f9be9b18097731bd8f1b56d5b599cd4dbc285f95c11fd20f39fb57",
+      "filtered_first_request_sha256": "4e0a61f928f9be9b18097731bd8f1b56d5b599cd4dbc285f95c11fd20f39fb57",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": false,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U051",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "0ef943e2b7655849c2f034528f8277e1aef05507894bcbd10eb1a8c21de9fcf5",
+      "filtered_first_request_sha256": "0ef943e2b7655849c2f034528f8277e1aef05507894bcbd10eb1a8c21de9fcf5",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U052",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "a7963c0d689d3f01bf4f1912a0d3a6dd1613235666a46d8ec549db821e99f33f",
+      "filtered_first_request_sha256": "a7963c0d689d3f01bf4f1912a0d3a6dd1613235666a46d8ec549db821e99f33f",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": false,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U053",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "63ef75cd75cc45c08d991714f6909f7ff9b0b7227dfcc3541534d9183a1a2f3b",
+      "filtered_first_request_sha256": "63ef75cd75cc45c08d991714f6909f7ff9b0b7227dfcc3541534d9183a1a2f3b",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U054",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "B26-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "B26-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "b2d93c016d7574c58d6f6cf694c548bfc8d51284ebab90e0c186c325ea6159b5",
+      "filtered_first_request_sha256": "b2d93c016d7574c58d6f6cf694c548bfc8d51284ebab90e0c186c325ea6159b5",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U055",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "0e4d8d3b14c82dd97513e724aaeffd78d7dd766faffc9eee0b29b80054b308bb",
+      "filtered_first_request_sha256": "0e4d8d3b14c82dd97513e724aaeffd78d7dd766faffc9eee0b29b80054b308bb",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U056",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "8d7bfa5c04ec4f8f0440631acc5d9bedb0c25e9e7585c37c079718c5adba1408",
+      "filtered_first_request_sha256": "8d7bfa5c04ec4f8f0440631acc5d9bedb0c25e9e7585c37c079718c5adba1408",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U057",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "279c0b8c952f33b0d8792d91def091da586dbb46cbbd2051b2a111602e577f7e",
+      "filtered_first_request_sha256": "279c0b8c952f33b0d8792d91def091da586dbb46cbbd2051b2a111602e577f7e",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U058",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "fa423bb0e4d57ee561aae631ccfe88c86e24fc9a202920f10b18a376a6baee9c",
+      "filtered_first_request_sha256": "fa423bb0e4d57ee561aae631ccfe88c86e24fc9a202920f10b18a376a6baee9c",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U059",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "98d8c2f6696287ff220be0dd9a317dff4f0b245507eae10445e74d03137cf7e0",
+      "filtered_first_request_sha256": "98d8c2f6696287ff220be0dd9a317dff4f0b245507eae10445e74d03137cf7e0",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U060",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "188fd841b4d222826edae44870d521c70f5c67ccb423e7af4beb750a56ce621b",
+      "filtered_first_request_sha256": "188fd841b4d222826edae44870d521c70f5c67ccb423e7af4beb750a56ce621b",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U061",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "161eebc779300352d326815a829929f52a446980310c8384abae39e39efd07e2",
+      "filtered_first_request_sha256": "161eebc779300352d326815a829929f52a446980310c8384abae39e39efd07e2",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U062",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "0ef943e2b7655849c2f034528f8277e1aef05507894bcbd10eb1a8c21de9fcf5",
+      "filtered_first_request_sha256": "0ef943e2b7655849c2f034528f8277e1aef05507894bcbd10eb1a8c21de9fcf5",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U063",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B07-r2",
+        "B08-r1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "a9592a70b748c2ee5c72f4f5b4dc3ae86fb8199f6b0a149e2caba82afd6b204b",
+      "filtered_first_request_sha256": "34ee3f7f5e659438b06625fbadcd50a7206c40ee7fa645ffbb718548bb5807bb",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U064",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "b49ced64644b81d682aa85d63202d04a42a33900f5fc962486036f1b1cd8176b",
+      "filtered_first_request_sha256": "b49ced64644b81d682aa85d63202d04a42a33900f5fc962486036f1b1cd8176b",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U065",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "46431bffb343108170f6a011f7af28b3de72062af5db6ae3480ef47aa0436c83",
+      "filtered_first_request_sha256": "46431bffb343108170f6a011f7af28b3de72062af5db6ae3480ef47aa0436c83",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U066",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "84ed3e43952a2181b501ba7423dd439d12e9e715b9b39952bba1fe72b0ad64c9",
+      "filtered_first_request_sha256": "84ed3e43952a2181b501ba7423dd439d12e9e715b9b39952bba1fe72b0ad64c9",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U067",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "0e4d8d3b14c82dd97513e724aaeffd78d7dd766faffc9eee0b29b80054b308bb",
+      "filtered_first_request_sha256": "0e4d8d3b14c82dd97513e724aaeffd78d7dd766faffc9eee0b29b80054b308bb",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U068",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "161eebc779300352d326815a829929f52a446980310c8384abae39e39efd07e2",
+      "filtered_first_request_sha256": "161eebc779300352d326815a829929f52a446980310c8384abae39e39efd07e2",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U069",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "ca2cb7530b014b2afd5364e97d4b3daf815c97b97c14c02f7add842947ca5ab0",
+      "filtered_first_request_sha256": "ca2cb7530b014b2afd5364e97d4b3daf815c97b97c14c02f7add842947ca5ab0",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U070",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "ccc766578caf3b6f33dbff73297d2d8452424eb9033356d595bc33335105390b",
+      "filtered_first_request_sha256": "ccc766578caf3b6f33dbff73297d2d8452424eb9033356d595bc33335105390b",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U071",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "static/pick_two_obj/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "21373d44f009f43c34c2caea627dc18049d34270310a0e90a502285edd40105e",
+      "filtered_first_request_sha256": "21373d44f009f43c34c2caea627dc18049d34270310a0e90a502285edd40105e",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U072",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "b49ced64644b81d682aa85d63202d04a42a33900f5fc962486036f1b1cd8176b",
+      "filtered_first_request_sha256": "b49ced64644b81d682aa85d63202d04a42a33900f5fc962486036f1b1cd8176b",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U073",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "5b3244708cbe992db52ca51721e49ead9697e8a48ba710ad00f92422c5f1a6b6",
+      "filtered_first_request_sha256": "5b3244708cbe992db52ca51721e49ead9697e8a48ba710ad00f92422c5f1a6b6",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U074",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "a7963c0d689d3f01bf4f1912a0d3a6dd1613235666a46d8ec549db821e99f33f",
+      "filtered_first_request_sha256": "a7963c0d689d3f01bf4f1912a0d3a6dd1613235666a46d8ec549db821e99f33f",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U075",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "80bcbe226e07cfcafd692163db4e4b859948794707a1ca4432d2794fd306f11c",
+      "filtered_first_request_sha256": "80bcbe226e07cfcafd692163db4e4b859948794707a1ca4432d2794fd306f11c",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U076",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "bdca8d4667e180f8ba4c971a11fa2bdc7582d1aaae9aec620cc5094b857c7f9a",
+      "filtered_first_request_sha256": "bdca8d4667e180f8ba4c971a11fa2bdc7582d1aaae9aec620cc5094b857c7f9a",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U077",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "913699210fdb59e433c9c396346eb1db0779376b0e67698654d93d1d5b205def",
+      "filtered_first_request_sha256": "913699210fdb59e433c9c396346eb1db0779376b0e67698654d93d1d5b205def",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U078",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "41bd91e0cf152272bbdc6b3b26d4d13da76c87f3def5471d6bac025f8ecd2170",
+      "filtered_first_request_sha256": "41bd91e0cf152272bbdc6b3b26d4d13da76c87f3def5471d6bac025f8ecd2170",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U079",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "4b1dd85e2862b7d5c52831c3169592f14f4ef2e4f965cf1d69ded6df2906cdb0",
+      "filtered_first_request_sha256": "4b1dd85e2862b7d5c52831c3169592f14f4ef2e4f965cf1d69ded6df2906cdb0",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U080",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "279c0b8c952f33b0d8792d91def091da586dbb46cbbd2051b2a111602e577f7e",
+      "filtered_first_request_sha256": "279c0b8c952f33b0d8792d91def091da586dbb46cbbd2051b2a111602e577f7e",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U081",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "07f14c2c04be780e45942ca37775bde48dc77e5c2bf7f72727b6b0367bfc367a",
+      "filtered_first_request_sha256": "07f14c2c04be780e45942ca37775bde48dc77e5c2bf7f72727b6b0367bfc367a",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U082",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "98d8c2f6696287ff220be0dd9a317dff4f0b245507eae10445e74d03137cf7e0",
+      "filtered_first_request_sha256": "98d8c2f6696287ff220be0dd9a317dff4f0b245507eae10445e74d03137cf7e0",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U083",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "1a32b696e1ab7f1ceaab6917dda5fa75e49dbb88ddcb36d95e0000569e8066c8",
+      "filtered_first_request_sha256": "1a32b696e1ab7f1ceaab6917dda5fa75e49dbb88ddcb36d95e0000569e8066c8",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U084",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "e80159b6c6e00c43aa1a6ba4d960440e90e07b6bbd92a43b5da8b10fd7b5dae3",
+      "filtered_first_request_sha256": "e80159b6c6e00c43aa1a6ba4d960440e90e07b6bbd92a43b5da8b10fd7b5dae3",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U085",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "87d673e41818cbff8a3503e248d7fd467fdcd4957c0e94169294b0d7fe7e2ff1",
+      "filtered_first_request_sha256": "87d673e41818cbff8a3503e248d7fd467fdcd4957c0e94169294b0d7fe7e2ff1",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": false,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U086",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "B27-r2",
+        "static/pick_two_obj/0"
+      ],
+      "filtered_ids": [
+        "B27-r2",
+        "static/pick_two_obj/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "efd71d2af43643544a5860bd6b652f4ef853d6dc00c07cb5b7c89f1a783baaf0",
+      "filtered_first_request_sha256": "efd71d2af43643544a5860bd6b652f4ef853d6dc00c07cb5b7c89f1a783baaf0",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U087",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "f7138df923acd63e59f9324934718994783cffc0c5a82887131d8af6827340a7",
+      "filtered_first_request_sha256": "f7138df923acd63e59f9324934718994783cffc0c5a82887131d8af6827340a7",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U088",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B07-r2",
+        "static/look_at_obj/0"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B08-r1"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "a235824bef3179beb4753bba2fd94a8d31469bc68e4c885bdc81fcb2f6f03ff8",
+      "filtered_first_request_sha256": "45c033922faba2d328a97824f826c1e26fe6d11859b2e0985ab0493cd84c71f8",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": false,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U089",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "8a9a99c19d44f96d9bd3fc9728866d064eae287c24e5985a1240eee25c2d5868",
+      "filtered_first_request_sha256": "8a9a99c19d44f96d9bd3fc9728866d064eae287c24e5985a1240eee25c2d5868",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U090",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "cdebb20ef2f18770f8f4a79e412f7e34b410b82d14cd653900c9ca91a7e87483",
+      "filtered_first_request_sha256": "cdebb20ef2f18770f8f4a79e412f7e34b410b82d14cd653900c9ca91a7e87483",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": false,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U091",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B01-r3",
+        "B04-r1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/0"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "d458a0e44c4c829214a76c8790ddea52c074c80ce0f311937dddbf6fff70e20f",
+      "filtered_first_request_sha256": "dd7e0987242234600f0a75152ef9d54e5c375a6e3dd92708b7cc19749786c93b",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U092",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "e80159b6c6e00c43aa1a6ba4d960440e90e07b6bbd92a43b5da8b10fd7b5dae3",
+      "filtered_first_request_sha256": "e80159b6c6e00c43aa1a6ba4d960440e90e07b6bbd92a43b5da8b10fd7b5dae3",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U093",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "5878b0b01f288b3f34873d07d8522feb96913b38a75d56882d6089267242c75c",
+      "filtered_first_request_sha256": "5878b0b01f288b3f34873d07d8522feb96913b38a75d56882d6089267242c75c",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U094",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "07f14c2c04be780e45942ca37775bde48dc77e5c2bf7f72727b6b0367bfc367a",
+      "filtered_first_request_sha256": "07f14c2c04be780e45942ca37775bde48dc77e5c2bf7f72727b6b0367bfc367a",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U095",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B07-r2",
+        "static/look_at_obj/0"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B08-r1"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "a235824bef3179beb4753bba2fd94a8d31469bc68e4c885bdc81fcb2f6f03ff8",
+      "filtered_first_request_sha256": "45c033922faba2d328a97824f826c1e26fe6d11859b2e0985ab0493cd84c71f8",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U096",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "4350c14a5254be949ebd45ad5ea7323d2bd64ff2f544c8b011579976ef77dd69",
+      "filtered_first_request_sha256": "4350c14a5254be949ebd45ad5ea7323d2bd64ff2f544c8b011579976ef77dd69",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U097",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "2b1f3a40e658379b8cbb0750ac1a918234207b6b1da1006e7251a7bf7405b6e1",
+      "filtered_first_request_sha256": "2b1f3a40e658379b8cbb0750ac1a918234207b6b1da1006e7251a7bf7405b6e1",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U098",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "84ed3e43952a2181b501ba7423dd439d12e9e715b9b39952bba1fe72b0ad64c9",
+      "filtered_first_request_sha256": "84ed3e43952a2181b501ba7423dd439d12e9e715b9b39952bba1fe72b0ad64c9",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U099",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "static/look_at_obj/0",
+        "B06-r2"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "f5e93256c0e11a48ba12e4c61d9c0965004b1db361592a53bb444a95ad93e78d",
+      "filtered_first_request_sha256": "f5e93256c0e11a48ba12e4c61d9c0965004b1db361592a53bb444a95ad93e78d",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U100",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "static/pick_and_place/1",
+        "B01-r3"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/1",
+        "B04-r1"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "6a160f02722edcd8cc2217bc13a7f446ea57d35d46decd7a96082de4c19547a8",
+      "filtered_first_request_sha256": "d30c10f86a5f20754195b5e691eac836a440c888d7f1070af46f91d8782412c6",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U101",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B07-r2",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "B06-r2",
+        "static/look_at_obj/0"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "00c39513c630a20a394bc9191030e82ab7c35e91ecc389e269bb0e223e11a615",
+      "filtered_first_request_sha256": "a8f21b6bceb027ebdda666679a5fc1e997b7fdf00ad64fc390279bf6f8e94cc7",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U102",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "161eebc779300352d326815a829929f52a446980310c8384abae39e39efd07e2",
+      "filtered_first_request_sha256": "161eebc779300352d326815a829929f52a446980310c8384abae39e39efd07e2",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U103",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "53e5f525db63c1395f30207b633ff9883c894d8f596ecb5d1df48454be2d73e8",
+      "filtered_first_request_sha256": "53e5f525db63c1395f30207b633ff9883c894d8f596ecb5d1df48454be2d73e8",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U104",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "ead1a76e8de38cb38b137e515a164927aec88f04984779e9324acf0620c00a84",
+      "filtered_first_request_sha256": "ead1a76e8de38cb38b137e515a164927aec88f04984779e9324acf0620c00a84",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U105",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B07-r2",
+        "B06-r2"
+      ],
+      "filtered_ids": [
+        "B06-r2",
+        "B08-r1"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "e0ff20e76e82d469e60869649e13e70c829ec617ee571a6fb2f9bf3e5d9fc2fd",
+      "filtered_first_request_sha256": "0865dce1bb39f51723aa0d3ea21db798246d7022b9c3df314b6461d5d4fdec46",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U106",
+      "task_type": "look_at_obj",
+      "primary_ids": [
+        "B07-r2",
+        "B08-r1"
+      ],
+      "filtered_ids": [
+        "B08-r1",
+        "static/look_at_obj/1"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "a9592a70b748c2ee5c72f4f5b4dc3ae86fb8199f6b0a149e2caba82afd6b204b",
+      "filtered_first_request_sha256": "34ee3f7f5e659438b06625fbadcd50a7206c40ee7fa645ffbb718548bb5807bb",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U107",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "4e0a61f928f9be9b18097731bd8f1b56d5b599cd4dbc285f95c11fd20f39fb57",
+      "filtered_first_request_sha256": "4e0a61f928f9be9b18097731bd8f1b56d5b599cd4dbc285f95c11fd20f39fb57",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U108",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "b4817b20d66420e3d5f46321b8d9b7d7525d69045db2782b810957af1a626e3a",
+      "filtered_first_request_sha256": "b4817b20d66420e3d5f46321b8d9b7d7525d69045db2782b810957af1a626e3a",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U109",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "B26-r1",
+        "static/pick_two_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "53e5f525db63c1395f30207b633ff9883c894d8f596ecb5d1df48454be2d73e8",
+      "filtered_first_request_sha256": "53e5f525db63c1395f30207b633ff9883c894d8f596ecb5d1df48454be2d73e8",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U110",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_and_place/0",
+        "B02-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "58291375a647efc71788a33f87393cb983f233f0fba6d33baf7f551e380a87cb",
+      "filtered_first_request_sha256": "58291375a647efc71788a33f87393cb983f233f0fba6d33baf7f551e380a87cb",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U111",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B04-r1",
+        "B01-r3"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "e17354bd2cba09d889d2570987b8a5252060935490c48fb8c8384b8a99071a62",
+      "filtered_first_request_sha256": "892e234c45bcebc73ef6183c5d3ecf23896f5cc28f8dee01f92b5f1f5af8c813",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U112",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "filtered_ids": [
+        "B22-r1",
+        "static/pick_cool_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "aa03bd125d139e1879022dc5dce32807c142c2193d1c790e2edc10145dfee566",
+      "filtered_first_request_sha256": "aa03bd125d139e1879022dc5dce32807c142c2193d1c790e2edc10145dfee566",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": false,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U113",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "B27-r2",
+        "static/pick_two_obj/0"
+      ],
+      "filtered_ids": [
+        "B27-r2",
+        "static/pick_two_obj/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "efd71d2af43643544a5860bd6b652f4ef853d6dc00c07cb5b7c89f1a783baaf0",
+      "filtered_first_request_sha256": "efd71d2af43643544a5860bd6b652f4ef853d6dc00c07cb5b7c89f1a783baaf0",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U114",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "93d2d68a8c6f838b2d46184c827eeee36037e314405691d6cc8e543e8ddbaa94",
+      "filtered_first_request_sha256": "93d2d68a8c6f838b2d46184c827eeee36037e314405691d6cc8e543e8ddbaa94",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U115",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "afc21c4800d87d546c11e8ef2b0cf182805b3d17594a20c8b3db21eb2695bcbc",
+      "filtered_first_request_sha256": "afc21c4800d87d546c11e8ef2b0cf182805b3d17594a20c8b3db21eb2695bcbc",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U116",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "13a8aa7a30763b390c48c694116f974490633741d15d9b6e49abf9e00259555a",
+      "filtered_first_request_sha256": "13a8aa7a30763b390c48c694116f974490633741d15d9b6e49abf9e00259555a",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U117",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/1",
+        "B22-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "4350c14a5254be949ebd45ad5ea7323d2bd64ff2f544c8b011579976ef77dd69",
+      "filtered_first_request_sha256": "4350c14a5254be949ebd45ad5ea7323d2bd64ff2f544c8b011579976ef77dd69",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U118",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "a95cf68445cab845e5c38c1c13f8237f408682c644b9e9cd2f8c5f24eda8b31b",
+      "filtered_first_request_sha256": "a95cf68445cab845e5c38c1c13f8237f408682c644b9e9cd2f8c5f24eda8b31b",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U119",
+      "task_type": "pick_cool_then_place",
+      "primary_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "5b3244708cbe992db52ca51721e49ead9697e8a48ba710ad00f92422c5f1a6b6",
+      "filtered_first_request_sha256": "5b3244708cbe992db52ca51721e49ead9697e8a48ba710ad00f92422c5f1a6b6",
+      "p0_main_won": true,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U120",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/0",
+        "static/pick_heat_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "56126ed10c044d27552171551f03c18e1759feb44befae22dbb3a038a181a313",
+      "filtered_first_request_sha256": "56126ed10c044d27552171551f03c18e1759feb44befae22dbb3a038a181a313",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U121",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "2c44786cd3b34bf6c1a25babee48f5fbef98e5ced5bfed50a6d17fe2b8f4a573",
+      "filtered_first_request_sha256": "2c44786cd3b34bf6c1a25babee48f5fbef98e5ced5bfed50a6d17fe2b8f4a573",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U122",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "7887cc26c9b261a0b5c8b9e8d1efbebe71ecba70ff21da17586fac79b41478ba",
+      "filtered_first_request_sha256": "7887cc26c9b261a0b5c8b9e8d1efbebe71ecba70ff21da17586fac79b41478ba",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U123",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "B27-r2",
+        "static/pick_two_obj/1"
+      ],
+      "filtered_ids": [
+        "B27-r2",
+        "static/pick_two_obj/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "e5684fd066ca1522fe6cfa76ba2005394ff2744c8306c072422d6b165b4fd0a8",
+      "filtered_first_request_sha256": "e5684fd066ca1522fe6cfa76ba2005394ff2744c8306c072422d6b165b4fd0a8",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U124",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B04-r1",
+        "B01-r3"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "reused": false,
+      "source": "fresh episode",
+      "main_first_request_sha256": "49c9d60677323ef61550c1eb931ac66c53e366a1b0a8c885201b4efc66ca33c9",
+      "filtered_first_request_sha256": "0f73ef9777f651578b2d7901d34e9dee2e42b0d27fca0b5e34838b0d8bc207b6",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U125",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "B29-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "B29-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "27011ec4f76ef61b1d3794a9bd76a67e63012d80e53ed804f4164de58e05176a",
+      "filtered_first_request_sha256": "27011ec4f76ef61b1d3794a9bd76a67e63012d80e53ed804f4164de58e05176a",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U126",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "2b1f3a40e658379b8cbb0750ac1a918234207b6b1da1006e7251a7bf7405b6e1",
+      "filtered_first_request_sha256": "2b1f3a40e658379b8cbb0750ac1a918234207b6b1da1006e7251a7bf7405b6e1",
+      "p0_main_won": false,
+      "p1_main_won": true,
+      "p0_filtered_won": false,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U127",
+      "task_type": "pick_two_obj",
+      "primary_ids": [
+        "static/pick_two_obj/1",
+        "B26-r1"
+      ],
+      "filtered_ids": [
+        "static/pick_two_obj/1",
+        "B26-r1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "b2d93c016d7574c58d6f6cf694c548bfc8d51284ebab90e0c186c325ea6159b5",
+      "filtered_first_request_sha256": "b2d93c016d7574c58d6f6cf694c548bfc8d51284ebab90e0c186c325ea6159b5",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U128",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "9cbd185865eb0b5d804d8de6a173eed39dca0b6004e8d8842e849c48cd2e6409",
+      "filtered_first_request_sha256": "9cbd185865eb0b5d804d8de6a173eed39dca0b6004e8d8842e849c48cd2e6409",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U129",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "87d673e41818cbff8a3503e248d7fd467fdcd4957c0e94169294b0d7fe7e2ff1",
+      "filtered_first_request_sha256": "87d673e41818cbff8a3503e248d7fd467fdcd4957c0e94169294b0d7fe7e2ff1",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U130",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B03-r3",
+        "static/pick_and_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "24ad7a6a1882f14f86833ccf00c95f09cee71a23fea27ea033ae7ffcdbd755f1",
+      "filtered_first_request_sha256": "24ad7a6a1882f14f86833ccf00c95f09cee71a23fea27ea033ae7ffcdbd755f1",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U131",
+      "task_type": "pick_heat_then_place",
+      "primary_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "filtered_ids": [
+        "static/pick_heat_then_place/1",
+        "static/pick_heat_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "bdca8d4667e180f8ba4c971a11fa2bdc7582d1aaae9aec620cc5094b857c7f9a",
+      "filtered_first_request_sha256": "bdca8d4667e180f8ba4c971a11fa2bdc7582d1aaae9aec620cc5094b857c7f9a",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    },
+    {
+      "task_id": "U132",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "8f12f11ecc7ae4c5021068108a10583a14e6e26d6c135e1451c0c4b51d370417",
+      "filtered_first_request_sha256": "8f12f11ecc7ae4c5021068108a10583a14e6e26d6c135e1451c0c4b51d370417",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U133",
+      "task_type": "pick_and_place",
+      "primary_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "filtered_ids": [
+        "B04-r1",
+        "static/pick_and_place/1"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "cfa7be1fc4cda5595ad5fba6f3f0e607765e7ad1dbecd536db4e94512dafa8a2",
+      "filtered_first_request_sha256": "cfa7be1fc4cda5595ad5fba6f3f0e607765e7ad1dbecd536db4e94512dafa8a2",
+      "p0_main_won": false,
+      "p1_main_won": false,
+      "p0_filtered_won": false,
+      "p1_filtered_won": false
+    },
+    {
+      "task_id": "U134",
+      "task_type": "pick_clean_then_place",
+      "primary_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "filtered_ids": [
+        "B13-r1",
+        "static/pick_clean_then_place/0"
+      ],
+      "reused": true,
+      "source": "main: identical full first request, reset, ordered examples and frozen policy",
+      "main_first_request_sha256": "81a95d006fce8bc7c8e06745a8daf2a30fb913435efb79eeba799511b1431f8d",
+      "filtered_first_request_sha256": "81a95d006fce8bc7c8e06745a8daf2a30fb913435efb79eeba799511b1431f8d",
+      "p0_main_won": true,
+      "p1_main_won": true,
+      "p0_filtered_won": true,
+      "p1_filtered_won": true
+    }
+  ]
+}

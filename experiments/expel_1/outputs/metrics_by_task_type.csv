@@ -1,0 +1,13 @@
+cohort,task_type,n,E0,E1,E2-P0,E2-P1,E3-P0,E3-P1
+diagnostic,look_at_obj,18,5,4,8,12,6,7
+diagnostic,pick_and_place,24,12,11,7,9,6,8
+diagnostic,pick_clean_then_place,31,24,15,16,22,16,14
+diagnostic,pick_cool_then_place,21,18,14,14,18,15,15
+diagnostic,pick_heat_then_place,23,16,15,9,15,12,14
+diagnostic,pick_two_obj,17,3,5,6,7,6,3
+independent,look_at_obj,11,8,,8,9,5,5
+independent,pick_and_place,31,14,,16,15,17,17
+independent,pick_clean_then_place,27,19,,16,17,17,18
+independent,pick_cool_then_place,21,16,,16,17,16,15
+independent,pick_heat_then_place,15,10,,9,12,11,8
+independent,pick_two_obj,23,6,,9,9,9,9

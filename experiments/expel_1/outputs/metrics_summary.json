@@ -1,0 +1,3870 @@
+{
+  "complete": true,
+  "baseline_commit": "214db5b7f7a2d014bb9da1df25ef45ef62d142d5",
+  "learning": {
+    "P0": {
+      "all": {
+        "calls": 20,
+        "input_tokens": 50883,
+        "output_tokens": 2533,
+        "seconds": 126.81328540000322,
+        "proposed_lines": 70,
+        "unparsed_proposals": 54,
+        "nonproposal_unparsed_lines": 0,
+        "parsed_operations": 16,
+        "parsed_by_kind": {
+          "EDIT": 4,
+          "ADD": 6,
+          "AGREE": 3,
+          "REMOVE": 3
+        },
+        "parsed_calls": 4,
+        "zero_parsed_calls": [
+          "L002",
+          "L003",
+          "L004",
+          "L005",
+          "L006",
+          "L008",
+          "L009",
+          "L010",
+          "L011",
+          "L012",
+          "L013",
+          "L014",
+          "L015",
+          "L016",
+          "L017",
+          "L018"
+        ],
+        "updater_rejections": 4,
+        "actual_operations": 12,
+        "actual_by_kind": {
+          "ADD": 6,
+          "AGREE": 3,
+          "REMOVE": 2,
+          "EDIT": 1
+        },
+        "accepted_edits_reinterpreted_as_agree": 1,
+        "accepted_targeted_writes_with_different_index": 2,
+        "changed_calls": [
+          "L001",
+          "L007",
+          "L019",
+          "L020"
+        ],
+        "changed_mixed_games": [
+          "B01",
+          "B05"
+        ],
+        "contributing_trajectory_ids": [
+          "B01-r1",
+          "B01-r3",
+          "B02-r1",
+          "B03-r3",
+          "B04-r1",
+          "B05-r1",
+          "B05-r2",
+          "B06-r2",
+          "B07-r1",
+          "B08-r1",
+          "B13-r1",
+          "B22-r1",
+          "B26-r1",
+          "B27-r2",
+          "B28-r1",
+          "B29-r1"
+        ],
+        "exceptions": []
+      },
+      "compare": {
+        "calls": 18,
+        "input_tokens": 40610,
+        "output_tokens": 2292,
+        "seconds": 105.64816900000005,
+        "proposed_lines": 62,
+        "unparsed_proposals": 54,
+        "nonproposal_unparsed_lines": 0,
+        "parsed_operations": 8,
+        "parsed_by_kind": {
+          "EDIT": 2,
+          "ADD": 4,
+          "AGREE": 1,
+          "REMOVE": 1
+        },
+        "parsed_calls": 2,
+        "zero_parsed_calls": [
+          "L002",
+          "L003",
+          "L004",
+          "L005",
+          "L006",
+          "L008",
+          "L009",
+          "L010",
+          "L011",
+          "L012",
+          "L013",
+          "L014",
+          "L015",
+          "L016",
+          "L017",
+          "L018"
+        ],
+        "updater_rejections": 2,
+        "actual_operations": 6,
+        "actual_by_kind": {
+          "ADD": 4,
+          "AGREE": 1,
+          "REMOVE": 1
+        },
+        "accepted_edits_reinterpreted_as_agree": 0,
+        "accepted_targeted_writes_with_different_index": 2,
+        "changed_calls": [
+          "L001",
+          "L007"
+        ],
+        "changed_mixed_games": [
+          "B01",
+          "B05"
+        ],
+        "contributing_trajectory_ids": [
+          "B01-r1",
+          "B01-r3",
+          "B05-r1",
+          "B05-r2"
+        ],
+        "exceptions": []
+      },
+      "success": {
+        "calls": 2,
+        "input_tokens": 10273,
+        "output_tokens": 241,
+        "seconds": 21.16511640000317,
+        "proposed_lines": 8,
+        "unparsed_proposals": 0,
+        "nonproposal_unparsed_lines": 0,
+        "parsed_operations": 8,
+        "parsed_by_kind": {
+          "AGREE": 2,
+          "REMOVE": 2,
+          "EDIT": 2,
+          "ADD": 2
+        },
+        "parsed_calls": 2,
+        "zero_parsed_calls": [],
+        "updater_rejections": 2,
+        "actual_operations": 6,
+        "actual_by_kind": {
+          "AGREE": 2,
+          "REMOVE": 1,
+          "ADD": 2,
+          "EDIT": 1
+        },
+        "accepted_edits_reinterpreted_as_agree": 1,
+        "accepted_targeted_writes_with_different_index": 0,
+        "changed_calls": [
+          "L019",
+          "L020"
+        ],
+        "changed_mixed_games": [],
+        "contributing_trajectory_ids": [
+          "B01-r3",
+          "B02-r1",
+          "B03-r3",
+          "B04-r1",
+          "B05-r2",
+          "B06-r2",
+          "B07-r1",
+          "B08-r1",
+          "B13-r1",
+          "B22-r1",
+          "B26-r1",
+          "B27-r2",
+          "B28-r1",
+          "B29-r1"
+        ],
+        "exceptions": []
+      },
+      "final": {
+        "count": 6,
+        "contains_placeholders": 4,
+        "all_uppercase_bodies": 0,
+        "exact_wording_overlap_other_learner": 0,
+        "retained_wordings_from_comparisons": 3,
+        "mixed_games_with_retained_wording": [
+          "B01",
+          "B05"
+        ],
+        "trajectories_in_retained_wording_comparisons": [
+          "B01-r1",
+          "B01-r3",
+          "B05-r1",
+          "B05-r2"
+        ]
+      }
+    },
+    "P1": {
+      "all": {
+        "calls": 20,
+        "input_tokens": 58981,
+        "output_tokens": 3244,
+        "seconds": 89.65977899997961,
+        "proposed_lines": 72,
+        "unparsed_proposals": 0,
+        "nonproposal_unparsed_lines": 0,
+        "parsed_operations": 72,
+        "parsed_by_kind": {
+          "AGREE": 3,
+          "REMOVE": 19,
+          "EDIT": 27,
+          "ADD": 23
+        },
+        "parsed_calls": 20,
+        "zero_parsed_calls": [],
+        "updater_rejections": 11,
+        "actual_operations": 61,
+        "actual_by_kind": {
+          "ADD": 18,
+          "EDIT": 10,
+          "AGREE": 18,
+          "REMOVE": 15
+        },
+        "accepted_edits_reinterpreted_as_agree": 16,
+        "accepted_targeted_writes_with_different_index": 7,
+        "changed_calls": [
+          "L001",
+          "L002",
+          "L003",
+          "L004",
+          "L005",
+          "L006",
+          "L007",
+          "L008",
+          "L009",
+          "L010",
+          "L011",
+          "L012",
+          "L013",
+          "L014",
+          "L015",
+          "L016",
+          "L017",
+          "L018",
+          "L019",
+          "L020"
+        ],
+        "changed_mixed_games": [
+          "B01",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B08",
+          "B13",
+          "B22",
+          "B27"
+        ],
+        "contributing_trajectory_ids": [
+          "B01-r1",
+          "B01-r2",
+          "B01-r3",
+          "B02-r1",
+          "B03-r1",
+          "B03-r2",
+          "B03-r3",
+          "B04-r1",
+          "B04-r2",
+          "B04-r3",
+          "B05-r1",
+          "B05-r2",
+          "B05-r3",
+          "B06-r1",
+          "B06-r2",
+          "B06-r3",
+          "B07-r1",
+          "B08-r1",
+          "B08-r2",
+          "B08-r3",
+          "B13-r1",
+          "B13-r2",
+          "B13-r3",
+          "B22-r1",
+          "B22-r2",
+          "B22-r3",
+          "B26-r1",
+          "B27-r1",
+          "B27-r2",
+          "B27-r3",
+          "B28-r1",
+          "B29-r1"
+        ],
+        "exceptions": []
+      },
+      "compare": {
+        "calls": 18,
+        "input_tokens": 47451,
+        "output_tokens": 2946,
+        "seconds": 77.71367219998501,
+        "proposed_lines": 65,
+        "unparsed_proposals": 0,
+        "nonproposal_unparsed_lines": 0,
+        "parsed_operations": 65,
+        "parsed_by_kind": {
+          "AGREE": 3,
+          "REMOVE": 17,
+          "EDIT": 25,
+          "ADD": 20
+        },
+        "parsed_calls": 18,
+        "zero_parsed_calls": [],
+        "updater_rejections": 10,
+        "actual_operations": 55,
+        "actual_by_kind": {
+          "ADD": 16,
+          "EDIT": 10,
+          "AGREE": 16,
+          "REMOVE": 13
+        },
+        "accepted_edits_reinterpreted_as_agree": 14,
+        "accepted_targeted_writes_with_different_index": 7,
+        "changed_calls": [
+          "L001",
+          "L002",
+          "L003",
+          "L004",
+          "L005",
+          "L006",
+          "L007",
+          "L008",
+          "L009",
+          "L010",
+          "L011",
+          "L012",
+          "L013",
+          "L014",
+          "L015",
+          "L016",
+          "L017",
+          "L018"
+        ],
+        "changed_mixed_games": [
+          "B01",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B08",
+          "B13",
+          "B22",
+          "B27"
+        ],
+        "contributing_trajectory_ids": [
+          "B01-r1",
+          "B01-r2",
+          "B01-r3",
+          "B03-r1",
+          "B03-r2",
+          "B03-r3",
+          "B04-r1",
+          "B04-r2",
+          "B04-r3",
+          "B05-r1",
+          "B05-r2",
+          "B05-r3",
+          "B06-r1",
+          "B06-r2",
+          "B06-r3",
+          "B08-r1",
+          "B08-r2",
+          "B08-r3",
+          "B13-r1",
+          "B13-r2",
+          "B13-r3",
+          "B22-r1",
+          "B22-r2",
+          "B22-r3",
+          "B27-r1",
+          "B27-r2",
+          "B27-r3"
+        ],
+        "exceptions": []
+      },
+      "success": {
+        "calls": 2,
+        "input_tokens": 11530,
+        "output_tokens": 298,
+        "seconds": 11.946106799994595,
+        "proposed_lines": 7,
+        "unparsed_proposals": 0,
+        "nonproposal_unparsed_lines": 0,
+        "parsed_operations": 7,
+        "parsed_by_kind": {
+          "REMOVE": 2,
+          "EDIT": 2,
+          "ADD": 3
+        },
+        "parsed_calls": 2,
+        "zero_parsed_calls": [],
+        "updater_rejections": 1,
+        "actual_operations": 6,
+        "actual_by_kind": {
+          "REMOVE": 2,
+          "AGREE": 2,
+          "ADD": 2
+        },
+        "accepted_edits_reinterpreted_as_agree": 2,
+        "accepted_targeted_writes_with_different_index": 0,
+        "changed_calls": [
+          "L019",
+          "L020"
+        ],
+        "changed_mixed_games": [],
+        "contributing_trajectory_ids": [
+          "B01-r3",
+          "B02-r1",
+          "B03-r3",
+          "B04-r1",
+          "B05-r2",
+          "B06-r2",
+          "B07-r1",
+          "B08-r1",
+          "B13-r1",
+          "B22-r1",
+          "B26-r1",
+          "B27-r2",
+          "B28-r1",
+          "B29-r1"
+        ],
+        "exceptions": []
+      },
+      "final": {
+        "count": 17,
+        "contains_placeholders": 0,
+        "all_uppercase_bodies": 12,
+        "exact_wording_overlap_other_learner": 0,
+        "retained_wordings_from_comparisons": 15,
+        "mixed_games_with_retained_wording": [
+          "B01",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B08",
+          "B22",
+          "B27"
+        ],
+        "trajectories_in_retained_wording_comparisons": [
+          "B01-r2",
+          "B01-r3",
+          "B03-r2",
+          "B03-r3",
+          "B04-r1",
+          "B04-r2",
+          "B04-r3",
+          "B05-r1",
+          "B05-r2",
+          "B05-r3",
+          "B06-r1",
+          "B06-r2",
+          "B08-r1",
+          "B08-r2",
+          "B08-r3",
+          "B22-r1",
+          "B22-r2",
+          "B22-r3",
+          "B27-r1",
+          "B27-r2",
+          "B27-r3"
+        ]
+      }
+    }
+  },
+  "resampling": {
+    "seed": 42,
+    "replicates": 10000,
+    "cluster_weight": "pool games in sampled visible-text clusters",
+    "interval": "paired percentile"
+  },
+  "cohorts": {
+    "diagnostic": {
+      "games": 134,
+      "visible_clusters": 78,
+      "largest_cluster": 3,
+      "groups": {
+        "E0": {
+          "scheduled": 134,
+          "executed": 134,
+          "successes": 78,
+          "success_rate": 0.582089552238806,
+          "failures": 56,
+          "all": {
+            "n": 134,
+            "env_steps": {
+              "total": 1576,
+              "mean": 11.761194029850746
+            },
+            "calls": {
+              "total": 2893,
+              "mean": 21.58955223880597
+            },
+            "input_tokens": {
+              "total": 5708510,
+              "mean": 42600.82089552239
+            },
+            "output_tokens": {
+              "total": 57554,
+              "mean": 429.5074626865672
+            },
+            "seconds": {
+              "total": 2150.524805599962,
+              "mean": 16.04869257910419
+            }
+          },
+          "success_only": {
+            "n": 78,
+            "env_steps": {
+              "total": 821,
+              "mean": 10.525641025641026
+            },
+            "calls": {
+              "total": 1456,
+              "mean": 18.666666666666668
+            },
+            "input_tokens": {
+              "total": 2829413,
+              "mean": 36274.52564102564
+            },
+            "output_tokens": {
+              "total": 27517,
+              "mean": 352.78205128205127
+            },
+            "seconds": {
+              "total": 1082.295697799993,
+              "mean": 13.875585869230678
+            }
+          },
+          "endings": {
+            "repeated_action": 32,
+            "environment_won": 78,
+            "max_steps": 24
+          },
+          "two_bare_look_stops": [],
+          "native_capacity_events": [],
+          "unfinished_infrastructure_cases": 0
+        },
+        "E1": {
+          "scheduled": 134,
+          "executed": 134,
+          "successes": 64,
+          "success_rate": 0.47761194029850745,
+          "failures": 70,
+          "all": {
+            "n": 134,
+            "env_steps": {
+              "total": 1335,
+              "mean": 9.962686567164178
+            },
+            "calls": {
+              "total": 2347,
+              "mean": 17.51492537313433
+            },
+            "input_tokens": {
+              "total": 4531466,
+              "mean": 33816.91044776119
+            },
+            "output_tokens": {
+              "total": 45015,
+              "mean": 335.93283582089555
+            },
+            "seconds": {
+              "total": 1696.1012799999771,
+              "mean": 12.6574722388058
+            }
+          },
+          "success_only": {
+            "n": 64,
+            "env_steps": {
+              "total": 643,
+              "mean": 10.046875
+            },
+            "calls": {
+              "total": 1100,
+              "mean": 17.1875
+            },
+            "input_tokens": {
+              "total": 2101144,
+              "mean": 32830.375
+            },
+            "output_tokens": {
+              "total": 21056,
+              "mean": 329.0
+            },
+            "seconds": {
+              "total": 799.2876685999872,
+              "mean": 12.4888698218748
+            }
+          },
+          "endings": {
+            "repeated_action": 54,
+            "environment_won": 64,
+            "max_steps": 16
+          },
+          "two_bare_look_stops": [
+            "U010",
+            "U019",
+            "U025",
+            "U028",
+            "U029",
+            "U034",
+            "U039",
+            "U044",
+            "U048",
+            "U063",
+            "U065",
+            "U066",
+            "U077",
+            "U091",
+            "U098",
+            "U101",
+            "U105",
+            "U106",
+            "U111",
+            "U118",
+            "U124",
+            "U127",
+            "U128"
+          ],
+          "native_capacity_events": [],
+          "unfinished_infrastructure_cases": 0
+        },
+        "E2-P0": {
+          "scheduled": 134,
+          "executed": 134,
+          "successes": 60,
+          "success_rate": 0.44776119402985076,
+          "failures": 74,
+          "all": {
+            "n": 134,
+            "env_steps": {
+              "total": 1521,
+              "mean": 11.350746268656716
+            },
+            "calls": {
+              "total": 2836,
+              "mean": 21.16417910447761
+            },
+            "input_tokens": {
+              "total": 6234427,
+              "mean": 46525.57462686567
+            },
+            "output_tokens": {
+              "total": 136821,
+              "mean": 1021.0522388059702
+            },
+            "seconds": {
+              "total": 8089.835541296703,
+              "mean": 60.37190702460226
+            }
+          },
+          "success_only": {
+            "n": 60,
+            "env_steps": {
+              "total": 641,
+              "mean": 10.683333333333334
+            },
+            "calls": {
+              "total": 1144,
+              "mean": 19.066666666666666
+            },
+            "input_tokens": {
+              "total": 2476554,
+              "mean": 41275.9
+            },
+            "output_tokens": {
+              "total": 23006,
+              "mean": 383.43333333333334
+            },
+            "seconds": {
+              "total": 1093.293326899984,
+              "mean": 18.221555448333067
+            }
+          },
+          "endings": {
+            "repeated_action": 53,
+            "environment_won": 60,
+            "max_steps": 19,
+            "native_context_exhausted": 2
+          },
+          "two_bare_look_stops": [],
+          "native_capacity_events": [
+            {
+              "task_id": "U041",
+              "env_steps": 2,
+              "request_sha256": "0975eb51da7a6ea81253ae53101706be14bb454270295622588a9ccf17dd513a",
+              "serialized_input_tokens": 2152,
+              "response_usage": {
+                "completion_tokens": 38808,
+                "prompt_tokens": 2152,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2119
+                },
+                "total_tokens": 40960
+              }
+            },
+            {
+              "task_id": "U104",
+              "env_steps": 2,
+              "request_sha256": "0975eb51da7a6ea81253ae53101706be14bb454270295622588a9ccf17dd513a",
+              "serialized_input_tokens": 2152,
+              "response_usage": {
+                "completion_tokens": 38808,
+                "prompt_tokens": 2152,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2119
+                },
+                "total_tokens": 40960
+              }
+            }
+          ],
+          "unfinished_infrastructure_cases": 0
+        },
+        "E3-P0": {
+          "scheduled": 134,
+          "executed": 134,
+          "successes": 61,
+          "success_rate": 0.4552238805970149,
+          "failures": 73,
+          "all": {
+            "n": 134,
+            "env_steps": {
+              "total": 1278,
+              "mean": 9.537313432835822
+            },
+            "calls": {
+              "total": 2275,
+              "mean": 16.97761194029851
+            },
+            "input_tokens": {
+              "total": 4836138,
+              "mean": 36090.58208955224
+            },
+            "output_tokens": {
+              "total": 84859,
+              "mean": 633.276119402985
+            },
+            "seconds": {
+              "total": 2447.306512953266,
+              "mean": 18.263481439949746
+            }
+          },
+          "success_only": {
+            "n": 61,
+            "env_steps": {
+              "total": 549,
+              "mean": 9.0
+            },
+            "calls": {
+              "total": 940,
+              "mean": 15.40983606557377
+            },
+            "input_tokens": {
+              "total": 1953128,
+              "mean": 32018.491803278688
+            },
+            "output_tokens": {
+              "total": 18565,
+              "mean": 304.344262295082
+            },
+            "seconds": {
+              "total": 523.8226671999982,
+              "mean": 8.587256839344233
+            }
+          },
+          "endings": {
+            "repeated_action": 60,
+            "environment_won": 61,
+            "max_steps": 12,
+            "native_context_exhausted": 1
+          },
+          "two_bare_look_stops": [
+            "U005",
+            "U010",
+            "U019",
+            "U025",
+            "U028",
+            "U029",
+            "U034",
+            "U044",
+            "U048",
+            "U054",
+            "U066",
+            "U091",
+            "U098",
+            "U108",
+            "U109",
+            "U111",
+            "U124"
+          ],
+          "native_capacity_events": [
+            {
+              "task_id": "U077",
+              "env_steps": 7,
+              "request_sha256": "3295ec835a7e77f5e90d47d29a30bbb1917e2c989aeeb58fd26d31bc4942548c",
+              "serialized_input_tokens": 2312,
+              "response_usage": {
+                "completion_tokens": 38648,
+                "prompt_tokens": 2312,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2282
+                },
+                "total_tokens": 40960
+              }
+            }
+          ],
+          "unfinished_infrastructure_cases": 0
+        },
+        "E2-P1": {
+          "scheduled": 134,
+          "executed": 134,
+          "successes": 83,
+          "success_rate": 0.6194029850746269,
+          "failures": 51,
+          "all": {
+            "n": 134,
+            "env_steps": {
+              "total": 1528,
+              "mean": 11.402985074626866
+            },
+            "calls": {
+              "total": 2800,
+              "mean": 20.895522388059703
+            },
+            "input_tokens": {
+              "total": 7611152,
+              "mean": 56799.64179104478
+            },
+            "output_tokens": {
+              "total": 94993,
+              "mean": 708.9029850746268
+            },
+            "seconds": {
+              "total": 2858.887267043654,
+              "mean": 21.334979604803387
+            }
+          },
+          "success_only": {
+            "n": 83,
+            "env_steps": {
+              "total": 870,
+              "mean": 10.481927710843374
+            },
+            "calls": {
+              "total": 1554,
+              "mean": 18.72289156626506
+            },
+            "input_tokens": {
+              "total": 4199795,
+              "mean": 50599.93975903615
+            },
+            "output_tokens": {
+              "total": 31038,
+              "mean": 373.95180722891564
+            },
+            "seconds": {
+              "total": 914.0935278999968,
+              "mean": 11.01317503493972
+            }
+          },
+          "endings": {
+            "max_steps": 19,
+            "environment_won": 83,
+            "native_context_exhausted": 1,
+            "repeated_action": 31
+          },
+          "two_bare_look_stops": [],
+          "native_capacity_events": [
+            {
+              "task_id": "U007",
+              "env_steps": 16,
+              "request_sha256": "91bde9674696307f577196468b6fb10231d03a9a3da34cad146294ab9c480ede",
+              "serialized_input_tokens": 3683,
+              "response_usage": {
+                "completion_tokens": 37277,
+                "prompt_tokens": 3683,
+                "prompt_tokens_details": {
+                  "cached_tokens": 3653
+                },
+                "total_tokens": 40960
+              }
+            }
+          ],
+          "unfinished_infrastructure_cases": 0
+        },
+        "E3-P1": {
+          "scheduled": 134,
+          "executed": 134,
+          "successes": 61,
+          "success_rate": 0.4552238805970149,
+          "failures": 73,
+          "all": {
+            "n": 134,
+            "env_steps": {
+              "total": 1448,
+              "mean": 10.805970149253731
+            },
+            "calls": {
+              "total": 2486,
+              "mean": 18.55223880597015
+            },
+            "input_tokens": {
+              "total": 6731518,
+              "mean": 50235.20895522388
+            },
+            "output_tokens": {
+              "total": 123634,
+              "mean": 922.6417910447761
+            },
+            "seconds": {
+              "total": 3854.5483127166954,
+              "mean": 28.765285915796234
+            }
+          },
+          "success_only": {
+            "n": 61,
+            "env_steps": {
+              "total": 584,
+              "mean": 9.573770491803279
+            },
+            "calls": {
+              "total": 1027,
+              "mean": 16.83606557377049
+            },
+            "input_tokens": {
+              "total": 2741369,
+              "mean": 44940.475409836065
+            },
+            "output_tokens": {
+              "total": 20278,
+              "mean": 332.42622950819674
+            },
+            "seconds": {
+              "total": 610.9792650999298,
+              "mean": 10.016053526228356
+            }
+          },
+          "endings": {
+            "environment_won": 61,
+            "repeated_action": 48,
+            "max_steps": 23,
+            "native_context_exhausted": 2
+          },
+          "two_bare_look_stops": [
+            "U005",
+            "U012",
+            "U022",
+            "U044",
+            "U049",
+            "U065",
+            "U091",
+            "U101",
+            "U108",
+            "U111",
+            "U118",
+            "U133"
+          ],
+          "native_capacity_events": [
+            {
+              "task_id": "U038",
+              "env_steps": 7,
+              "request_sha256": "f09b796590446a2e4feaf3747453156db382ca35fd71ff7a8f8e20b4364a966a",
+              "serialized_input_tokens": 2764,
+              "response_usage": {
+                "completion_tokens": 38196,
+                "prompt_tokens": 2764,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2734
+                },
+                "total_tokens": 40960
+              }
+            },
+            {
+              "task_id": "U067",
+              "env_steps": 16,
+              "request_sha256": "c91210bb2c21e698c22a076dff87fb451f16a8fffc157bccc1d0457f248fcf20",
+              "serialized_input_tokens": 3248,
+              "response_usage": {
+                "completion_tokens": 37712,
+                "prompt_tokens": 3248,
+                "prompt_tokens_details": {
+                  "cached_tokens": 3218
+                },
+                "total_tokens": 40960
+              }
+            }
+          ],
+          "unfinished_infrastructure_cases": 0
+        }
+      },
+      "contrasts": {
+        "E3-P1 minus E3-P0": {
+          "n": 134,
+          "new_wins": 61,
+          "reference_wins": 61,
+          "pp": 0.0,
+          "paired_game_95_pp": [
+            -6.7164179104477615,
+            6.7164179104477615
+          ],
+          "paired_cluster_95_pp": [
+            -7.8016954787234045,
+            7.857564679415066
+          ],
+          "exact_mcnemar_two_sided": 1.0,
+          "counts": {
+            "gain": 11,
+            "loss": 11,
+            "both_fail": 62,
+            "both_win": 50
+          },
+          "task_ids": {
+            "gain": [
+              "U001",
+              "U006",
+              "U050",
+              "U052",
+              "U085",
+              "U088",
+              "U090",
+              "U095",
+              "U100",
+              "U112",
+              "U126"
+            ],
+            "loss": [
+              "U022",
+              "U033",
+              "U036",
+              "U039",
+              "U056",
+              "U058",
+              "U063",
+              "U071",
+              "U104",
+              "U118",
+              "U119"
+            ],
+            "both_fail": [
+              "U005",
+              "U007",
+              "U009",
+              "U010",
+              "U012",
+              "U015",
+              "U019",
+              "U020",
+              "U021",
+              "U025",
+              "U028",
+              "U029",
+              "U031",
+              "U032",
+              "U034",
+              "U038",
+              "U043",
+              "U044",
+              "U048",
+              "U049",
+              "U054",
+              "U055",
+              "U059",
+              "U061",
+              "U065",
+              "U066",
+              "U067",
+              "U068",
+              "U069",
+              "U073",
+              "U074",
+              "U077",
+              "U082",
+              "U084",
+              "U086",
+              "U091",
+              "U092",
+              "U093",
+              "U096",
+              "U098",
+              "U099",
+              "U101",
+              "U102",
+              "U103",
+              "U105",
+              "U106",
+              "U108",
+              "U109",
+              "U110",
+              "U111",
+              "U113",
+              "U115",
+              "U116",
+              "U117",
+              "U120",
+              "U121",
+              "U122",
+              "U124",
+              "U127",
+              "U129",
+              "U132",
+              "U133"
+            ],
+            "both_win": [
+              "U002",
+              "U003",
+              "U004",
+              "U008",
+              "U011",
+              "U013",
+              "U014",
+              "U016",
+              "U017",
+              "U018",
+              "U023",
+              "U024",
+              "U026",
+              "U027",
+              "U030",
+              "U035",
+              "U037",
+              "U040",
+              "U041",
+              "U042",
+              "U045",
+              "U046",
+              "U047",
+              "U051",
+              "U053",
+              "U057",
+              "U060",
+              "U062",
+              "U064",
+              "U070",
+              "U072",
+              "U075",
+              "U076",
+              "U078",
+              "U079",
+              "U080",
+              "U081",
+              "U083",
+              "U087",
+              "U089",
+              "U094",
+              "U097",
+              "U107",
+              "U114",
+              "U123",
+              "U125",
+              "U128",
+              "U130",
+              "U131",
+              "U134"
+            ]
+          },
+          "distinct_visible_clusters": 78
+        },
+        "E2-P1 minus E2-P0": {
+          "n": 134,
+          "new_wins": 83,
+          "reference_wins": 60,
+          "pp": 17.16417910447761,
+          "paired_game_95_pp": [
+            7.462686567164178,
+            26.865671641791046
+          ],
+          "paired_cluster_95_pp": [
+            6.818181818181818,
+            27.73722627737226
+          ],
+          "exact_mcnemar_two_sided": 0.0008240823595997426,
+          "counts": {
+            "gain": 34,
+            "loss": 11,
+            "both_fail": 40,
+            "both_win": 49
+          },
+          "task_ids": {
+            "gain": [
+              "U004",
+              "U005",
+              "U006",
+              "U017",
+              "U020",
+              "U021",
+              "U022",
+              "U026",
+              "U027",
+              "U032",
+              "U037",
+              "U041",
+              "U042",
+              "U044",
+              "U046",
+              "U048",
+              "U050",
+              "U056",
+              "U062",
+              "U067",
+              "U070",
+              "U079",
+              "U080",
+              "U083",
+              "U084",
+              "U088",
+              "U092",
+              "U097",
+              "U098",
+              "U099",
+              "U104",
+              "U114",
+              "U117",
+              "U130"
+            ],
+            "loss": [
+              "U025",
+              "U039",
+              "U049",
+              "U087",
+              "U108",
+              "U119",
+              "U123",
+              "U125",
+              "U132",
+              "U133",
+              "U134"
+            ],
+            "both_fail": [
+              "U001",
+              "U007",
+              "U010",
+              "U012",
+              "U015",
+              "U029",
+              "U031",
+              "U033",
+              "U034",
+              "U036",
+              "U038",
+              "U043",
+              "U052",
+              "U055",
+              "U058",
+              "U059",
+              "U061",
+              "U066",
+              "U068",
+              "U069",
+              "U073",
+              "U074",
+              "U077",
+              "U082",
+              "U090",
+              "U091",
+              "U096",
+              "U100",
+              "U102",
+              "U103",
+              "U109",
+              "U110",
+              "U111",
+              "U113",
+              "U115",
+              "U120",
+              "U121",
+              "U122",
+              "U126",
+              "U127"
+            ],
+            "both_win": [
+              "U002",
+              "U003",
+              "U008",
+              "U009",
+              "U011",
+              "U013",
+              "U014",
+              "U016",
+              "U018",
+              "U019",
+              "U023",
+              "U024",
+              "U028",
+              "U030",
+              "U035",
+              "U040",
+              "U045",
+              "U047",
+              "U051",
+              "U053",
+              "U054",
+              "U057",
+              "U060",
+              "U063",
+              "U064",
+              "U065",
+              "U071",
+              "U072",
+              "U075",
+              "U076",
+              "U078",
+              "U081",
+              "U085",
+              "U086",
+              "U089",
+              "U093",
+              "U094",
+              "U095",
+              "U101",
+              "U105",
+              "U106",
+              "U107",
+              "U112",
+              "U116",
+              "U118",
+              "U124",
+              "U128",
+              "U129",
+              "U131"
+            ]
+          },
+          "distinct_visible_clusters": 78
+        },
+        "E3-P1 minus E0": {
+          "n": 134,
+          "new_wins": 61,
+          "reference_wins": 78,
+          "pp": -12.686567164179104,
+          "paired_game_95_pp": [
+            -22.388059701492537,
+            -2.9850746268656714
+          ],
+          "paired_cluster_95_pp": [
+            -24.603174603174605,
+            -0.7407407407407407
+          ],
+          "exact_mcnemar_two_sided": 0.021294114141387155,
+          "counts": {
+            "gain": 16,
+            "loss": 33,
+            "both_fail": 40,
+            "both_win": 45
+          },
+          "task_ids": {
+            "gain": [
+              "U001",
+              "U002",
+              "U023",
+              "U026",
+              "U037",
+              "U042",
+              "U046",
+              "U070",
+              "U072",
+              "U079",
+              "U081",
+              "U083",
+              "U094",
+              "U095",
+              "U097",
+              "U130"
+            ],
+            "loss": [
+              "U005",
+              "U007",
+              "U009",
+              "U019",
+              "U020",
+              "U021",
+              "U022",
+              "U025",
+              "U028",
+              "U031",
+              "U032",
+              "U038",
+              "U049",
+              "U065",
+              "U067",
+              "U077",
+              "U086",
+              "U091",
+              "U093",
+              "U098",
+              "U099",
+              "U101",
+              "U104",
+              "U106",
+              "U108",
+              "U110",
+              "U116",
+              "U119",
+              "U120",
+              "U122",
+              "U124",
+              "U129",
+              "U132"
+            ],
+            "both_fail": [
+              "U010",
+              "U012",
+              "U015",
+              "U029",
+              "U033",
+              "U034",
+              "U036",
+              "U039",
+              "U043",
+              "U044",
+              "U048",
+              "U054",
+              "U055",
+              "U056",
+              "U058",
+              "U059",
+              "U061",
+              "U063",
+              "U066",
+              "U068",
+              "U069",
+              "U071",
+              "U073",
+              "U074",
+              "U082",
+              "U084",
+              "U092",
+              "U096",
+              "U102",
+              "U103",
+              "U105",
+              "U109",
+              "U111",
+              "U113",
+              "U115",
+              "U117",
+              "U118",
+              "U121",
+              "U127",
+              "U133"
+            ],
+            "both_win": [
+              "U003",
+              "U004",
+              "U006",
+              "U008",
+              "U011",
+              "U013",
+              "U014",
+              "U016",
+              "U017",
+              "U018",
+              "U024",
+              "U027",
+              "U030",
+              "U035",
+              "U040",
+              "U041",
+              "U045",
+              "U047",
+              "U050",
+              "U051",
+              "U052",
+              "U053",
+              "U057",
+              "U060",
+              "U062",
+              "U064",
+              "U075",
+              "U076",
+              "U078",
+              "U080",
+              "U085",
+              "U087",
+              "U088",
+              "U089",
+              "U090",
+              "U100",
+              "U107",
+              "U112",
+              "U114",
+              "U123",
+              "U125",
+              "U126",
+              "U128",
+              "U131",
+              "U134"
+            ]
+          },
+          "distinct_visible_clusters": 78
+        },
+        "E2-P1 minus E0": {
+          "n": 134,
+          "new_wins": 83,
+          "reference_wins": 78,
+          "pp": 3.731343283582089,
+          "paired_game_95_pp": [
+            -6.7164179104477615,
+            14.17910447761194
+          ],
+          "paired_cluster_95_pp": [
+            -7.8125,
+            15.107913669064748
+          ],
+          "exact_mcnemar_two_sided": 0.5600646295802107,
+          "counts": {
+            "gain": 26,
+            "loss": 21,
+            "both_fail": 30,
+            "both_win": 57
+          },
+          "task_ids": {
+            "gain": [
+              "U002",
+              "U023",
+              "U026",
+              "U037",
+              "U042",
+              "U044",
+              "U046",
+              "U048",
+              "U054",
+              "U056",
+              "U063",
+              "U070",
+              "U071",
+              "U072",
+              "U079",
+              "U081",
+              "U083",
+              "U084",
+              "U092",
+              "U094",
+              "U095",
+              "U097",
+              "U105",
+              "U117",
+              "U118",
+              "U130"
+            ],
+            "loss": [
+              "U007",
+              "U025",
+              "U031",
+              "U038",
+              "U049",
+              "U052",
+              "U077",
+              "U087",
+              "U090",
+              "U091",
+              "U100",
+              "U108",
+              "U110",
+              "U119",
+              "U120",
+              "U122",
+              "U123",
+              "U125",
+              "U126",
+              "U132",
+              "U134"
+            ],
+            "both_fail": [
+              "U001",
+              "U010",
+              "U012",
+              "U015",
+              "U029",
+              "U033",
+              "U034",
+              "U036",
+              "U039",
+              "U043",
+              "U055",
+              "U058",
+              "U059",
+              "U061",
+              "U066",
+              "U068",
+              "U069",
+              "U073",
+              "U074",
+              "U082",
+              "U096",
+              "U102",
+              "U103",
+              "U109",
+              "U111",
+              "U113",
+              "U115",
+              "U121",
+              "U127",
+              "U133"
+            ],
+            "both_win": [
+              "U003",
+              "U004",
+              "U005",
+              "U006",
+              "U008",
+              "U009",
+              "U011",
+              "U013",
+              "U014",
+              "U016",
+              "U017",
+              "U018",
+              "U019",
+              "U020",
+              "U021",
+              "U022",
+              "U024",
+              "U027",
+              "U028",
+              "U030",
+              "U032",
+              "U035",
+              "U040",
+              "U041",
+              "U045",
+              "U047",
+              "U050",
+              "U051",
+              "U053",
+              "U057",
+              "U060",
+              "U062",
+              "U064",
+              "U065",
+              "U067",
+              "U075",
+              "U076",
+              "U078",
+              "U080",
+              "U085",
+              "U086",
+              "U088",
+              "U089",
+              "U093",
+              "U098",
+              "U099",
+              "U101",
+              "U104",
+              "U106",
+              "U107",
+              "U112",
+              "U114",
+              "U116",
+              "U124",
+              "U128",
+              "U129",
+              "U131"
+            ]
+          },
+          "distinct_visible_clusters": 78
+        },
+        "E2-P0 minus E0": {
+          "n": 134,
+          "new_wins": 60,
+          "reference_wins": 78,
+          "pp": -13.432835820895523,
+          "paired_game_95_pp": [
+            -23.134328358208954,
+            -3.731343283582089
+          ],
+          "paired_cluster_95_pp": [
+            -23.30827067669173,
+            -3.10077519379845
+          ],
+          "exact_mcnemar_two_sided": 0.009559878856634896,
+          "counts": {
+            "gain": 13,
+            "loss": 31,
+            "both_fail": 43,
+            "both_win": 47
+          },
+          "task_ids": {
+            "gain": [
+              "U002",
+              "U023",
+              "U039",
+              "U054",
+              "U063",
+              "U071",
+              "U072",
+              "U081",
+              "U094",
+              "U095",
+              "U105",
+              "U118",
+              "U133"
+            ],
+            "loss": [
+              "U004",
+              "U005",
+              "U006",
+              "U007",
+              "U017",
+              "U020",
+              "U021",
+              "U022",
+              "U027",
+              "U031",
+              "U032",
+              "U038",
+              "U041",
+              "U050",
+              "U052",
+              "U062",
+              "U067",
+              "U077",
+              "U080",
+              "U088",
+              "U090",
+              "U091",
+              "U098",
+              "U099",
+              "U100",
+              "U104",
+              "U110",
+              "U114",
+              "U120",
+              "U122",
+              "U126"
+            ],
+            "both_fail": [
+              "U001",
+              "U010",
+              "U012",
+              "U015",
+              "U026",
+              "U029",
+              "U033",
+              "U034",
+              "U036",
+              "U037",
+              "U042",
+              "U043",
+              "U044",
+              "U046",
+              "U048",
+              "U055",
+              "U056",
+              "U058",
+              "U059",
+              "U061",
+              "U066",
+              "U068",
+              "U069",
+              "U070",
+              "U073",
+              "U074",
+              "U079",
+              "U082",
+              "U083",
+              "U084",
+              "U092",
+              "U096",
+              "U097",
+              "U102",
+              "U103",
+              "U109",
+              "U111",
+              "U113",
+              "U115",
+              "U117",
+              "U121",
+              "U127",
+              "U130"
+            ],
+            "both_win": [
+              "U003",
+              "U008",
+              "U009",
+              "U011",
+              "U013",
+              "U014",
+              "U016",
+              "U018",
+              "U019",
+              "U024",
+              "U025",
+              "U028",
+              "U030",
+              "U035",
+              "U040",
+              "U045",
+              "U047",
+              "U049",
+              "U051",
+              "U053",
+              "U057",
+              "U060",
+              "U064",
+              "U065",
+              "U075",
+              "U076",
+              "U078",
+              "U085",
+              "U086",
+              "U087",
+              "U089",
+              "U093",
+              "U101",
+              "U106",
+              "U107",
+              "U108",
+              "U112",
+              "U116",
+              "U119",
+              "U123",
+              "U124",
+              "U125",
+              "U128",
+              "U129",
+              "U131",
+              "U132",
+              "U134"
+            ]
+          },
+          "distinct_visible_clusters": 78
+        },
+        "E3-P0 minus E0": {
+          "n": 134,
+          "new_wins": 61,
+          "reference_wins": 78,
+          "pp": -12.686567164179104,
+          "paired_game_95_pp": [
+            -23.88059701492537,
+            -1.4925373134328357
+          ],
+          "paired_cluster_95_pp": [
+            -25.53191489361702,
+            0.0
+          ],
+          "exact_mcnemar_two_sided": 0.03961701489849968,
+          "counts": {
+            "gain": 22,
+            "loss": 39,
+            "both_fail": 34,
+            "both_win": 39
+          },
+          "task_ids": {
+            "gain": [
+              "U002",
+              "U023",
+              "U026",
+              "U033",
+              "U036",
+              "U037",
+              "U039",
+              "U042",
+              "U046",
+              "U056",
+              "U058",
+              "U063",
+              "U070",
+              "U071",
+              "U072",
+              "U079",
+              "U081",
+              "U083",
+              "U094",
+              "U097",
+              "U118",
+              "U130"
+            ],
+            "loss": [
+              "U005",
+              "U006",
+              "U007",
+              "U009",
+              "U019",
+              "U020",
+              "U021",
+              "U025",
+              "U028",
+              "U031",
+              "U032",
+              "U038",
+              "U049",
+              "U050",
+              "U052",
+              "U065",
+              "U067",
+              "U077",
+              "U085",
+              "U086",
+              "U088",
+              "U090",
+              "U091",
+              "U093",
+              "U098",
+              "U099",
+              "U100",
+              "U101",
+              "U106",
+              "U108",
+              "U110",
+              "U112",
+              "U116",
+              "U120",
+              "U122",
+              "U124",
+              "U126",
+              "U129",
+              "U132"
+            ],
+            "both_fail": [
+              "U001",
+              "U010",
+              "U012",
+              "U015",
+              "U029",
+              "U034",
+              "U043",
+              "U044",
+              "U048",
+              "U054",
+              "U055",
+              "U059",
+              "U061",
+              "U066",
+              "U068",
+              "U069",
+              "U073",
+              "U074",
+              "U082",
+              "U084",
+              "U092",
+              "U095",
+              "U096",
+              "U102",
+              "U103",
+              "U105",
+              "U109",
+              "U111",
+              "U113",
+              "U115",
+              "U117",
+              "U121",
+              "U127",
+              "U133"
+            ],
+            "both_win": [
+              "U003",
+              "U004",
+              "U008",
+              "U011",
+              "U013",
+              "U014",
+              "U016",
+              "U017",
+              "U018",
+              "U022",
+              "U024",
+              "U027",
+              "U030",
+              "U035",
+              "U040",
+              "U041",
+              "U045",
+              "U047",
+              "U051",
+              "U053",
+              "U057",
+              "U060",
+              "U062",
+              "U064",
+              "U075",
+              "U076",
+              "U078",
+              "U080",
+              "U087",
+              "U089",
+              "U104",
+              "U107",
+              "U114",
+              "U119",
+              "U123",
+              "U125",
+              "U128",
+              "U131",
+              "U134"
+            ]
+          },
+          "distinct_visible_clusters": 78
+        }
+      },
+      "negative_transfer_relative_to_E0": {
+        "E2": {
+          "p0": 31,
+          "p1": 21,
+          "recovered": [
+            "U004",
+            "U005",
+            "U006",
+            "U017",
+            "U020",
+            "U021",
+            "U022",
+            "U027",
+            "U032",
+            "U041",
+            "U050",
+            "U062",
+            "U067",
+            "U080",
+            "U088",
+            "U098",
+            "U099",
+            "U104",
+            "U114"
+          ],
+          "introduced": [
+            "U025",
+            "U049",
+            "U087",
+            "U108",
+            "U119",
+            "U123",
+            "U125",
+            "U132",
+            "U134"
+          ],
+          "persistent": [
+            "U007",
+            "U031",
+            "U038",
+            "U052",
+            "U077",
+            "U090",
+            "U091",
+            "U100",
+            "U110",
+            "U120",
+            "U122",
+            "U126"
+          ]
+        },
+        "E3": {
+          "p0": 39,
+          "p1": 33,
+          "recovered": [
+            "U006",
+            "U050",
+            "U052",
+            "U085",
+            "U088",
+            "U090",
+            "U100",
+            "U112",
+            "U126"
+          ],
+          "introduced": [
+            "U022",
+            "U104",
+            "U119"
+          ],
+          "persistent": [
+            "U005",
+            "U007",
+            "U009",
+            "U019",
+            "U020",
+            "U021",
+            "U025",
+            "U028",
+            "U031",
+            "U032",
+            "U038",
+            "U049",
+            "U065",
+            "U067",
+            "U077",
+            "U086",
+            "U091",
+            "U093",
+            "U098",
+            "U099",
+            "U101",
+            "U106",
+            "U108",
+            "U110",
+            "U116",
+            "U120",
+            "U122",
+            "U124",
+            "U129",
+            "U132"
+          ]
+        }
+      },
+      "initial_prompt_token_change": {
+        "E2": {
+          "minimum": 548,
+          "maximum": 548,
+          "mean": 548.0,
+          "number_of_game_pairs": 134,
+          "difference_counts": {
+            "548": 134
+          }
+        },
+        "E3": {
+          "minimum": 548,
+          "maximum": 548,
+          "mean": 548.0,
+          "number_of_game_pairs": 134,
+          "difference_counts": {
+            "548": 134
+          }
+        }
+      }
+    },
+    "independent": {
+      "games": 128,
+      "visible_clusters": 127,
+      "largest_cluster": 2,
+      "groups": {
+        "E0": {
+          "scheduled": 128,
+          "executed": 128,
+          "successes": 73,
+          "success_rate": 0.5703125,
+          "failures": 55,
+          "all": {
+            "n": 128,
+            "env_steps": {
+              "total": 1455,
+              "mean": 11.3671875
+            },
+            "calls": {
+              "total": 2661,
+              "mean": 20.7890625
+            },
+            "input_tokens": {
+              "total": 5205161,
+              "mean": 40665.3203125
+            },
+            "output_tokens": {
+              "total": 53639,
+              "mean": 419.0546875
+            },
+            "seconds": {
+              "total": 1474.068056500022,
+              "mean": 11.516156691406422
+            }
+          },
+          "success_only": {
+            "n": 73,
+            "env_steps": {
+              "total": 705,
+              "mean": 9.657534246575343
+            },
+            "calls": {
+              "total": 1239,
+              "mean": 16.972602739726028
+            },
+            "input_tokens": {
+              "total": 2391153,
+              "mean": 32755.520547945205
+            },
+            "output_tokens": {
+              "total": 24397,
+              "mean": 334.2054794520548
+            },
+            "seconds": {
+              "total": 700.5180937000114,
+              "mean": 9.59613826986317
+            }
+          },
+          "endings": {
+            "max_steps": 23,
+            "repeated_action": 32,
+            "environment_won": 73
+          },
+          "two_bare_look_stops": [],
+          "native_capacity_events": [],
+          "unfinished_infrastructure_cases": 0
+        },
+        "E2-P0": {
+          "scheduled": 128,
+          "executed": 128,
+          "successes": 74,
+          "success_rate": 0.578125,
+          "failures": 54,
+          "all": {
+            "n": 128,
+            "env_steps": {
+              "total": 1364,
+              "mean": 10.65625
+            },
+            "calls": {
+              "total": 2551,
+              "mean": 19.9296875
+            },
+            "input_tokens": {
+              "total": 5653874,
+              "mean": 44170.890625
+            },
+            "output_tokens": {
+              "total": 64846,
+              "mean": 506.609375
+            },
+            "seconds": {
+              "total": 1771.9184064000583,
+              "mean": 13.843112550000455
+            }
+          },
+          "success_only": {
+            "n": 74,
+            "env_steps": {
+              "total": 685,
+              "mean": 9.256756756756756
+            },
+            "calls": {
+              "total": 1239,
+              "mean": 16.743243243243242
+            },
+            "input_tokens": {
+              "total": 2712343,
+              "mean": 36653.28378378379
+            },
+            "output_tokens": {
+              "total": 35510,
+              "mean": 479.86486486486484
+            },
+            "seconds": {
+              "total": 984.1025182000594,
+              "mean": 13.298682678379182
+            }
+          },
+          "endings": {
+            "max_steps": 19,
+            "repeated_action": 35,
+            "environment_won": 74
+          },
+          "two_bare_look_stops": [],
+          "native_capacity_events": [],
+          "unfinished_infrastructure_cases": 0
+        },
+        "E2-P1": {
+          "scheduled": 128,
+          "executed": 128,
+          "successes": 79,
+          "success_rate": 0.6171875,
+          "failures": 49,
+          "all": {
+            "n": 128,
+            "env_steps": {
+              "total": 1223,
+              "mean": 9.5546875
+            },
+            "calls": {
+              "total": 2287,
+              "mean": 17.8671875
+            },
+            "input_tokens": {
+              "total": 6133520,
+              "mean": 47918.125
+            },
+            "output_tokens": {
+              "total": 47363,
+              "mean": 370.0234375
+            },
+            "seconds": {
+              "total": 1394.9536824000534,
+              "mean": 10.898075643750417
+            }
+          },
+          "success_only": {
+            "n": 79,
+            "env_steps": {
+              "total": 668,
+              "mean": 8.455696202531646
+            },
+            "calls": {
+              "total": 1210,
+              "mean": 15.316455696202532
+            },
+            "input_tokens": {
+              "total": 3215343,
+              "mean": 40700.54430379747
+            },
+            "output_tokens": {
+              "total": 24884,
+              "mean": 314.9873417721519
+            },
+            "seconds": {
+              "total": 764.6204446000484,
+              "mean": 9.678739805063904
+            }
+          },
+          "endings": {
+            "environment_won": 79,
+            "repeated_action": 33,
+            "max_steps": 16
+          },
+          "two_bare_look_stops": [],
+          "native_capacity_events": [],
+          "unfinished_infrastructure_cases": 0
+        },
+        "E3-P0": {
+          "scheduled": 128,
+          "executed": 128,
+          "successes": 75,
+          "success_rate": 0.5859375,
+          "failures": 53,
+          "all": {
+            "n": 128,
+            "env_steps": {
+              "total": 1452,
+              "mean": 11.34375
+            },
+            "calls": {
+              "total": 2370,
+              "mean": 18.515625
+            },
+            "input_tokens": {
+              "total": 4943843,
+              "mean": 38623.7734375
+            },
+            "output_tokens": {
+              "total": 43153,
+              "mean": 337.1328125
+            },
+            "seconds": {
+              "total": 1252.8460952000896,
+              "mean": 9.7878601187507
+            }
+          },
+          "success_only": {
+            "n": 75,
+            "env_steps": {
+              "total": 680,
+              "mean": 9.066666666666666
+            },
+            "calls": {
+              "total": 1136,
+              "mean": 15.146666666666667
+            },
+            "input_tokens": {
+              "total": 2340227,
+              "mean": 31203.02666666667
+            },
+            "output_tokens": {
+              "total": 22240,
+              "mean": 296.53333333333336
+            },
+            "seconds": {
+              "total": 654.83820870005,
+              "mean": 8.731176116000666
+            }
+          },
+          "endings": {
+            "max_steps": 27,
+            "repeated_action": 26,
+            "environment_won": 75
+          },
+          "two_bare_look_stops": [
+            "V015",
+            "V023",
+            "V034",
+            "V040",
+            "V057",
+            "V121"
+          ],
+          "native_capacity_events": [],
+          "unfinished_infrastructure_cases": 0
+        },
+        "E3-P1": {
+          "scheduled": 128,
+          "executed": 128,
+          "successes": 72,
+          "success_rate": 0.5625,
+          "failures": 56,
+          "all": {
+            "n": 128,
+            "env_steps": {
+              "total": 1157,
+              "mean": 9.0390625
+            },
+            "calls": {
+              "total": 1981,
+              "mean": 15.4765625
+            },
+            "input_tokens": {
+              "total": 5163429,
+              "mean": 40339.2890625
+            },
+            "output_tokens": {
+              "total": 77279,
+              "mean": 603.7421875
+            },
+            "seconds": {
+              "total": 2484.628982821043,
+              "mean": 19.411163928289398
+            }
+          },
+          "success_only": {
+            "n": 72,
+            "env_steps": {
+              "total": 608,
+              "mean": 8.444444444444445
+            },
+            "calls": {
+              "total": 1042,
+              "mean": 14.472222222222221
+            },
+            "input_tokens": {
+              "total": 2715633,
+              "mean": 37717.125
+            },
+            "output_tokens": {
+              "total": 20972,
+              "mean": 291.27777777777777
+            },
+            "seconds": {
+              "total": 665.9535313999513,
+              "mean": 9.249354602777101
+            }
+          },
+          "endings": {
+            "max_steps": 14,
+            "repeated_action": 41,
+            "environment_won": 72,
+            "native_context_exhausted": 1
+          },
+          "two_bare_look_stops": [
+            "V011",
+            "V015",
+            "V023",
+            "V034",
+            "V038",
+            "V039",
+            "V057",
+            "V067",
+            "V118",
+            "V121",
+            "V131"
+          ],
+          "native_capacity_events": [
+            {
+              "task_id": "V059",
+              "env_steps": 5,
+              "request_sha256": "fbdb73c4161e4d6d851fd779839d9f78ae50a2346b23cf35eff3da117a710ed6",
+              "serialized_input_tokens": 2919,
+              "response_usage": {
+                "completion_tokens": 38041,
+                "prompt_tokens": 2919,
+                "prompt_tokens_details": {
+                  "cached_tokens": 2883
+                },
+                "total_tokens": 40960
+              }
+            }
+          ],
+          "unfinished_infrastructure_cases": 0
+        }
+      },
+      "contrasts": {
+        "E3-P1 minus E3-P0": {
+          "n": 128,
+          "new_wins": 72,
+          "reference_wins": 75,
+          "pp": -2.34375,
+          "paired_game_95_pp": [
+            -10.9375,
+            6.25
+          ],
+          "paired_cluster_95_pp": [
+            -11.023622047244094,
+            6.2015503875969
+          ],
+          "exact_mcnemar_two_sided": 0.720100131817162,
+          "counts": {
+            "gain": 14,
+            "loss": 17,
+            "both_fail": 39,
+            "both_win": 58
+          },
+          "task_ids": {
+            "gain": [
+              "V026",
+              "V030",
+              "V040",
+              "V044",
+              "V047",
+              "V049",
+              "V050",
+              "V052",
+              "V066",
+              "V096",
+              "V099",
+              "V106",
+              "V115",
+              "V125"
+            ],
+            "loss": [
+              "V014",
+              "V018",
+              "V039",
+              "V046",
+              "V048",
+              "V051",
+              "V067",
+              "V069",
+              "V081",
+              "V088",
+              "V098",
+              "V102",
+              "V107",
+              "V111",
+              "V112",
+              "V116",
+              "V140"
+            ],
+            "both_fail": [
+              "V001",
+              "V002",
+              "V004",
+              "V006",
+              "V011",
+              "V012",
+              "V015",
+              "V017",
+              "V021",
+              "V022",
+              "V023",
+              "V024",
+              "V032",
+              "V034",
+              "V038",
+              "V053",
+              "V054",
+              "V056",
+              "V057",
+              "V059",
+              "V070",
+              "V082",
+              "V091",
+              "V095",
+              "V101",
+              "V108",
+              "V118",
+              "V119",
+              "V120",
+              "V121",
+              "V123",
+              "V124",
+              "V126",
+              "V127",
+              "V128",
+              "V131",
+              "V132",
+              "V134",
+              "V139"
+            ],
+            "both_win": [
+              "V003",
+              "V007",
+              "V009",
+              "V010",
+              "V013",
+              "V019",
+              "V020",
+              "V025",
+              "V027",
+              "V028",
+              "V029",
+              "V031",
+              "V033",
+              "V035",
+              "V041",
+              "V042",
+              "V043",
+              "V055",
+              "V058",
+              "V060",
+              "V061",
+              "V062",
+              "V063",
+              "V064",
+              "V065",
+              "V068",
+              "V071",
+              "V072",
+              "V073",
+              "V074",
+              "V075",
+              "V078",
+              "V080",
+              "V083",
+              "V084",
+              "V085",
+              "V086",
+              "V087",
+              "V090",
+              "V092",
+              "V093",
+              "V094",
+              "V097",
+              "V100",
+              "V103",
+              "V104",
+              "V105",
+              "V109",
+              "V110",
+              "V114",
+              "V117",
+              "V129",
+              "V130",
+              "V133",
+              "V135",
+              "V136",
+              "V137",
+              "V138"
+            ]
+          },
+          "distinct_visible_clusters": 127
+        },
+        "E2-P1 minus E2-P0": {
+          "n": 128,
+          "new_wins": 79,
+          "reference_wins": 74,
+          "pp": 3.90625,
+          "paired_game_95_pp": [
+            -3.90625,
+            11.71875
+          ],
+          "paired_cluster_95_pp": [
+            -3.90625,
+            11.71875
+          ],
+          "exact_mcnemar_two_sided": 0.44206833839416504,
+          "counts": {
+            "gain": 16,
+            "loss": 11,
+            "both_fail": 38,
+            "both_win": 63
+          },
+          "task_ids": {
+            "gain": [
+              "V001",
+              "V012",
+              "V019",
+              "V052",
+              "V059",
+              "V060",
+              "V091",
+              "V096",
+              "V099",
+              "V101",
+              "V106",
+              "V112",
+              "V115",
+              "V131",
+              "V136",
+              "V139"
+            ],
+            "loss": [
+              "V004",
+              "V038",
+              "V039",
+              "V073",
+              "V074",
+              "V081",
+              "V086",
+              "V107",
+              "V121",
+              "V133",
+              "V134"
+            ],
+            "both_fail": [
+              "V002",
+              "V014",
+              "V015",
+              "V017",
+              "V018",
+              "V021",
+              "V022",
+              "V024",
+              "V026",
+              "V028",
+              "V030",
+              "V031",
+              "V032",
+              "V047",
+              "V048",
+              "V049",
+              "V054",
+              "V056",
+              "V057",
+              "V061",
+              "V066",
+              "V070",
+              "V071",
+              "V082",
+              "V095",
+              "V102",
+              "V108",
+              "V117",
+              "V119",
+              "V120",
+              "V123",
+              "V124",
+              "V125",
+              "V126",
+              "V127",
+              "V128",
+              "V132",
+              "V140"
+            ],
+            "both_win": [
+              "V003",
+              "V006",
+              "V007",
+              "V009",
+              "V010",
+              "V011",
+              "V013",
+              "V020",
+              "V023",
+              "V025",
+              "V027",
+              "V029",
+              "V033",
+              "V034",
+              "V035",
+              "V040",
+              "V041",
+              "V042",
+              "V043",
+              "V044",
+              "V046",
+              "V050",
+              "V051",
+              "V053",
+              "V055",
+              "V058",
+              "V062",
+              "V063",
+              "V064",
+              "V065",
+              "V067",
+              "V068",
+              "V069",
+              "V072",
+              "V075",
+              "V078",
+              "V080",
+              "V083",
+              "V084",
+              "V085",
+              "V087",
+              "V088",
+              "V090",
+              "V092",
+              "V093",
+              "V094",
+              "V097",
+              "V098",
+              "V100",
+              "V103",
+              "V104",
+              "V105",
+              "V109",
+              "V110",
+              "V111",
+              "V114",
+              "V116",
+              "V118",
+              "V129",
+              "V130",
+              "V135",
+              "V137",
+              "V138"
+            ]
+          },
+          "distinct_visible_clusters": 127
+        },
+        "E3-P1 minus E0": {
+          "n": 128,
+          "new_wins": 72,
+          "reference_wins": 73,
+          "pp": -0.78125,
+          "paired_game_95_pp": [
+            -10.9375,
+            9.375
+          ],
+          "paired_cluster_95_pp": [
+            -11.023622047244094,
+            9.448818897637794
+          ],
+          "exact_mcnemar_two_sided": 1.0,
+          "counts": {
+            "gain": 22,
+            "loss": 23,
+            "both_fail": 33,
+            "both_win": 50
+          },
+          "task_ids": {
+            "gain": [
+              "V003",
+              "V019",
+              "V025",
+              "V026",
+              "V028",
+              "V030",
+              "V031",
+              "V040",
+              "V041",
+              "V047",
+              "V049",
+              "V061",
+              "V066",
+              "V073",
+              "V099",
+              "V104",
+              "V117",
+              "V125",
+              "V129",
+              "V130",
+              "V133",
+              "V137"
+            ],
+            "loss": [
+              "V004",
+              "V006",
+              "V011",
+              "V012",
+              "V014",
+              "V018",
+              "V023",
+              "V034",
+              "V038",
+              "V039",
+              "V051",
+              "V053",
+              "V059",
+              "V067",
+              "V070",
+              "V088",
+              "V098",
+              "V107",
+              "V111",
+              "V116",
+              "V121",
+              "V131",
+              "V134"
+            ],
+            "both_fail": [
+              "V001",
+              "V002",
+              "V015",
+              "V017",
+              "V021",
+              "V022",
+              "V024",
+              "V032",
+              "V046",
+              "V048",
+              "V054",
+              "V056",
+              "V057",
+              "V069",
+              "V081",
+              "V082",
+              "V091",
+              "V095",
+              "V101",
+              "V102",
+              "V108",
+              "V112",
+              "V118",
+              "V119",
+              "V120",
+              "V123",
+              "V124",
+              "V126",
+              "V127",
+              "V128",
+              "V132",
+              "V139",
+              "V140"
+            ],
+            "both_win": [
+              "V007",
+              "V009",
+              "V010",
+              "V013",
+              "V020",
+              "V027",
+              "V029",
+              "V033",
+              "V035",
+              "V042",
+              "V043",
+              "V044",
+              "V050",
+              "V052",
+              "V055",
+              "V058",
+              "V060",
+              "V062",
+              "V063",
+              "V064",
+              "V065",
+              "V068",
+              "V071",
+              "V072",
+              "V074",
+              "V075",
+              "V078",
+              "V080",
+              "V083",
+              "V084",
+              "V085",
+              "V086",
+              "V087",
+              "V090",
+              "V092",
+              "V093",
+              "V094",
+              "V096",
+              "V097",
+              "V100",
+              "V103",
+              "V105",
+              "V106",
+              "V109",
+              "V110",
+              "V114",
+              "V115",
+              "V135",
+              "V136",
+              "V138"
+            ]
+          },
+          "distinct_visible_clusters": 127
+        },
+        "E2-P1 minus E0": {
+          "n": 128,
+          "new_wins": 79,
+          "reference_wins": 73,
+          "pp": 4.6875,
+          "paired_game_95_pp": [
+            -3.90625,
+            13.28125
+          ],
+          "paired_cluster_95_pp": [
+            -3.875968992248062,
+            13.385826771653543
+          ],
+          "exact_mcnemar_two_sided": 0.361594608053565,
+          "counts": {
+            "gain": 18,
+            "loss": 12,
+            "both_fail": 37,
+            "both_win": 61
+          },
+          "task_ids": {
+            "gain": [
+              "V001",
+              "V003",
+              "V019",
+              "V025",
+              "V040",
+              "V041",
+              "V046",
+              "V069",
+              "V091",
+              "V099",
+              "V101",
+              "V104",
+              "V112",
+              "V118",
+              "V129",
+              "V130",
+              "V137",
+              "V139"
+            ],
+            "loss": [
+              "V004",
+              "V014",
+              "V018",
+              "V038",
+              "V039",
+              "V070",
+              "V071",
+              "V074",
+              "V086",
+              "V107",
+              "V121",
+              "V134"
+            ],
+            "both_fail": [
+              "V002",
+              "V015",
+              "V017",
+              "V021",
+              "V022",
+              "V024",
+              "V026",
+              "V028",
+              "V030",
+              "V031",
+              "V032",
+              "V047",
+              "V048",
+              "V049",
+              "V054",
+              "V056",
+              "V057",
+              "V061",
+              "V066",
+              "V073",
+              "V081",
+              "V082",
+              "V095",
+              "V102",
+              "V108",
+              "V117",
+              "V119",
+              "V120",
+              "V123",
+              "V124",
+              "V125",
+              "V126",
+              "V127",
+              "V128",
+              "V132",
+              "V133",
+              "V140"
+            ],
+            "both_win": [
+              "V006",
+              "V007",
+              "V009",
+              "V010",
+              "V011",
+              "V012",
+              "V013",
+              "V020",
+              "V023",
+              "V027",
+              "V029",
+              "V033",
+              "V034",
+              "V035",
+              "V042",
+              "V043",
+              "V044",
+              "V050",
+              "V051",
+              "V052",
+              "V053",
+              "V055",
+              "V058",
+              "V059",
+              "V060",
+              "V062",
+              "V063",
+              "V064",
+              "V065",
+              "V067",
+              "V068",
+              "V072",
+              "V075",
+              "V078",
+              "V080",
+              "V083",
+              "V084",
+              "V085",
+              "V087",
+              "V088",
+              "V090",
+              "V092",
+              "V093",
+              "V094",
+              "V096",
+              "V097",
+              "V098",
+              "V100",
+              "V103",
+              "V105",
+              "V106",
+              "V109",
+              "V110",
+              "V111",
+              "V114",
+              "V115",
+              "V116",
+              "V131",
+              "V135",
+              "V136",
+              "V138"
+            ]
+          },
+          "distinct_visible_clusters": 127
+        },
+        "E2-P0 minus E0": {
+          "n": 128,
+          "new_wins": 74,
+          "reference_wins": 73,
+          "pp": 0.78125,
+          "paired_game_95_pp": [
+            -7.03125,
+            8.59375
+          ],
+          "paired_cluster_95_pp": [
+            -7.086614173228346,
+            8.661417322834646
+          ],
+          "exact_mcnemar_two_sided": 1.0,
+          "counts": {
+            "gain": 14,
+            "loss": 13,
+            "both_fail": 41,
+            "both_win": 60
+          },
+          "task_ids": {
+            "gain": [
+              "V003",
+              "V025",
+              "V040",
+              "V041",
+              "V046",
+              "V069",
+              "V073",
+              "V081",
+              "V104",
+              "V118",
+              "V129",
+              "V130",
+              "V133",
+              "V137"
+            ],
+            "loss": [
+              "V012",
+              "V014",
+              "V018",
+              "V052",
+              "V059",
+              "V060",
+              "V070",
+              "V071",
+              "V096",
+              "V106",
+              "V115",
+              "V131",
+              "V136"
+            ],
+            "both_fail": [
+              "V001",
+              "V002",
+              "V015",
+              "V017",
+              "V019",
+              "V021",
+              "V022",
+              "V024",
+              "V026",
+              "V028",
+              "V030",
+              "V031",
+              "V032",
+              "V047",
+              "V048",
+              "V049",
+              "V054",
+              "V056",
+              "V057",
+              "V061",
+              "V066",
+              "V082",
+              "V091",
+              "V095",
+              "V099",
+              "V101",
+              "V102",
+              "V108",
+              "V112",
+              "V117",
+              "V119",
+              "V120",
+              "V123",
+              "V124",
+              "V125",
+              "V126",
+              "V127",
+              "V128",
+              "V132",
+              "V139",
+              "V140"
+            ],
+            "both_win": [
+              "V004",
+              "V006",
+              "V007",
+              "V009",
+              "V010",
+              "V011",
+              "V013",
+              "V020",
+              "V023",
+              "V027",
+              "V029",
+              "V033",
+              "V034",
+              "V035",
+              "V038",
+              "V039",
+              "V042",
+              "V043",
+              "V044",
+              "V050",
+              "V051",
+              "V053",
+              "V055",
+              "V058",
+              "V062",
+              "V063",
+              "V064",
+              "V065",
+              "V067",
+              "V068",
+              "V072",
+              "V074",
+              "V075",
+              "V078",
+              "V080",
+              "V083",
+              "V084",
+              "V085",
+              "V086",
+              "V087",
+              "V088",
+              "V090",
+              "V092",
+              "V093",
+              "V094",
+              "V097",
+              "V098",
+              "V100",
+              "V103",
+              "V105",
+              "V107",
+              "V109",
+              "V110",
+              "V111",
+              "V114",
+              "V116",
+              "V121",
+              "V134",
+              "V135",
+              "V138"
+            ]
+          },
+          "distinct_visible_clusters": 127
+        },
+        "E3-P0 minus E0": {
+          "n": 128,
+          "new_wins": 75,
+          "reference_wins": 73,
+          "pp": 1.5625,
+          "paired_game_95_pp": [
+            -7.832031249999982,
+            10.9375
+          ],
+          "paired_cluster_95_pp": [
+            -7.874015748031496,
+            11.023622047244094
+          ],
+          "exact_mcnemar_two_sided": 0.8746293123804207,
+          "counts": {
+            "gain": 21,
+            "loss": 19,
+            "both_fail": 34,
+            "both_win": 54
+          },
+          "task_ids": {
+            "gain": [
+              "V003",
+              "V019",
+              "V025",
+              "V028",
+              "V031",
+              "V041",
+              "V046",
+              "V048",
+              "V061",
+              "V069",
+              "V073",
+              "V081",
+              "V102",
+              "V104",
+              "V112",
+              "V117",
+              "V129",
+              "V130",
+              "V133",
+              "V137",
+              "V140"
+            ],
+            "loss": [
+              "V004",
+              "V006",
+              "V011",
+              "V012",
+              "V023",
+              "V034",
+              "V038",
+              "V044",
+              "V050",
+              "V052",
+              "V053",
+              "V059",
+              "V070",
+              "V096",
+              "V106",
+              "V115",
+              "V121",
+              "V131",
+              "V134"
+            ],
+            "both_fail": [
+              "V001",
+              "V002",
+              "V015",
+              "V017",
+              "V021",
+              "V022",
+              "V024",
+              "V026",
+              "V030",
+              "V032",
+              "V040",
+              "V047",
+              "V049",
+              "V054",
+              "V056",
+              "V057",
+              "V066",
+              "V082",
+              "V091",
+              "V095",
+              "V099",
+              "V101",
+              "V108",
+              "V118",
+              "V119",
+              "V120",
+              "V123",
+              "V124",
+              "V125",
+              "V126",
+              "V127",
+              "V128",
+              "V132",
+              "V139"
+            ],
+            "both_win": [
+              "V007",
+              "V009",
+              "V010",
+              "V013",
+              "V014",
+              "V018",
+              "V020",
+              "V027",
+              "V029",
+              "V033",
+              "V035",
+              "V039",
+              "V042",
+              "V043",
+              "V051",
+              "V055",
+              "V058",
+              "V060",
+              "V062",
+              "V063",
+              "V064",
+              "V065",
+              "V067",
+              "V068",
+              "V071",
+              "V072",
+              "V074",
+              "V075",
+              "V078",
+              "V080",
+              "V083",
+              "V084",
+              "V085",
+              "V086",
+              "V087",
+              "V088",
+              "V090",
+              "V092",
+              "V093",
+              "V094",
+              "V097",
+              "V098",
+              "V100",
+              "V103",
+              "V105",
+              "V107",
+              "V109",
+              "V110",
+              "V111",
+              "V114",
+              "V116",
+              "V135",
+              "V136",
+              "V138"
+            ]
+          },
+          "distinct_visible_clusters": 127
+        }
+      },
+      "negative_transfer_relative_to_E0": {
+        "E2": {
+          "p0": 13,
+          "p1": 12,
+          "recovered": [
+            "V012",
+            "V052",
+            "V059",
+            "V060",
+            "V096",
+            "V106",
+            "V115",
+            "V131",
+            "V136"
+          ],
+          "introduced": [
+            "V004",
+            "V038",
+            "V039",
+            "V074",
+            "V086",
+            "V107",
+            "V121",
+            "V134"
+          ],
+          "persistent": [
+            "V014",
+            "V018",
+            "V070",
+            "V071"
+          ]
+        },
+        "E3": {
+          "p0": 19,
+          "p1": 23,
+          "recovered": [
+            "V044",
+            "V050",
+            "V052",
+            "V096",
+            "V106",
+            "V115"
+          ],
+          "introduced": [
+            "V014",
+            "V018",
+            "V039",
+            "V051",
+            "V067",
+            "V088",
+            "V098",
+            "V107",
+            "V111",
+            "V116"
+          ],
+          "persistent": [
+            "V004",
+            "V006",
+            "V011",
+            "V012",
+            "V023",
+            "V034",
+            "V038",
+            "V053",
+            "V059",
+            "V070",
+            "V121",
+            "V131",
+            "V134"
+          ]
+        }
+      },
+      "initial_prompt_token_change": {
+        "E2": {
+          "minimum": 548,
+          "maximum": 548,
+          "mean": 548.0,
+          "number_of_game_pairs": 128,
+          "difference_counts": {
+            "548": 128
+          }
+        },
+        "E3": {
+          "minimum": 548,
+          "maximum": 548,
+          "mean": 548.0,
+          "number_of_game_pairs": 128,
+          "difference_counts": {
+            "548": 128
+          }
+        }
+      }
+    }
+  },
+  "original_filter": {
+    "rerun": 16,
+    "reused": 118,
+    "p1_minus_p0": {
+      "n": 134,
+      "new_wins": 67,
+      "reference_wins": 66,
+      "pp": 0.7462686567164178,
+      "paired_game_95_pp": [
+        -5.970149253731343,
+        7.462686567164178
+      ],
+      "paired_cluster_95_pp": [
+        -6.25,
+        7.6923076923076925
+      ],
+      "exact_mcnemar_two_sided": 1.0,
+      "counts": {
+        "gain": 10,
+        "loss": 9,
+        "both_fail": 58,
+        "both_win": 57
+      },
+      "task_ids": {
+        "gain": [
+          "U001",
+          "U006",
+          "U025",
+          "U050",
+          "U052",
+          "U085",
+          "U088",
+          "U090",
+          "U112",
+          "U126"
+        ],
+        "loss": [
+          "U022",
+          "U033",
+          "U036",
+          "U056",
+          "U058",
+          "U071",
+          "U104",
+          "U118",
+          "U119"
+        ],
+        "both_fail": [
+          "U005",
+          "U007",
+          "U009",
+          "U012",
+          "U015",
+          "U019",
+          "U020",
+          "U021",
+          "U029",
+          "U031",
+          "U032",
+          "U034",
+          "U038",
+          "U039",
+          "U043",
+          "U044",
+          "U048",
+          "U049",
+          "U054",
+          "U055",
+          "U059",
+          "U061",
+          "U065",
+          "U066",
+          "U067",
+          "U068",
+          "U069",
+          "U073",
+          "U074",
+          "U077",
+          "U082",
+          "U084",
+          "U086",
+          "U091",
+          "U092",
+          "U093",
+          "U095",
+          "U096",
+          "U098",
+          "U099",
+          "U102",
+          "U103",
+          "U105",
+          "U108",
+          "U109",
+          "U110",
+          "U111",
+          "U113",
+          "U115",
+          "U116",
+          "U117",
+          "U120",
+          "U121",
+          "U122",
+          "U127",
+          "U129",
+          "U132",
+          "U133"
+        ],
+        "both_win": [
+          "U002",
+          "U003",
+          "U004",
+          "U008",
+          "U010",
+          "U011",
+          "U013",
+          "U014",
+          "U016",
+          "U017",
+          "U018",
+          "U023",
+          "U024",
+          "U026",
+          "U027",
+          "U028",
+          "U030",
+          "U035",
+          "U037",
+          "U040",
+          "U041",
+          "U042",
+          "U045",
+          "U046",
+          "U047",
+          "U051",
+          "U053",
+          "U057",
+          "U060",
+          "U062",
+          "U063",
+          "U064",
+          "U070",
+          "U072",
+          "U075",
+          "U076",
+          "U078",
+          "U079",
+          "U080",
+          "U081",
+          "U083",
+          "U087",
+          "U089",
+          "U094",
+          "U097",
+          "U100",
+          "U101",
+          "U106",
+          "U107",
+          "U114",
+          "U123",
+          "U124",
+          "U125",
+          "U128",
+          "U130",
+          "U131",
+          "U134"
+        ]
+      },
+      "distinct_visible_clusters": 78
+    },
+    "filtered_p1_minus_unfiltered_p1": {
+      "n": 134,
+      "new_wins": 67,
+      "reference_wins": 61,
+      "pp": 4.477611940298507,
+      "paired_game_95_pp": [
+        0.7462686567164178,
+        8.955223880597014
+      ],
+      "paired_cluster_95_pp": [
+        0.0,
+        9.923664122137405
+      ],
+      "exact_mcnemar_two_sided": 0.0703125,
+      "counts": {
+        "gain": 7,
+        "loss": 1,
+        "both_fail": 66,
+        "both_win": 60
+      },
+      "task_ids": {
+        "gain": [
+          "U010",
+          "U025",
+          "U028",
+          "U063",
+          "U101",
+          "U106",
+          "U124"
+        ],
+        "loss": [
+          "U095"
+        ],
+        "both_fail": [
+          "U005",
+          "U007",
+          "U009",
+          "U012",
+          "U015",
+          "U019",
+          "U020",
+          "U021",
+          "U022",
+          "U029",
+          "U031",
+          "U032",
+          "U033",
+          "U034",
+          "U036",
+          "U038",
+          "U039",
+          "U043",
+          "U044",
+          "U048",
+          "U049",
+          "U054",
+          "U055",
+          "U056",
+          "U058",
+          "U059",
+          "U061",
+          "U065",
+          "U066",
+          "U067",
+          "U068",
+          "U069",
+          "U071",
+          "U073",
+          "U074",
+          "U077",
+          "U082",
+          "U084",
+          "U086",
+          "U091",
+          "U092",
+          "U093",
+          "U096",
+          "U098",
+          "U099",
+          "U102",
+          "U103",
+          "U104",
+          "U105",
+          "U108",
+          "U109",
+          "U110",
+          "U111",
+          "U113",
+          "U115",
+          "U116",
+          "U117",
+          "U118",
+          "U119",
+          "U120",
+          "U121",
+          "U122",
+          "U127",
+          "U129",
+          "U132",
+          "U133"
+        ],
+        "both_win": [
+          "U001",
+          "U002",
+          "U003",
+          "U004",
+          "U006",
+          "U008",
+          "U011",
+          "U013",
+          "U014",
+          "U016",
+          "U017",
+          "U018",
+          "U023",
+          "U024",
+          "U026",
+          "U027",
+          "U030",
+          "U035",
+          "U037",
+          "U040",
+          "U041",
+          "U042",
+          "U045",
+          "U046",
+          "U047",
+          "U050",
+          "U051",
+          "U052",
+          "U053",
+          "U057",
+          "U060",
+          "U062",
+          "U064",
+          "U070",
+          "U072",
+          "U075",
+          "U076",
+          "U078",
+          "U079",
+          "U080",
+          "U081",
+          "U083",
+          "U085",
+          "U087",
+          "U088",
+          "U089",
+          "U090",
+          "U094",
+          "U097",
+          "U100",
+          "U107",
+          "U112",
+          "U114",
+          "U123",
+          "U125",
+          "U126",
+          "U128",
+          "U130",
+          "U131",
+          "U134"
+        ]
+      },
+      "distinct_visible_clusters": 78
+    }
+  }
+}

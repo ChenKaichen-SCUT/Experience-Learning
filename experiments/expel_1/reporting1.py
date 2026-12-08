@@ -84,7 +84,7 @@ def question_answers(m, s, shadow):
     results += [
         "**5. 新任务上是否取得收益？** " + "".join(transfer),
         "**6. 负迁移是否减少？** " + "".join(negative),
-        "**7. 修复后还剩什么问题？** 下游仍共同接收完整规则表。正文适用条件、排序所继承的历史票数和示例是否可迁移，不能只靠写入次数判断。两批逐题对照是整体规则表的效应。下一项研究问题是 X0-02，即历史成功轨迹在新任务中的可迁移性。",
+        "**7. 修复后还剩什么问题？** 更新器仍可能依据正文匹配改动另一个编号，规则改写后还会继承已有票数。执行端同样会在含有相关规则时重复动作或耗尽真实窗口。当前对照识别整张规则表改变后的结果，单条经验的适用条件仍待验证。",
     ]
     return results
 
@@ -259,6 +259,7 @@ def failure_report(stats, shadow, old, metrics, cases, notes):
                 for r in shadow
             ],
         ),
+        *notes.get("shadow", []),
         "两条轨迹展示固定前状态时措辞变化与输出的关系。主实验同时改变了后续可见规则，不能据这两次诊断单独估计示例与既存标签各自的平均效应。",
         "## 语法进入了更新器，正文和实际目标仍可能分离",
         f"全部 20 次提炼中，官方解析后，P0 实际写入 {p0['all']['actual_operations']}/{p0['all']['parsed_operations']} 项，P1 为 {p1['all']['actual_operations']}/{p1['all']['parsed_operations']} 项。P1 L001 在空表仍输出 AGREE 1、REMOVE 2、EDIT 3，书写顺序与三条语法示例相符。三个操作都缺少目标，只有 ADD 真正写入。",
@@ -454,15 +455,17 @@ def reports():
         ) and notes["learning_sha256"] == filehash(OUT / "learning_metrics.json")
     main = [
         "# ExpeL-1 · 更新协议与任务迁移",
-        f"将操作语法写清后，同题比较中实际写入的操作从 {s['P0']['compare']['actual_operations']} 增至 {s['P1']['compare']['actual_operations']}。在先前已分析的 134 个游戏上，完整方法 P1 与 P0 为 {main_delta(diag['contrasts']['E3-P1 minus E3-P0'])}。在独立验证游戏上为 {main_delta(ind['contrasts']['E3-P1 minus E3-P0'])}。",
+        f"将操作语法写清后，同题比较中实际写入的操作从 {s['P0']['compare']['actual_operations']} 增至 {s['P1']['compare']['actual_operations']}。仅规则组在已知诊断集上从 {diag['groups']['E2-P0']['successes']}/{diag['games']} 提高到 {diag['groups']['E2-P1']['successes']}/{diag['games']}，在独立集上从 {ind['groups']['E2-P0']['successes']}/{ind['games']} 变为 {ind['groups']['E2-P1']['successes']}/{ind['games']}。两批游戏中，P1 相对 P0 的游戏级配对 95% 区间依次为 {interval(diag['contrasts']['E2-P1 minus E2-P0']['paired_game_95_pp'])} 和 {interval(ind['contrasts']['E2-P1 minus E2-P0']['paired_game_95_pp'])} 个百分点。",
+        f"换用冻结的检索示例后，完整方法的 P1 相对 P0 在已知诊断集上为 {main_delta(diag['contrasts']['E3-P1 minus E3-P0'])}，在独立集上为 {main_delta(ind['contrasts']['E3-P1 minus E3-P0'])}。",
         "## 对照与研究范围",
         "P1 改写提炼模板内的操作格式说明、四个语法示例与编号说明。规则正文均由真实轨迹驱动的冻结模型生成。P1 从空表依序完成 18 次同题比较和 2 次跨成功批次，保留官方解析、更新、计数和排序。使用同一 Qwen3-8B-Q4_K_M，greedy、seed 42、40,960 后端窗口，沿用 ReAct 及 20 步上限。"
         "[新旧提示词差异](prompt_diff.patch) · [完整学习轨迹](learning_trace_p1.jsonl) · [方法与通用性自检](../reproduction_notes.md)",
         f"原 134 个 valid_unseen 游戏已用于 ExpeL-0 的研究决策，本轮用作诊断。确认 140 个 valid_seen 候选后，在任何 P1 正式评估前固定 {ind['games']} 个独立游戏。旧研究暴露身份共 219 个（85 个早期游戏和 134 个 ExpeL-0 游戏）。独立集允许环境类型或房间分布在 ALFWorld 训练分布中出现，游戏实例和旧暴露分开。"
         "[冻结设计](../design.json) · [独立清单、排除和身份](independent_manifest.json) · [模型与执行冻结](execution_freeze.json)",
+        "诊断集新增 268 次正式尝试，独立集新增 640 次，合计 908 次。每题每组各执行一次。另有 16 次筛选设置变化后的游戏尝试和 2 次固定旧规则表的提炼诊断，分别计账。独立游戏的所有胜负都取自真实环境回执。",
         "## 经验更新经过了哪些环节",
         table(["指标", "P0", "P1"], learning_rows(s)),
-        f"以全部同题提议为分母，实际写入率从 {s['P0']['compare']['actual_operations']/s['P0']['compare']['proposed_lines']:.2%} 升至 {s['P1']['compare']['actual_operations']/s['P1']['compare']['proposed_lines']:.2%}。"
+        f"以全部同题提议为分母，实际写入率从 {s['P0']['compare']['actual_operations'] / s['P0']['compare']['proposed_lines']:.2%} 升至 {s['P1']['compare']['actual_operations'] / s['P1']['compare']['proposed_lines']:.2%}。"
         "提议以原始操作行计数，解析操作由上游正则返回，实际写入按官方更新器真实产生的加分、扣分、改写或新增事件计数。比较中发生变化的游戏按训练游戏去重。一个操作可以通过语法检查，然后因为空表、目标不存在、旧文本不匹配或重复而被更新器拒绝。"
         "[离线逐行重放](parser_replay.jsonl) · [逐操作应用、目标与计数](operation_audit.jsonl) · [最终规则及来源](learning_metrics.json)",
         "## 正式执行结果",
@@ -470,6 +473,10 @@ def reports():
     for co, label in CO.items():
         cell = m["cohorts"][co]
         n = cell["games"]
+        group_order = ("E0", "E1", "E2-P0", "E2-P1", "E3-P0", "E3-P1")
+        ordered_groups = [
+            (a, cell["groups"][a]) for a in group_order if a in cell["groups"]
+        ]
         main += [
             "### " + label,
             table(
@@ -496,7 +503,7 @@ def reports():
                         f"{g['all']['seconds']['total']:.1f}",
                         len(g["native_capacity_events"]),
                     ]
-                    for a, g in cell["groups"].items()
+                    for a, g in ordered_groups
                 ],
             ),
             table(
