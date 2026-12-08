@@ -119,6 +119,7 @@ def blind_features(record, kind):
         )
         return dict(
             process_coverage=record["label"],
+            coverage_parse_status=record["parse_status"],
             source_unshown_goals=counts["satisfied_unshown"] if valid else None,
             source_unknown_goals=counts["unknown"] if valid else None,
         )
@@ -127,6 +128,7 @@ def blind_features(record, kind):
     )
     return dict(
         compatibility=record["label"],
+        compatibility_parse_status=record["parse_status"],
         **{
             "conditions_" + s: statuses[s] if valid else None
             for s in ("supported", "contradicted", "unknown")

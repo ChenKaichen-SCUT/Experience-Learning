@@ -10,6 +10,12 @@ python -E experiments/expel_2/run.py verify
 
 核验入口只依赖 Python 标准库。执行回执与矩阵覆盖、盲评入参、请求复用、原始 token 用量和终止结果都可在离线检出中还原。
 
+对已推送的固定版本做一次从远端开始的独立核验，可在现有仓库运行下列命令。它建立新的稀疏克隆、检出该提交、运行同一标准库核验并记录 Git 工作区状态。默认核验当前 HEAD，`--commit` 可指定历史提交。
+
+```powershell
+python -E experiments/expel_2/remote_verify.py
+```
+
 ## 在原工作站独立重跑
 
 从仓库根目录运行，沿用 ExpeL-0 / ExpeL-1 本地模型、Docker 环境、游戏数据和固定版官方执行器。渲染科学图可使用项目的 Matplotlib 环境。先前的安装与权重来源记在基线运行说明中。[ExpeL-0](../expel_0/run_commands.md) · [ExpeL-1](../expel_1/run_commands.md)

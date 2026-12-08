@@ -149,6 +149,41 @@ def document_similarity(rows, games):
     return result
 
 
+def helpful_vs_abstention(rows, games):
+    """Selective judgment: compare observed outcomes without assigning abstentions a polarity."""
+    result = {}
+    for mode in ("valid_labels", "including_native_or_invalid"):
+        matches = defaultdict(list)
+        baseline = {}
+        for (tid, position), candidates in grouped(
+            rows, ["target_task_id", "example_position"]
+        ).items():
+            if mode == "valid_labels":
+                candidates = [
+                    r for r in candidates if r["compatibility_parse_status"] == "valid"
+                ]
+            groups = grouped(candidates, ["compatibility"])
+            if ("helpful",) not in groups or ("uncertain",) not in groups:
+                continue
+            difference = mean(r["transfer_delta"] for r in groups["helpful",]) - mean(
+                r["transfer_delta"] for r in groups["uncertain",]
+            )
+            matches[tid].append(difference)
+            baseline[tid] = candidates[0]["baseline_success"]
+        per_target = {t: mean(v) for t, v in matches.items()}
+        result[mode] = dict(
+            target_slots=sum(map(len, matches.values())),
+            all=estimates(per_target, games),
+            static_won=estimates(
+                {t: v for t, v in per_target.items() if baseline[t]}, games
+            ),
+            static_failed=estimates(
+                {t: v for t, v in per_target.items() if not baseline[t]}, games
+            ),
+        )
+    return result
+
+
 def rank_detail(rows, games):
     slots = grouped(rows, ["target_task_id", "example_position"])
     counts = Counter()
@@ -344,6 +379,7 @@ def signals(matrix, src, judges, targets, games):
             within_target=predictors(rows, games, False),
             distinct_text_sensitivity=predictors(rows, games, True),
             source_document_similarity=document_similarity(rows, games),
+            helpful_vs_abstention=helpful_vs_abstention(rows, games),
             ranking=rank_detail(rows, games),
             same_source=siblings(rows),
             by_trajectory=source_profile(rows),

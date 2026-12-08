@@ -1,0 +1,9 @@
+{
+  "freeze_sha256": "c9c84d92054dc01b419a1eda5295e1db3235c83a6679c0a96fb792c67737227b",
+  "unique_requests": 657,
+  "logical_records": 1194,
+  "files": {
+    "source_experience_analysis.jsonl": "d0eec56c708f0a76b243801da089eef20059c2e4604c7b1217db5bc51b8cc517",
+    "target_compatibility_analysis.jsonl": "db728e1d71d4b06b39097f83c75fcbdf1ec7d39680355e4220c630bceedcec62"
+  }
+}

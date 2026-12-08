@@ -1,5 +1,7 @@
 """Chinese reports generated from measured, auditable outcomes."""
 
+from collections import Counter
+
 from common2 import COHORTS, OUT, lines, write
 
 
@@ -83,6 +85,13 @@ def render(plan, a, targets, position_table, interactions):
         if v["majority_of_all_eligible_targets_positive_mean"]
     ]
     hcounts = [plan["phase_a"][c]["history_counts"] for c in COHORTS]
+    swapped = Counter(
+        b["target_cohort"]
+        for b in plan["phase_b"]
+        if "matched_SS" in b
+        and b["matched_SS"] != b["SS"]
+        and not plan["executions"][b["matched_SS"]]["existing"]
+    )
     pooledwins = [
         [
             sum(r["arms"][k]["success"] for r in catalog if r["target_cohort"] == c)
@@ -149,7 +158,7 @@ def render(plan, a, targets, position_table, interactions):
                 ("static_only_reversed", "仅静态且反序"),
             ],
         ),
-        "单历史题先在原位置用缺少的另一条静态示例替换历史，再与原静态顺序对照。双历史题固定原静态顺序，另测 HS、SH 和 HH。仅静态题的两组差值全部归入静态顺序分量。逐题相加满足“原召回差值 = 静态顺序分量 + 匹配后的历史分量”。同一题上的两个分量可以相互抵消，转胜和转败的边际数量不能直接相加。[干预逐题对照](intervention_comparison.csv) · [双历史四格结果](two_history_interactions.csv)",
+        f"单历史题先在原位置用缺少的另一条静态示例替换历史，再与原静态顺序对照。U、V 为此分别实跑了 {swapped['U']}、{swapped['V']} 道反序静态对照。双历史题固定原静态顺序，另测 HS、SH 和 HH。仅静态题的两组差值全部归入静态顺序分量。逐题相加满足“原召回差值 = 静态顺序分量 + 匹配后的历史分量”。同一题上的两个分量可以相互抵消，转胜和转败的边际数量不能直接相加。[干预逐题对照](intervention_comparison.csv) · [双历史四格结果](two_history_interactions.csv)",
         "## 完整单轨迹矩阵",
         table(
             [
@@ -242,7 +251,32 @@ def render(plan, a, targets, position_table, interactions):
             ],
         ),
         f"盲评覆盖 27 条来源和 1,167 个来源—目标组合。完整可见请求相同的记录共享同一原始回执，共 {ann['source']['unique']} 次来源判断和 {ann['compatibility']['unique']} 次适用性判断。来源覆盖标签为 {ann['source']['labels']}，适用性标签为 {ann['compatibility']['labels']}。每个判断的原文、确切引文核对、解析状态、原始请求和回复均已归档；执行器没有接收这些标注。[来源盲评](source_experience_analysis.jsonl) · [适用性盲评](target_compatibility_analysis.jsonl)",
-        "原始分组率另按静态基线胜负分层。完整统计提供目标等权、可见文本簇重采样、来源游戏等权、去除同文候选的敏感性结果，以及固定单条来源时两个位置与静态对照的配对区间和精确检验。同时改变历史位置和静态同伴的对比，只能解释二者共同改变的结果。[预测信号与配对统计](predictive_signal_analysis.json)",
+        "另在同一目标、同一位置同时有“帮助”和有效“不确定”判断时，分别求两组候选的平均实测收益，再按目标等权。这衡量模型选择明确表态的候选是否更有效；不确定仍表示弃判。表内差值使用百分点。",
+        table(
+            [
+                "组",
+                "可配对目标",
+                "帮助组减弃判组 pp",
+                "游戏 95% CI",
+                "可见文本簇 95% CI",
+            ],
+            [
+                [
+                    c,
+                    s["targets"],
+                    fmt(100 * s["mean"], 2) if s["mean"] is not None else "不可估计",
+                    ci([100 * x for x in s["target_95"]])
+                    if s["target_95"]
+                    else "不可估计",
+                    ci([100 * x for x in s["visible_cluster_95"]])
+                    if s["visible_cluster_95"]
+                    else "不可估计",
+                ]
+                for c in COHORTS
+                for s in [co[c]["helpful_vs_abstention"]["valid_labels"]["all"]]
+            ],
+        ),
+        "原始分组率另按静态基线胜负分层。完整统计提供目标等权、可见文本簇重采样、来源游戏等权、去重可见文本、每来源等权和每来源原最短尝试的敏感性结果，以及固定单条来源时两个位置与静态对照的配对区间和精确检验。同时改变历史位置和静态同伴的对比，只能解释二者共同改变的结果。[预测信号与配对统计](predictive_signal_analysis.json)",
         "## 对十个研究问题的回答",
     ]
 
@@ -253,23 +287,43 @@ def render(plan, a, targets, position_table, interactions):
         v = co[c]["within_target"][k]["spearman"]
         return fmt(v["mean"]) + " " + ci(v["target_95"], 3)
 
+    def across_cohorts(feature):
+        intervals = [
+            co[c]["within_target"][feature]["spearman"]["target_95"] for c in COHORTS
+        ]
+        if any(interval is None for interval in intervals):
+            return "至少一个集合缺少可估计的目标内对比。"
+        if all(interval[0] > 0 for interval in intervals):
+            return "两个集合的游戏区间均在零以上，观察到同方向的正关联。"
+        if all(interval[1] < 0 for interval in intervals):
+            return "两个集合的游戏区间均在零以下，观察到同方向的负关联。"
+        return "这两个集合未共同确认稳定方向，完整逐题和来源敏感性结果可供复查。"
+
     sib = [co[c]["same_source"]["counts"].get("different_outcomes", 0) for c in COHORTS]
     same = [
         co[c]["same_source"]["counts"].get("distinct_visible_attempts", 0)
         for c in COHORTS
     ]
+    variation = (
+        "同一任务语义下不同轨迹的效果差异也值得单独验证。"
+        if all(sib)
+        else "同源差异的支持范围见逐来源分母。"
+    )
+    lower = [
+        co[c]["ranking"]["counts"].get("lower_win_top_all_fail", 0) for c in COHORTS
+    ]
     r.extend(
         [
-            f"1. **实际召回的历史有负迁移。** 固定匹配静态对照，U、V 分别有 {p['U']['history_used_matched']['counts']['loss']} 和 {p['V']['history_used_matched']['counts']['loss']} 题转败，也分别有 {p['U']['history_used_matched']['counts']['gain']} 和 {p['V']['history_used_matched']['counts']['gain']} 题转胜。",
+            f"1. **实际召回的历史替换。** 固定匹配静态对照，U、V 分别有 {p['U']['history_used_matched']['counts']['loss']} 和 {p['V']['history_used_matched']['counts']['loss']} 题转败，也分别有 {p['U']['history_used_matched']['counts']['gain']} 和 {p['V']['history_used_matched']['counts']['gain']} 题转胜。",
             f"2. **原差值可以逐题分解。** U 的 −22 题由静态顺序 {net(p['U']['order_component_all']):+d}、匹配历史 {net(p['U']['history_component_all']):+d} 构成；V 的 −7 题由 {net(p['V']['order_component_all']):+d}、{net(p['V']['history_component_all']):+d} 构成。双历史交互非零分别有 {sum(x['interaction'] != 0 and x['target_cohort'] == 'U' for x in interactions)}/15 和 {sum(x['interaction'] != 0 and x['target_cohort'] == 'V' for x in interactions)}/17 题。",
-            f"3. **同一成功轨迹的效果随目标改变。** {len(opposite)}/27 条在不同目标上出现相反方向，{len(neg)} 条总体净负同时至少帮助过一题。按两个位置的平均增益统计，超过半数适格目标受益的来源有 {len(maj)} 条。",
-            f"4. **相似度只在部分目标内有区分空间。** 以较近为高分，U、V 的目标内 ρ 分别为 {estimate_for('similarity', 'U')}、{estimate_for('similarity', 'V')}。存在低排名候选获胜而全部第一名失败的单元见上表。相同结果并列最优会提高表面的第一名命中率。",
-            f"5. **同源、同 embedding 的不同过程可产生不同结果。** 对有多种可见轨迹文本的同来源，在 {same[0]}、{same[1]} 个目标×位置×来源条件中分别有 {sib[0]}、{sib[1]} 个出现胜负差异。逐字相同的尝试获得相同执行回执。",
+            f"3. **同一成功轨迹的跨目标表现。** {len(opposite)}/27 条在不同目标上出现相反方向，{len(neg)} 条总体净负同时至少帮助过一题。按两个位置的平均增益统计，超过半数适格目标受益的来源有 {len(maj)} 条。",
+            f"4. **相似度与实际收益。** 以较近为高分，U、V 的目标内 ρ 分别为 {estimate_for('similarity', 'U')}、{estimate_for('similarity', 'V')}。{across_cohorts('similarity')} 较低排名候选获胜而所有第一名失败的目标×位置分别有 {lower[0]}、{lower[1]} 个。",
+            f"5. **同源、同 embedding 的不同过程。** 对有多种可见轨迹文本的同来源，在 {same[0]}、{same[1]} 个目标×位置×来源条件中分别有 {sib[0]}、{sib[1]} 个出现胜负差异。逐字相同的尝试获得相同执行回执。",
             f"6. **本轮来源覆盖标签的可识别性有限。** {ann['source']['logical']} 个逻辑标签的分布为 {ann['source']['labels']}，对应目标内关联系数为 {estimate_for('coverage', 'U')} 和 {estimate_for('coverage', 'V')}。B13-r1 的独立检查见缺陷调查。",
             f"7. **模型能提出适用条件，条件的真实性仍需证据。** 适用性盲评的条件状态计数为 {ann['compatibility']['condition_status_logical_counts']}。{ann['compatibility']['exact_quotes']}/{ann['compatibility']['evidence_quotes']} 段独立请求的引文可在可见输入中逐字找到。逐字匹配检验引文出处，不能证明推断正确。",
             f"8. **适用性判断的目标内实测关联**为 U {estimate_for('compatibility', 'U')}、V {estimate_for('compatibility', 'V')}。两个集合分别有 {co['U']['within_target']['compatibility']['informative_target_slots']} 和 {co['V']['within_target']['compatibility']['informative_target_slots']} 个位置既有明确标签差异又有实测胜负差异。判别范围受标签分布限制。",
-            "9. **后续值得研究的通用问题**是如何从真实可见过程核对一个复合目标的各部分证据，以及如何在同一任务语义下区分过程不同的成功尝试。位置与同伴的受控对照给出了直接检验这些机制的实验方式。后续正式方法需要另行冻结并在新任务上评价。",
-            "10. **成功标签、最高相似度或模型自报的覆盖程度，都不足以保证新任务收益。** 来源审查和相同距离的实测反例给出了边界。两个诊断集来自同一环境和冻结模型，当前数据支持的范围限于这些任务、条件和确定性执行。",
+            f"9. **后续研究依据。** B13-r1 的可见原文与盲评分歧支持调查逐项目标证据能否被自动核对。{variation} 后续正式方法需另行冻结，在新任务上评价。",
+            f"10. **原假设受到的限制。** 覆盖标签在全部来源中只有一个取值；最高相似度能否选对经验的直接反例数为 U {lower[0]}、V {lower[1]}。适用性标签与收益的两组对比给出以下边界。{across_cohorts('compatibility')} 当前结论限于这些任务、条件和冻结模型。",
             "每个结论所用的目标身份、来源与回执可从逐题表反查。已知案例的移除收益与损失在专项调查中逐题列出。[真实缺陷调查](EXPEL_2_FAILURE_INVESTIGATION.md)",
         ]
     )
@@ -433,7 +487,7 @@ def failure_report(a, interactions):
             "更细的伴随示例、位置和成本分组使用 transfer_by_source.csv 的 scope 与 level 列区分。相同执行只计算一次的资源账本见 predictive_signal_analysis.json 的 execution_costs；逻辑矩阵按设计保留每个候选尝试。[来源和同伴分组](transfer_by_source.csv) · [源游戏等权与原始排名](predictive_signal_analysis.json)",
             "## 证据边界与后续研究",
             "冻结来源分析把全部 27 次成功归入同一覆盖类别，因而无法用本轮标签估计覆盖充分性与收益的关联。B13-r1 是可见证据与模型标签不符的实例。模型能列出若干依赖，但其确切措辞、引文匹配及在同目标内能否区分候选需要分别核对。研究者的解释始终停留在报告中。",
-            "同一成功轨迹在不同目标可能获益或受损，同源成功尝试也可在相同语义距离下产生不同结局。进一步机制应从真实轨迹自动建立逐项目标与证据之间的对应，并在独立任务上评价。两个诊断集中的事后最佳候选只用于定位可研究的差异。",
+            "实例层面的判断可直接追溯到同一目标、位置和同伴的成对回执。若研究后续机制，需用新任务检验。在这两个诊断集上事后取到的最佳候选只用于定位可研究的差异。",
         ]
     )
     write(OUT / "EXPEL_2_FAILURE_INVESTIGATION.md", ("\n\n".join(f) + "\n").encode())

@@ -202,6 +202,12 @@ def verify_episodes(plan, index, catalog):
             assert [s["example_id"] for s in cat["dynamic"]] == q[
                 "selected_trajectory_ids"
             ]
+            assert [
+                (d["example_id"], d["embedding_distance"])
+                for d in cat["retrieved_documents"]
+            ] == list(
+                zip(q["candidate_trajectory_ids"], q["candidate_scores"], strict=True)
+            )
             statics = [ex[v["example_id"]] for v in cat["static"]]
             needle = "\n\n".join(statics)
             first = first_request(base)
