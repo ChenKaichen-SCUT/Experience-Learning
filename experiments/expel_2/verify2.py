@@ -506,6 +506,19 @@ def verify():
     verify_signals(matrix, signals)
     verify_pairs(b, signals["direct_paired"])
     for c, expected in (("U", (9, 31)), ("V", (15, 22))):
+        decomp = signals["additive_decomposition"][c]
+        for k, d in decomp.items():
+            recorded = (
+                sum(r["interaction"] for r in interaction if r["target_cohort"] == c)
+                if k == "interaction"
+                else sum(
+                    r["transfer_delta"]
+                    for r in b
+                    if r["target_cohort"] == c and r["contrast"] == k
+                )
+            )
+            assert d == recorded
+        assert sum(decomp.values()) == 2 * decomp["retrieval_vs_native"]
         paired = signals["direct_paired"][c]["retrieval_vs_native"]
         assert (paired["counts"]["gain"], paired["counts"]["loss"]) == expected
         assert (

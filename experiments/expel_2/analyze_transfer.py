@@ -299,6 +299,33 @@ def analyze():
     paired = paired_comparisons(comparisons_b, games)
     analysis = signals(mat, src, judges, table_target, games)
     analysis["direct_paired"] = paired
+    components = {}
+    for c in COHORTS:
+        values = {
+            name: paired[c][name]["new_wins"] - paired[c][name]["reference_wins"]
+            for name in (
+                "order_component_all",
+                "single_history",
+                "H1_with_static",
+                "H2_with_static",
+                "retrieval_vs_native",
+            )
+        }
+        values["interaction"] = sum(
+            r["interaction"] for r in interactions if r["target_cohort"] == c
+        )
+        assert values["retrieval_vs_native"] == sum(
+            values[k]
+            for k in (
+                "order_component_all",
+                "single_history",
+                "H1_with_static",
+                "H2_with_static",
+                "interaction",
+            )
+        )
+        components[c] = values
+    analysis["additive_decomposition"] = components
     analysis["b13"] = case_review(mat, actual, src, judges, games)
     analysis["interaction"] = {
         c: dict(

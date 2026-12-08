@@ -159,6 +159,35 @@ def render(plan, a, targets, position_table, interactions):
             ],
         ),
         f"单历史题先在原位置用缺少的另一条静态示例替换历史，再与原静态顺序对照。U、V 为此分别实跑了 {swapped['U']}、{swapped['V']} 道反序静态对照。双历史题固定原静态顺序，另测 HS、SH 和 HH。仅静态题的两组差值全部归入静态顺序分量。逐题相加满足“原召回差值 = 静态顺序分量 + 匹配后的历史分量”。同一题上的两个分量可以相互抵消，转胜和转败的边际数量不能直接相加。[干预逐题对照](intervention_comparison.csv) · [双历史四格结果](two_history_interactions.csv)",
+        table(
+            [
+                "组",
+                "静态顺序",
+                "单历史替换",
+                "双历史题 H1 − S1（伴 S2）",
+                "双历史题 H2 − S2（伴 S1）",
+                "双历史交互",
+                "合计净胜题数",
+            ],
+            [
+                [
+                    c,
+                    *[
+                        f"{v[k]:+d}"
+                        for k in (
+                            "order_component_all",
+                            "single_history",
+                            "H1_with_static",
+                            "H2_with_static",
+                            "interaction",
+                            "retrieval_vs_native",
+                        )
+                    ],
+                ]
+                for c, v in a["additive_decomposition"].items()
+            ],
+        ),
+        "双历史的两项单效应都以同题原 SS 为参照。它们与交互项之和恰好等于 HH − SS，表中全体目标的各列也按这一恒等式相加。",
         "## 完整单轨迹矩阵",
         table(
             [
