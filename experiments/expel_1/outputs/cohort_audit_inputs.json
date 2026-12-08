@@ -1,0 +1,906 @@
+{
+  "earlier_visible_tasks": [
+    {
+      "game_id": "1f5ca763664b5288f778622ea2dbb8bda34143333efed64b26ffec05be56b5fd",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a countertop 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put a soapbottle in garbagecan."
+    },
+    {
+      "game_id": "865233d8104d1ee7b295df02e92b35d739d47fefc8cb32611dcd6ee52dea6884",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a desk 1, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, and a sidetable 1.\n\nYour task is to: put a alarmclock in shelf."
+    },
+    {
+      "game_id": "f4f68676f3da56f151b6d7a1d71ae785407055ffe5ef0d81eb8f2b8fce687370",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, and a sidetable 1.\n\nYour task is to: look at cd under the desklamp."
+    },
+    {
+      "game_id": "43a7e1aadeaf634f2a234f231a4950d6e746ea16de6ed28ac9744475d342e8ff",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a drawer 1, a garbagecan 1, a handtowelholder 1, a sidetable 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, a towelholder 2, and a towelholder 1.\n\nYour task is to: put a clean soapbar in garbagecan."
+    },
+    {
+      "game_id": "777b6d36d3a9182902757e062bdabdc849c014523e23142ebb29ea6ef2a10b77",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 3, a diningtable 2, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: heat some tomato and put it in sidetable."
+    },
+    {
+      "game_id": "10629918ac445a0e800d59dfeedd3a34a3d22832ca4bbbee8f7f7cde33fd592a",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a cool bread in countertop."
+    },
+    {
+      "game_id": "2c91f16781cb817fbb6ba645891dcf0ba895ed5e87e38f2c9f42c4245ffb249e",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.\n\nYour task is to: put two book in dresser."
+    },
+    {
+      "game_id": "0d7c412f91ec7b8e8127dd20e2b76af4aa719e423a51df3c8961d9bac1ce6879",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put some spraybottle on countertop."
+    },
+    {
+      "game_id": "ebdebf771e654763eb72e7cb95e92c4cf75010abf863b1f12713c7ee02399935",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a countertop 2, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, a towelholder 2, and a towelholder 1.\n\nYour task is to: put some spraybottle on toilet."
+    },
+    {
+      "game_id": "37027b51266b13fd34fe34c33598d08f81fc9e0c9aff0397dee555d82ef1954c",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put a toiletpaper in toiletpaperhanger."
+    },
+    {
+      "game_id": "9b5cd4ad2bf53939099d467d85d21901f970b07608bc6620f7c5a7ecea842fa6",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 26, a cabinet 25, a cabinet 24, a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a tomato in microwave."
+    },
+    {
+      "game_id": "b713c88602506b6f809cad3394456dbf57395560ae0a957314d81840c524221f",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a coffeetable 2, a coffeetable 1, a garbagecan 1, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sofa 1, and a tvstand 1.\n\nYour task is to: put some remotecontrol on armchair."
+    },
+    {
+      "game_id": "0a99c142050dd9b13be9bf448e785d4bb8e005f6d526c1feec04685ab4004533",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 2, a desk 1, a garbagecan 1, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.\n\nYour task is to: look at cellphone under the desklamp."
+    },
+    {
+      "game_id": "1e4d327c554971ff3f0a5a47d3c787522af1f702360de17f6ce2246f64c4c188",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.\n\nYour task is to: examine the keychain with the desklamp."
+    },
+    {
+      "game_id": "28e039179964077c9b3fc3c7b984779b80307d8e83b24100e38f6dde7540f3e0",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 2, a bed 1, a desk 1, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a safe 1, a sidetable 2, and a sidetable 1.\n\nYour task is to: examine the pen with the desklamp."
+    },
+    {
+      "game_id": "947affde036d6cd04a524b8cf20bce47a811b3bd791bc223261890a53515a0f9",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a laundryhamper 1, a safe 1, and a sidetable 1.\n\nYour task is to: look at cd under the desklamp."
+    },
+    {
+      "game_id": "75d03e3be76b056a12a8c7f4a0239e1c0a50ec233c0aac816e1a9ca47dff7e40",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, and a sidetable 1.\n\nYour task is to: look at pillow under the desklamp."
+    },
+    {
+      "game_id": "b353a3840ddc9366dc118509fa836570d75a3f9d8bcda2829a5051200d657af1",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a clean kettle in stoveburner."
+    },
+    {
+      "game_id": "9ad4b85b94303e3314a9936a0f975ce9fca95379447addce4ec0d71fad7e10be",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 1, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: clean some knife and put it in diningtable."
+    },
+    {
+      "game_id": "d51c20cadcc57150a797e9b2832f9594647ed819d3a295b217374883fe95e3eb",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 4, a countertop 3, a countertop 2, a countertop 1, a drawer 27, a drawer 26, a drawer 25, a drawer 24, a drawer 23, a drawer 22, a drawer 21, a drawer 20, a drawer 19, a drawer 18, a drawer 17, a drawer 16, a drawer 15, a drawer 14, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: clean some mug and put it in coffeemachine."
+    },
+    {
+      "game_id": "aa265bcc7237ab9e3721c2c475f16ac41f8d971ae2461e90b5d8a369d5c387c1",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a clean dishsponge in shelf."
+    },
+    {
+      "game_id": "90c2fcabe6c78b08e52d9554448f15f7bccf08fa70208cfe0a5d5ae30a88c66a",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a clean kettle in diningtable."
+    },
+    {
+      "game_id": "de35673027629d108d179ea7ca9ba0f0012c5cadc469cf0bc25d34b55b928a79",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: heat some plate and put it in countertop."
+    },
+    {
+      "game_id": "d33ac981faa5bff6b7f94f19654e4050dcab2906ed59e7b93fa7db6f4ccc00c9",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 2, a diningtable 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a hot mug in coffeemachine."
+    },
+    {
+      "game_id": "d081e0ade568720105375241a30c1cbf59732442a65bc34d3a5a0f26584c8aac",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a hot egg in fridge."
+    },
+    {
+      "game_id": "6bf89dced1fc5192b79f38d213a6d62c46f6ab39bd69ad8068741621533b8c6b",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: heat some tomato and put it in diningtable."
+    },
+    {
+      "game_id": "4cfbc5b502b67cc19098e6dac18a8a0f02eb149b501d3bd1c087ece3610fa9ff",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 4, a countertop 3, a countertop 2, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: heat some mug and put it in coffeemachine."
+    },
+    {
+      "game_id": "9ff5e2b7dc33b610190686861985e7e36c905f855b65dbc30089dfdb99949efa",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a cool tomato in microwave."
+    },
+    {
+      "game_id": "ab3548b8119e25f23df5957a414bb5de7d8299d4f8e37a6aa65ef276f7a6f846",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: cool some pot and put it in diningtable."
+    },
+    {
+      "game_id": "45cd95a822bd1868f4a7fafd5544a0261b6e9201d5d373066c0786a489a4212e",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 6, a stoveburner 5, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a cool apple in garbagecan."
+    },
+    {
+      "game_id": "293636cb56caa3dfb8e4b34e806d1013b2f8eb951a9b5fa77ecb31b509f8de58",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: cool some pot and put it in diningtable."
+    },
+    {
+      "game_id": "eceb1a493d62b536e68cc3dcd406d5d6db29ec0f02bf2b022428cb72fa30a643",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 2, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: cool some pot and put it in stoveburner."
+    },
+    {
+      "game_id": "ce351c37d60bd3b079976ac9784d6469d51ed7dac53c665557cb0d67e31408ae",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.\n\nYour task is to: put two cellphone in dresser."
+    },
+    {
+      "game_id": "67dc48d8f61bec0e2abf19db55652e00d6f2e643119a98be810ecc38eeb6041f",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, and a sidetable 1.\n\nYour task is to: put two cd in desk."
+    },
+    {
+      "game_id": "7e0a940e6379ebd18cbc348e49ee9b0ebc05bfb38b967e628eee3417eed03a64",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a shelf 1, and a sidetable 1.\n\nYour task is to: find two cellphone and put them in bed."
+    },
+    {
+      "game_id": "fa5a35373fd9a59c2fdd6517d1e045a3269459ab293433c1d72e22873b1359a3",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a coffeetable 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 2, a sidetable 1, and a sofa 1.\n\nYour task is to: find two cellphone and put them in sofa."
+    },
+    {
+      "game_id": "6ae0320ef1e009cffdf35c1d06e10aed0a2b11aec67cb117b6c5b3fa69c214ae",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put two peppershaker in drawer."
+    },
+    {
+      "game_id": "ecf4d85187d606abb584d7f696c857d24bd9c908dfd09b37886f5128a62c9b60",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put some soapbottle on countertop."
+    },
+    {
+      "game_id": "37a2672c869d252919c1a03bbc311880bc08be80242482f41e4fa30927952039",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 2, a countertop 1, a drawer 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put a soapbottle in cabinet."
+    },
+    {
+      "game_id": "2559eda0595699ff6f5dae5e06ca51642c3f1a9162359eb621d5545192d9ce37",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 4, a countertop 3, a countertop 2, a countertop 1, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put some tomato on microwave."
+    },
+    {
+      "game_id": "7e1cc3935f2ed363151aed37f9041965081afadbb6f5b50fec752f0e67f9e4ef",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a garbagecan 1, a sidetable 1, a sofa 1, and a tvstand 1.\n\nYour task is to: put some creditcard on armchair."
+    },
+    {
+      "game_id": "a63efdff468ff3fee15d89fb943ec1ed7e7a6b11cee549bc93bc25db13bc9da1",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 12, a shelf 11, a shelf 10, a shelf 9, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, and a sidetable 1.\n\nYour task is to: examine the alarmclock with the desklamp."
+    },
+    {
+      "game_id": "3b6735f3b73a5335948fe71b3172fe94123f4c388d325020a4e84aa69208c882",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a safe 1, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 2, and a sidetable 1.\n\nYour task is to: look at cd under the desklamp."
+    },
+    {
+      "game_id": "c85b6baed8a002018979853ff2c067670aff2908f6a291859c6f4548cd63b489",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 17, a drawer 16, a drawer 15, a drawer 14, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.\n\nYour task is to: look at watch under the desklamp."
+    },
+    {
+      "game_id": "a9c25204d9f35bc1f3ddc5c04650e654bfd34437c3de238ce91fd7ae2078be86",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a ottoman 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.\n\nYour task is to: examine the watch with the desklamp."
+    },
+    {
+      "game_id": "4f3eac466606768bbf3927781331db5bf374c49d30bb120b17705f50711811eb",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a countertop 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, a towelholder 2, and a towelholder 1.\n\nYour task is to: put a clean soapbar in drawer."
+    },
+    {
+      "game_id": "75294cc859d7f96d8a75929fd4eee84796d1ed13ac477204a79183e6d2bbec4b",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a clean potato in garbagecan."
+    },
+    {
+      "game_id": "672fb8a96e52919b038d4b67c072234077fe2ad8e3d544be770be60ae012b8aa",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a safe 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: clean some tomato and put it in fridge."
+    },
+    {
+      "game_id": "96e282cbafee8d8ee807b9919cc529d567bda56538cb03fa862a08e202e20a0e",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a countertop 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, a towelholder 2, and a towelholder 1.\n\nYour task is to: put a clean cloth in drawer."
+    },
+    {
+      "game_id": "d420389c589cacadd86eff2d0c25954c8067628dff17688674bcfb8b6da5ee61",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a hot apple in sidetable."
+    },
+    {
+      "game_id": "2be4a8307c5b518154b3bad0a3c4fa3adb4b17db88aff5a0673ab6aa3d3a7c7e",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a hot potato in garbagecan."
+    },
+    {
+      "game_id": "090071096b408092344bcefeecec2bbeda902a7b00dfdbccc0264f6820a8cbbd",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a hot egg in diningtable."
+    },
+    {
+      "game_id": "9a6a76981dcabd758567227a32860d47ca77c19c68d08330a7d2cbd8b70912d4",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: heat some potato and put it in diningtable."
+    },
+    {
+      "game_id": "4291604fc639da78473c752fc213750d919d3f8a14f37d654e983c781d165b26",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a cool apple in countertop."
+    },
+    {
+      "game_id": "360cf4c45d3d763d1b6c2ebc9c49ca49668e43dadac41c28a9c8641e47e14c3d",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a cool apple in microwave."
+    },
+    {
+      "game_id": "092842bfe5ff9b3322523ea35b4bc8dbecba5842c361b4cba96169e869425e99",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 2, a diningtable 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a cool cup in cabinet."
+    },
+    {
+      "game_id": "b1e96cf3e71fe341ca460fdbd021e3ea7ac017fea60c27ead698c7f0da7ce5cc",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a cool apple in microwave."
+    },
+    {
+      "game_id": "aa14877b2ac4a0f41679259ba6424114ee2eb015af22a22bcc621667263b7079",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.\n\nYour task is to: put two creditcard in sofa."
+    },
+    {
+      "game_id": "306cef07de49d57cb944104009744fd83c8d76ba9847aaa92d180bc1db956d34",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a bed 2, a bed 1, a cabinet 1, a desk 2, a desk 1, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 2, a dresser 1, and a garbagecan 1.\n\nYour task is to: find two alarmclock and put them in dresser."
+    },
+    {
+      "game_id": "ff1db01e07eb9ec5c2e27e4b579f4c74356d10ac2076feb3ac5e5e0c8fd65f53",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.\n\nYour task is to: put two cellphone in dresser."
+    },
+    {
+      "game_id": "5f3f578643910c1e360ec6b51de07ed53b4ec3e9970d72aa8aad8ea949a511bb",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a shelf 2, a shelf 1, and a sidetable 1.\n\nYour task is to: put two book in drawer."
+    },
+    {
+      "game_id": "ff4dc6c56056b3919f02c4993f3be3e24c9958c0bfacb1a87864b8004aae3f77",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a countertop 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put some handtowel on toilet."
+    },
+    {
+      "game_id": "ad4818b42b410668b34186d260e43168724d09aead16a2538a81c6ce029b58ea",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a countertop 1, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put a handtowel in garbagecan."
+    },
+    {
+      "game_id": "beec408d33d51e182bc3314a494da9df72f491943c04c66f19df144ac1ff2df3",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a coffeetable 1, a diningtable 2, a diningtable 1, a drawer 2, a drawer 1, a garbagecan 1, a sidetable 2, a sidetable 1, a sofa 1, and a tvstand 1.\n\nYour task is to: put some bowl on coffeetable."
+    },
+    {
+      "game_id": "b647f1587dd681f2b23b6cbd8197f96df834c51eec1c37154ce4a49fa504bf8f",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 2, a coffeetable 1, a diningtable 1, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a shelf 13, a shelf 12, a shelf 11, a shelf 10, a shelf 9, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, and a sofa 1.\n\nYour task is to: put some keychain on coffeetable."
+    },
+    {
+      "game_id": "d0136a397cc5daf4867789a7c69f00ca5283220acf1d8dcf35f22919276c746d",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 2, a bed 1, a desk 1, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, and a shelf 1.\n\nYour task is to: look at statue under the desklamp."
+    },
+    {
+      "game_id": "bce54ffd99e9e303796a3757d1f9198603a9327c2db1267d66be225427587305",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a laundryhamper 1, and a shelf 1.\n\nYour task is to: examine the cd with the desklamp."
+    },
+    {
+      "game_id": "ded09d01d263e1909a2437b4a502347b566bc547466a063d0c0d79324afc1ea8",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 1, a sofa 2, a sofa 1, and a tvstand 1.\n\nYour task is to: examine the box with the desklamp."
+    },
+    {
+      "game_id": "ddb6f16d2761755873c805b115c7e2f999131e0a82035c62acbfda84129c255e",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 3, a armchair 2, a armchair 1, a bed 1, a cabinet 2, a cabinet 1, a desk 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a safe 1, and a sidetable 1.\n\nYour task is to: look at pencil under the desklamp."
+    },
+    {
+      "game_id": "6aee1b9273a30bf30d6a669a6ff809bd21fe30049d5c18d3653ceb3b394f42c7",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cart 1, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put a clean soapbar in cart."
+    },
+    {
+      "game_id": "91b21256383a2b899fd79c618a77f6fcfe2a9f67934a0a772c3f61375e1969ea",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a garbagecan 1, a handtowelholder 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: clean some soapbar and put it in garbagecan."
+    },
+    {
+      "game_id": "6d1f66b97755c7d2a6128875f4b579fccf38cb4e4951a2345d10a9a537403bd6",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: clean some cloth and put it in toilet."
+    },
+    {
+      "game_id": "a2b5e9f93222029a7b3a4cf32b555ed23f53edd4fc9b0c6021c09b1301aa2924",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a shelf 2, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: clean some cloth and put it in dresser."
+    },
+    {
+      "game_id": "6cde79c425b39848f248f528f8eb7eb597d069beb2752ed607c014414049d75b",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 27, a cabinet 26, a cabinet 25, a cabinet 24, a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a hot tomato in diningtable."
+    },
+    {
+      "game_id": "c8302bce8e4fa04c3bf3913d2ebf9ee8a5b621ad1f102430dc7573cbe97ca6ae",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 27, a cabinet 26, a cabinet 25, a cabinet 24, a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: heat some apple and put it in fridge."
+    },
+    {
+      "game_id": "76bfc4f15fa297d46097644bd0f212a6fa9996a1ed34fcb03e9b94300c544e15",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a hot cup in cabinet."
+    },
+    {
+      "game_id": "9bde4a361e0d2785b35415b780500f9252a47f02dcf16664e69ca79d903fed1b",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 27, a cabinet 26, a cabinet 25, a cabinet 24, a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: heat some potato and put it in fridge."
+    },
+    {
+      "game_id": "e3a8ad3a8b3c625c58566ae4812743f2d687deec9f44d6fc0cf56ac673509cfa",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 27, a cabinet 26, a cabinet 25, a cabinet 24, a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a cool bread in diningtable."
+    },
+    {
+      "game_id": "921d1b0a72df2cb93dd94f0e3b85ca15fc1e0028e5127360b5eaf021d56c179d",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a cool cup in cabinet."
+    },
+    {
+      "game_id": "893be12a607e150aee96c45720ca3a633d96ae123de1e7464df3363eae1541ab",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 27, a cabinet 26, a cabinet 25, a cabinet 24, a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: cool some winebottle and put it in countertop."
+    },
+    {
+      "game_id": "acd076bf4f1ce3761ed19004eaa1e3185df69362a39ac12c6597947764f1664f",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\n\nYour task is to: put a cool pan in countertop."
+    },
+    {
+      "game_id": "485852cb4792581a4570cd553f91a65ece22c8c96962c00e7a838e818b56b57d",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a bed 1, a diningtable 1, a drawer 2, a drawer 1, a garbagecan 1, a sidetable 2, and a sidetable 1.\n\nYour task is to: find two pillow and put them in armchair."
+    },
+    {
+      "game_id": "d412195e89fa06570acf87d9761757ce6593aec2bd006050b8ec75e4e8200cb1",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a desk 1, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a safe 1, a shelf 3, a shelf 2, a shelf 1, a sofa 2, a sofa 1, and a tvstand 1.\n\nYour task is to: find two keychain and put them in safe."
+    },
+    {
+      "game_id": "39d6d6ec2d53aff3954c847d42e2190c289ea24c864cbd7f8304596f5bbc7a94",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a sidetable 3, a sidetable 2, a sidetable 1, a sofa 2, a sofa 1, and a tvstand 1.\n\nYour task is to: find two keychain and put them in sofa."
+    },
+    {
+      "game_id": "db3bf1c7f2a821686d5b8dad6acfc7b43fcb58f457685941fe27e2f21aaf45b0",
+      "visible_text": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 2, a countertop 1, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a shelf 2, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\n\nYour task is to: put two toiletpaper in shelf."
+    }
+  ],
+  "candidate_static_match_targets": {
+    "V001": [
+      "alarmclock",
+      "desklamp"
+    ],
+    "V002": [
+      "bowl",
+      "desklamp"
+    ],
+    "V003": [
+      "bowl",
+      "desklamp"
+    ],
+    "V004": [
+      "box",
+      "desklamp"
+    ],
+    "V006": [
+      "cd",
+      "desklamp"
+    ],
+    "V007": [
+      "cd",
+      "desklamp"
+    ],
+    "V009": [
+      "laptop",
+      "desklamp"
+    ],
+    "V010": [
+      "pillow",
+      "desklamp"
+    ],
+    "V011": [
+      "pillow",
+      "desklamp"
+    ],
+    "V012": [
+      "statue",
+      "desklamp"
+    ],
+    "V013": [
+      "vase",
+      "desklamp"
+    ],
+    "V014": [
+      "book",
+      "sidetable"
+    ],
+    "V015": [
+      "book",
+      "sofa"
+    ],
+    "V017": [
+      "box",
+      "dresser"
+    ],
+    "V018": [
+      "candle",
+      "cart"
+    ],
+    "V019": [
+      "candle",
+      "toilet"
+    ],
+    "V020": [
+      "candle",
+      "toilet"
+    ],
+    "V021": [
+      "cellphone",
+      "armchair"
+    ],
+    "V022": [
+      "cellphone",
+      "bed"
+    ],
+    "V023": [
+      "creditcard",
+      "armchair"
+    ],
+    "V024": [
+      "creditcard",
+      "drawer"
+    ],
+    "V025": [
+      "egg",
+      "microwave"
+    ],
+    "V026": [
+      "knife",
+      "sidetable"
+    ],
+    "V027": [
+      "mug",
+      "dresser"
+    ],
+    "V028": [
+      "mug",
+      "sidetable"
+    ],
+    "V029": [
+      "mug",
+      "sidetable"
+    ],
+    "V030": [
+      "newspaper",
+      "sofa"
+    ],
+    "V031": [
+      "pencil",
+      "desk"
+    ],
+    "V032": [
+      "pencil",
+      "dresser"
+    ],
+    "V033": [
+      "remotecontrol",
+      "armchair"
+    ],
+    "V034": [
+      "remotecontrol",
+      "sofa"
+    ],
+    "V035": [
+      "soapbar",
+      "cart"
+    ],
+    "V038": [
+      "spraybottle",
+      "cabinet"
+    ],
+    "V039": [
+      "spraybottle",
+      "garbagecan"
+    ],
+    "V040": [
+      "spraybottle",
+      "toilet"
+    ],
+    "V041": [
+      "spraybottle",
+      "toilet"
+    ],
+    "V042": [
+      "tissuebox",
+      "toilet"
+    ],
+    "V043": [
+      "toiletpaper",
+      "toiletpaperhanger"
+    ],
+    "V044": [
+      "toiletpaper",
+      "toiletpaperhanger"
+    ],
+    "V046": [
+      "vase",
+      "coffeetable"
+    ],
+    "V047": [
+      "watch",
+      "sidetable"
+    ],
+    "V048": [
+      "winebottle",
+      "shelf"
+    ],
+    "V049": [
+      "butterknife",
+      "countertop"
+    ],
+    "V050": [
+      "butterknife",
+      "diningtable"
+    ],
+    "V051": [
+      "butterknife",
+      "drawer"
+    ],
+    "V052": [
+      "butterknife",
+      "drawer"
+    ],
+    "V053": [
+      "butterknife",
+      "drawer"
+    ],
+    "V054": [
+      "cloth",
+      "cabinet"
+    ],
+    "V055": [
+      "cloth",
+      "drawer"
+    ],
+    "V056": [
+      "dishsponge",
+      "cart"
+    ],
+    "V057": [
+      "dishsponge",
+      "countertop"
+    ],
+    "V058": [
+      "fork",
+      "countertop"
+    ],
+    "V059": [
+      "fork",
+      "drawer"
+    ],
+    "V060": [
+      "ladle",
+      "countertop"
+    ],
+    "V061": [
+      "ladle",
+      "countertop"
+    ],
+    "V062": [
+      "ladle",
+      "diningtable"
+    ],
+    "V063": [
+      "ladle",
+      "diningtable"
+    ],
+    "V064": [
+      "ladle",
+      "diningtable"
+    ],
+    "V065": [
+      "lettuce",
+      "countertop"
+    ],
+    "V066": [
+      "lettuce",
+      "fridge"
+    ],
+    "V067": [
+      "mug",
+      "coffeemachine"
+    ],
+    "V068": [
+      "plate",
+      "countertop"
+    ],
+    "V069": [
+      "plate",
+      "fridge"
+    ],
+    "V070": [
+      "soapbar",
+      "cabinet"
+    ],
+    "V071": [
+      "soapbar",
+      "drawer"
+    ],
+    "V072": [
+      "soapbar",
+      "toilet"
+    ],
+    "V073": [
+      "soapbar",
+      "toilet"
+    ],
+    "V074": [
+      "spatula",
+      "diningtable"
+    ],
+    "V075": [
+      "tomato",
+      "countertop"
+    ],
+    "V078": [
+      "apple",
+      "microwave"
+    ],
+    "V080": [
+      "bowl",
+      "cabinet"
+    ],
+    "V081": [
+      "bread",
+      "countertop"
+    ],
+    "V082": [
+      "cup",
+      "microwave"
+    ],
+    "V083": [
+      "cup",
+      "sidetable"
+    ],
+    "V084": [
+      "egg",
+      "microwave"
+    ],
+    "V085": [
+      "lettuce",
+      "countertop"
+    ],
+    "V086": [
+      "lettuce",
+      "countertop"
+    ],
+    "V087": [
+      "mug",
+      "coffeemachine"
+    ],
+    "V088": [
+      "pan",
+      "diningtable"
+    ],
+    "V090": [
+      "pan",
+      "stoveburner"
+    ],
+    "V091": [
+      "plate",
+      "cabinet"
+    ],
+    "V092": [
+      "plate",
+      "cabinet"
+    ],
+    "V093": [
+      "plate",
+      "countertop"
+    ],
+    "V094": [
+      "pot",
+      "diningtable"
+    ],
+    "V095": [
+      "tomato",
+      "countertop"
+    ],
+    "V096": [
+      "tomato",
+      "countertop"
+    ],
+    "V097": [
+      "tomato",
+      "garbagecan"
+    ],
+    "V098": [
+      "tomato",
+      "microwave"
+    ],
+    "V099": [
+      "tomato",
+      "microwave"
+    ],
+    "V100": [
+      "winebottle",
+      "diningtable"
+    ],
+    "V101": [
+      "apple",
+      "diningtable"
+    ],
+    "V102": [
+      "cup",
+      "cabinet"
+    ],
+    "V103": [
+      "egg",
+      "countertop"
+    ],
+    "V104": [
+      "egg",
+      "fridge"
+    ],
+    "V105": [
+      "mug",
+      "cabinet"
+    ],
+    "V106": [
+      "mug",
+      "cabinet"
+    ],
+    "V107": [
+      "mug",
+      "coffeemachine"
+    ],
+    "V108": [
+      "mug",
+      "sidetable"
+    ],
+    "V109": [
+      "plate",
+      "cabinet"
+    ],
+    "V110": [
+      "plate",
+      "diningtable"
+    ],
+    "V111": [
+      "potato",
+      "fridge"
+    ],
+    "V112": [
+      "potato",
+      "fridge"
+    ],
+    "V114": [
+      "tomato",
+      "fridge"
+    ],
+    "V115": [
+      "tomato",
+      "fridge"
+    ],
+    "V116": [
+      "tomato",
+      "fridge"
+    ],
+    "V117": [
+      "alarmclock",
+      "dresser"
+    ],
+    "V118": [
+      "book",
+      "desk"
+    ],
+    "V119": [
+      "book",
+      "desk"
+    ],
+    "V120": [
+      "box",
+      "coffeetable"
+    ],
+    "V121": [
+      "cd",
+      "drawer"
+    ],
+    "V123": [
+      "creditcard",
+      "safe"
+    ],
+    "V124": [
+      "glassbottle",
+      "shelf"
+    ],
+    "V125": [
+      "knife",
+      "drawer"
+    ],
+    "V126": [
+      "newspaper",
+      "drawer"
+    ],
+    "V127": [
+      "pan",
+      "countertop"
+    ],
+    "V128": [
+      "remotecontrol",
+      "ottoman"
+    ],
+    "V129": [
+      "soapbar",
+      "garbagecan"
+    ],
+    "V130": [
+      "soapbar",
+      "garbagecan"
+    ],
+    "V131": [
+      "spatula",
+      "drawer"
+    ],
+    "V132": [
+      "spraybottle",
+      "cabinet"
+    ],
+    "V133": [
+      "spraybottle",
+      "garbagecan"
+    ],
+    "V134": [
+      "spraybottle",
+      "toilet"
+    ],
+    "V135": [
+      "spraybottle",
+      "toilet"
+    ],
+    "V136": [
+      "tissuebox",
+      "toilet"
+    ],
+    "V137": [
+      "toiletpaper",
+      "drawer"
+    ],
+    "V138": [
+      "toiletpaper",
+      "toilet"
+    ],
+    "V139": [
+      "vase",
+      "desk"
+    ],
+    "V140": [
+      "watch",
+      "dresser"
+    ],
+    "V005": [
+      "cd",
+      "desklamp"
+    ],
+    "V008": [
+      "keychain",
+      "desklamp"
+    ],
+    "V016": [
+      "bowl",
+      "coffeetable"
+    ],
+    "V036": [
+      "soapbottle",
+      "cabinet"
+    ],
+    "V037": [
+      "soapbottle",
+      "countertop"
+    ],
+    "V045": [
+      "tomato",
+      "microwave"
+    ],
+    "V076": [
+      "apple",
+      "countertop"
+    ],
+    "V077": [
+      "apple",
+      "garbagecan"
+    ],
+    "V079": [
+      "apple",
+      "microwave"
+    ],
+    "V089": [
+      "pan",
+      "stoveburner"
+    ],
+    "V113": [
+      "tomato",
+      "diningtable"
+    ],
+    "V122": [
+      "creditcard",
+      "dresser"
+    ]
+  }
+}

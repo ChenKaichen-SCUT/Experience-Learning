@@ -1,0 +1,1917 @@
+{
+  "P0": {
+    "all": {
+      "calls": 20,
+      "input_tokens": 50883,
+      "output_tokens": 2533,
+      "seconds": 126.81328540000322,
+      "proposed_lines": 70,
+      "unparsed_proposals": 54,
+      "nonproposal_unparsed_lines": 0,
+      "parsed_operations": 16,
+      "parsed_by_kind": {
+        "EDIT": 4,
+        "ADD": 6,
+        "AGREE": 3,
+        "REMOVE": 3
+      },
+      "parsed_calls": 4,
+      "zero_parsed_calls": [
+        "L002",
+        "L003",
+        "L004",
+        "L005",
+        "L006",
+        "L008",
+        "L009",
+        "L010",
+        "L011",
+        "L012",
+        "L013",
+        "L014",
+        "L015",
+        "L016",
+        "L017",
+        "L018"
+      ],
+      "updater_rejections": 4,
+      "actual_operations": 12,
+      "actual_by_kind": {
+        "ADD": 6,
+        "AGREE": 3,
+        "REMOVE": 2,
+        "EDIT": 1
+      },
+      "accepted_edits_reinterpreted_as_agree": 1,
+      "accepted_targeted_writes_with_different_index": 2,
+      "changed_calls": [
+        "L001",
+        "L007",
+        "L019",
+        "L020"
+      ],
+      "changed_mixed_games": [
+        "B01",
+        "B05"
+      ],
+      "contributing_trajectory_ids": [
+        "B01-r1",
+        "B01-r3",
+        "B02-r1",
+        "B03-r3",
+        "B04-r1",
+        "B05-r1",
+        "B05-r2",
+        "B06-r2",
+        "B07-r1",
+        "B08-r1",
+        "B13-r1",
+        "B22-r1",
+        "B26-r1",
+        "B27-r2",
+        "B28-r1",
+        "B29-r1"
+      ],
+      "exceptions": []
+    },
+    "compare": {
+      "calls": 18,
+      "input_tokens": 40610,
+      "output_tokens": 2292,
+      "seconds": 105.64816900000005,
+      "proposed_lines": 62,
+      "unparsed_proposals": 54,
+      "nonproposal_unparsed_lines": 0,
+      "parsed_operations": 8,
+      "parsed_by_kind": {
+        "EDIT": 2,
+        "ADD": 4,
+        "AGREE": 1,
+        "REMOVE": 1
+      },
+      "parsed_calls": 2,
+      "zero_parsed_calls": [
+        "L002",
+        "L003",
+        "L004",
+        "L005",
+        "L006",
+        "L008",
+        "L009",
+        "L010",
+        "L011",
+        "L012",
+        "L013",
+        "L014",
+        "L015",
+        "L016",
+        "L017",
+        "L018"
+      ],
+      "updater_rejections": 2,
+      "actual_operations": 6,
+      "actual_by_kind": {
+        "ADD": 4,
+        "AGREE": 1,
+        "REMOVE": 1
+      },
+      "accepted_edits_reinterpreted_as_agree": 0,
+      "accepted_targeted_writes_with_different_index": 2,
+      "changed_calls": [
+        "L001",
+        "L007"
+      ],
+      "changed_mixed_games": [
+        "B01",
+        "B05"
+      ],
+      "contributing_trajectory_ids": [
+        "B01-r1",
+        "B01-r3",
+        "B05-r1",
+        "B05-r2"
+      ],
+      "exceptions": []
+    },
+    "success": {
+      "calls": 2,
+      "input_tokens": 10273,
+      "output_tokens": 241,
+      "seconds": 21.16511640000317,
+      "proposed_lines": 8,
+      "unparsed_proposals": 0,
+      "nonproposal_unparsed_lines": 0,
+      "parsed_operations": 8,
+      "parsed_by_kind": {
+        "AGREE": 2,
+        "REMOVE": 2,
+        "EDIT": 2,
+        "ADD": 2
+      },
+      "parsed_calls": 2,
+      "zero_parsed_calls": [],
+      "updater_rejections": 2,
+      "actual_operations": 6,
+      "actual_by_kind": {
+        "AGREE": 2,
+        "REMOVE": 1,
+        "ADD": 2,
+        "EDIT": 1
+      },
+      "accepted_edits_reinterpreted_as_agree": 1,
+      "accepted_targeted_writes_with_different_index": 0,
+      "changed_calls": [
+        "L019",
+        "L020"
+      ],
+      "changed_mixed_games": [],
+      "contributing_trajectory_ids": [
+        "B01-r3",
+        "B02-r1",
+        "B03-r3",
+        "B04-r1",
+        "B05-r2",
+        "B06-r2",
+        "B07-r1",
+        "B08-r1",
+        "B13-r1",
+        "B22-r1",
+        "B26-r1",
+        "B27-r2",
+        "B28-r1",
+        "B29-r1"
+      ],
+      "exceptions": []
+    },
+    "final": {
+      "count": 6,
+      "contains_placeholders": 4,
+      "all_uppercase_bodies": 0,
+      "exact_wording_overlap_other_learner": 0,
+      "history": {
+        "final": [
+          {
+            "number": 1,
+            "lineage": "lineage-001",
+            "text": "<NEW RULE 2>: If an object is not found in the expected location, systematically search all possible locations in the environment.",
+            "votes": 4,
+            "history": [
+              {
+                "call_id": "L001",
+                "trajectory_ids": [
+                  "B01-r3",
+                  "B01-r1"
+                ],
+                "after": [
+                  "<NEW RULE 2>: If an object is not found in the expected location, systematically search all possible locations in the environment.",
+                  2
+                ],
+                "before": null,
+                "index": 1
+              },
+              {
+                "call_id": "L007",
+                "trajectory_ids": [
+                  "B05-r2",
+                  "B05-r1"
+                ],
+                "after": [
+                  "<NEW RULE 2>: If an object is not found in the expected location, systematically search all possible locations in the environment.",
+                  3
+                ],
+                "before": [
+                  "<NEW RULE 2>: If an object is not found in the expected location, systematically search all possible locations in the environment.",
+                  2
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L019",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B04-r1",
+                  "B28-r1",
+                  "B22-r1",
+                  "B03-r3",
+                  "B29-r1",
+                  "B26-r1"
+                ],
+                "after": [
+                  "<NEW RULE 2>: If an object is not found in the expected location, systematically search all possible locations in the environment.",
+                  4
+                ],
+                "before": [
+                  "<NEW RULE 2>: If an object is not found in the expected location, systematically search all possible locations in the environment.",
+                  3
+                ],
+                "index": 1
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "lineage": "lineage-003",
+            "text": "<NEW RULE 4>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access.",
+            "votes": 3,
+            "history": [
+              {
+                "call_id": "L001",
+                "trajectory_ids": [
+                  "B01-r3",
+                  "B01-r1"
+                ],
+                "after": [
+                  "<NEW RULE 4>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access.",
+                  2
+                ],
+                "before": null,
+                "index": 3
+              },
+              {
+                "call_id": "L019",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B04-r1",
+                  "B28-r1",
+                  "B22-r1",
+                  "B03-r3",
+                  "B29-r1",
+                  "B26-r1"
+                ],
+                "after": [
+                  "<NEW RULE 4>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access.",
+                  3
+                ],
+                "before": [
+                  "<NEW RULE 4>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access.",
+                  2
+                ],
+                "index": 2
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "lineage": "lineage-005",
+            "text": "<NEW RULE 6>: Always verify that you are in the correct location before attempting to interact with an object.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L019",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B04-r1",
+                  "B28-r1",
+                  "B22-r1",
+                  "B03-r3",
+                  "B29-r1",
+                  "B26-r1"
+                ],
+                "after": [
+                  "<NEW RULE 6>: Always verify that you are in the correct location before attempting to interact with an object.",
+                  2
+                ],
+                "before": null,
+                "index": 5
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "lineage": "lineage-002",
+            "text": "When interacting with objects, ensure that you are in the correct location before attempting to examine or manipulate them.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L001",
+                "trajectory_ids": [
+                  "B01-r3",
+                  "B01-r1"
+                ],
+                "after": [
+                  "<NEW RULE 3>: When interacting with objects, ensure that you are in the correct location before attempting to examine or manipulate them.",
+                  2
+                ],
+                "before": null,
+                "index": 2
+              },
+              {
+                "call_id": "L007",
+                "trajectory_ids": [
+                  "B05-r2",
+                  "B05-r1"
+                ],
+                "after": [
+                  "<NEW RULE 3>: When interacting with objects, ensure that you are in the correct location before attempting to examine or manipulate them.",
+                  1
+                ],
+                "before": [
+                  "<NEW RULE 3>: When interacting with objects, ensure that you are in the correct location before attempting to examine or manipulate them.",
+                  2
+                ],
+                "index": 2
+              },
+              {
+                "call_id": "L020",
+                "trajectory_ids": [
+                  "B27-r2",
+                  "B07-r1",
+                  "B02-r1",
+                  "B01-r3",
+                  "B05-r2",
+                  "B08-r1",
+                  "B13-r1"
+                ],
+                "after": [
+                  "When interacting with objects, ensure that you are in the correct location before attempting to examine or manipulate them.",
+                  2
+                ],
+                "before": [
+                  "<NEW RULE 3>: When interacting with objects, ensure that you are in the correct location before attempting to examine or manipulate them.",
+                  1
+                ],
+                "index": 5
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "lineage": "lineage-006",
+            "text": "Always check the contents of a container before attempting to interact with its contents.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L020",
+                "trajectory_ids": [
+                  "B27-r2",
+                  "B07-r1",
+                  "B02-r1",
+                  "B01-r3",
+                  "B05-r2",
+                  "B08-r1",
+                  "B13-r1"
+                ],
+                "after": [
+                  "Always check the contents of a container before attempting to interact with its contents.",
+                  2
+                ],
+                "before": null,
+                "index": 6
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "lineage": "lineage-004",
+            "text": "<NEW RULE 5>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access, and prioritize checking all relevant locations before giving up.",
+            "votes": 1,
+            "history": [
+              {
+                "call_id": "L007",
+                "trajectory_ids": [
+                  "B05-r2",
+                  "B05-r1"
+                ],
+                "after": [
+                  "<NEW RULE 5>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access, and prioritize checking all relevant locations before giving up.",
+                  2
+                ],
+                "before": null,
+                "index": 4
+              },
+              {
+                "call_id": "L019",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B04-r1",
+                  "B28-r1",
+                  "B22-r1",
+                  "B03-r3",
+                  "B29-r1",
+                  "B26-r1"
+                ],
+                "after": [
+                  "<NEW RULE 5>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access, and prioritize checking all relevant locations before giving up.",
+                  1
+                ],
+                "before": [
+                  "<NEW RULE 5>: If an object is not immediately available, consider that it may be in a different location or requires additional steps to access, and prioritize checking all relevant locations before giving up.",
+                  2
+                ],
+                "index": 3
+              }
+            ]
+          }
+        ],
+        "deleted": {}
+      }
+    }
+  },
+  "P1": {
+    "all": {
+      "calls": 20,
+      "input_tokens": 58981,
+      "output_tokens": 3244,
+      "seconds": 89.65977899997961,
+      "proposed_lines": 72,
+      "unparsed_proposals": 0,
+      "nonproposal_unparsed_lines": 0,
+      "parsed_operations": 72,
+      "parsed_by_kind": {
+        "AGREE": 3,
+        "REMOVE": 19,
+        "EDIT": 27,
+        "ADD": 23
+      },
+      "parsed_calls": 20,
+      "zero_parsed_calls": [],
+      "updater_rejections": 11,
+      "actual_operations": 61,
+      "actual_by_kind": {
+        "ADD": 18,
+        "EDIT": 10,
+        "AGREE": 18,
+        "REMOVE": 15
+      },
+      "accepted_edits_reinterpreted_as_agree": 16,
+      "accepted_targeted_writes_with_different_index": 7,
+      "changed_calls": [
+        "L001",
+        "L002",
+        "L003",
+        "L004",
+        "L005",
+        "L006",
+        "L007",
+        "L008",
+        "L009",
+        "L010",
+        "L011",
+        "L012",
+        "L013",
+        "L014",
+        "L015",
+        "L016",
+        "L017",
+        "L018",
+        "L019",
+        "L020"
+      ],
+      "changed_mixed_games": [
+        "B01",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B08",
+        "B13",
+        "B22",
+        "B27"
+      ],
+      "contributing_trajectory_ids": [
+        "B01-r1",
+        "B01-r2",
+        "B01-r3",
+        "B02-r1",
+        "B03-r1",
+        "B03-r2",
+        "B03-r3",
+        "B04-r1",
+        "B04-r2",
+        "B04-r3",
+        "B05-r1",
+        "B05-r2",
+        "B05-r3",
+        "B06-r1",
+        "B06-r2",
+        "B06-r3",
+        "B07-r1",
+        "B08-r1",
+        "B08-r2",
+        "B08-r3",
+        "B13-r1",
+        "B13-r2",
+        "B13-r3",
+        "B22-r1",
+        "B22-r2",
+        "B22-r3",
+        "B26-r1",
+        "B27-r1",
+        "B27-r2",
+        "B27-r3",
+        "B28-r1",
+        "B29-r1"
+      ],
+      "exceptions": []
+    },
+    "compare": {
+      "calls": 18,
+      "input_tokens": 47451,
+      "output_tokens": 2946,
+      "seconds": 77.71367219998501,
+      "proposed_lines": 65,
+      "unparsed_proposals": 0,
+      "nonproposal_unparsed_lines": 0,
+      "parsed_operations": 65,
+      "parsed_by_kind": {
+        "AGREE": 3,
+        "REMOVE": 17,
+        "EDIT": 25,
+        "ADD": 20
+      },
+      "parsed_calls": 18,
+      "zero_parsed_calls": [],
+      "updater_rejections": 10,
+      "actual_operations": 55,
+      "actual_by_kind": {
+        "ADD": 16,
+        "EDIT": 10,
+        "AGREE": 16,
+        "REMOVE": 13
+      },
+      "accepted_edits_reinterpreted_as_agree": 14,
+      "accepted_targeted_writes_with_different_index": 7,
+      "changed_calls": [
+        "L001",
+        "L002",
+        "L003",
+        "L004",
+        "L005",
+        "L006",
+        "L007",
+        "L008",
+        "L009",
+        "L010",
+        "L011",
+        "L012",
+        "L013",
+        "L014",
+        "L015",
+        "L016",
+        "L017",
+        "L018"
+      ],
+      "changed_mixed_games": [
+        "B01",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B08",
+        "B13",
+        "B22",
+        "B27"
+      ],
+      "contributing_trajectory_ids": [
+        "B01-r1",
+        "B01-r2",
+        "B01-r3",
+        "B03-r1",
+        "B03-r2",
+        "B03-r3",
+        "B04-r1",
+        "B04-r2",
+        "B04-r3",
+        "B05-r1",
+        "B05-r2",
+        "B05-r3",
+        "B06-r1",
+        "B06-r2",
+        "B06-r3",
+        "B08-r1",
+        "B08-r2",
+        "B08-r3",
+        "B13-r1",
+        "B13-r2",
+        "B13-r3",
+        "B22-r1",
+        "B22-r2",
+        "B22-r3",
+        "B27-r1",
+        "B27-r2",
+        "B27-r3"
+      ],
+      "exceptions": []
+    },
+    "success": {
+      "calls": 2,
+      "input_tokens": 11530,
+      "output_tokens": 298,
+      "seconds": 11.946106799994595,
+      "proposed_lines": 7,
+      "unparsed_proposals": 0,
+      "nonproposal_unparsed_lines": 0,
+      "parsed_operations": 7,
+      "parsed_by_kind": {
+        "REMOVE": 2,
+        "EDIT": 2,
+        "ADD": 3
+      },
+      "parsed_calls": 2,
+      "zero_parsed_calls": [],
+      "updater_rejections": 1,
+      "actual_operations": 6,
+      "actual_by_kind": {
+        "REMOVE": 2,
+        "AGREE": 2,
+        "ADD": 2
+      },
+      "accepted_edits_reinterpreted_as_agree": 2,
+      "accepted_targeted_writes_with_different_index": 0,
+      "changed_calls": [
+        "L019",
+        "L020"
+      ],
+      "changed_mixed_games": [],
+      "contributing_trajectory_ids": [
+        "B01-r3",
+        "B02-r1",
+        "B03-r3",
+        "B04-r1",
+        "B05-r2",
+        "B06-r2",
+        "B07-r1",
+        "B08-r1",
+        "B13-r1",
+        "B22-r1",
+        "B26-r1",
+        "B27-r2",
+        "B28-r1",
+        "B29-r1"
+      ],
+      "exceptions": []
+    },
+    "final": {
+      "count": 17,
+      "contains_placeholders": 0,
+      "all_uppercase_bodies": 12,
+      "exact_wording_overlap_other_learner": 0,
+      "history": {
+        "final": [
+          {
+            "number": 1,
+            "lineage": "lineage-005",
+            "text": "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE COOLED, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT FOR COOLING.",
+            "votes": 8,
+            "history": [
+              {
+                "call_id": "L003",
+                "trajectory_ids": [
+                  "B03-r3",
+                  "B03-r1"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES AN OBJECT THAT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING THE MOST LIKELY LOCATIONS FIRST BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "before": null,
+                "index": 5
+              },
+              {
+                "call_id": "L004",
+                "trajectory_ids": [
+                  "B03-r3",
+                  "B03-r2"
+                ],
+                "after": [
+                  "If a task involves multiple objects, identify all required objects first and then locate and collect them in a logical order, ensuring that each object is properly handled before moving on to the next.",
+                  3
+                ],
+                "before": [
+                  "IF A TASK INVOLVES AN OBJECT THAT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING THE MOST LIKELY LOCATIONS FIRST BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "index": 5
+              },
+              {
+                "call_id": "L005",
+                "trajectory_ids": [
+                  "B04-r1",
+                  "B04-r3"
+                ],
+                "after": [
+                  "If a task involves multiple objects, identify all required objects first and then locate and collect them in a logical order, ensuring that each object is properly handled before moving on to the next.",
+                  4
+                ],
+                "before": [
+                  "If a task involves multiple objects, identify all required objects first and then locate and collect them in a logical order, ensuring that each object is properly handled before moving on to the next.",
+                  3
+                ],
+                "index": 4
+              },
+              {
+                "call_id": "L006",
+                "trajectory_ids": [
+                  "B04-r2",
+                  "B04-r3"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER, AND PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  5
+                ],
+                "before": [
+                  "If a task involves multiple objects, identify all required objects first and then locate and collect them in a logical order, ensuring that each object is properly handled before moving on to the next.",
+                  4
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L008",
+                "trajectory_ids": [
+                  "B05-r2",
+                  "B05-r3"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER, AND PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  6
+                ],
+                "before": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER, AND PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  5
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L009",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B06-r1"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER, AND PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  7
+                ],
+                "before": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER, AND PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  6
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L010",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B06-r3"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER, AND PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  8
+                ],
+                "before": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER, AND PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  7
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L011",
+                "trajectory_ids": [
+                  "B08-r1",
+                  "B08-r2"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER, PRIORITIZING THE USE OF OBJECTS THAT ARE NECESSARY FOR INTERACTIONS BEFORE ATTEMPTING TO USE THEM IN ISOLATION.",
+                  9
+                ],
+                "before": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER, AND PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  8
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L012",
+                "trajectory_ids": [
+                  "B08-r1",
+                  "B08-r3"
+                ],
+                "after": [
+                  "If a task involves multiple objects, identify all required objects first and then locate and collect them in a logical order, prioritizing the use of objects that are necessary for interactions before attempting to use them in isolation.",
+                  10
+                ],
+                "before": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER, PRIORITIZING THE USE OF OBJECTS THAT ARE NECESSARY FOR INTERACTIONS BEFORE ATTEMPTING TO USE THEM IN ISOLATION.",
+                  9
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L013",
+                "trajectory_ids": [
+                  "B13-r1",
+                  "B13-r2"
+                ],
+                "after": [
+                  "If a task involves multiple objects, identify all required objects first and then locate and collect them in a logical order, prioritizing the use of objects that are necessary for interactions before attempting to use them in isolation.",
+                  11
+                ],
+                "before": [
+                  "If a task involves multiple objects, identify all required objects first and then locate and collect them in a logical order, prioritizing the use of objects that are necessary for interactions before attempting to use them in isolation.",
+                  10
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L014",
+                "trajectory_ids": [
+                  "B13-r1",
+                  "B13-r3"
+                ],
+                "after": [
+                  "If a task involves multiple objects, identify all required objects first and then locate and collect them in a logical order, prioritizing the use of objects that are necessary for interactions before attempting to use them in isolation.",
+                  12
+                ],
+                "before": [
+                  "If a task involves multiple objects, identify all required objects first and then locate and collect them in a logical order, prioritizing the use of objects that are necessary for interactions before attempting to use them in isolation.",
+                  11
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L015",
+                "trajectory_ids": [
+                  "B22-r1",
+                  "B22-r3"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE COOLED, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT FOR COOLING.",
+                  13
+                ],
+                "before": [
+                  "If a task involves multiple objects, identify all required objects first and then locate and collect them in a logical order, prioritizing the use of objects that are necessary for interactions before attempting to use them in isolation.",
+                  12
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L016",
+                "trajectory_ids": [
+                  "B22-r2",
+                  "B22-r3"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE COOLED, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT FOR COOLING.",
+                  14
+                ],
+                "before": [
+                  "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE COOLED, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT FOR COOLING.",
+                  13
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L019",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B04-r1",
+                  "B28-r1",
+                  "B22-r1",
+                  "B03-r3",
+                  "B29-r1",
+                  "B26-r1"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE COOLED, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT FOR COOLING.",
+                  11
+                ],
+                "before": [
+                  "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE COOLED, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT FOR COOLING.",
+                  14
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L020",
+                "trajectory_ids": [
+                  "B27-r2",
+                  "B07-r1",
+                  "B02-r1",
+                  "B01-r3",
+                  "B05-r2",
+                  "B08-r1",
+                  "B13-r1"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE COOLED, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT FOR COOLING.",
+                  8
+                ],
+                "before": [
+                  "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE COOLED, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT FOR COOLING.",
+                  11
+                ],
+                "index": 1
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "lineage": "lineage-001",
+            "text": "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+            "votes": 3,
+            "history": [
+              {
+                "call_id": "L001",
+                "trajectory_ids": [
+                  "B01-r3",
+                  "B01-r1"
+                ],
+                "after": [
+                  "IF A TASK IS NOT COMPLETED WITHIN THE ALLOWED STEPS, REFLECT ON THE STRATEGY AND ADJUST THE PLAN TO BE MORE EFFICIENT AND TARGETED.",
+                  2
+                ],
+                "before": null,
+                "index": 1
+              },
+              {
+                "call_id": "L002",
+                "trajectory_ids": [
+                  "B01-r3",
+                  "B01-r2"
+                ],
+                "after": [
+                  "IF A TASK IS NOT COMPLETED WITHIN THE ALLOWED STEPS, REFLECT ON THE STRATEGY AND ADJUST THE PLAN TO BE MORE EFFICIENT AND TARGETED BY PRIORITIZING THE DIRECT PATH TO THE GOAL OBJECT.",
+                  3
+                ],
+                "before": [
+                  "IF A TASK IS NOT COMPLETED WITHIN THE ALLOWED STEPS, REFLECT ON THE STRATEGY AND ADJUST THE PLAN TO BE MORE EFFICIENT AND TARGETED.",
+                  2
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L003",
+                "trajectory_ids": [
+                  "B03-r3",
+                  "B03-r1"
+                ],
+                "after": [
+                  "IF A TASK IS NOT COMPLETED WITHIN THE ALLOWED STEPS, REFLECT ON THE STRATEGY AND ADJUST THE PLAN TO BE MORE EFFICIENT AND TARGETED BY PRIORITIZING THE DIRECT PATH TO THE GOAL OBJECT.",
+                  2
+                ],
+                "before": [
+                  "IF A TASK IS NOT COMPLETED WITHIN THE ALLOWED STEPS, REFLECT ON THE STRATEGY AND ADJUST THE PLAN TO BE MORE EFFICIENT AND TARGETED BY PRIORITIZING THE DIRECT PATH TO THE GOAL OBJECT.",
+                  3
+                ],
+                "index": 1
+              },
+              {
+                "call_id": "L004",
+                "trajectory_ids": [
+                  "B03-r3",
+                  "B03-r2"
+                ],
+                "after": [
+                  "If a task involves an object that is not immediately available, prioritize checking the most likely locations first before systematically exploring other locations, and ensure that each location is checked thoroughly before moving on.",
+                  3
+                ],
+                "before": [
+                  "IF A TASK IS NOT COMPLETED WITHIN THE ALLOWED STEPS, REFLECT ON THE STRATEGY AND ADJUST THE PLAN TO BE MORE EFFICIENT AND TARGETED BY PRIORITIZING THE DIRECT PATH TO THE GOAL OBJECT.",
+                  2
+                ],
+                "index": 3
+              },
+              {
+                "call_id": "L006",
+                "trajectory_ids": [
+                  "B04-r2",
+                  "B04-r3"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  4
+                ],
+                "before": [
+                  "If a task involves an object that is not immediately available, prioritize checking the most likely locations first before systematically exploring other locations, and ensure that each location is checked thoroughly before moving on.",
+                  3
+                ],
+                "index": 4
+              },
+              {
+                "call_id": "L007",
+                "trajectory_ids": [
+                  "B05-r2",
+                  "B05-r1"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  5
+                ],
+                "before": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  4
+                ],
+                "index": 2
+              },
+              {
+                "call_id": "L011",
+                "trajectory_ids": [
+                  "B08-r1",
+                  "B08-r2"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  4
+                ],
+                "before": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  5
+                ],
+                "index": 2
+              },
+              {
+                "call_id": "L015",
+                "trajectory_ids": [
+                  "B22-r1",
+                  "B22-r3"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  3
+                ],
+                "before": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  4
+                ],
+                "index": 2
+              },
+              {
+                "call_id": "L017",
+                "trajectory_ids": [
+                  "B27-r2",
+                  "B27-r1"
+                ],
+                "after": [
+                  "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                  4
+                ],
+                "before": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS WHERE THE OBJECT IS MOST LIKELY TO BE FOUND BASED ON CONTEXT AND TASK REQUIREMENTS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  3
+                ],
+                "index": 2
+              },
+              {
+                "call_id": "L018",
+                "trajectory_ids": [
+                  "B27-r3",
+                  "B27-r1"
+                ],
+                "after": [
+                  "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                  3
+                ],
+                "before": [
+                  "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                  4
+                ],
+                "index": 2
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "lineage": "lineage-003",
+            "text": "IF AN OBJECT IS MOVED TO A LOCATION, VERIFY THAT IT HAS BEEN SUCCESSFULLY PLACED AND REMEMBER THE OBJECT'S LOCATION TO AVOID REPEATED CHECKS.",
+            "votes": 3,
+            "history": [
+              {
+                "call_id": "L002",
+                "trajectory_ids": [
+                  "B01-r3",
+                  "B01-r2"
+                ],
+                "after": [
+                  "IF AN OBJECT IS MOVED TO A LOCATION, VERIFY THAT IT HAS BEEN SUCCESSFULLY PLACED AND REMEMBER THE OBJECT'S LOCATION TO AVOID REPEATED CHECKS.",
+                  2
+                ],
+                "before": null,
+                "index": 3
+              },
+              {
+                "call_id": "L003",
+                "trajectory_ids": [
+                  "B03-r3",
+                  "B03-r1"
+                ],
+                "after": [
+                  "IF AN OBJECT IS MOVED TO A LOCATION, VERIFY THAT IT HAS BEEN SUCCESSFULLY PLACED AND REMEMBER THE OBJECT'S LOCATION TO AVOID REPEATED CHECKS.",
+                  3
+                ],
+                "before": [
+                  "IF AN OBJECT IS MOVED TO A LOCATION, VERIFY THAT IT HAS BEEN SUCCESSFULLY PLACED AND REMEMBER THE OBJECT'S LOCATION TO AVOID REPEATED CHECKS.",
+                  2
+                ],
+                "index": 3
+              }
+            ]
+          },
+          {
+            "number": 4,
+            "lineage": "lineage-012",
+            "text": "IF A TASK REQUIRES USING AN OBJECT IN A SPECIFIC WAY, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION, AND THEN ATTEMPT TO USE IT IN THE INTENDED MANNER.",
+            "votes": 3,
+            "history": [
+              {
+                "call_id": "L011",
+                "trajectory_ids": [
+                  "B08-r1",
+                  "B08-r2"
+                ],
+                "after": [
+                  "IF A TASK REQUIRES USING AN OBJECT IN A SPECIFIC WAY, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION, AND THEN ATTEMPT TO USE IT IN THE INTENDED MANNER.",
+                  2
+                ],
+                "before": null,
+                "index": 12
+              },
+              {
+                "call_id": "L015",
+                "trajectory_ids": [
+                  "B22-r1",
+                  "B22-r3"
+                ],
+                "after": [
+                  "IF A TASK REQUIRES USING AN OBJECT IN A SPECIFIC WAY, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION, AND THEN ATTEMPT TO USE IT IN THE INTENDED MANNER.",
+                  3
+                ],
+                "before": [
+                  "IF A TASK REQUIRES USING AN OBJECT IN A SPECIFIC WAY, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION, AND THEN ATTEMPT TO USE IT IN THE INTENDED MANNER.",
+                  2
+                ],
+                "index": 10
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "lineage": "lineage-011",
+            "text": "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE USED IN A SPECIFIC WAY, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT.",
+            "votes": 3,
+            "history": [
+              {
+                "call_id": "L009",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B06-r1"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE USED IN A SPECIFIC WAY, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT.",
+                  2
+                ],
+                "before": null,
+                "index": 11
+              },
+              {
+                "call_id": "L016",
+                "trajectory_ids": [
+                  "B22-r2",
+                  "B22-r3"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE USED IN A SPECIFIC WAY, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT.",
+                  3
+                ],
+                "before": [
+                  "IF A TASK INVOLVES A GOAL THAT REQUIRES AN OBJECT TO BE USED IN A SPECIFIC WAY, FIRST VERIFY THAT THE OBJECT IS IN HAND AND IN THE CORRECT LOCATION BEFORE ATTEMPTING TO USE IT.",
+                  2
+                ],
+                "index": 10
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "lineage": "lineage-015",
+            "text": "IF A TASK REQUIRES COOLING AN OBJECT, PRIORITIZE USING A FRIDGE OVER A SINK BASIN FOR COOLING.",
+            "votes": 3,
+            "history": [
+              {
+                "call_id": "L016",
+                "trajectory_ids": [
+                  "B22-r2",
+                  "B22-r3"
+                ],
+                "after": [
+                  "IF A TASK REQUIRES COOLING AN OBJECT, PRIORITIZE USING A FRIDGE OVER A SINK BASIN FOR COOLING.",
+                  2
+                ],
+                "before": null,
+                "index": 14
+              },
+              {
+                "call_id": "L019",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B04-r1",
+                  "B28-r1",
+                  "B22-r1",
+                  "B03-r3",
+                  "B29-r1",
+                  "B26-r1"
+                ],
+                "after": [
+                  "IF A TASK REQUIRES COOLING AN OBJECT, PRIORITIZE USING A FRIDGE OVER A SINK BASIN FOR COOLING.",
+                  3
+                ],
+                "before": [
+                  "IF A TASK REQUIRES COOLING AN OBJECT, PRIORITIZE USING A FRIDGE OVER A SINK BASIN FOR COOLING.",
+                  2
+                ],
+                "index": 13
+              }
+            ]
+          },
+          {
+            "number": 7,
+            "lineage": "lineage-007",
+            "text": "If a task requires placing an object in a specific location, ensure that the object is in hand before attempting to move it to the target location.",
+            "votes": 3,
+            "history": [
+              {
+                "call_id": "L005",
+                "trajectory_ids": [
+                  "B04-r1",
+                  "B04-r3"
+                ],
+                "after": [
+                  "If a task requires placing an object in a specific location, ensure that the object is in hand before attempting to move it to the target location.",
+                  2
+                ],
+                "before": null,
+                "index": 7
+              },
+              {
+                "call_id": "L020",
+                "trajectory_ids": [
+                  "B27-r2",
+                  "B07-r1",
+                  "B02-r1",
+                  "B01-r3",
+                  "B05-r2",
+                  "B08-r1",
+                  "B13-r1"
+                ],
+                "after": [
+                  "If a task requires placing an object in a specific location, ensure that the object is in hand before attempting to move it to the target location.",
+                  3
+                ],
+                "before": [
+                  "If a task requires placing an object in a specific location, ensure that the object is in hand before attempting to move it to the target location.",
+                  2
+                ],
+                "index": 10
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "lineage": "lineage-008",
+            "text": "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION OR ARE LOGICALLY RELEVANT TO THE TASK BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L006",
+                "trajectory_ids": [
+                  "B04-r2",
+                  "B04-r3"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION OR ARE LOGICALLY RELEVANT TO THE TASK BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "before": null,
+                "index": 8
+              },
+              {
+                "call_id": "L007",
+                "trajectory_ids": [
+                  "B05-r2",
+                  "B05-r1"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION OR ARE LOGICALLY RELEVANT TO THE TASK BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  3
+                ],
+                "before": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION OR ARE LOGICALLY RELEVANT TO THE TASK BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "index": 7
+              },
+              {
+                "call_id": "L008",
+                "trajectory_ids": [
+                  "B05-r2",
+                  "B05-r3"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION OR ARE LOGICALLY RELEVANT TO THE TASK BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "before": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION OR ARE LOGICALLY RELEVANT TO THE TASK BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  3
+                ],
+                "index": 5
+              },
+              {
+                "call_id": "L009",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B06-r1"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION OR ARE LOGICALLY RELEVANT TO THE TASK BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  3
+                ],
+                "before": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION OR ARE LOGICALLY RELEVANT TO THE TASK BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "index": 5
+              },
+              {
+                "call_id": "L018",
+                "trajectory_ids": [
+                  "B27-r3",
+                  "B27-r1"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION OR ARE LOGICALLY RELEVANT TO THE TASK BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "before": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION OR ARE LOGICALLY RELEVANT TO THE TASK BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  3
+                ],
+                "index": 4
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "lineage": "lineage-010",
+            "text": "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE LOGICALLY RELEVANT TO THE TASK AND CLOSE TO THE STARTING POSITION BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L008",
+                "trajectory_ids": [
+                  "B05-r2",
+                  "B05-r3"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE LOGICALLY RELEVANT TO THE TASK AND CLOSE TO THE STARTING POSITION BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "before": null,
+                "index": 10
+              },
+              {
+                "call_id": "L011",
+                "trajectory_ids": [
+                  "B08-r1",
+                  "B08-r2"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE LOGICALLY RELEVANT TO THE TASK AND CLOSE TO THE STARTING POSITION BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  3
+                ],
+                "before": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE LOGICALLY RELEVANT TO THE TASK AND CLOSE TO THE STARTING POSITION BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "index": 9
+              },
+              {
+                "call_id": "L018",
+                "trajectory_ids": [
+                  "B27-r3",
+                  "B27-r1"
+                ],
+                "after": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE LOGICALLY RELEVANT TO THE TASK AND CLOSE TO THE STARTING POSITION BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "before": [
+                  "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE LOGICALLY RELEVANT TO THE TASK AND CLOSE TO THE STARTING POSITION BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  3
+                ],
+                "index": 5
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "lineage": "lineage-004",
+            "text": "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L002",
+                "trajectory_ids": [
+                  "B01-r3",
+                  "B01-r2"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER.",
+                  2
+                ],
+                "before": null,
+                "index": 4
+              },
+              {
+                "call_id": "L003",
+                "trajectory_ids": [
+                  "B03-r3",
+                  "B03-r1"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER.",
+                  3
+                ],
+                "before": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER.",
+                  2
+                ],
+                "index": 4
+              },
+              {
+                "call_id": "L006",
+                "trajectory_ids": [
+                  "B04-r2",
+                  "B04-r3"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER.",
+                  2
+                ],
+                "before": [
+                  "IF A TASK INVOLVES MULTIPLE OBJECTS, IDENTIFY ALL REQUIRED OBJECTS FIRST AND THEN LOCATE AND COLLECT THEM IN A LOGICAL ORDER.",
+                  3
+                ],
+                "index": 3
+              }
+            ]
+          },
+          {
+            "number": 11,
+            "lineage": "lineage-009",
+            "text": "IF A TASK INVOLVES MOVING AN OBJECT TO A TARGET LOCATION, FIRST VERIFY THAT THE OBJECT IS IN HAND BEFORE ATTEMPTING TO MOVE IT.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L007",
+                "trajectory_ids": [
+                  "B05-r2",
+                  "B05-r1"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES MOVING AN OBJECT TO A TARGET LOCATION, FIRST VERIFY THAT THE OBJECT IS IN HAND BEFORE ATTEMPTING TO MOVE IT.",
+                  2
+                ],
+                "before": null,
+                "index": 9
+              }
+            ]
+          },
+          {
+            "number": 12,
+            "lineage": "lineage-006",
+            "text": "If an object is not successfully picked up after attempting to take it, verify that the object is in the correct location and that the action was performed correctly.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L004",
+                "trajectory_ids": [
+                  "B03-r3",
+                  "B03-r2"
+                ],
+                "after": [
+                  "If an object is not successfully picked up after attempting to take it, verify that the object is in the correct location and that the action was performed correctly.",
+                  2
+                ],
+                "before": null,
+                "index": 6
+              },
+              {
+                "call_id": "L005",
+                "trajectory_ids": [
+                  "B04-r1",
+                  "B04-r3"
+                ],
+                "after": [
+                  "If an object is not successfully picked up after attempting to take it, verify that the object is in the correct location and that the action was performed correctly.",
+                  1
+                ],
+                "before": [
+                  "If an object is not successfully picked up after attempting to take it, verify that the object is in the correct location and that the action was performed correctly.",
+                  2
+                ],
+                "index": 6
+              },
+              {
+                "call_id": "L012",
+                "trajectory_ids": [
+                  "B08-r1",
+                  "B08-r3"
+                ],
+                "after": [
+                  "If an object is not successfully picked up after attempting to take it, verify that the object is in the correct location and that the action was performed correctly.",
+                  2
+                ],
+                "before": [
+                  "If an object is not successfully picked up after attempting to take it, verify that the object is in the correct location and that the action was performed correctly.",
+                  1
+                ],
+                "index": 12
+              }
+            ]
+          },
+          {
+            "number": 13,
+            "lineage": "lineage-013",
+            "text": "If an object is not found in its expected location, consider the possibility that it may have been moved or hidden and systematically check all relevant locations.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L012",
+                "trajectory_ids": [
+                  "B08-r1",
+                  "B08-r3"
+                ],
+                "after": [
+                  "If an object is not found in its expected location, consider the possibility that it may have been moved or hidden and systematically check all relevant locations.",
+                  2
+                ],
+                "before": null,
+                "index": 13
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "lineage": "lineage-016",
+            "text": "IF A TASK INVOLVES LOCATING AND COLLECTING OBJECTS, PRIORITIZE CHECKING LOCATIONS THAT ARE LOGICALLY RELEVANT TO THE TASK AND HAVE BEEN OBSERVED IN PREVIOUS STEPS BEFORE REPEATING THE LOOK ACTION MULTIPLE TIMES WITHOUT ACTION.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L018",
+                "trajectory_ids": [
+                  "B27-r3",
+                  "B27-r1"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES LOCATING AND COLLECTING OBJECTS, PRIORITIZE CHECKING LOCATIONS THAT ARE LOGICALLY RELEVANT TO THE TASK AND HAVE BEEN OBSERVED IN PREVIOUS STEPS BEFORE REPEATING THE LOOK ACTION MULTIPLE TIMES WITHOUT ACTION.",
+                  2
+                ],
+                "before": null,
+                "index": 15
+              }
+            ]
+          },
+          {
+            "number": 15,
+            "lineage": "lineage-017",
+            "text": "IF A TASK INVOLVES LOCATING AN OBJECT THAT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION AND HAVE BEEN OBSERVED IN PREVIOUS STEPS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L019",
+                "trajectory_ids": [
+                  "B06-r2",
+                  "B04-r1",
+                  "B28-r1",
+                  "B22-r1",
+                  "B03-r3",
+                  "B29-r1",
+                  "B26-r1"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES LOCATING AN OBJECT THAT IS NOT IMMEDIATELY AVAILABLE, PRIORITIZE CHECKING LOCATIONS THAT ARE CLOSE TO THE STARTING POSITION AND HAVE BEEN OBSERVED IN PREVIOUS STEPS BEFORE SYSTEMATICALLY EXPLORING OTHER LOCATIONS.",
+                  2
+                ],
+                "before": null,
+                "index": 16
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "lineage": "lineage-018",
+            "text": "If a task requires using an object in a specific way, first check if the object is in hand and in the correct location, then attempt to use it in the intended manner.",
+            "votes": 2,
+            "history": [
+              {
+                "call_id": "L020",
+                "trajectory_ids": [
+                  "B27-r2",
+                  "B07-r1",
+                  "B02-r1",
+                  "B01-r3",
+                  "B05-r2",
+                  "B08-r1",
+                  "B13-r1"
+                ],
+                "after": [
+                  "If a task requires using an object in a specific way, first check if the object is in hand and in the correct location, then attempt to use it in the intended manner.",
+                  2
+                ],
+                "before": null,
+                "index": 17
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "lineage": "lineage-014",
+            "text": "IF A TASK INVOLVES A SERIES OF ACTIONS THAT REQUIRE REPEATED USE OF AN OBJECT, FIRST VERIFY THAT THE OBJECT IS IN HAND AND FUNCTIONAL BEFORE REPEATING THE ACTION.",
+            "votes": 1,
+            "history": [
+              {
+                "call_id": "L015",
+                "trajectory_ids": [
+                  "B22-r1",
+                  "B22-r3"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES A SERIES OF ACTIONS THAT REQUIRE REPEATED USE OF AN OBJECT, FIRST VERIFY THAT THE OBJECT IS IN HAND AND FUNCTIONAL BEFORE REPEATING THE ACTION.",
+                  2
+                ],
+                "before": null,
+                "index": 13
+              },
+              {
+                "call_id": "L016",
+                "trajectory_ids": [
+                  "B22-r2",
+                  "B22-r3"
+                ],
+                "after": [
+                  "IF A TASK INVOLVES A SERIES OF ACTIONS THAT REQUIRE REPEATED USE OF AN OBJECT, FIRST VERIFY THAT THE OBJECT IS IN HAND AND FUNCTIONAL BEFORE REPEATING THE ACTION.",
+                  1
+                ],
+                "before": [
+                  "IF A TASK INVOLVES A SERIES OF ACTIONS THAT REQUIRE REPEATED USE OF AN OBJECT, FIRST VERIFY THAT THE OBJECT IS IN HAND AND FUNCTIONAL BEFORE REPEATING THE ACTION.",
+                  2
+                ],
+                "index": 13
+              }
+            ]
+          }
+        ],
+        "deleted": {
+          "lineage-002": [
+            {
+              "call_id": "L002",
+              "trajectory_ids": [
+                "B01-r3",
+                "B01-r2"
+              ],
+              "after": [
+                "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, EXPLORE POTENTIAL LOCATIONS SYSTEMATICALLY AND CHECK EACH LOCATION BEFORE MOVING TO THE NEXT ONE.",
+                2
+              ],
+              "before": null,
+              "index": 2
+            },
+            {
+              "call_id": "L005",
+              "trajectory_ids": [
+                "B04-r1",
+                "B04-r3"
+              ],
+              "after": [
+                "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                3
+              ],
+              "before": [
+                "IF A GOAL OBJECT IS NOT IMMEDIATELY AVAILABLE, EXPLORE POTENTIAL LOCATIONS SYSTEMATICALLY AND CHECK EACH LOCATION BEFORE MOVING TO THE NEXT ONE.",
+                2
+              ],
+              "index": 5
+            },
+            {
+              "call_id": "L009",
+              "trajectory_ids": [
+                "B06-r2",
+                "B06-r1"
+              ],
+              "after": [
+                "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                2
+              ],
+              "before": [
+                "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                3
+              ],
+              "index": 4
+            },
+            {
+              "call_id": "L012",
+              "trajectory_ids": [
+                "B08-r1",
+                "B08-r3"
+              ],
+              "after": [
+                "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                1
+              ],
+              "before": [
+                "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                2
+              ],
+              "index": 6
+            },
+            {
+              "call_id": "L014",
+              "trajectory_ids": [
+                "B13-r1",
+                "B13-r3"
+              ],
+              "after": [
+                "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                0
+              ],
+              "before": [
+                "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                1
+              ],
+              "index": 13
+            },
+            {
+              "call_id": "L014",
+              "trajectory_ids": [
+                "B13-r1",
+                "B13-r3"
+              ],
+              "after": null,
+              "before": [
+                "If a goal object is not immediately available, prioritize checking locations where the object is most likely to be found based on context and task requirements before systematically exploring other locations.",
+                0
+              ],
+              "index": 13
+            }
+          ]
+        }
+      }
+    }
+  },
+  "p0_malformed": {
+    "lines": 54,
+    "add_lines": 15,
+    "targeted_lines": 39,
+    "flags": {
+      "invalid_operation_syntax": 54,
+      "label_and_displayed_slot_differ": 39,
+      "no_displayed_slot_at_written_number": 12,
+      "body_points_to_a_different_slot": 7,
+      "body_already_present_without_label": 2,
+      "no_final_period": 2,
+      "body_is_only_a_label": 2
+    },
+    "unexpected_number_targets": 39,
+    "exact_body_absent_from_final": 41,
+    "distinct_absent_wordings": 38,
+    "add_only_single_line_check": [
+      {
+        "call_id": "L002",
+        "line": 2,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L003",
+        "line": 4,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L004",
+        "line": 3,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L005",
+        "line": 2,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L006",
+        "line": 2,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L008",
+        "line": 4,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L009",
+        "line": 4,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L010",
+        "line": 4,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L011",
+        "line": 3,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L012",
+        "line": 2,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L013",
+        "line": 4,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L014",
+        "line": 2,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L016",
+        "line": 4,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L017",
+        "line": 3,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      },
+      {
+        "call_id": "L018",
+        "line": 3,
+        "parses": true,
+        "would_change_this_single_archived_state": true
+      }
+    ]
+  },
+  "prompt_components": {
+    "p0": "<OPERATION> <RULE NUMBER>: <RULE>\n\nThe available operations are: AGREE (if the existing rule is strongly relevant for the task), REMOVE (if one existing rule is contradictory or similar/duplicated to other existing rules), EDIT (if any existing rule is not general enough or can be enhanced, rewrite and improve it), ADD (add new rules that are very different from existing rules and relevant for other tasks). Each needs to CLOSELY follow their corresponding formatting below (any existing rule not edited, not agreed, nor removed is considered copied):\n\nAGREE <EXISTING RULE NUMBER>: <EXISTING RULE>\nREMOVE <EXISTING RULE NUMBER>: <EXISTING RULE>\nEDIT <EXISTING RULE NUMBER>: <NEW MODIFIED RULE>\nADD <NEW RULE NUMBER>: <NEW RULE>\n\nDo not mention the trials in the rules because all the rules should be GENERALLY APPLICABLE. Each rule should be concise and easy to follow. Any operation can be used MULTIPLE times. Do at most 4 operations and each existing rule can only get a maximum of 1 operation. ",
+    "p1": "Write each operation on its own line, in uppercase, with a colon and a space before the rule text. End the rule text with a period.\n\nThe available operations are: AGREE (if the existing rule is strongly relevant for the task), REMOVE (if one existing rule is contradictory or similar/duplicated to other existing rules), EDIT (if any existing rule is not general enough or can be enhanced, rewrite and improve it), ADD (add new rules that are very different from existing rules and relevant for other tasks). Each needs to CLOSELY follow their corresponding formatting below (any existing rule not edited, not agreed, nor removed is considered copied):\n\nThese lines illustrate syntax only:\nAGREE 1: First sentence.\nREMOVE 2: Second sentence.\nEDIT 3: Revised third sentence.\nADD: New sentence.\n\nUse the integer displayed next to the targeted rule in the current list for AGREE, REMOVE or EDIT. Only target an existing rule. A numbered blank line contains no rule. For AGREE and REMOVE, copy the full current text of that rule. For EDIT, write the revised rule text. For ADD, omit the number and write the new rule text. Use the actual rule wording for this task. Do not include example labels or formatting placeholders in the rule text.\n\nDo not mention the trials in the rules because all the rules should be GENERALLY APPLICABLE. Each rule should be concise and easy to follow. Any operation can be used MULTIPLE times. Do at most 4 operations and each existing rule can only get a maximum of 1 operation. ",
+    "upstream_suffix": {
+      "full": "Focus on REMOVE rules first, and stop ADD rule unless the new rule is VERY insightful and different from EXISTING RULES. Below are the operations you do to the above list of EXISTING RULES:\n",
+      "not_full": "Below are the operations you do to the above list of EXISTING RULES:\n"
+    }
+  }
+}

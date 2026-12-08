@@ -1,0 +1,92 @@
+experiment: ExpeL-1
+baseline_commit: "214db5b7f7a2d014bb9da1df25ef45ef62d142d5"
+upstream_expel_commit: "e41ec9a24823e7b560c561ab191441b56d9bcefc"
+reference_configuration: ../expel_0/outputs/resolved_config.yaml
+protocol: design.json
+environment:
+  alfworld: 0.5.0
+  textworld: 1.8.0
+  alfworld_revision: "aaba6870f86c5be6a08a491f32a50b906227bc3e"
+  docker_image_id: "sha256:433bd0d1f2710140559c3ef0f1fe6af6ebab0ae418beca49eb382608a0724534"
+  world_seed: 1729
+model:
+  gguf: Qwen3-8B-Q4_K_M
+  gguf_revision: "7c41481f57cb95916b40956ab2f0b139b296d974"
+  gguf_sha256: "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785"
+  llama_cpp_revision: "1579b02545274244eb159d204218d8dfab37baf0"
+  backend_binary_sha256: "7398415776427543d9c123a8473f20890f310d72cf6cc7500cf54266c6558ff6"
+  chat_template_sha256: "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+  runtime: outputs/model_runtime.json
+  seed: 42
+  enable_thinking: false
+  temperature: 0
+  top_k: 1
+  top_p: 1
+  min_p: 0
+  repeat_penalty: 1
+  native_context: 40960
+  server_context: 40960
+  max_tokens: -1
+  parallel_slots: 1
+  kv_cache: {k: q4_0, v: q4_0}
+  actor_stop: ["\n", "\n\n"]
+  cold_first_actor_request: true
+  reuse_prefix_within_game: true
+learning:
+  source: ../expel_0/outputs/experience_pool.jsonl
+  original_trajectories: 90
+  order: ../expel_0/outputs/learning_plan.json
+  comparison_calls: 18
+  success_batch_calls: 2
+  success_batch_max_size: 8
+  initial_rules: []
+  list_full_critique_threshold: 10
+  stronger_remove_updater_threshold: 15
+  parser: upstream.parse_rules
+  updater: upstream.update_rules
+  p1_prompt_diff: outputs/prompt_diff.patch
+  format_retries: 0
+  critique_truncation: null
+  separate_fixed_p0_state_diagnostics: [L002, L018]
+retrieval:
+  embedding: sentence-transformers/all-mpnet-base-v2
+  embedding_revision: "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+  backend: FAISS IndexFlatL2
+  original_indexes: ../expel_0/outputs/index/
+  strategy: task_similarity
+  examples: 2
+  buffer_retrieve_ratio: 4
+  reranker: null
+  main_example_token_filter: null
+  official_filter_sensitivity_threshold: 953
+evaluation:
+  attempts_per_game_and_arm: 1
+  max_environment_steps: 20
+  parser_and_stopping: ../expel_0/evaluate.py
+  test_time_learning: false
+  actor_history_token_budget: null
+  diagnostic:
+    split: valid_unseen
+    games: 134
+    original_arms_reused: [E0, E1, E2-P0, E3-P0]
+    new_arms: [E2-P1, E3-P1]
+    distinct_initial_visible_texts: 78
+  independent:
+    split: valid_seen
+    candidate_count: 140
+    games: 128
+    distinct_initial_visible_texts: 127
+    arms: [E0, E2-P0, E2-P1, E3-P0, E3-P1]
+    manifest: outputs/independent_manifest.json
+  sensitivity:
+    arm: E3-P1
+    reference: historical E3-P0 with matching official filter
+    reuse: same full initial request, ordered example contents and IDs, verified environment reset and frozen deterministic policy
+inference:
+  contrasts: ["E3-P1 minus E3-P0", "E2-P1 minus E2-P0", "E3-P1 minus E0", "E2-P1 minus E0"]
+  bootstrap_seed: 42
+  bootstrap_replicates: 10000
+  interval: 95% paired percentile
+  cluster: full initial visible task and layout text, game-weighted estimate
+  test: exact two-sided McNemar on discordant game pairs
+  multiple_testing: nominal comparisons
