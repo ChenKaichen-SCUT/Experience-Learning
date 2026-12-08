@@ -4,6 +4,7 @@ docs/FINDER_FD1_SUCCESS_FAILURE_COMPARISON_GUIDE.md -text
 *.png binary
 docs/FINDER_FD2_LIVE_INTERVENTION_GUIDE.md -text whitespace=-blank-at-eol,-blank-at-eof
 patches/fd2_*.patch text eol=lf whitespace=-blank-at-eol,-blank-at-eof
+experiments/expel_1/outputs/prompt_diff.patch text eol=lf whitespace=-blank-at-eol,-blank-at-eof
 docs/FINDER_FD3_REAL_TRAJECTORY_REPAIR_GUIDE.md -text whitespace=-blank-at-eol,-blank-at-eof
 docs/FINDER_FD4_TWO_DIAGNOSTICS_GUIDE.md -text whitespace=-blank-at-eol,-blank-at-eof
 docs/FINDER_FD5_READING_ENHANCED_EVALUATION_GUIDE.md -text whitespace=-blank-at-eol,-blank-at-eof

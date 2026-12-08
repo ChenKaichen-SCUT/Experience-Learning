@@ -1,0 +1,25 @@
+--- a/prompts/templates/human.py
++++ b/prompts/templates/human.py
+@@ -18,14 +18,17 @@
+     human_task_template,
+ )
+ 
+-FORMAT_RULES_OPERATION_TEMPLATE = """<OPERATION> <RULE NUMBER>: <RULE>
++FORMAT_RULES_OPERATION_TEMPLATE = """Write each operation on its own line, in uppercase, with a colon and a space before the rule text. End the rule text with a period.
+ 
+ The available operations are: AGREE (if the existing rule is strongly relevant for the task), REMOVE (if one existing rule is contradictory or similar/duplicated to other existing rules), EDIT (if any existing rule is not general enough or can be enhanced, rewrite and improve it), ADD (add new rules that are very different from existing rules and relevant for other tasks). Each needs to CLOSELY follow their corresponding formatting below (any existing rule not edited, not agreed, nor removed is considered copied):
+ 
+-AGREE <EXISTING RULE NUMBER>: <EXISTING RULE>
+-REMOVE <EXISTING RULE NUMBER>: <EXISTING RULE>
+-EDIT <EXISTING RULE NUMBER>: <NEW MODIFIED RULE>
+-ADD <NEW RULE NUMBER>: <NEW RULE>
++These lines illustrate syntax only:
++AGREE 1: First sentence.
++REMOVE 2: Second sentence.
++EDIT 3: Revised third sentence.
++ADD: New sentence.
++
++Use the integer displayed next to the targeted rule in the current list for AGREE, REMOVE or EDIT. Only target an existing rule. A numbered blank line contains no rule. For AGREE and REMOVE, copy the full current text of that rule. For EDIT, write the revised rule text. For ADD, omit the number and write the new rule text. Use the actual rule wording for this task. Do not include example labels or formatting placeholders in the rule text.
+ 
+ Do not mention the trials in the rules because all the rules should be GENERALLY APPLICABLE. Each rule should be concise and easy to follow. Any operation can be used MULTIPLE times. Do at most 4 operations and each existing rule can only get a maximum of 1 operation. """
+ 

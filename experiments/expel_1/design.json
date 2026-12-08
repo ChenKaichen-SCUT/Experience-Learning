@@ -1,0 +1,14 @@
+{
+  "baseline": "214db5b7f7a2d014bb9da1df25ef45ef62d142d5",
+  "question": "X0-01: relation between the serialization of rule updates, actual writes, and game-level transfer",
+  "intervention": "Replace only the header and four operation syntax examples in the pinned critique template. No changes to rule bodies, parser, updater, inference or retrieval.",
+  "diagnostic_cohort": "All 134 published valid_unseen games, already examined in ExpeL-0. Reuse all sealed baseline arms. Run E2-P1 and E3-P1 once.",
+  "independent_cohort": "All official eligible valid_seen files in relative POSIX path order, six original families, solvable, no movable or sliced tasks. Exclude matches to prior instances, source examples, or known visible query, and matching room inventory plus semantic target with previously exposed games. No selection by actions, scores, difficulty or model output. Keep distinct instances inside the new cohort that share visible text; resample those texts as clusters.",
+  "independent_arms": ["E0", "E2-P0", "E2-P1", "E3-P0", "E3-P1"],
+  "contrast_order": ["E3-P1 minus E3-P0", "E2-P1 minus E2-P0", "E3-P1 minus E0", "E2-P1 minus E0"],
+  "bootstrap": {"seed": 42, "replicates": 10000, "unit": "paired game", "sensitivity": "resample visible-query clusters, keep all constituent games, game-weighted success difference"},
+  "significance": "two-sided exact McNemar on discordant games; nominal paired percentile intervals; contrasts reported in percentage points",
+  "official_length_sensitivity": "Known 134 games, compare P1 and P0 with the same official 953-token selections. Execute all changed P1 inputs; reuse only byte-identical initial messages, ordered examples, model settings, and reset.",
+  "posthoc_prefix_control": "Two separate learning calls at frozen P0 L002 and L018 states, first downstream comparison and last comparison. Replace only syntax using P1. Neither new response enters an evaluated rule list.",
+  "generality_check": "The format transformation takes the upstream operation instructions and the displayed rule list. It uses integers, operation names and rule text only. The same transformation can be used with trajectories of another environment, unchanged. Task-specific knowledge is neither added to the protocol nor supplied by a reviewer."
+}
