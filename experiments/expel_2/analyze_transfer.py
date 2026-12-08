@@ -223,6 +223,24 @@ def target_table(plan, matrix, episodes):
     return rows
 
 
+def source_target_table(matrix, targets):
+    observed = {
+        (r["source_trajectory_id"], r["example_position"], r["target_task_id"]): r[
+            "outcome_pair"
+        ]
+        for r in matrix
+    }
+    return [
+        dict(
+            source_trajectory_id=h,
+            example_position=j,
+            **{tid: observed.get((h, j, tid)) for tid in targets},
+        )
+        for h in sorted({r["source_trajectory_id"] for r in matrix})
+        for j in (1, 2)
+    ]
+
+
 def add_attempt_counts(episodes):
     files = {}
     for e in episodes.values():
@@ -291,6 +309,7 @@ def analyze():
         ("intervention_comparison", comparisons_b),
         ("two_history_interactions", interactions),
         ("transfer_matrix", mat),
+        ("transfer_matrix_by_source", source_target_table(mat, games)),
         ("transfer_by_source", table_source),
         ("transfer_by_position", table_pos),
         ("transfer_by_target", table_target),

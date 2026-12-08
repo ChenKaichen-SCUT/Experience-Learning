@@ -223,7 +223,7 @@ def render(plan, a, targets, position_table, interactions):
             ],
         ),
         "![两组诊断任务的全部经验位置干预](transfer_matrix.png)",
-        "横轴为原顺序的目标游戏，纵轴为成功尝试。绿格代表静态对照失败而替换成功，红格代表静态对照成功而替换失败。灰蓝色区分双胜、双败，浅灰表示原过滤下没有候选资格。两行分别为两个位置。表中的总次数是可追溯的替换次数，统计推断以游戏为单位。[逐单元矩阵](transfer_matrix.csv) · [按来源](transfer_by_source.csv) · [按目标](transfer_by_target.csv) · [按位置与同伴](transfer_by_position.csv)",
+        "横轴为原顺序的目标游戏，纵轴为成功尝试。绿格代表静态对照失败而替换成功，红格代表静态对照成功而替换失败。灰蓝色区分双胜、双败，浅灰表示原过滤下没有候选资格。两行分别为两个位置。表中的总次数是可追溯的替换次数，统计推断以游戏为单位。[来源 × 目标宽表](transfer_matrix_by_source.csv) · [逐单元数据](transfer_matrix.csv) · [按来源](transfer_by_source.csv) · [按目标](transfer_by_target.csv) · [按位置与同伴](transfer_by_position.csv)",
         f"两个集合分别有 {co['U']['target_heterogeneity']} 和 {co['V']['target_heterogeneity']} 个目标在固定位置、固定静态同伴时，随候选变化出现过成功和失败。同一目标共用一个二元静态对照，因此它在固定对照下只可能出现 0 与 +1，或 0 与 −1。存在其他候选能完成而原召回失败的目标分别为 {len(co['U']['diagnostic_oracle_improvements'])} 和 {len(co['V']['diagnostic_oracle_improvements'])} 个。这是看到全部实测结果后的诊断。",
         "## 哪些信息区分得出候选的实际效果",
         "对每个目标、每个位置分别比较候选，分数与胜负均有变化才计算带并列秩的 Spearman 相关。每题先平均可计算位置，再对目标等权。下表括号内为主要配对单位的游戏 bootstrap 区间。适用性只比较明确的帮助和误导判断，不确定与格式异常计入弃判。无可比较变化时保留“不可估计”。",

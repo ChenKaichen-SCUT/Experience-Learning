@@ -487,6 +487,22 @@ def verify():
             r["embedding_rank"]
         ) == 1 + sum(d < distance for sid, d in distances.items() if sid in src)
         sums[(r["target_cohort"], h)][r["outcome_pair"]] += 1
+    wide = rows_csv(OUT / "transfer_matrix_by_source.csv")
+    assert [(r["source_trajectory_id"], int(r["example_position"])) for r in wide] == [
+        (h, j) for h in sorted(src) for j in (1, 2)
+    ]
+    observed = {
+        (r["source_trajectory_id"], int(r["example_position"]), r["target_task_id"]): r[
+            "outcome_pair"
+        ]
+        for r in matrix
+    }
+    for r in wide:
+        assert list(r) == ["source_trajectory_id", "example_position", *catalog]
+        for tid in catalog:
+            assert r[tid] == observed.get(
+                (r["source_trajectory_id"], int(r["example_position"]), tid), ""
+            )
     for s in rows_csv(OUT / "transfer_by_source.csv"):
         if s["scope"] == "matrix" and s["level"] == "trajectory_cohort":
             counts = sums[s["target_cohort"], s["source_trajectory_id"]]
