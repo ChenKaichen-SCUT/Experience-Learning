@@ -1,0 +1,6 @@
+{
+  "known_queries_reproduced": 134,
+  "independent_queries": 128,
+  "index_source": "ExpeL-0 immutable serialized indexes",
+  "catalog_sha256": "d35e1aa1de52ec4c72cd877704a1f038e5e3072dc110b1f1d293e2e17c2c39d1"
+}

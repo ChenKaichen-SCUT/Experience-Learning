@@ -1,0 +1,25 @@
+{
+  "reference": "214db5b7f7a2d014bb9da1df25ef45ef62d142d5",
+  "baseline_manifest_sha256": "3513e751eb2d72e0dbf17d137ed597622d12938165e9151d98fc8ffe0a9df218",
+  "code": {
+    "study.py": "c572a9e5b6478c3b0f6a5c9c5868ffb02454fb56e62b2ce73fecaed30ab3c1b7",
+    "protocol1.py": "4264f11f948d68c3558ace9db91684cd8e78756747d85adf8f5b02e02b0327e5",
+    "learning1.py": "aa9869f3fa6ba1fe50e0c05d01aba6afba13424c4af0bf47f84fb6b2a885ca14",
+    "games1.py": "da77b350f8c75469f990da4f69e9086de004d87f21b18530cc667ba4f6498ded",
+    "execute1.py": "5e09cb7521146144024a67507e626af5c7e19a680cf7b7ae7b41060d6e4bc4b1",
+    "design.json": "4e6d2155b6c0034b9d111de93782155df8cdfc32deefce75c5d744665ce8d977"
+  },
+  "files": {
+    "prompt_diff.patch": "cb2df4f5521ba09a2b030506dbf0a6370f92fa57efb9d4098246a3245d2292d3",
+    "parser_replay.jsonl": "2ef9a260f341e615c9e7a77a4e8f7048234b69a3cd21152fccc418b736bfc1eb",
+    "learning_trace_p1.jsonl": "e1fc584019dce51ad2af8909596db2e85b9f8155940747df1caa334c0c200458",
+    "final_rules_p1.json": "8833fee6c844286509c254a016e32bc6ccd8ec341bc732bfc205526aa92678b3",
+    "model_runtime.json": "3980f1ba7e4f46bbfa405cc04d90cb0ea0e8c1c3be9185c88766304e23564e74",
+    "independent_manifest.json": "b85d4f817e0667a6645993222972ba9db4c37e0dafe3683cf9e6f0b859728815",
+    "independent_resets.json": "752ef90d3041cf757dabffa8c300c281d7b234220e24931593986dbfc4cd389d",
+    "independent_retrieval.jsonl": "947de9b5f22eaee56afabddd9765846df1c10eed5f2c1f90ae48ee163ef8279d",
+    "retrieval_check.json": "61e8d1c374243821b97052479bf87da9c7ba403ce3a722d7227b1059a7a9cd26"
+  },
+  "old_actor_initial_requests_reproduced": 402,
+  "method_changes": "only the rendered learner operation format; actor prompts differ only by the learned manual in P1"
+}
