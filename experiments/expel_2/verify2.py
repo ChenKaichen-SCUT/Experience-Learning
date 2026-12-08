@@ -288,6 +288,113 @@ def verify_pairs(rows, paired):
             )
 
 
+def verify_matching(plan, catalog):
+    counts = Counter()
+    metadata = plan["example_metadata"]
+    for case in plan["phase_b"]:
+        tid = case["target_task_id"]
+        cat = catalog[tid]
+        static = [r["example_id"] for r in cat["static"]]
+        dynamic = [r["example_id"] for r in cat["dynamic"]]
+        slots = [j for j, h in enumerate(dynamic) if metadata[h]["source_game_id"]]
+        assert [j + 1 for j in slots] == case["history_slots"]
+        expected = {"SS": static, "dynamic": dynamic}
+        if len(slots) == 1:
+            j = slots[0]
+            matched = dynamic.copy()
+            matched[j] = next(s for s in static if s != dynamic[1 - j])
+            assert matched == case["matched_static_ids"]
+            expected["matched_SS"] = matched
+        elif len(slots) == 2:
+            expected.update(
+                HS=[dynamic[0], static[1]], SH=[static[0], dynamic[1]], HH=dynamic
+            )
+        else:
+            assert set(dynamic) == set(static)
+        for key, ids in expected.items():
+            spec = plan["executions"][case[key]]
+            assert spec["target_task_id"] == tid and spec[
+                "rendered_example_sha256"
+            ] == [metadata[h]["rendered_sha256"] for h in ids]
+        counts[tid[0], len(slots)] += 1
+    assert [[counts[c, i] for i in range(3)] for c in COHORTS] == [
+        [32, 87, 15],
+        [25, 86, 17],
+    ]
+
+
+def verify_signals(matrix, signals):
+    from statistics import correlation, mean
+
+    def ranks(values):
+        return [
+            sum(y < x for y in values) + (1 + sum(y == x for y in values)) / 2
+            for x in values
+        ]
+
+    source = {
+        r["source_trajectory_id"]: r
+        for r in lines(OUT / "source_experience_analysis.jsonl")
+    }
+    compat = {
+        (r["target_task_id"], r["source_trajectory_id"]): r
+        for r in lines(OUT / "target_compatibility_analysis.jsonl")
+    }
+    groups = defaultdict(list)
+    for r in matrix:
+        s, t = (
+            source[r["source_trajectory_id"]],
+            compat[r["target_task_id"], r["source_trajectory_id"]],
+        )
+        assert (r["process_coverage"], r["compatibility"]) == (s["label"], t["label"])
+        counts = (
+            Counter(c["status"] for c in t["parsed"]["conditions"])
+            if t["parse_status"] == "valid"
+            else None
+        )
+        for k in ("supported", "contradicted", "unknown"):
+            assert r["conditions_" + k] == (
+                str(counts[k]) if counts is not None else ""
+            )
+        groups[r["target_task_id"], r["example_position"]].append(r)
+    for c in COHORTS:
+        for key, get in (
+            ("similarity", lambda r: -float(r["embedding_distance"])),
+            ("length_tokens", lambda r: int(r["trajectory_tokens"])),
+            (
+                "coverage",
+                lambda r: {"complete": 1, "partial": 0}.get(r["process_coverage"]),
+            ),
+            (
+                "compatibility",
+                lambda r: {"helpful": 1, "misleading": 0}.get(r["compatibility"]),
+            ),
+        ):
+            result = defaultdict(list)
+            for (tid, j), group in groups.items():
+                if tid[0] != c:
+                    continue
+                observations = [
+                    (get(r), int(r["transfer_delta"]))
+                    for r in group
+                    if get(r) is not None
+                ]
+                if observations:
+                    x, y = zip(*observations)
+                    if len(set(x)) > 1 and len(set(y)) > 1:
+                        result[tid].append(correlation(ranks(x), ranks(y)))
+            reported = signals["cohorts"][c]["within_target"][key]["spearman"]
+            assert reported["targets"] == len(result)
+            if result:
+                assert math.isclose(
+                    reported["mean"],
+                    mean(mean(v) for v in result.values()),
+                    abs_tol=1e-12,
+                )
+            else:
+                assert reported["mean"] is None
+
+
 def verify():
     from contrasts2 import binary_label, comparisons
     from verify1 import verify as previous
@@ -313,6 +420,7 @@ def verify():
     index = {r["execution_id"]: r for r in lines(OUT / "intervention_episodes.jsonl")}
     assert len(catalog) == 262 and set(index) == set(plan["executions"])
     blind_verified = verify_blind(plan, catalog)
+    verify_matching(plan, catalog)
     requests = verify_episodes(plan, index, catalog)
     src = sources()
     planned = plan["matrix"]
@@ -389,6 +497,7 @@ def verify():
         OUT / "two_history_interactions.csv"
     )
     signals = read(OUT / "predictive_signal_analysis.json")
+    verify_signals(matrix, signals)
     verify_pairs(b, signals["direct_paired"])
     for c, expected in (("U", (9, 31)), ("V", (15, 22))):
         paired = signals["direct_paired"][c]["retrieval_vs_native"]

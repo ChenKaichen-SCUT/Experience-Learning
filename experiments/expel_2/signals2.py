@@ -118,6 +118,37 @@ def predictors(rows, games, distinct):
     return result
 
 
+def document_similarity(rows, games):
+    slots = grouped(rows, ["target_task_id", "example_position"])
+    result = {}
+    for mode in ("equal_source_game", "original_shortest"):
+        correlations = defaultdict(list)
+        concordances = defaultdict(list)
+        for (tid, position), candidates in slots.items():
+            values = []
+            for attempts in grouped(candidates, ["source_game_id"]).values():
+                if mode == "original_shortest":
+                    attempts = [r for r in attempts if r["original_shortest_attempt"]]
+                    assert len(attempts) == 1
+                assert len({r["embedding_distance"] for r in attempts}) == 1
+                values.append(
+                    (
+                        -attempts[0]["embedding_distance"],
+                        mean(r["transfer_delta"] for r in attempts),
+                    )
+                )
+            score = within_score(*zip(*values))
+            if score:
+                correlations[tid].append(score[0])
+                concordances[tid].append(score[1])
+        result[mode] = dict(
+            informative_target_slots=sum(map(len, correlations.values())),
+            spearman=estimates({t: mean(v) for t, v in correlations.items()}, games),
+            concordance=estimates({t: mean(v) for t, v in concordances.items()}, games),
+        )
+    return result
+
+
 def rank_detail(rows, games):
     slots = grouped(rows, ["target_task_id", "example_position"])
     counts = Counter()
@@ -312,6 +343,7 @@ def signals(matrix, src, judges, targets, games):
             strata=group_outputs,
             within_target=predictors(rows, games, False),
             distinct_text_sensitivity=predictors(rows, games, True),
+            source_document_similarity=document_similarity(rows, games),
             ranking=rank_detail(rows, games),
             same_source=siblings(rows),
             by_trajectory=source_profile(rows),

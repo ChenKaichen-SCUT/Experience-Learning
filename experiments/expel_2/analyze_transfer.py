@@ -7,8 +7,10 @@ from common2 import (
     COHORTS,
     OUT,
     RESOURCES,
+    ROOT,
     lines,
     read,
+    read_gzip,
     save,
     write_csv,
 )
@@ -58,6 +60,7 @@ def make_matrix(plan, episodes, src_labels, compat):
                 source_game_id=meta["source_game_id"],
                 source_game_alias=meta["source_game_alias"],
                 source_trajectory_id=h,
+                original_shortest_attempt=int(h == meta["shortest_id"]),
                 example_position=cell["example_position"],
                 companion_example_id=cell["companion_example_id"],
                 embedding_distance=cell["embedding_distance"],
@@ -84,11 +87,15 @@ def make_matrix(plan, episodes, src_labels, compat):
                 **compat[tid, h],
                 env_steps=a["env_steps"],
                 model_calls=a["calls"],
+                model_requests_attempted=a["requests_attempted"],
+                refused_input_tokens=a["refused_input_tokens"],
                 input_tokens=a["input_tokens"],
                 output_tokens=a["output_tokens"],
                 runtime=a["seconds"],
                 baseline_steps=b["env_steps"],
                 baseline_calls=b["calls"],
+                baseline_requests_attempted=b["requests_attempted"],
+                baseline_refused_input_tokens=b["refused_input_tokens"],
                 baseline_input_tokens=b["input_tokens"],
                 baseline_output_tokens=b["output_tokens"],
                 baseline_runtime=b["seconds"],
@@ -214,6 +221,26 @@ def target_table(plan, matrix, episodes):
     return rows
 
 
+def add_attempt_counts(episodes):
+    files = {}
+    for e in episodes.values():
+        refused = []
+        if e["termination_reason"] == "native_context_exhausted":
+            path = e["path"]
+            if path not in files:
+                files[path] = (
+                    read_gzip(OUT / "episodes" / (e["target_task_id"] + ".jsonl.gz"))
+                    if e["origin"] == "new"
+                    else lines(ROOT / path)
+                )
+            row = files[path][e["line"] - 1]
+            if e["origin"] == "new":
+                row = row["episode"]
+            refused = row.get("refused_requests", [])
+        e["requests_attempted"] = e["calls"] + len(refused)
+        e["refused_input_tokens"] = sum(r["receipt"]["input_tokens"] for r in refused)
+
+
 def analyze():
     from reporting2 import render
     from signals2 import case_review, signals
@@ -222,6 +249,7 @@ def analyze():
     plan = read(OUT / "intervention_manifest.json")
     eps = {r["execution_id"]: r for r in lines(OUT / "intervention_episodes.jsonl")}
     assert set(eps) == set(plan["executions"])
+    add_attempt_counts(eps)
     catalog = lines(OUT / "experience_target_catalog.jsonl")
     games = {r["target_task_id"]: r["task_identity"] for r in catalog}
     src, judges = [
@@ -285,6 +313,8 @@ def analyze():
     analysis["execution_costs"] = {
         k: dict(
             episodes=len(vals),
+            requests_attempted=sum(r["requests_attempted"] for r in vals),
+            refused_input_tokens=sum(r["refused_input_tokens"] for r in vals),
             **{j: sum(r[j] for r in vals) for j in RESOURCES},
             terminations=dict(Counter(r["termination_reason"] for r in vals)),
         )
