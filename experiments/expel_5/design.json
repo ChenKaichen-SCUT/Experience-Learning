@@ -1,0 +1,18 @@
+{
+  "base": "eaacfd9ffe8e28b7da378dcdd5e7a7e9b6dec238",
+  "seed": 42,
+  "unit": "game, conditional on a live third-step state with an archived eligible D4F history and matching static/full receipts",
+  "sample": "ascending SHA-256 of canonical JSON [42,game_id], first 48. Reserve the remaining eligible games in that order. No labels used.",
+  "arms": {
+    "A": "ExpeL-4 B1",
+    "B": "ExpeL-4 D4F source at step three",
+    "C": "identical source and step, one frozen model chooses one contiguous range; no new refusal policy"
+  },
+  "source": "Index the action/feedback records of the ALF1 source as originally rendered. Keep opening and original order. Preserve original unsuccessful attempts and any recorded reasoning. Mark each omitted side neutrally. A whole range or fallback is byte identical to B.",
+  "proposal": "Read static prefix and only the pre-dispatch replies at actor step 4. Stop on the first action, native termination or after the native ReAct three replies for one decision. Supply only the visible replies. Do not execute that proposal separately.",
+  "extraction": "One native greedy generation per target, without actor newline stops or an extra generation limit. Accept one JSON object (optional single outer markdown JSON fence), meaningful string analysis fields, matched or uncertain, and inclusive in-range integers for matched. No repairs or retries for model output. Unknown, invalid or native-window exhaustion falls back to the frozen full source.",
+  "comparison": "All selected games retained. Branch mismatch makes its outcome unknown, never a loss; publish observed counts and bounds if any. Insufficient evidence for expansion unless both conservative net gains meet the gate.",
+  "statistics": "10000 paired game bootstrap resamples with seed 42 and exact two-sided McNemar. All four outcome cells for C-A and C-B. No multi-arm search.",
+  "expansion": "Expand once to all remaining eligible games only if C gains at least five net wins vs each of A and B in the 48-game pilot. Keep algorithm unchanged, report batches separately. No new independent 128-game study.",
+  "constraints": "Same frozen Qwen3-8B-Q4_K_M, P1 17, ALF1 90 records, native 20 environment steps / 40960 context / greedy / seed 42, incumbent prefix, companion, action parser and stop rules. No task-specific rules or human experience injection."
+}

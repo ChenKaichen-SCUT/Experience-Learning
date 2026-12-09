@@ -1,0 +1,29 @@
+{
+  "catalog": "d35e1aa1de52ec4c72cd877704a1f038e5e3072dc110b1f1d293e2e17c2c39d1",
+  "code": {
+    "common5.py": "300ebe5e974d78cccd28ff07831f7bb943f75dc8351ade4201bd9f7d359991ba",
+    "design.json": "645e05695f674407794e170b23b51baf36973a0d7ba2ff6d4138b2db464f96d8",
+    "evaluate_local.py": "fafbaef872c7dfd0d0f6a95ec6aee2f59e194b3c6a5c69118defd650936092e5",
+    "extract_local_experience.py": "409825462f35109af200c6e6b7b723d9e2a5c54d5ef3a6ac1692798cb596feb4",
+    "extractor_prompt.txt": "135b58729b88c86e8894fdd2878df8cd5a18b9a1d8b42e33e14acc05262aa5b4",
+    "prepare_pilot.py": "73b6a304150bb7c02a0f9f844a3048a6b5537dc4e5beb51a8af0053d4e4b8971",
+    "resolved_config.yaml": "8e93a2915729ac86f74c7c519d2b15cf952553f003d92e318d9fc2b638853731",
+    "sequence5.py": "cb04d8cceade067c7287eeca9424b3bde5ef3d298c05f4c19c10146b65314196"
+  },
+  "current": {
+    "extraction_requests.jsonl": "8eaa362169f72ed6bc9d6bf6c3bacc8b7bdd3fb152fb5c203ed5c18596cb3e04",
+    "pilot_manifest.json": "5c03fa13cdc0a5b3346383f152111ad61d6dac8412f0769975c93ffe15243deb"
+  },
+  "pool": "f4c83ff5a20d7d5368d160efa08b9522777f8658dd942e4b78330f9a108e62f8",
+  "previous": {
+    "dynamic_evaluation_episodes.jsonl": "729d62ba5ec80f1a3be7412ac6d6d059c62e0b842cdb6cb9f4f008a45b08e505",
+    "dynamic_selection_predictions.jsonl": "1530ce7eab74a1b8fd0b7f44cb45d6ae60b18ee29e3c8de7d59bca9198ca5fd7",
+    "formal_execution_plan.json": "b8e2439c54e0fb5336bc79c659aa2e8369e8502bf8918f2fbe72d678f4422a71",
+    "formal_prefix_verification.jsonl": "51c426b30a8281de528982978284ba59548da030092e370656ddc762cbe9cf16",
+    "model_runtime.json": "3980f1ba7e4f46bbfa405cc04d90cb0ea0e8c1c3be9185c88766304e23564e74",
+    "release_manifest.json": "eab186a7d10f1a00c3c9674a0fe30d8c859238bcd32fcac35cc290a148c6d2ba",
+    "test_decision_states.json": "6c3f0ae9073fee01e2474a5ecd9f9ba9a100a45ef2025c4b84b53d926e751664"
+  },
+  "rules": "8833fee6c844286509c254a016e32bc6ccd8ec341bc732bfc205526aa92678b3",
+  "start": "eaacfd9ffe8e28b7da378dcdd5e7a7e9b6dec238"
+}

@@ -1,0 +1,22 @@
+experiment: ExpeL-5
+baseline_commit: eaacfd9ffe8e28b7da378dcdd5e7a7e9b6dec238
+actor_and_extractor: Qwen3-8B-Q4_K_M
+actor_context: 40960
+additional_token_budget: null
+actor_environment_steps: 20
+remaining_at_intervention: 17
+P1_rules: 17
+demonstration_slot: 1
+companion: original_static_second
+source_policy: frozen_ExpeL_4_D4F
+history: 90 ALF1 attempts, 27 successful, 19 distinct rendered histories
+pilot: 48
+ordering_seed: 42
+order: ascending SHA-256 of compact UTF-8 JSON [42, game_id]
+proposal: archived pre-dispatch static step-four replies, equivalent generation charged at deployment
+extraction: one ordinary greedy generation without actor newline stops or custom token cap
+decode: {temperature: 0, top_k: 1, top_p: 1, min_p: 0, repeat_penalty: 1, seed: 42, max_tokens: -1, enable_thinking: false}
+source_span: one inclusive contiguous range of original indexed records
+unchanged_or_invalid: reuse_full_if_exact_request_and_prefix_match
+threshold: net gains of at least five over each of static and full on the 48-game pilot
+uncertainty: 10000 paired game bootstrap replicates with seed 42 and two-sided exact McNemar

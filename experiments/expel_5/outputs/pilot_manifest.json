@@ -1,0 +1,3828 @@
+{
+  "all_games": [
+    {
+      "common_prefix": false,
+      "game_id": "d6ce8b5710d13f5c1c782f5972813b6146c15d0734177193ff8854774425d9c3",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N001"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "2e55afbdbc066d6b3726627290c03a6afd56be79f45594dc11abbbf3b9071f77",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N002"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "eb6d8e81141312ff5518ac9efa740bbce797b4ca45d9c6a5364a4ec2cb62420e",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N003"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "7f8dec296fe08fcb2217b3d65d88ab6a4dc8b39625f9cc64a937c77af7f7b836",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N004"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "2de747b7963906a3126e9f1bafc92d2094b409acab9e6f6b4430fa7186a8580c",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N005"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "1158c94adeb9d836c9a24af353d449becde69ba22a0ae317937f18c2a633fe8c",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N006"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "bd1dc68b72166827d33cf989805be4ad9a0ef858b46dced625872f4e6f1fb42f",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N007"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "f3ef448e1d3d6f3a59239dcd17238c67c39907c48f9427a38b64544d11d1af9c",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N008"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "d3c638a88a8c42ce4b971c3820defb5d21c539dfdb35d28f47a14aa353c95d9a",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N009"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "c5f9aa44a48e2f192b7fc9b4e45999137708e11cc81a4015173ca3a462aba196",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N010"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "f5637d62d4a1ac97c0b7e3cee23d79031a14faaa54f5f634fd08d192d8e39094",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N011"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "97ee18bb1b95480d864bd3604b400e53831337b9c46637733623169c193a7c96",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N012"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "1a7848924c634231a5e558b2d0f2c21d9d3531ab51bc30bdde1f97b36a697a06",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N013"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "69d47470bb1acd87b7a500ebbfff6e5d5c51812e64844e47168ce7355eb5a5dd",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N014"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "3f0466c4c042af4bde5ef6595b74f409e529f13ab4b476a9a96371b99efc0c75",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N015"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "7196d277cb67c8285c9356cbdf625cdf458a88400cca24c948d0bf5b16e63d6c",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N016"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "2cb81e568df91c5252ab591a6a146e1dac60a5d09682d0f36e92eb98286c98a9",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N017"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "726451ce437d8278639c87cdca7e44b13299f5b8a66a4b074688e6525a7cc017",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N018"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "6861418efaa9a1efe3dcaea7f1fb0b1b61291e2b9deba0edf24a30131f5d4eaf",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N019"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "cafb9512c2b80aafd6f15d34971208bc90ba881d10a56d661396a7f136ca9748",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N020"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "616169a0a5e4fd1cac750b99a4f316ffda3bb7abc9703c93a75eadd696b65133",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N021"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "ccca5bd843ec760cc048e9f1fc6faf358f79065382a318169bcfbe837c2f0e79",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N022"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "0b3cf3042e99d2b97095882e032e3048a85f9072180bd930ad50c86b0dba76d6",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N023"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "bd628495857ac99fcc799eedfb48a3b74260f274cb67aff73234ce380742eee7",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N024"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "09fe015b996053752c7edcaab39535363c296917ed6608c2a99329ecf11407eb",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N025"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "a2fb7d5a7e9c41ab8ac7c74bdd30aa4e73b557cd806aa898d71e8dc58a43a0f2",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N026"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "df12b559ded8179b7a6fafb4967b6934637bc2cad05c0666f7a6848464ea43b5",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N027"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "a605d0fb6983f085a5f6ac9e7f4d818a40d0ff11f8b69b26536f5b68a4e74de8",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N028"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "e3bb4be73db706ddfdd7004e7cad9b08869a80ec19370d5b0aa315a7b3781042",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N029"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "b3521da99cb59b08e816182b7bc90788db03bb3e527cffb5b73364f0295b8497",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N030"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "67687a4123030d273fc3df5cf2c348dff74acd98dee3510d8f183b8f658c2923",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N031"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "59ce397971b087a0a6cf7aa58561c21537872d17deefe351edcf473029b34663",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N032"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "b364c30649a8e7d95e9d8ab90efac4595334ae95aae660fd56474614c549aa93",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N033"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "e77ed59b47429c59f81ef228233f1ca4a8a78471a47f3d0b4239738f9e4027fd",
+      "historical_receipt": false,
+      "original_candidates": 5,
+      "reached": false,
+      "static_receipt": true,
+      "t": "N034"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "3e47b1602e5b8b806d5c5717d76a41e5158358c7b2d51e8e7d9d76506636ec4f",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N035"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "05b2a8aa2f4833342ce11724082855de95b9db04e6762a04e38fea94dd300622",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N036"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "eaf03c06b1ed1ded9c2fed70342567ca93d886f209dd78f4d832feb0157c3e6e",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N037"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "4eeb22e38cad22fd4f792ee522036e9c9c8fb9b212e11d7e0536000d5e706d69",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N038"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "6c45315eea8ec086911272327429f6384c67ccb10c9e6207486e5861821b86a8",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N039"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "d222b4f98e2e937f857b927c80a9223fb2b4c9e4ee96845f8447362dc966d686",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N040"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "44c623ebb819c239431562714f5f89c66d1a14b6b7b10afc9e63a44c32916062",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N041"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "f9993cefd4abfe509bcad3f7c3fb9dd71601f7b81a7a610b68de9148c8895c74",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N042"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "72e629d0f24e71d349b71834fa4ba814429a1a0f110d9b6cf88163c42437ad60",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N043"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "e903dd61f95ee4e7c04fd7aa25ba99e8e1bf9ee3c9751780b866cc2201814777",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N044"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "e1fbc82bd1676cda28403b236d36039699854e5467fff5bf0c50864953be03b1",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N045"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "7c95312c39f1b2c7ad805695d3cb39149ec3e7c5c76878184be890aa8fa12c80",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N046"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "610e89ac0831e1d0ff5fc80dedeed10c20c88d8f8bdd7a909c76828a3d915730",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N047"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "6142e2f576ef3c9559498202adc03f43366902d1d9728cef0d8a76afc45d4954",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N048"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "3ae129e9a9b7dde7e4a864a6d2806a8a8e4c92a914fc14cb1b45cb639d1f3184",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N049"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "d46ee1cf55a5f9a9f08319d99e47be227bf9beeeab5e1790543b4c593a599fbd",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N050"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "abc3a1e92af37d64bc895e6eeabe2101b178f45ce3080f5d244b6f2150bcbec0",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N051"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "377255d365b03b287465d1e14aac656d2bbe1c5453acb88f638da9d30f7dd33e",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N052"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "c0741673a63b47e8ac24a5ff8ba41714ad2b7e171b1df32fb59497774e837b00",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N053"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "cde0ba68d4629fbe8c3e1a829e969b542c46e5851bb9f751864689b813740884",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N054"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "066833f2d9eb2807499e00091437c6459ffe4ff3f5163b44b5ea5644aaddf483",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N055"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "abe9ab13d3850b93f3df85397d8a590cf749a5f71406dbba26f11c534b4e9e06",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N056"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "ca6601a7823165e6dc8f4d4b15866c9ea24502745b93265e7413301723334070",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N057"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "0f2db429df0d2b910f8bcfede03f66e1bf032c1e55e32090ce7ce64fb0163e65",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N058"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "bce674f352169640baa94d481e7b85232816f201b7c19df7dee1d47c2bc620fd",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N059"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "39700dfc27029a14fdfd525b8a74c5538192a920930213740ea30ec88f736d79",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N060"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "87f885e78880182e213a2d9d1357e12b3dddacfe79de9df185e219fe18c94dc9",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N061"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "566d235628fbd199e1cf6a24a49f584f8ceca4f4585eb0825fe31bd2c9ee61ab",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N062"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "2974471b5b6058ca688246b9f025376aeef521653d54e59519121d28424712cb",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N063"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "0fd56f6902d6dbcdb575a5e6ab36309189cfd67c179ea64ccb1a156fed89cf6b",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N064"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "2ba42b6f30e1104e2f44bcca59ac0b8d72d586dead23ea0060ee10958ddfb182",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N065"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "94710dd2d40db0780ba4b47a1e3036a176db09a75d46c5e499c0037ff6e52e2a",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N066"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "15b24d03798d8c4dcb0c4fa6162c58505ba7af4786c7e97909657521265e8f3a",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N067"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "bf33898cdea530228e59b30591a38039c1dce9f5d7eb34d6ac0501624e3e2946",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N068"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "4664daf8f9c3d2d35824771b511e212bd7a205f048d802243e30df3c8fe4c95a",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N069"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "7cc376e5204747e587493ba1e597c05d9e902172f537c3454281066ba9919aac",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N070"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "c74a8feeecade5f881ed7408b122dada9ba354859eee6014696c5c296cf72df3",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N071"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "99c75a9e396a60099a07d0e521c19ea7bcbf39d9af3881aab1f600f7d0d657b8",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N072"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "9001c03b64c0a9c65f40990a4c6e3a258e605a06bfc8215d324556d51cb11b0f",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N073"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "2a71c9e560fc9e6eef8dcefe4f7d78c51ebdff063b8064ad89b0c90b09d333bc",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N074"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "a1dd52fe016c693097d137fa04f6959015521ce1b0b2fa7bf249c35787fd9702",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N075"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "4cc2fcdcbe977dda8a8ea2ffd46b6bc0a666803a0837d8d7f0e31a7cd62a91ca",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N076"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "2a172c7154b8882688357bcb58624f8a78b91eaecb829f6399a4beaaea49c933",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N077"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "3f1a40a737a85764ff957873456e219a9ea1402f6c3299d5d989a34a76d95910",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N078"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "eaf91e4938ce498ac7d63cee01db3a289dc645d74c48f295e22604cc763203c4",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N079"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "e207c12bbd8a321f4efc6b95b2df8109083bb682cc5c0715a36e08e385e45f4f",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N080"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "b07d347e4f5e5d3d5faffd9d52d0f423a848762bbaca6f4d40521556ea0a79c0",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N081"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "5d89dcdaf54ea9b41997f6227b45afd77b6147f8eaf39c92192af821008a81f7",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N082"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "3df891e1485fe21aa81d9f076c0f01443798110b333564e6bb37bbf597e9ea0e",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N083"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "33d5139d720e264835eee84c09eeaafc627117991307758405052f81974c6a81",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N084"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "71749172a9275488f2b75013a01facafa622ed67fe90b69efb6f6b332d7ac79d",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N085"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "5b41b13a3581ad411e0d68c5e790d4f196cf8a878586bf646bb22c1e483448ac",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N086"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "cb11c643638b233cb926f07ea6d2158f85350cc624b134ee52c0174b92f418a5",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N087"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "b360f16a9b981aec03d3d37f85e156db73e01971a47c3376b69651442b0cceab",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N088"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "f5dbbb7de00c65921e60fc2edd170107c5181c24bc5e44f3384501177f13968a",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N089"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "6b7f85fa330f1b1cb2ca7b84a26ab707a5c687e51aa31e64ad69379b554f813e",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N090"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "70ee78faeeac517e2061709bdfb72d36140eb056705694749c38716c8b7a99c9",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N091"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "82f5266b6b772628cc4b9be50308c56be5cdd108cd1963650cf9a4cf28350d47",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N092"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "79f616b3ecf1e39469b9ea1999b359a7aef468f53aae3e31265cb0ef875574c1",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N093"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "95ce1eca55e1662ce72027099096e07db3b807a9bc083ece03c9388ab8196ec8",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N094"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "8e036de1745125c39b461274930606457d16959167e9c258c80c501d1811045b",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N095"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "efc81cc0c64a9981ad352dadcfbee44da07e1928efaac072c2221b290823e9e4",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N096"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "5d59b8d8130b9373fb98d0adcdac0b0b03e78296625a42bb6f6574a7fc3388ab",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N097"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "4657723e3f2bf9f86e439e3fd1d011bc4311f11ec782f2de2ccec22ca1b1058a",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N098"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "31d0a763ab4e78a1d968612f6a6f7d4884e74eb8daf9a4fc7b1c3d94c4e72c43",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N099"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "f668ad2db1894586ba6e22f81897aa1ff16246ec56219c4c1ac40e783b14abde",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N100"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "c671c8c4896ce533c06f6d5f89f747a6afa40cbb9e0f85329a93c09e0f0e0d89",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N101"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "73cce51b12542dda7aa53321ea201601ecbce0e20ef2392c417242836c5f8c12",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N102"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "937c0420522370b0b4dc6393e5d57bf1df2edd9c9646d6c87f24a95deda37477",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N103"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "c3d4070376370873b1cbee2a30b88c5ba11fecdcfb4aaba3ecbf2c38d24cb02c",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N104"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "6384d266de53a61338b3712a5463cdd81bbd7fbd714d6af26be1338bde7f393f",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N105"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "f0f1d57badaf967522bec002f64aa13a7883b358a764bf157844596e194f104a",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N106"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "c1572584edb1f8ee5cabc8bc2aa51c9604e3f31e114d7b44f99be234204dda09",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N107"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "b8011fcedb21153dd065cc07a0122e0079b13980255143700f95f1d6f450f5ce",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N108"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "9fb4ab9b014c9a33147c554203b7f7048594eb9f68cc6c110c96133d6c3ce067",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N109"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "74de17aea559de1f54b73c48f73da564d8cb9a54f97934b0bebe5554223e9f77",
+      "historical_receipt": true,
+      "original_candidates": 1,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N110"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "a18a8288581e628c4b18ddce18ade980b1a413abd56402b369a3e313d190363b",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N111"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "819f5987d7c3c372573422eb43de3c03e22ce12dc8fdfcefa02d8aa37c26247f",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N112"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "d86597e25c131d34ae93d682b1a6e6a857571c1393f1492ea48f9bf094a62310",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N113"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "c67c8938eda10cc837fef4a5047fa815caf63291d689b18dac5e3bc5197c777f",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N114"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "3193428ccecc9d238c225d8eade60e69c20462cca4f0cf0ac9c63dc397790668",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N115"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "d5bb50b731d7d4b216a21be719f3aabfded963c0af5a7fa3b0db695dbbbe06e5",
+      "historical_receipt": false,
+      "original_candidates": 1,
+      "reached": false,
+      "static_receipt": true,
+      "t": "N116"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "b7143464197658c6a7e01e22053242b4f3e4af15fd71d1c7e38caf620b2325c5",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N117"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "6feef3f72836535cf1d360e8efa9b5ca9a70425b05f3c8b03b6fd102f4e0d404",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N118"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "93d178b7ae353918db39c41cd3bd3284d6b2ff2c1a614a5fe8937d27d030b8f0",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N119"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "db6a37777821f3e800282b0858150df40a8aa0a180490c1262c2a02e89721bc8",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N120"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "f937be33444440b6161f49e9fe4bbe21eb525ac22d8add61fb2355bdd2f139cb",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N121"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "d7d14fd7dfb7b1120ea8fec721bc8298c6f8db41c3fe843fc86b7bf5bd5094d1",
+      "historical_receipt": true,
+      "original_candidates": 2,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N122"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "6d55cfd70c384f3fca47f512fe011317c5958493acb8ee38cfea915b36a06492",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N123"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "d54e2545cee053c120d6eeff9e4433af96e46b99f787541bf9e89acd0d5546fa",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N124"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "ca4715534226da0814d3302ae5376b6af2132319ee3367669c095ceada2f1f7d",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N125"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "fd246abeb1228d37b6ff422f5d1f295ee7f506a0c42ff48adfb8cf8f6e579d8d",
+      "historical_receipt": true,
+      "original_candidates": 6,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N126"
+    },
+    {
+      "common_prefix": false,
+      "game_id": "5b1058430944b09faf7cdbc355fedeb6479eca681721bf616239ef6d8b338a5a",
+      "historical_receipt": false,
+      "original_candidates": 0,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N127"
+    },
+    {
+      "common_prefix": true,
+      "game_id": "c1f90d9668f6300e66b89ab0f2d4130677f60c6eeb857601af7bc5faa3a718cf",
+      "historical_receipt": true,
+      "original_candidates": 5,
+      "reached": true,
+      "static_receipt": true,
+      "t": "N128"
+    }
+  ],
+  "eligible": 111,
+  "order": "SHA256(canonical JSON [42,game_id]) ascending",
+  "reserve": [
+    {
+      "A": {
+        "episode_sha256": "69e0c728496c2f3f8d324259c169c97fc5654f9f3dd3a6ea34a61df017e205e0",
+        "file": "formal_episodes/N029/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "6e5984c4405d4336cf1fb62cd77019e6c0f3a4e7b7fe6593c0e2866e4a32a13c",
+      "B": {
+        "episode_sha256": "d63181fdedf08ff20c5aa0d2e6afc779c753fec702c29776a82db472c849b32a",
+        "file": "formal_episodes/N029/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "426973eacc3209ea7fa83f56b4e1375739500e35eaee7b2695564e340c5b2cdc",
+      "game_id": "e3bb4be73db706ddfdd7004e7cad9b08869a80ec19370d5b0aa315a7b3781042",
+      "order_hash": "792904fa340bce271abffbf4ce00391f20bca52e09da834b5e2e5b7e6bef2ad5",
+      "prefix_sha256": "8a96904de998fdd94bb800d3573c11b22bb15d12956f430c527b3c2aa665d4bd",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N029"
+    },
+    {
+      "A": {
+        "episode_sha256": "5a1f4647b9542e4dafc06410992cad7d895fa3d30bedd1a91037198c9ea3c319",
+        "file": "formal_episodes/N083/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "1352a8931185d6df7ce940bcaafa506b0fe06acfd5d967db5480e5f2634e1f5a",
+      "B": {
+        "episode_sha256": "c71309fe06ccbb5148c600c4afe39148a163b959877710e38d34d9cd98d73fcc",
+        "file": "formal_episodes/N083/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "64d286d432466dde23c716c8f7577063e0cfe4783f87611d5c9902e3e80f2383",
+      "game_id": "3df891e1485fe21aa81d9f076c0f01443798110b333564e6bb37bbf597e9ea0e",
+      "order_hash": "7983375966c1a7cb2a85659b47ef78fcae6f66f333b3ece75218107e95be194c",
+      "prefix_sha256": "e36a72f2cb3fa21a99bee4bb933cb11e246bcdaecbd57f170d610452fd1bbb17",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N083"
+    },
+    {
+      "A": {
+        "episode_sha256": "7540ffe88e36f169ab4b8b6eb7b50d71dd9fac10378ddcb635802afdea1bb96d",
+        "file": "formal_episodes/N107/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "b90652007f3fd90866d83128ca271cb5803d83ee7854a0bf08d9b564b793f03f",
+      "B": {
+        "episode_sha256": "9c7c379bbc7791f64f0f7039c7015bd0a2bef8bc11157a1edf993cc49248c78a",
+        "file": "formal_episodes/N107/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "fdf4021bcb76f7c46df7747df63c068c76b3a3b01c221987141241f56b61b59b",
+      "game_id": "c1572584edb1f8ee5cabc8bc2aa51c9604e3f31e114d7b44f99be234204dda09",
+      "order_hash": "7c11217913b8282b03592228f4ba9f78f48618db5bf52ff65e274db301933ca5",
+      "prefix_sha256": "4be920b29f13890188d4fae17ada2cb35fa98bac33dd455c4eecd5dd786aa2c3",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N107"
+    },
+    {
+      "A": {
+        "episode_sha256": "5d9443d9da13192be1dbaa760c6ebdb5f94436734e6aef3161f63bdeadc9d106",
+        "file": "formal_episodes/N014/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "c20f2784451d1703c2f281a9d46d8b2685348e696a693dd887f2aae469d1b5aa",
+      "B": {
+        "episode_sha256": "dbef3fbe800a032e365eb2a8c7f24aba093592a750b99e3a1b16eaddde18c34b",
+        "file": "formal_episodes/N014/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "9bf435a5dee412cb4c61914f24d782aa6c1135a398d7d4504b136a1a9554fc15",
+      "game_id": "69d47470bb1acd87b7a500ebbfff6e5d5c51812e64844e47168ce7355eb5a5dd",
+      "order_hash": "7dd39f33046faab91c4380753e99b61565278fc39b05c02c87f27ba23d316ef4",
+      "prefix_sha256": "942cf120fb20dae05028502b95e190053983370fa1c8a82b7e46571108b76ddd",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N014"
+    },
+    {
+      "A": {
+        "episode_sha256": "f7ff4e5eb5af35a0a95baa63cabfe706b5709e875ccb4595cffe020d6a407ca3",
+        "file": "formal_episodes/N005/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "d6fb696eaa2611fafb8726c1f1e6c41202be5162c4b8f6d0dc34b5ad73a771c0",
+      "B": {
+        "episode_sha256": "ebe4ab2932c16f71dde4b0a03fedb867283e1778dbd2db8242fc0d26c4e00bdc",
+        "file": "formal_episodes/N005/H-B22-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "c25f019cd921505a6da128983a702f910349d6b415bccc8b4eaca125920fff0f",
+      "game_id": "2de747b7963906a3126e9f1bafc92d2094b409acab9e6f6b4430fa7186a8580c",
+      "order_hash": "7e6c98603416d0b406bc3b69f70b868e295954095eacedb00d66c800f313fc4f",
+      "prefix_sha256": "519f4384242515cbc990fdfdded0fde328d83d1936a77b8954adc23a6bedf10e",
+      "source": "B22-r2",
+      "source_sha256": "90371edf48828606f72ee7eae880b96efd604829b2fdce282fdfd4c56edc4839",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N005"
+    },
+    {
+      "A": {
+        "episode_sha256": "56807feb632c7e78560a4331fe6e9fb2cc3449d0144a7ef08429ef141f753cb2",
+        "file": "formal_episodes/N070/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "2c51166478d2b80b1053b855195872fb6fe1419a6f3b224271fcd903055301f9",
+      "B": {
+        "episode_sha256": "638c93bfca1aa24e7c212271ceba15bfa787d6a76b74cc817253b158e5af6ee2",
+        "file": "formal_episodes/N070/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "31391138b739cf5d7db17e5453d653e6f7cb84491370c9675245fa6419a9018b",
+      "game_id": "7cc376e5204747e587493ba1e597c05d9e902172f537c3454281066ba9919aac",
+      "order_hash": "7f1ac7f6dc0b572412a0e017f7e1140674ce4d654dfde5d77c5a42c18590811e",
+      "prefix_sha256": "f87cdd4324817a99d57040b0592e91b58e320dd44c8da56f350f583152bb67a7",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N070"
+    },
+    {
+      "A": {
+        "episode_sha256": "4383b0079db020a36658651acfad555ad95791557ec1805ed6fa1b3e19d095fc",
+        "file": "formal_episodes/N007/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "eee37146ee5b1057f8afeb1f2fae98179006ec2becae5c72385921b9608cf9f4",
+      "B": {
+        "episode_sha256": "ce03a1058170166fa5f6457f67a107c79d3b285e00b8a6698cbd1fad5ce36798",
+        "file": "formal_episodes/N007/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "a0c0043d5407b4774affd9b910663659b5cbe16a6ac6e76ce2b40bd37f65dbab",
+      "game_id": "bd1dc68b72166827d33cf989805be4ad9a0ef858b46dced625872f4e6f1fb42f",
+      "order_hash": "7fbc3b646086a4426671e918ec20a9e9a51b39572c57c154d4e73c37d0e4f08d",
+      "prefix_sha256": "d2830f1937b5c36c3da8cedad02ca72af17b6d49dbf7d966f6c95c4c148293fd",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N007"
+    },
+    {
+      "A": {
+        "episode_sha256": "c8c4073d1ad6dad1d28b263add617d8ee9814e15b6d986e2f2b0551a8bb4b539",
+        "file": "formal_episodes/N085/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "8cc53387d23da7601689c6f5fb6b08097eab1dbddf17b5b36728c3c58e42bd2f",
+      "B": {
+        "episode_sha256": "fa6af85bcd0323f0cec192efbe630c821ee64a8969d10f6b2aac9ab53dadc61c",
+        "file": "formal_episodes/N085/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "2bcc4dfaafa65e63750ca389528b5e39596d2fadb1521c8ac98156234c7e0573",
+      "game_id": "71749172a9275488f2b75013a01facafa622ed67fe90b69efb6f6b332d7ac79d",
+      "order_hash": "80f36e93dbf17cb9aa974115c0210c3b6a2018c2e2af8965e9f77119f131cdcb",
+      "prefix_sha256": "913eb537b9b29fe8d80e79cd245e06d79dd88d7b99175a2c7b610a2cb229a55a",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N085"
+    },
+    {
+      "A": {
+        "episode_sha256": "38c407e1545269537261349755390d477727381219ee5ed55b29ac48b174a3c7",
+        "file": "formal_episodes/N027/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "23e9790173f30a611330605f65751887a55b19c715466c929063f5d70fe607f5",
+      "B": {
+        "episode_sha256": "fe236b5bff9a215dde7bf80861982b51153a032e3555a937b6f7760286c689da",
+        "file": "formal_episodes/N027/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "2806ab9986dcfe90c11067a86ba73fba2ac432ce8eb0c0bd07906a5c84e08db7",
+      "game_id": "df12b559ded8179b7a6fafb4967b6934637bc2cad05c0666f7a6848464ea43b5",
+      "order_hash": "8512088d38bab1d83ed5a3068c5a8a20dac3b520f2ed5cd62d5bdfb11f139af6",
+      "prefix_sha256": "3e27988656badb2035d055e284865926c317bd839b9af53c5fb89543abd30b75",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N027"
+    },
+    {
+      "A": {
+        "episode_sha256": "eafc3fe1674711afb9f4e26571bd0b5c342771cc7a05cdc22ed808d1cbceb1a5",
+        "file": "formal_episodes/N079/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "a903d4ef03747fb7f77f04d5f03a4a1301a29993f673ac2002c97746a4f2eb18",
+      "B": {
+        "episode_sha256": "8c7b5038d939b2b688b281bdd6c60c831f7cc0c3bb63de076eee7b5a4f670d3b",
+        "file": "formal_episodes/N079/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "9eb4a4bb0bbe1a5722e471c0d7e2b6cac1d7891e8945f5bbcaf07525874106ae",
+      "game_id": "eaf91e4938ce498ac7d63cee01db3a289dc645d74c48f295e22604cc763203c4",
+      "order_hash": "8725162759e4743323abc69070d6d1c504604f84bae8304def57ee6d71cc22e7",
+      "prefix_sha256": "69698bdba594ed222d778b184b5574e23154fb9774bd923b73a6ebf5735b5d53",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N079"
+    },
+    {
+      "A": {
+        "episode_sha256": "57ecfff7710695b8134f8f356123faa7e02d0081e0b50706ae3fc701ce65e467",
+        "file": "formal_episodes/N048/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "6269ca2c9fbe2464ba5995d9bce2774870f6f30f7a1ead07e4c6394aa6b6c957",
+      "B": {
+        "episode_sha256": "2af931ba09b3087442cf19593d15d634731d9a8b4d99d2787d6dfdd01e3c3495",
+        "file": "formal_episodes/N048/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "d69e876517e890ef910bd3ef6a7afaeacce6d0c6add7db437bb3e94f85bc445c",
+      "game_id": "6142e2f576ef3c9559498202adc03f43366902d1d9728cef0d8a76afc45d4954",
+      "order_hash": "896722d97394e696d1c87bec609d55cfd47461f5c858e3d4b3661ead2a90a1ba",
+      "prefix_sha256": "56c170493d922ab244e2c08e8737a4f5b8dbbcd17b4e362b38db9a773723bb8d",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N048"
+    },
+    {
+      "A": {
+        "episode_sha256": "f469717b1de8360f15c77cac5af3ad7405652d1b3436de782d6688812d8218f8",
+        "file": "formal_episodes/N118/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "b9d772bdb02cf79d0e22a75355647ba24914cfa652a7ac635f840f72a2f8128a",
+      "B": {
+        "episode_sha256": "11483c5ae2d91c9e6afc6775b45b5fa4dae821acad6bbc96d8d436a7ae2e67a2",
+        "file": "formal_episodes/N118/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "eb38fbe2c46a01216f961f0bce430594d33db105b410906a8fad743e421ad7c8",
+      "game_id": "6feef3f72836535cf1d360e8efa9b5ca9a70425b05f3c8b03b6fd102f4e0d404",
+      "order_hash": "8c1a21891a78e95b766c9a878a7eca625c0fbad460d67f2a650e9e0926f5015b",
+      "prefix_sha256": "fd818471bc41a5fc1f1155a560f4d90e1230c485da87bc2577ec9ff78ac4ddc5",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N118"
+    },
+    {
+      "A": {
+        "episode_sha256": "449a62bf5a7f4a5a010d7e94f267719e8250a6d57995b3caec1c47c3c558cabc",
+        "file": "formal_episodes/N049/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "99abe284b6fd1fb50f66914dfaac94e787eb281e86008665cf6c38753c3368ba",
+      "B": {
+        "episode_sha256": "9c54fdb9183450c5d05c8e4938742a7bc7899f4583b6461a5042afc311a3956e",
+        "file": "formal_episodes/N049/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "b095aae9788a900e4514012d50cd7102177b32be75fa98be4eb5ff7c804e8cb3",
+      "game_id": "3ae129e9a9b7dde7e4a864a6d2806a8a8e4c92a914fc14cb1b45cb639d1f3184",
+      "order_hash": "8ccb6c0d64ed860c9509ad5f54e2beaa3dbc9496fefa54cbe6ccef29a635fcaa",
+      "prefix_sha256": "ec7514b7183e87b7a7de871c018feb198b41da3d69b8314ba6a2135a4124f9d7",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N049"
+    },
+    {
+      "A": {
+        "episode_sha256": "0fca0bc96bf578005c7ddaf9d49f1ebb1e1cd89b3c86ed5d5c937dd4ccb46d44",
+        "file": "formal_episodes/N122/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "516b337667729e7093768da46c466350079a3d8310b7c4b90f45b608bcf98d52",
+      "B": {
+        "episode_sha256": "571b4a5b657bd98af7d2d48350b87ad6743cc618dbb6e97ee107e8f4ac4e280a",
+        "file": "formal_episodes/N122/H-B22-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "bd30a8d902c797ca738ae293c641815c0add1552f1dc6cf90ca348c9f8b8647f",
+      "game_id": "d7d14fd7dfb7b1120ea8fec721bc8298c6f8db41c3fe843fc86b7bf5bd5094d1",
+      "order_hash": "94e5f9d2fbb5c3482961e6978d47d021cd551613d65c98ed69bc6a504af18ee8",
+      "prefix_sha256": "6fc7ab0f44a98c3e936f4b23ab784c9c65537ff6f322629ab96cedf40a78aaeb",
+      "source": "B22-r2",
+      "source_sha256": "90371edf48828606f72ee7eae880b96efd604829b2fdce282fdfd4c56edc4839",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N122"
+    },
+    {
+      "A": {
+        "episode_sha256": "1b658f7b804faacd35bf400f4070a5ee060bd0c113638edfec941d98f358370b",
+        "file": "formal_episodes/N015/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "c63058286f62df41574e72ea23960c9a52a7574f9762fc74e83b628afb43c920",
+      "B": {
+        "episode_sha256": "c2ceffadb534c9235de43e41b8c420d9889b506c9c2150ff7beacdf842aa5a7f",
+        "file": "formal_episodes/N015/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "92e2b727199a270c28aae9001ce3adcc7a3ccd1061da42a3d521b2a9dd76601d",
+      "game_id": "3f0466c4c042af4bde5ef6595b74f409e529f13ab4b476a9a96371b99efc0c75",
+      "order_hash": "982cd8d7a5dbd8d7bcddb10f60cf2bf264b2f46f932d3f73ee6dd5c6c6b9a1f2",
+      "prefix_sha256": "4f1ac10f5819d009ae3f22636a48f5cd8f4f6eee7664fa01fd7807fc69a9dc45",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N015"
+    },
+    {
+      "A": {
+        "episode_sha256": "655ba05bca525faa4dc79738b68f8357bccb189ce5834b96c24c6cb49d677716",
+        "file": "formal_episodes/N002/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "781947050f3aff55f1532d90cf7256d83993577d1c687da6fb7e690a55dbfdfa",
+      "B": {
+        "episode_sha256": "0b3d0eaf34dfb7e966f25900e75ec9fb8aff021456577ad44fe7559d9359e124",
+        "file": "formal_episodes/N002/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "fc34cabe49b7b3606f76d42ea3d99f8b24899d8ced1b99af30207d0a939ac37c",
+      "game_id": "2e55afbdbc066d6b3726627290c03a6afd56be79f45594dc11abbbf3b9071f77",
+      "order_hash": "98338a9748658c742bc1b4d91480e1311bab106f61cba526dd5154af7dd9438c",
+      "prefix_sha256": "296c717b49fd4b80be2ddfb4d7f619cc6790b83f58e3674dcb4d26c162f32d96",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N002"
+    },
+    {
+      "A": {
+        "episode_sha256": "04baa68014a419016e3f3b40506f157a317087a1c2e16fffa43d7ed5f3ce3035",
+        "file": "formal_episodes/N064/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "1926ec91c030d392c3a074e6913d00da110ab93f69fae2ea8e8dd50532af2803",
+      "B": {
+        "episode_sha256": "c61c7d450dfc9f4145dd16f16e43d08a7349e4ea8f2de8e723041dcc6f644e3a",
+        "file": "formal_episodes/N064/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "ef112a81e0f517bc26a68ebf4b35987a104aebfc8f1a98b9e3ea356523e884dd",
+      "game_id": "0fd56f6902d6dbcdb575a5e6ab36309189cfd67c179ea64ccb1a156fed89cf6b",
+      "order_hash": "99db1ae07f831e25b8e42776a3fc54cfd58606298aeb3436a25a835683dd0f79",
+      "prefix_sha256": "52905f7b509eda0fb59c5aabe61234226577dfefd0c2c0e0e6400f6088aed58c",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N064"
+    },
+    {
+      "A": {
+        "episode_sha256": "1fdf6f0fef5e0714eaeadb2dd867717ca0ff420db89ccd5dc9bd02870b9dc363",
+        "file": "formal_episodes/N023/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "8e2e8d1d880039aabb670ee77359896c8efdfcd6114863adf4c3848fcae28cb6",
+      "B": {
+        "episode_sha256": "d4429b663203a25ae5f8df539c6a59a39f9c31760208dba13b9dd1226b1cc833",
+        "file": "formal_episodes/N023/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "73ecfe6a95fe63602944de6b81d0d668d8d26f0268bb13f46c3bbeadba083429",
+      "game_id": "0b3cf3042e99d2b97095882e032e3048a85f9072180bd930ad50c86b0dba76d6",
+      "order_hash": "9c74a405920fd87e029aa17ab5a502dd5d64176224c5e1036cf306bb24506e83",
+      "prefix_sha256": "e750ae5b9a8ebe024394c034967459235704dd57939f6490819f5ddb62352b84",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N023"
+    },
+    {
+      "A": {
+        "episode_sha256": "2cafdf14c3845a767695bd9a4bdc0df94442149ddb03547aa7fc290efe2666bb",
+        "file": "formal_episodes/N124/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "0cb5c202f0a1791a3d57aa6e2d899f9540d705e9bb49502badf64c959578baa8",
+      "B": {
+        "episode_sha256": "0cbf773b96fb8db69141ef3f7997e5c5716f25b67603854250f46734972c6f20",
+        "file": "formal_episodes/N124/H-B02-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "a68e7c48cde482add862e2d7dbeef202aee2eabd16d66109a9ffc174df7ddaf4",
+      "game_id": "d54e2545cee053c120d6eeff9e4433af96e46b99f787541bf9e89acd0d5546fa",
+      "order_hash": "a237ccc2eda6126b3776122486b15c53940c5b9c978fb2d87ab4ea8e528eeed8",
+      "prefix_sha256": "763051f339fd8c86c5fd2413876f2dfcaa3792ac0ca3c4c2bd538a557d1ed49b",
+      "source": "B02-r1",
+      "source_sha256": "790a3a2ce879f7f197c3d535c16e780528adec3b40120666c38fd1a763001c97",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N124"
+    },
+    {
+      "A": {
+        "episode_sha256": "47775498a88f0f15b9c9f950ec93a59ed2032ff912be3203f538202980f80325",
+        "file": "formal_episodes/N019/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "aacc9ffc0b500566d83ca47aa2d4cce265b992a911664558c215ba4f88ea8222",
+      "B": {
+        "episode_sha256": "d47cbcab211e5440d6a3db7e21734e9eef7efd751feb5b28db120e1d217dc4fb",
+        "file": "formal_episodes/N019/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "67e000e7b5959a73b66cc5eed909f9bbe16d476c43c4646944d5efca2b9005db",
+      "game_id": "6861418efaa9a1efe3dcaea7f1fb0b1b61291e2b9deba0edf24a30131f5d4eaf",
+      "order_hash": "a28a601cec30bc2292535499b10a67b73eb1b9db3d34e25528ea327a6e61c21d",
+      "prefix_sha256": "56e1191abe1633772b23cc85702db94954ead59cd900e186e0407b9c70d0b96d",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N019"
+    },
+    {
+      "A": {
+        "episode_sha256": "c42ced2cc3f217b13b0f49f453dc79d90529c582640c512bf1d5de0e760067b9",
+        "file": "formal_episodes/N044/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "5a7ca3cee0cc5e3e6980dc63087010d181c9deadcdf49abfbaee4a6ad65233fb",
+      "B": {
+        "episode_sha256": "426f101f31a0bac2842fbe2f2bd6fe2a500ec912eefe80ceff51fcd79ff30f43",
+        "file": "formal_episodes/N044/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "310a6e835e82cac11151df6d69e598c63f4eb37e2f537d2f29a2c2efb54bb0dc",
+      "game_id": "e903dd61f95ee4e7c04fd7aa25ba99e8e1bf9ee3c9751780b866cc2201814777",
+      "order_hash": "a36ca4b616c90b09c58b0d873fd20bb5dabcc4fd87f3c6c60e8510e808004e40",
+      "prefix_sha256": "1cbfc00bf975412c3d45bd8e49805093a14ac0eddbcac8fcbcd52071536a0202",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N044"
+    },
+    {
+      "A": {
+        "episode_sha256": "8472f3b73c75f6adc979d003b67bb09f154fe0f47ac21c75d50356508ee08986",
+        "file": "formal_episodes/N074/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "9b2395e1b11668bb4c8d879a05865a5745851dfbfd273464b9b302c86d85a9f2",
+      "B": {
+        "episode_sha256": "074c54742b13e6d6ee269083b70f42f400d73bb860665a42d20eb7210a3120d4",
+        "file": "formal_episodes/N074/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "60e48d167a32d90b44f1a1bdb0c229a74d88b828de540b4e8a565ec935d5c480",
+      "game_id": "2a71c9e560fc9e6eef8dcefe4f7d78c51ebdff063b8064ad89b0c90b09d333bc",
+      "order_hash": "aadf4a10d087e1c40cef3a746bb8e84c47561ea254c48dc8b5ed57194455f8ad",
+      "prefix_sha256": "a47b7fb8c89415941a3f4c35a55c2c4edbf09978f5a1b8d4f68ebc096c472dc0",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N074"
+    },
+    {
+      "A": {
+        "episode_sha256": "3bc79d67df98466048d113492f656e5941f908b4a49adb334bce50413e1c3f39",
+        "file": "formal_episodes/N073/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "4cb202320761c41f8d9348297c2576e49ce3885ffc6d896acf29ab923e269d46",
+      "B": {
+        "episode_sha256": "8356764b130ce26cdb3690ea35c07e68bd048829aade3c3b57ddfb6838dff7c0",
+        "file": "formal_episodes/N073/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "f19d6332ce4e723aad9dc2531e70233324d40e8617a22e8ef078f8148d28dc4b",
+      "game_id": "9001c03b64c0a9c65f40990a4c6e3a258e605a06bfc8215d324556d51cb11b0f",
+      "order_hash": "ade4696d64ca884aca5fe7cfefcdddb50bfc0fb5deb9fd16dd9f1837c413cdc4",
+      "prefix_sha256": "3ba85ce6baf6e979228f2e53e340517c619a3ed7157cc685a4f8a5380f14849a",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N073"
+    },
+    {
+      "A": {
+        "episode_sha256": "03bb233f721a00ccc75790071efaf9302429e07d4f7a32d40f4d2bc03719a768",
+        "file": "formal_episodes/N128/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "daa083227d62853901e3d708387dfb50a01f0f4fe95eafa0e15f3b83cf0ec761",
+      "B": {
+        "episode_sha256": "013ded3280a1cf83f318405d0114dab91927066a8361bec667f730474c9df7c7",
+        "file": "formal_episodes/N128/H-B02-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "014bfd93e16cc37708fa2c80b71338809e7140fd7b4c02f2643fcbe8b783092e",
+      "game_id": "c1f90d9668f6300e66b89ab0f2d4130677f60c6eeb857601af7bc5faa3a718cf",
+      "order_hash": "b290dad00412a34585489cba67cf69716aba6d594fbf9a473ee16d6510a6beaf",
+      "prefix_sha256": "52b5518317115a452ee45b3805c7851d6cb0bf7d3fd24bc1719ff379b26444f3",
+      "source": "B02-r1",
+      "source_sha256": "790a3a2ce879f7f197c3d535c16e780528adec3b40120666c38fd1a763001c97",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N128"
+    },
+    {
+      "A": {
+        "episode_sha256": "c1a87bc84886b0915779e621b0153cf4258935fbbffe98e3ded96ef0e5511cf1",
+        "file": "formal_episodes/N104/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "c75f3fc78f0ad679400546980e66ebacd22e5af03cde8dc5a8f1c944889987d2",
+      "B": {
+        "episode_sha256": "9020d43588ced8d9d089273d00dfe6e4c889ee82746917e7d0456ce2236d7b5e",
+        "file": "formal_episodes/N104/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "9e12df07c3a646626f3f778b68a6fcb0f0f05e73a17f9d6a77bede40e3933629",
+      "game_id": "c3d4070376370873b1cbee2a30b88c5ba11fecdcfb4aaba3ecbf2c38d24cb02c",
+      "order_hash": "b3cc80a32359c4988a03cd61fab661ca84853cdab1f53561ae6268bc21bf783b",
+      "prefix_sha256": "c1b47910d5d3b2017c514392c0aa330db0d713d74590a1bfc0a677fadda44da4",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N104"
+    },
+    {
+      "A": {
+        "episode_sha256": "db7f7ac04b0deaf11793a90863fdf2b5508b9034a02b11eb4f9727708d8442c9",
+        "file": "formal_episodes/N009/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "6938a3dfaf2d84fe143e1662f1c28a0a4ab2ef1d25a61c6198d8f5b091054256",
+      "B": {
+        "episode_sha256": "f2ef90fcee64d36c8996cdf22921b24d73d5d987779901d5ede157a007c95641",
+        "file": "formal_episodes/N009/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "c67f58e208961c859085111b89491d83104e7a9d580a9afc34a54ce51b090fff",
+      "game_id": "d3c638a88a8c42ce4b971c3820defb5d21c539dfdb35d28f47a14aa353c95d9a",
+      "order_hash": "b602c33eac9173a049ee0fd14f47854141d35441535925fd9651108377cd8614",
+      "prefix_sha256": "21d17e8e1082f6b684cb405bb43615108a90ec0179ea09c2e29be1d3c8082716",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N009"
+    },
+    {
+      "A": {
+        "episode_sha256": "b657c92cd7becb91306d8be871eacc495ccf96cec3641acc1bbef8352da58ba5",
+        "file": "formal_episodes/N057/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "7f2873d806aaabbc30002e9c97011fd08c939b96a8c6d2dddef18c355c8f51df",
+      "B": {
+        "episode_sha256": "cf1bad391365ccf921b4adc7cf2f5be38f2f25de31fd13133a9876124f677db5",
+        "file": "formal_episodes/N057/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "1a336b61fc69dae65bdaa6bc73f6066f2e482e7d2806d8679d3f5b9612fff454",
+      "game_id": "ca6601a7823165e6dc8f4d4b15866c9ea24502745b93265e7413301723334070",
+      "order_hash": "b81142b8dfc3f61b8824ca73827cfe771aed94a17e19c279f47590feea183e0c",
+      "prefix_sha256": "be9cb13bd3e652dddbdb52f6302af601f137161c77aa8ed6a4c80aa9f8cc0f5a",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N057"
+    },
+    {
+      "A": {
+        "episode_sha256": "50ffea87536f065f079085ccc9f04e08d2b489d0a2b57d03103e289b05d15508",
+        "file": "formal_episodes/N125/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "88351e6c925811acdf506c3db490ddd4ced49f0fab455456bdcccf57bdffb48e",
+      "B": {
+        "episode_sha256": "67617ef936b72cec57ee9d920d9ba0fabbe1bd29b599cf011a67b0963e21a5c5",
+        "file": "formal_episodes/N125/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "93aee1df5d5995e8ef588afc4f9ffe175b8e85d40178c5edd5fe2a32bff0a6db",
+      "game_id": "ca4715534226da0814d3302ae5376b6af2132319ee3367669c095ceada2f1f7d",
+      "order_hash": "b87c52f7532d4137ac6eaff62bdc248158762369b8420814d31a2c933cc7de2b",
+      "prefix_sha256": "d4c6e141795b42d76758d1182ae2bf15e23cd2d9a71a064424742c3695d59c6d",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N125"
+    },
+    {
+      "A": {
+        "episode_sha256": "a7ca5bb2a4ec089d01992059483bff7555a9189eced134eb7da023c2c8299dc7",
+        "file": "formal_episodes/N008/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "eaa5374e8b2e088b10665cbf0787018034f493e84091848ec40890115d36efd1",
+      "B": {
+        "episode_sha256": "6306c4201d962012b137598a76cc44b35d45ed3faa65bb6dbb216b1db90ab180",
+        "file": "formal_episodes/N008/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "5b3481483bba13f34e8c326ece51232e69689644bc754894b9f2e10af839d851",
+      "game_id": "f3ef448e1d3d6f3a59239dcd17238c67c39907c48f9427a38b64544d11d1af9c",
+      "order_hash": "ba5260f72c0e5245be58fb66c6d2a96f88a232ca9fb335e6f6ad45d3182454a3",
+      "prefix_sha256": "d2651553e0d923ef2307532c8d4a53a1233a6fa12af775a48badf341596e7dd8",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N008"
+    },
+    {
+      "A": {
+        "episode_sha256": "adbb9d13037c80762af0f572034975feb2c60d1c74e6899369c9bec71287b6b7",
+        "file": "formal_episodes/N105/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "fd394cff6539aaec5abe3effb9b720ef2e807c02e945c16d39cd4272290f757b",
+      "B": {
+        "episode_sha256": "1c7431efb9bf576b6942845e58ef954e301e1aa5b01441f8507e13505eed3a96",
+        "file": "formal_episodes/N105/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "5980b96c266ed55819bc077046b0b0d9907d597ebfdbec031643afeb99000b02",
+      "game_id": "6384d266de53a61338b3712a5463cdd81bbd7fbd714d6af26be1338bde7f393f",
+      "order_hash": "bc6ab1d661cd8c6f388da6fcd8c88f1b7e6398f35e16a62e9ce0ab488b479f4a",
+      "prefix_sha256": "591b95ebed6c32c6cff2ae816f13dc30e7e30334b087ab6328b1897b51a3a9a0",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N105"
+    },
+    {
+      "A": {
+        "episode_sha256": "b8115641302d79553bd4833ee58272d97ad6320918c09590911ddad2b9459680",
+        "file": "formal_episodes/N117/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "eca44375f655a427305e361b69df20f9b306d52e904b553738ec902e4650fbec",
+      "B": {
+        "episode_sha256": "fac47f0f4916be7f3f830ad1fdcfea7b3d0b0940b1de108b0f0b8c6f83a8e788",
+        "file": "formal_episodes/N117/H-B22-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "9cf4f7902d2c54eff0d26dd2aca2527a51c234a603375ffd5b0ca42f06424f3a",
+      "game_id": "b7143464197658c6a7e01e22053242b4f3e4af15fd71d1c7e38caf620b2325c5",
+      "order_hash": "bda5bf7d2741b87678c3cf19be3284e0023a164ab02dc93c3f734c03dfa9f20a",
+      "prefix_sha256": "27cd5733d1de36d6944721083b959f0ee8815ee6732fd10d978b03147de10c6c",
+      "source": "B22-r2",
+      "source_sha256": "90371edf48828606f72ee7eae880b96efd604829b2fdce282fdfd4c56edc4839",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N117"
+    },
+    {
+      "A": {
+        "episode_sha256": "25a24c92654d97269de733028cd57fb55d9c95539396666f08bcd7d8d0ba5137",
+        "file": "formal_episodes/N126/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "1469c4e7dc5dbb08a13c80b4a074d342fdc6b4633bfd1d86ea22999b25144738",
+      "B": {
+        "episode_sha256": "588d6dc26db1a499d0e5e438a32c9276162be27f391833088ff794a38f79dd83",
+        "file": "formal_episodes/N126/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "029a71ad26a2af1817cfafc79f09d7a4b33a16b21c5eb497981e941eaf5e51a5",
+      "game_id": "fd246abeb1228d37b6ff422f5d1f295ee7f506a0c42ff48adfb8cf8f6e579d8d",
+      "order_hash": "bebfdc024d097651d8faf0feecb1c1a6f3fb90ae976bb6cf080659efb97e9a1d",
+      "prefix_sha256": "a224815a48fda98399ef5c9a94aebd0aa608cd03d0cfe03e5219df485899d2ab",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N126"
+    },
+    {
+      "A": {
+        "episode_sha256": "0a951c10e022944e14d32822c46d94bdbfaa1903577f72e87c31cb5207f35ef6",
+        "file": "formal_episodes/N022/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "3a1d38e3a66e25e456faf2c47de9b9f3435fbaab4582e99c9b8663919dc34d74",
+      "B": {
+        "episode_sha256": "592be8b61e2c8549c6f6fb86dea224269f0caf972f690f906fe8b60959dd4c1b",
+        "file": "formal_episodes/N022/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "3aab73731acf6b5418c039227063c37145b7f0206edfe8e701b8ce72c226f3db",
+      "game_id": "ccca5bd843ec760cc048e9f1fc6faf358f79065382a318169bcfbe837c2f0e79",
+      "order_hash": "c10156fcb3e42a8422117881b09c385c2c80a363fb3d2cd416f67f78f81b86a0",
+      "prefix_sha256": "672683e35f4d0c0c1ac9697bcff7ae033e7772aefdb3b606685fead43b9cda60",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N022"
+    },
+    {
+      "A": {
+        "episode_sha256": "4d4347ddf11bcedba33944327723fa33cf13f2d571bc6d42fc90216d1e1fd4bd",
+        "file": "formal_episodes/N115/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "6cc997df7d5b902e5c24f82aac9d5af8f99a80b84b62b55e191bfd050e788310",
+      "B": {
+        "episode_sha256": "75c9755c3925b6de3edbc3735c82d55e1d3e8be8b76a7c0bc36d58f9d2c6a965",
+        "file": "formal_episodes/N115/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "6f352e8788b1892b77dce4745f700574df273147b3ad119e40d29cac54fdd488",
+      "game_id": "3193428ccecc9d238c225d8eade60e69c20462cca4f0cf0ac9c63dc397790668",
+      "order_hash": "c436bb243408bb3227be3da7020d5e846c5e573f86865cfbb75d2012f5ce7674",
+      "prefix_sha256": "085499bcd6cb7b72bee12c8e29cad340a27f0198332c3a5f1b872d1621c34b2e",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N115"
+    },
+    {
+      "A": {
+        "episode_sha256": "6b07e24f6d9f2360d8c995b7dacfbb0bd34eb8c7fd8722603565bec3a8f610fa",
+        "file": "formal_episodes/N042/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "08b4a18f0c9ee419ea01c74b00584023dffd90bdb00c67ba6cb2d3eb18e79fe7",
+      "B": {
+        "episode_sha256": "18d8a6a7f1e0450d75ab4d031c1cf8f384c90c65d2647ff306a457c2c54f7779",
+        "file": "formal_episodes/N042/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "5d25bbaa08f4aaa4cb3f1fee652db14a714301b0c18d0bb4fb9801a894087765",
+      "game_id": "f9993cefd4abfe509bcad3f7c3fb9dd71601f7b81a7a610b68de9148c8895c74",
+      "order_hash": "c52d1a4c84b768465fc254a9d4c0111d21aca950af87bb72eb8f96c7456cbefa",
+      "prefix_sha256": "796edc6de8ff112c0a39709bebb5bd17022607f63522ea41b6ef3331bf85ed56",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N042"
+    },
+    {
+      "A": {
+        "episode_sha256": "b136c35438ec79fa14527828160308c6619015e9573713435bf9d865f6609454",
+        "file": "formal_episodes/N076/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "72a8803c935e69559193390ec9340ac5852ae6553d29a4d36728a342ce7f3fe6",
+      "B": {
+        "episode_sha256": "e7ce3291e0f41eaa158c6700c68e6d32a074fc352741d2ddc619c9d7df2f5d24",
+        "file": "formal_episodes/N076/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "374879a5ef1f1a29d84220b1e0d99ebd2de6a356d76af190400ee572e305723f",
+      "game_id": "4cc2fcdcbe977dda8a8ea2ffd46b6bc0a666803a0837d8d7f0e31a7cd62a91ca",
+      "order_hash": "c8d6b5422160ad9ffaccb6fb9a38979df24d3583acde6361f4e45d6cfcc81324",
+      "prefix_sha256": "09001890c8f367353c73f6126e0185a0da8c5d324c12e58886dc59447bbf22a2",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N076"
+    },
+    {
+      "A": {
+        "episode_sha256": "018338cdc38f84616b3ea43df0ebb36f26df23a622b4cbcb728d6e11c89e807e",
+        "file": "formal_episodes/N030/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "ee367d36b95f64423300a0b483f8d6534f8656a081fa99a43430d5ea053cc2a0",
+      "B": {
+        "episode_sha256": "d31b31172d455d6c8834e3f42359aaa394f6e169b4bc91cd387359320c26156f",
+        "file": "formal_episodes/N030/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "893d06e7d153759af701471476d3cfff819987b463741c37faf8e1cfe5abc497",
+      "game_id": "b3521da99cb59b08e816182b7bc90788db03bb3e527cffb5b73364f0295b8497",
+      "order_hash": "cbbee5a0ba96fd40f4a242992166134f53b22d2ace7f37b72824e97440061d67",
+      "prefix_sha256": "ded3425b3005c36e4fff3d97621a871de48592ab9af88a634fccfb144e1a8d21",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N030"
+    },
+    {
+      "A": {
+        "episode_sha256": "ebda4ee582af562b9021725fb7a8465641ce4f1f9316c60c23cfaaeaf22a83bf",
+        "file": "formal_episodes/N053/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "1c61baef6d977caa2311a06b87d5a175c734f2b8d5ba47337228bea27cc59622",
+      "B": {
+        "episode_sha256": "895fa45bd28782b7dbe022c2d1685d11dd553d3911808727f469659b2ab39b7e",
+        "file": "formal_episodes/N053/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "04bf47dde884f3b89937b1438e099326d8044d2cb76818be80b40ae67c7dbd8b",
+      "game_id": "c0741673a63b47e8ac24a5ff8ba41714ad2b7e171b1df32fb59497774e837b00",
+      "order_hash": "ce65bd0c019e1400c20bd24646fb31057c089c242b21faa3b1d9e12a8e558cb9",
+      "prefix_sha256": "3db18b4a373f9ced0a3d844e3dfce4e3642417f418fdefcaf9f01a60d626d407",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N053"
+    },
+    {
+      "A": {
+        "episode_sha256": "b2493a0c8a9e8f92afcc36266b8352bcc57275a8bcc7f0cca6b658d56c734f54",
+        "file": "formal_episodes/N025/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "ecbf89b5c804a16b0cb5b7a71d5dd6008e278ef0872463f6f3d4350df74f4152",
+      "B": {
+        "episode_sha256": "13782da31c660ff6a4df2c605dedc75895c476a273ff5491388d2d495e01492b",
+        "file": "formal_episodes/N025/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "0b53867bf9602f9c0f30d309abecad3fae30fa3ed99b6c55136e5f712a87053e",
+      "game_id": "09fe015b996053752c7edcaab39535363c296917ed6608c2a99329ecf11407eb",
+      "order_hash": "d580c8acd51ce82fd72d9ef65668212f75bb4e16e4217de77d4535c0be085929",
+      "prefix_sha256": "3f7ce4471e334ecfca4d4d5a78632a47113ed2a68d957d1a937a8d841448fce9",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N025"
+    },
+    {
+      "A": {
+        "episode_sha256": "45cb3c0ae4a3b7086e44c18d751f162af9d946f70dccb146b2a3db7012712328",
+        "file": "formal_episodes/N017/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "e3f87c3336f72eadf85e1808c23958ecb2f5d30bf423b7811e3976e4fc492353",
+      "B": {
+        "episode_sha256": "5e9de4b667e415c89ad2ea15ab9c64c40f30af9a073816242e2c18b0482bd6c1",
+        "file": "formal_episodes/N017/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "8428bb26f56dbfb3eea79340eda7afa511fbe4852d255b6cc7fe411de8415f4b",
+      "game_id": "2cb81e568df91c5252ab591a6a146e1dac60a5d09682d0f36e92eb98286c98a9",
+      "order_hash": "d8336ac27d6e1b0df69d191728538d4f439fb05f7979f3df8ae72c9e9cb72776",
+      "prefix_sha256": "6a10ce2c099b25dd64bc7a5347bb1cad8c20a24bbcc504fae4b870627bf4fb06",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N017"
+    },
+    {
+      "A": {
+        "episode_sha256": "047516b390314d03aec3388d68b864304e7838a5a271fdb65fcf1539ec93b719",
+        "file": "formal_episodes/N069/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "224c7ce3b7b2565bfb959839494b0077f05580226934377d3804cadde95e346f",
+      "B": {
+        "episode_sha256": "db7083e21e4211d76dba46ded7bbb186034e8b56533444621b483bc5c8e246b7",
+        "file": "formal_episodes/N069/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "fbaa23814523324f63ac8443cb705f67f116c7c1c868dfcc61256c05088aaebc",
+      "game_id": "4664daf8f9c3d2d35824771b511e212bd7a205f048d802243e30df3c8fe4c95a",
+      "order_hash": "d87c6cc69034c10d417e3bd7017e7017e6db41b758dc07efd1ce34406a75750a",
+      "prefix_sha256": "a3687d7783fbe01979d51683e4aca99cbd844fd60825a9ef2d2cfa5848d6ee4c",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N069"
+    },
+    {
+      "A": {
+        "episode_sha256": "63b907cdac5cc687dcd1645103bdc298e9443193c128aa34eb995dbbfc2845c2",
+        "file": "formal_episodes/N032/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "6152bc39fd06ac3b5656168d5c406f26df06c9784089572e669a4fbebf171a6c",
+      "B": {
+        "episode_sha256": "67b8c1a26cc6515fb638bea0719c6a6c148f6b7f45d30c5e5921a05fc0e5f694",
+        "file": "formal_episodes/N032/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "18b212fc3d7f2285133f7f29a9c7c4c7a6e320863bf1f7b315a105593addda2d",
+      "game_id": "59ce397971b087a0a6cf7aa58561c21537872d17deefe351edcf473029b34663",
+      "order_hash": "d8a776aff21b293f9ff7fc7af54a4048d378820c9bc4cdafad1c07fd6a467d43",
+      "prefix_sha256": "9d16c2715b4b94b689901c1214bdc985f6aebcb11fba0acd19984b44b064ef26",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N032"
+    },
+    {
+      "A": {
+        "episode_sha256": "16ecd7b807a3e73f2ac4db12b09d522d14797e368337944e2d2612aa8205f638",
+        "file": "formal_episodes/N006/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "7e72d8894b3ff561fce9fcb989025b7101f9d6195046a25754e5102364bc99b6",
+      "B": {
+        "episode_sha256": "2fc033e189515d65d1dbae6ee1e31caff58746353b465c1013bbfd4608b4a3c8",
+        "file": "formal_episodes/N006/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "b900ab3ca08efc0fde7f03529819246945fc0b8e2c2caf70c7911156992561fb",
+      "game_id": "1158c94adeb9d836c9a24af353d449becde69ba22a0ae317937f18c2a633fe8c",
+      "order_hash": "da2942e901cb80d813ace1d0b287589a8e50153042d330af53f2f77a14fcafb1",
+      "prefix_sha256": "4bd676ce41c2099000d8f287add222a6f768e962c01b3343b9c5bfb037429580",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N006"
+    },
+    {
+      "A": {
+        "episode_sha256": "ed58a8951be11f0656f9ec29704d1575dae75f4a6b4117d145c5d53dd645a151",
+        "file": "formal_episodes/N113/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "25bb25883565a86f7709974db7385bab933ebb32f81f79d91880572d2de68b47",
+      "B": {
+        "episode_sha256": "b1ba4609ea029acba95f7b6c334a279fe2d9ca6105cd3855bbf57445f6b77182",
+        "file": "formal_episodes/N113/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "680109199ee6bba0f4306f644ab2e5db4beebf013de3299cd00f2e53a001f9c9",
+      "game_id": "d86597e25c131d34ae93d682b1a6e6a857571c1393f1492ea48f9bf094a62310",
+      "order_hash": "db987bb19efec2297508cfafe83ef26f58185daa3c4fa3321add4c49d1c63b3a",
+      "prefix_sha256": "6c012fd3968afe59bbc485bea14a7bee45801693415485f51c47cf2707ff109e",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N113"
+    },
+    {
+      "A": {
+        "episode_sha256": "9ec1deab9da089925661000b05b9421e8bee80d927be651ff56551070e0d7ff8",
+        "file": "formal_episodes/N119/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "ab78aa6152adbbb4c55f8415cb55c418a32cd65246040657829597ee2b5cb62b",
+      "B": {
+        "episode_sha256": "f43471fc782891a234cc75c19b97822a7dd3a4e300c80a33e90b80a2a3aa6bc5",
+        "file": "formal_episodes/N119/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "3ccf306f9163345ab858ee16cd1d7a0af1424a8c52af1aa0e674d120fd021195",
+      "game_id": "93d178b7ae353918db39c41cd3bd3284d6b2ff2c1a614a5fe8937d27d030b8f0",
+      "order_hash": "dcba466fe07ed8bd8af64223ab1019e115356567255b421be1794238c771b783",
+      "prefix_sha256": "0249ed0c2c2ad4d0da03c700176db78ff774bf84de54aa20dcfd37da8a92e7a7",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N119"
+    },
+    {
+      "A": {
+        "episode_sha256": "5e42e00d9f36aaa2525e6139edf70bbe3b2785134e44340bbe3b4e79659a7db0",
+        "file": "formal_episodes/N089/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "80250bcd5c652939bebe5edcc3f9c496266542b525d5fea8894626aaf4860647",
+      "B": {
+        "episode_sha256": "8c462bad3310b54a5d27c6accc91773abe0bd832aadb9bc09da58f4a6f5e4e87",
+        "file": "formal_episodes/N089/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "2aa99d6edecf26f97bb5c481b62901a1616a6d3bea72317ce4a1a763c94ae553",
+      "game_id": "f5dbbb7de00c65921e60fc2edd170107c5181c24bc5e44f3384501177f13968a",
+      "order_hash": "dea41752dfbf786c3acc8c6a565cded2b904bff2c3a7ee3dff7a95b169e00784",
+      "prefix_sha256": "b0dae379dacb08c7a540df7f3d77c68f1b91479ef1d93e386973089fbdb155d4",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N089"
+    },
+    {
+      "A": {
+        "episode_sha256": "77d699bd14bdac1188fc3bb880f72588d74743b01a8bd207473e513dbc67594d",
+        "file": "formal_episodes/N052/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "7e824c2573ba7dbe61776f0bd749b4b22061c3880e781b61bd3b962459a22348",
+      "B": {
+        "episode_sha256": "b86c3f135a126b43d604d2fbad9d8ba12c54924db13f9798d8f6acf428e72585",
+        "file": "formal_episodes/N052/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "76b5f207b6b50e511e6e1dc24e86d63cdb616606de38ce432fda4d317df5cfb2",
+      "game_id": "377255d365b03b287465d1e14aac656d2bbe1c5453acb88f638da9d30f7dd33e",
+      "order_hash": "e07c7449d027806a2555d8693f6314accf825072f74ae22ed86437afb61f196f",
+      "prefix_sha256": "08f591b6299a816b60192c6e00d1a9f7e2afbe29375bfb0b6bf5138a2f0e11e5",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N052"
+    },
+    {
+      "A": {
+        "episode_sha256": "af66d93b4680d7113b8517aef2918dd7f891f514fa45b81a512bf4a4e4b75f14",
+        "file": "formal_episodes/N047/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "5bdfad68321602f3b9ce6dd90a269b8b5abfb831b2f6534589ebde1923154fac",
+      "B": {
+        "episode_sha256": "02fb0a819ad5f1b927d8d092a625b99969631245a8343a8f07bb9f314b5c0d17",
+        "file": "formal_episodes/N047/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "caedd24d6cb3f318e5b69071ac20fec57842e2234b79c9531d73b02f1b825413",
+      "game_id": "610e89ac0831e1d0ff5fc80dedeed10c20c88d8f8bdd7a909c76828a3d915730",
+      "order_hash": "e0a8cf2de5ed2c0b2ac4b6586d27249c1579939b6bce861cb8fedab1779342bf",
+      "prefix_sha256": "bb5b840e8a00c5e40e75a2ca49a46b508575699b0104fa13f6731895884f8123",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N047"
+    },
+    {
+      "A": {
+        "episode_sha256": "fb8f64c60f3182306c8b757da7b71e799ed8d9b2f184639653eb5ff523657e5b",
+        "file": "formal_episodes/N041/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "738d541666c286b3ba2d47d66e5e26b80d03c279196492478e92c84d2bbfa207",
+      "B": {
+        "episode_sha256": "93b246c26471067f8d0fdcbe8358afb81924523279e545c8db625410c63a93ed",
+        "file": "formal_episodes/N041/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "83bd24b1e5fd37e3beabe38ee0364df2007055888901b111bfa5301356efb7f1",
+      "game_id": "44c623ebb819c239431562714f5f89c66d1a14b6b7b10afc9e63a44c32916062",
+      "order_hash": "e1d811b83f70aef3bf81bf62a49d5562acf51c79f76867cd7ae82b5ed4fd37b4",
+      "prefix_sha256": "7b74d166e45fac65b12f186cec0622e95d7d7bbbfcb951e56a0190d18e9ba3cc",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N041"
+    },
+    {
+      "A": {
+        "episode_sha256": "f245347ed1b247f6595ffa56adc9e9fb92d2f15add3ff78be4f2bf7d77084ab3",
+        "file": "formal_episodes/N081/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "e9f0c51bd0d080b875b71075c39ff3037ad4d7727bbfae1a94e349a1dda5a86d",
+      "B": {
+        "episode_sha256": "38f1330adeb71d433b79c33486f5d221870942a749c92a50c4d0ad379f89b21e",
+        "file": "formal_episodes/N081/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "5a5ef1df048f25089480956bf8804c53063ceb739e5ef1b14b49f8f6159ef130",
+      "game_id": "b07d347e4f5e5d3d5faffd9d52d0f423a848762bbaca6f4d40521556ea0a79c0",
+      "order_hash": "e6e6d7d20b55ed58eca0569999581bab2057c631ffe7549fa324088c385010cb",
+      "prefix_sha256": "fa0e66f1d41b271b324b688b63048890ac105f91bbfca5f59c234ec417a340fd",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N081"
+    },
+    {
+      "A": {
+        "episode_sha256": "1cc715a09fad8e6584734dbb7094d11a6bafac085ce9b20bf45d12127fc8b996",
+        "file": "formal_episodes/N033/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "37a59e161e9f715583e7bedefbce0e107c5553e3db40079b0e480e10212a9e06",
+      "B": {
+        "episode_sha256": "22d34d8a0793599d0ff49fde05310f2039daafcc792a58cb61b3af3f16b7e274",
+        "file": "formal_episodes/N033/H-B04-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "ccbe1ae402e12c65efff70b395d16a20a8f9fc6b97b5fd6a8ada2c9f48e6981a",
+      "game_id": "b364c30649a8e7d95e9d8ab90efac4595334ae95aae660fd56474614c549aa93",
+      "order_hash": "e973414da37a57b437fb7c258a6e2b5a808a6a6bb6dd77df3de0b29cde59420a",
+      "prefix_sha256": "c72b447cf558592b1f8dc0a3dced34cc08598ef8c568c6412fb359c8a56db118",
+      "source": "B04-r1",
+      "source_sha256": "3749603bf2948dfc7db420695583f6f327e8a6ea3cffc91090d79cecc7e986e0",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N033"
+    },
+    {
+      "A": {
+        "episode_sha256": "5e34c47e83b93a13789e8b83d5e14b623e257f710d3c4023001e73218d7b6aac",
+        "file": "formal_episodes/N026/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "c746fabea579d22aa36a9e0662dc4babd6e17e2419b95b43222e1b32a82095b9",
+      "B": {
+        "episode_sha256": "a8690fd9f191f3c90f931e1a99167c18a85561005721899da252004efb4dd5b2",
+        "file": "formal_episodes/N026/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "5d6252997f14f8e099d03c996a7f582b3e5169a405e1440d7fc56c1eae3a3ef7",
+      "game_id": "a2fb7d5a7e9c41ab8ac7c74bdd30aa4e73b557cd806aa898d71e8dc58a43a0f2",
+      "order_hash": "ee01e8746dc1699b06c323124adb05106fa1af69ee36a2eb3a649fdf1dff5c82",
+      "prefix_sha256": "e1149af7e75f23c84a3eda00e6caf76c41c1d39ac119786ef1978087eff61dc7",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N026"
+    },
+    {
+      "A": {
+        "episode_sha256": "5369e935fe00be2e67399551e167e9936621cef547185ce10d47e1dffb0f3862",
+        "file": "formal_episodes/N086/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "afd7689a84939d9e77c1689f8bbaa6391849bffbcdc3e6a1aeb2a1bbfd6baa23",
+      "B": {
+        "episode_sha256": "a25678f3c7a726f1a39d03ca8ec58e7fa460ddce57a78ac72ba825c94a84ef70",
+        "file": "formal_episodes/N086/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "56359190f3a08237c350b647c1797e7063821773d6fd17b8dc8616847d121c67",
+      "game_id": "5b41b13a3581ad411e0d68c5e790d4f196cf8a878586bf646bb22c1e483448ac",
+      "order_hash": "f06fe6af9210b300572cb12d6ae19057fbf8c664dc7f3ad7a64ad4b26bb77f0d",
+      "prefix_sha256": "4c4b199c2a3f20a6d6786f5ff3d283d7d8ab9b24d76f9e7185e02bd735f41bae",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N086"
+    },
+    {
+      "A": {
+        "episode_sha256": "031357c55f1190099ada9b7eddb8aafbce179b234aea1cfad3359b874acba901",
+        "file": "formal_episodes/N109/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "223c0ad15539222493cf8eb6f0edf925046f34e9d572a00deac0bc1474927169",
+      "B": {
+        "episode_sha256": "b03ea61c176ed2736920906ca6b24eb022dc893cf1653a98faad507c15cdcd07",
+        "file": "formal_episodes/N109/H-B28-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "bc9c134fbf79c7fd552e339c428ff1cf23ba7ca5d7b03db0ac57d88df33e3987",
+      "game_id": "9fb4ab9b014c9a33147c554203b7f7048594eb9f68cc6c110c96133d6c3ce067",
+      "order_hash": "f11a0f9c451f77bb1bc5b65726f7cf80139c0f631a87cf9c9c33c59aeb7ac4c5",
+      "prefix_sha256": "c462a1dd4c475be34c49dd4976ffdbdd57ee156053d1dde06e81ebd303db8181",
+      "source": "B28-r3",
+      "source_sha256": "2adc60ddf2b7dbb37a8572ef092561b31841d1ffa0440ce3a8c0d2f1f84552ea",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N109"
+    },
+    {
+      "A": {
+        "episode_sha256": "f99d6656f0b7612cb3a4d90fd334febfecdc41a5e3bed13952639064a4877130",
+        "file": "formal_episodes/N028/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "1b393c29e43f1b92d353cbf380de8ceb401a0fd2ecd8208ed2a6a5d9a8f10868",
+      "B": {
+        "episode_sha256": "09bc7f8f61a953fad6edafddb9153371cc275d27384948b1e05b0ffc8af79dd5",
+        "file": "formal_episodes/N028/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "e72dbe53b8d9435397ebb6a143216f2c3601700e31692e29946971bf8b789f7a",
+      "game_id": "a605d0fb6983f085a5f6ac9e7f4d818a40d0ff11f8b69b26536f5b68a4e74de8",
+      "order_hash": "f95e2d1a0821183c8012ee3cf6c4444e5551ea9ba6c0cdd9ec1c1c7f925b5e7e",
+      "prefix_sha256": "096e5f31565958aaef549d57d83bfd4e043e5eda0301a26fd0209ffa2eca7ece",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N028"
+    },
+    {
+      "A": {
+        "episode_sha256": "7898d6c59cdc9c8fba65f4bcf34deea209c2572674c65ada2b26f4e188c7b882",
+        "file": "formal_episodes/N075/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "02b558ea7f5298aa8022519e7eb23293c00371c242a7f9947e704985b52b2b24",
+      "B": {
+        "episode_sha256": "44dbf8ff4773efe57dc4b7a299004b7bc827b2d716f30801b233893ec9b7eeac",
+        "file": "formal_episodes/N075/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "f08bbf4c914cb3a65e34a89bf7287493658aaf21fa5e22d9a985e2c8571e85db",
+      "game_id": "a1dd52fe016c693097d137fa04f6959015521ce1b0b2fa7bf249c35787fd9702",
+      "order_hash": "f991e8b17cb91b48f3b67f8e38a50ac095fcc754a68c02c54f11e2ba51d858db",
+      "prefix_sha256": "181693886f8fd44755ce3ad2dee3588c36d7beb7ce4bc916f3956a0c36852fb4",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N075"
+    },
+    {
+      "A": {
+        "episode_sha256": "f79d662391e0eedaff15b3f1e90f8dc9f197a19b3c508e2744b02be6e3470c90",
+        "file": "formal_episodes/N087/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "f77992413980a36f1b06fdd6aecdef69c0a6866296f2030db4bc0a7c4adf0f52",
+      "B": {
+        "episode_sha256": "89e9a0b93faed90d65ef81adff81d0650a9be9bd723970599cfa20e717a27b81",
+        "file": "formal_episodes/N087/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "d4520320be9ceb4b56dd4642f7ef21b6a666035a5fe10c6c052552d187d5b679",
+      "game_id": "cb11c643638b233cb926f07ea6d2158f85350cc624b134ee52c0174b92f418a5",
+      "order_hash": "fa4a2e3c171a8ae6d2eb54c5b6b4eb8ceef1808340fc444c490c76df9c45b6dd",
+      "prefix_sha256": "69fcf306eb21a6438f3577be4a55fb4977017a2bdccf216aebb0b577eb836866",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N087"
+    },
+    {
+      "A": {
+        "episode_sha256": "76f947e0fa8aeee3aa38b4ca8610e291684875f089e9dacc8a0286ac3675910f",
+        "file": "formal_episodes/N055/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "4dc33e971de3dafb0d46398f42836a1424ca90a271d16c6ca2d7b44716ebd41a",
+      "B": {
+        "episode_sha256": "4e6ccc366f221921b858fa9a3ec4932ff88e336074d90c06a313393c11a56bb7",
+        "file": "formal_episodes/N055/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "ef3957bbe11a5df3d99c69a2fa82d5286714e7168b8d01462963c131623f001b",
+      "game_id": "066833f2d9eb2807499e00091437c6459ffe4ff3f5163b44b5ea5644aaddf483",
+      "order_hash": "fa52a2b9b5076eb2edfc36de5dc0ff9c2393073e9a01ac55f7cc9f4e4693a35b",
+      "prefix_sha256": "81fdbb8a9176829b06c394c389c7287b18539e47812935a51f4e0a944ab05c34",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N055"
+    },
+    {
+      "A": {
+        "episode_sha256": "797e9ef30459a71e22c14b1a2b8646f68501399b56b999eda8fc22dc5818974e",
+        "file": "formal_episodes/N096/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "2ea47a71769d5489f4be3e9d18d072c45d08d26968082125360a553511960fec",
+      "B": {
+        "episode_sha256": "008d6b7d1dbbc996773ce120f1e8e76a8fab42b1ea3de7e1a2c284e99b40486d",
+        "file": "formal_episodes/N096/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "fb1cf93468d28094fe49ad6ee7dd4399bc2a415fd0f1c2f7ab40f6d0660f2bc1",
+      "game_id": "efc81cc0c64a9981ad352dadcfbee44da07e1928efaac072c2221b290823e9e4",
+      "order_hash": "fbc0a11b909a5f5655882f6a039f9c1767f797011e909f3d6a47180ee8522b89",
+      "prefix_sha256": "031573bf1ad0b293d1c3e334a2ae77fd1244cdfe5b6907fac7a7bec522265d5e",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N096"
+    },
+    {
+      "A": {
+        "episode_sha256": "50c85ded760a80e6e0976196d7544dc3efe5d71e796198f21bf8cbb35faa3e99",
+        "file": "formal_episodes/N097/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "53e3263b9d7ab9ebe47f09b3265351f718fdebb26ab004d51b366fa82aa888bc",
+      "B": {
+        "episode_sha256": "2c9e4dd81c5a01aaf1b8b3b4e7da5988d3b8df04afa8e1524cb3baedb46d4fa2",
+        "file": "formal_episodes/N097/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "020acebedd42712f8fcea4dbe6c0a8f5475091cf7e903002aec7709526b440d8",
+      "game_id": "5d59b8d8130b9373fb98d0adcdac0b0b03e78296625a42bb6f6574a7fc3388ab",
+      "order_hash": "fbd623bc7c5ae2c62325f4b7e9f93cd146921324a9275bf1b59c40c5062c3a9b",
+      "prefix_sha256": "bc388f5d1962f3c440de9693e214ef0f13c52c790d4faa89d9179b11ee720a1d",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N097"
+    },
+    {
+      "A": {
+        "episode_sha256": "af9c725a0fc39af0e11a20b4cfa62e931fefef3858d81e519d5be2423f4d90f0",
+        "file": "formal_episodes/N056/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "7977944d08533c9abdb8bd87bb2ed7de2fa28532e0c62cec6a8286bbdc6503b5",
+      "B": {
+        "episode_sha256": "53618e643a32aa4bffa620c26d53e54b5b0f3dd28b9cae2f9a6f50e596f99184",
+        "file": "formal_episodes/N056/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "430db47a871a00d9db11f2d0499bcd539596abea3787bca8fee81a024e8d7e4f",
+      "game_id": "abe9ab13d3850b93f3df85397d8a590cf749a5f71406dbba26f11c534b4e9e06",
+      "order_hash": "fc2be892bcd592973cbb242487ca0490ab5340702bc162f0c1497784f60ac8f9",
+      "prefix_sha256": "43e39fe9c5e4753b22d339181b53362bbfa1f051c5abe5d1aa90759bf205b31e",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N056"
+    },
+    {
+      "A": {
+        "episode_sha256": "675f30b6f6a7ce3e334dac7b43429daf657940a4e342035f7d6f51853a0e3b45",
+        "file": "formal_episodes/N051/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "99114a4a032495940fc71a34afb2d2b7ce2d7d6ca9497a266d5db00b7b4869b9",
+      "B": {
+        "episode_sha256": "9f48eb1bd79432c01c6d71e9a537412f84d6a3204237dda8f9e420df0625b1a7",
+        "file": "formal_episodes/N051/H-B02-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "26e9809ab33d9173963e19297327d47721daeeae944e73e7504327595fa45d35",
+      "game_id": "abc3a1e92af37d64bc895e6eeabe2101b178f45ce3080f5d244b6f2150bcbec0",
+      "order_hash": "fe7dcf5e67d8405c08ade7dbad691d9bbe48cfa7faa52c97436e95df1fb111a6",
+      "prefix_sha256": "9e17ddc5cfd813ba8f83f631f9dbf281da696944053f951dfac1d4aef2a73b67",
+      "source": "B02-r1",
+      "source_sha256": "790a3a2ce879f7f197c3d535c16e780528adec3b40120666c38fd1a763001c97",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N051"
+    },
+    {
+      "A": {
+        "episode_sha256": "57e29bcbbc5d92798af3cbc1dee7877fbd7c37ec2f0281ccebc0c8567ca6edb2",
+        "file": "formal_episodes/N050/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "ea505b9354d6fd1dcc4029f4dbd5e0d1f1fe5e23272d0775250d90142fee8733",
+      "B": {
+        "episode_sha256": "8f0279ae006b77d403f62ab3acb251b1b7ed1df7c6811f9e9a2c4408cc782e9c",
+        "file": "formal_episodes/N050/H-B02-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "949dbddbefe3b6bbb74f428bcfa32fa6eec4c48654fb525e926015959c7efae7",
+      "game_id": "d46ee1cf55a5f9a9f08319d99e47be227bf9beeeab5e1790543b4c593a599fbd",
+      "order_hash": "fee41e1df9db654cbd3d4a3f01921887623fab3fd5becab8c256ce9791773f39",
+      "prefix_sha256": "875d3586663f26f1385b3ae7846e23fa899a07ade92df9f5aee766ec7ece8e91",
+      "source": "B02-r1",
+      "source_sha256": "790a3a2ce879f7f197c3d535c16e780528adec3b40120666c38fd1a763001c97",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N050"
+    }
+  ],
+  "seed": 42,
+  "selected": [
+    {
+      "A": {
+        "episode_sha256": "4b07ff5a3567b6448b44e481f9074313114f18fda286eb5377dcaf61f6417b09",
+        "file": "formal_episodes/N080/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "fc7c24f10c4780b82ed8f746886c5572ba5c8c047603917cdc2efee4e6492db6",
+      "B": {
+        "episode_sha256": "5794a2f7d3ab599d8d1214b28e26d260ec20178afacb3a35a2a2883f34e513f2",
+        "file": "formal_episodes/N080/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "292c2bf682d278e982c2b1878df1b2c290044f1c5c51bff25ebbd892e75108be",
+      "game_id": "e207c12bbd8a321f4efc6b95b2df8109083bb682cc5c0715a36e08e385e45f4f",
+      "order_hash": "00af64f2a727b1f7ea2d8eb6ff6cb9946be8a13abd0d9d9ea45f78e9df1171f3",
+      "prefix_sha256": "e6e8f3e38adc647174fa2d449d855ffc83ea55fb26d6e001ee5dad098238d255",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N080"
+    },
+    {
+      "A": {
+        "episode_sha256": "74aaacba3de23d31044c8cf6083d5c72a1957be5006c16e42bd5e30f29ca00f0",
+        "file": "formal_episodes/N062/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "617d9f38119102d2137c9c5ea3a5ba30a44cad379931b44cf21474709cfc1f6f",
+      "B": {
+        "episode_sha256": "4129847f02baed211ddde451df03559cec5311c1c6dab3753d01446bce71c1b0",
+        "file": "formal_episodes/N062/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "7ebd1cceeebf7765ca3ddea08e1c6d16cc09df54a4ed8c69288719c2ed91ed1e",
+      "game_id": "566d235628fbd199e1cf6a24a49f584f8ceca4f4585eb0825fe31bd2c9ee61ab",
+      "order_hash": "0191880e9bf5a93c287251cd99fa31efeb583ba5fd6cd29f7cb72b4a22e51815",
+      "prefix_sha256": "fb7e64af681a4827a6aa6b121f6aafc9c4e67af69abfed3bcb5d2bc374798cef",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N062"
+    },
+    {
+      "A": {
+        "episode_sha256": "a6acff28a413b8c02eca57ccae618ebae6eda34c3e04631969614dbd38b160da",
+        "file": "formal_episodes/N038/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "7378f68c5459a52a04e00b34f47c4dc316f9a22b541616807ffa7873ad8e4453",
+      "B": {
+        "episode_sha256": "4832f7de39bae70521aba5b3c07ccd1288c9fdf148666b9ba243fa7aaf0623cc",
+        "file": "formal_episodes/N038/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "e584138202d9e52febad9b38be24416d6a39ca0dfa278a31588db3d6c17958d1",
+      "game_id": "4eeb22e38cad22fd4f792ee522036e9c9c8fb9b212e11d7e0536000d5e706d69",
+      "order_hash": "02baac8eabeced2ea7cda2df4b4016c8b8ab0e7e12ad04b960499f70471202b5",
+      "prefix_sha256": "996f7516fd15bb43aa7004207ea1faa16e227df263a3aa388cb98d54a658f8b1",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N038"
+    },
+    {
+      "A": {
+        "episode_sha256": "9ece37d9e3081e0fff4a19ec703722ee51d4635402901a169e4f646c97263bd9",
+        "file": "formal_episodes/N093/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "9e623f9578c8ffcab9f3b53ca8be7561fd74ec6be14df49df5b56b7af652f60a",
+      "B": {
+        "episode_sha256": "a21efa238a5e983d8c9a0c36d445aedde41e894a5fb5b9bd9bbd2828ba737f0d",
+        "file": "formal_episodes/N093/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "45cbcf8b619607e8256693aa0ac89e086c5829baf2e4e51a2722d63d0e0a7f3d",
+      "game_id": "79f616b3ecf1e39469b9ea1999b359a7aef468f53aae3e31265cb0ef875574c1",
+      "order_hash": "098f10221edfe7620b5758006e13e46ec8435dac2e6bd37a83d6149ec50cf168",
+      "prefix_sha256": "75dcec75c899dd23fb3cec9c2d09888bb02357d9fe91f79e22e984375304361a",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N093"
+    },
+    {
+      "A": {
+        "episode_sha256": "438d8aa0c573a6e0c9ace3f275a3739a328359b042e93033d1dd57ec8ddde31e",
+        "file": "formal_episodes/N121/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "5e75a20eeb5ae6615e12b9cf3211c13295a56abff08bea5385498435f4fb683f",
+      "B": {
+        "episode_sha256": "e4d43d22741e8502958340522aacbb19aa7e33bf137323d13aa8535d4e711f5b",
+        "file": "formal_episodes/N121/H-B02-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "9eb563e605ad2dd3aa0a0145fc18e9dfa732445faab594a7280fc4b10f5a513e",
+      "game_id": "f937be33444440b6161f49e9fe4bbe21eb525ac22d8add61fb2355bdd2f139cb",
+      "order_hash": "0abe82cbadba85ab63d16185f4a251c0bef8d78c0c0251cef9aeca0f379c9ad2",
+      "prefix_sha256": "97fff4312784eea35f341b3edb5b9db0a0ff3f016b96ece5638f445ccdcb42ba",
+      "source": "B02-r1",
+      "source_sha256": "790a3a2ce879f7f197c3d535c16e780528adec3b40120666c38fd1a763001c97",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N121"
+    },
+    {
+      "A": {
+        "episode_sha256": "9b291bf2738598f860af11a8ff2864097cb2b958a8ede4aaf1fc1b29880d4ee7",
+        "file": "formal_episodes/N110/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "12a7c68f46ee2cf67d63ffa288bfc9d34a3fc31f53cded03351b8f9a5fb41ebb",
+      "B": {
+        "episode_sha256": "4f4a42816a86ade054c11f192be657044df0ef0a6ee89fc5267c9b1ad76e8363",
+        "file": "formal_episodes/N110/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "e0d9c0e040f77f2fc01cbae522cf633d1418824b5c5be7497fce2dfaea0803d9",
+      "game_id": "74de17aea559de1f54b73c48f73da564d8cb9a54f97934b0bebe5554223e9f77",
+      "order_hash": "0c9870c369b2fee912ab90af1302e5a5e4c0cb1e3b60f3eac4d6efcf4e42b1a7",
+      "prefix_sha256": "f184c3d188c6b4db8d23276eba6d6e0af4ca624e0fe4a40b84cb7e50f7d77357",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N110"
+    },
+    {
+      "A": {
+        "episode_sha256": "c6e32b72d4b6d065f97bf5c31fcdc0a17b478a091c5217ebf0d58c492af99213",
+        "file": "formal_episodes/N077/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "d2859bda0500d0ecabf8a182428584c455cf9e40ac9354e282d84be5dae3bc82",
+      "B": {
+        "episode_sha256": "3b1d3e12c05de8936c1bca3c1df011b090327404464b5150b73a0bb5deddcef7",
+        "file": "formal_episodes/N077/H-B04-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "a57d29845c0d72a7ac388e5bfb00da455ca0aab3d5cfe90593c05fdfdb564cb4",
+      "game_id": "2a172c7154b8882688357bcb58624f8a78b91eaecb829f6399a4beaaea49c933",
+      "order_hash": "0e76376fae28350db28c4d54c2d083d6273e3c83b5a808c7df0b1520ada81bb5",
+      "prefix_sha256": "8f878bfd40f2b6d96ed6c381f0e00f4b05b07280cc7ab5e2230dbbdaaa5316b5",
+      "source": "B04-r1",
+      "source_sha256": "3749603bf2948dfc7db420695583f6f327e8a6ea3cffc91090d79cecc7e986e0",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N077"
+    },
+    {
+      "A": {
+        "episode_sha256": "c94a5b89bb06029484a76271e29df85d899179a91b2ebf70f392539ebdae216d",
+        "file": "formal_episodes/N003/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "7017d86d55ceb1360daf445653fd4d2a9f3b5593c9b4ac7df9a50d0c4c37fa18",
+      "B": {
+        "episode_sha256": "6081b67acecc4307900c25a9fa9be38a0bb0e7f2aa92a81b957dc3e8b84383fd",
+        "file": "formal_episodes/N003/H-B04-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "1e2f17899b1d1353db0e8350ab65ae7a3ab0c59a96838953d66b0052564c310d",
+      "game_id": "eb6d8e81141312ff5518ac9efa740bbce797b4ca45d9c6a5364a4ec2cb62420e",
+      "order_hash": "0f38682f2e5a539a69a985e1786f02cfa90de3c25bacc846cbc6dee536e07ab9",
+      "prefix_sha256": "d66951da482f7157fcd0ac68d9f90e5ed0ac46be023b311292ea973c97d6b233",
+      "source": "B04-r1",
+      "source_sha256": "3749603bf2948dfc7db420695583f6f327e8a6ea3cffc91090d79cecc7e986e0",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N003"
+    },
+    {
+      "A": {
+        "episode_sha256": "6cb38593a9e88ba73a19426391d5fecceb4b8114205047dcf40e530bdf9beb18",
+        "file": "formal_episodes/N072/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "d471795b4001a0f97e29ff3dcccc98161260b4f27a47826e0726c674325880e0",
+      "B": {
+        "episode_sha256": "8401aade89008de546d5066497dc770d714e739205b7a6a674fe910c772d6a62",
+        "file": "formal_episodes/N072/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "e1ea46f8648430a0fbaa823014159be612ee9f0713a4587c9d1056e2324364d7",
+      "game_id": "99c75a9e396a60099a07d0e521c19ea7bcbf39d9af3881aab1f600f7d0d657b8",
+      "order_hash": "1078afda65c84fcf958f67568ecfe898e97309f5b9a1c37f5c4885fb2beec95a",
+      "prefix_sha256": "29750606657a360e397220ce974c7ba34d7e064f671ae0f04fbb9a50fc3661cf",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N072"
+    },
+    {
+      "A": {
+        "episode_sha256": "d0312e7123495efe6e572a532564db09b94d5309b09fa0774bc9b85e63b168ab",
+        "file": "formal_episodes/N037/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "7c0a186905dbf5328140bdd24f23519574d8a27f7c364e7256c6a8ac15203d88",
+      "B": {
+        "episode_sha256": "59f4e02766c93602338cc785ff4bb3be0b1cc6492401ac673bed70a2d9dcd1a1",
+        "file": "formal_episodes/N037/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "0214f4479609420eb19daa3a36ad091be9b80f35e9e6cc859d117cf19eab254c",
+      "game_id": "eaf03c06b1ed1ded9c2fed70342567ca93d886f209dd78f4d832feb0157c3e6e",
+      "order_hash": "10de1f674a40e30d9670b9c6d98326e5e79a24e9fbda67b881a00ab2160ffed4",
+      "prefix_sha256": "649033980447d41e9671032833d9b4beeca3643bd559673f7c0b7d5e0061e9b1",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N037"
+    },
+    {
+      "A": {
+        "episode_sha256": "9db3f1e6d7783d33dc5b705cbdc1e026dcce53f91953055eb7ef70364ccad7bf",
+        "file": "formal_episodes/N082/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "e2745d68949895f992b2e5295736b19af44200fd5a30c1d11c9abc8ee2e33b9c",
+      "B": {
+        "episode_sha256": "904ba3246b48945662d370ad2a6d685712485c47223264392ed0cfa0caaabc3d",
+        "file": "formal_episodes/N082/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "9398c06fad1e726297f3bf3512d6d2b94f0e4c77830a8e2b6691c2d6768636aa",
+      "game_id": "5d89dcdaf54ea9b41997f6227b45afd77b6147f8eaf39c92192af821008a81f7",
+      "order_hash": "1375421bcbc97d443e5173fd58f52344f436c80d73f568fe2b7f4f7aa328d7c8",
+      "prefix_sha256": "4e917fa616d6aad3ee79385457a1ddfa8708fe66b6d1261cf4553b0d43bacab7",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N082"
+    },
+    {
+      "A": {
+        "episode_sha256": "760c02d61474cbb3ba2797452637f45cea54fbe7bf1ecceed4fd7c13360ed3f0",
+        "file": "formal_episodes/N095/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "ee50f22d5ed1e208c6ee30aeeb7dc578a03f3cd4ef27210bc16ddae6e9863ae3",
+      "B": {
+        "episode_sha256": "180e53841b85a08cd874bd55939036cf2ade4ec35fb2827a342f0a594ebf4a89",
+        "file": "formal_episodes/N095/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "b9188bb58b30b55e372054accfc2669ee00416ffbd9b88f68befe5f34688fec4",
+      "game_id": "8e036de1745125c39b461274930606457d16959167e9c258c80c501d1811045b",
+      "order_hash": "13fbed859fccaafbada4ad5f2bc373104bc0422cc823ffa5b75ff79efd0eb7d1",
+      "prefix_sha256": "9b71a3d1deb8389cb2d4d2ffb96c3cc1bca2c5155e31c504a3ba4ff44b390ed7",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N095"
+    },
+    {
+      "A": {
+        "episode_sha256": "80fe51b13a124b0dd7f405fdacd21d5a57d7e9a053dd1922eb7c3feebf2e7539",
+        "file": "formal_episodes/N112/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "54b0f85aa9dbe15de9f702e746d4a40b2d2be879484ddf689568b0710369a5d0",
+      "B": {
+        "episode_sha256": "0b9898652e59038739e8cbc3c155ca4182b828d5553aca31488e38865284d827",
+        "file": "formal_episodes/N112/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "442b549e3e72cabdb1aa20db63001eb2837e7615ae902959ca2c38222b4d3108",
+      "game_id": "819f5987d7c3c372573422eb43de3c03e22ce12dc8fdfcefa02d8aa37c26247f",
+      "order_hash": "1486e48e463f72f0c6c0c4eeac6fc99b9a6dd13946205e48a3768571cd0166a5",
+      "prefix_sha256": "b7306e5b4b53f76827c5b4822e011f072c4ef0678a19c8e1e44ac1297c8b4445",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N112"
+    },
+    {
+      "A": {
+        "episode_sha256": "f529060622796017c12b39fb53a89cc38cb478f61b07bd7e44cc5b012c50783f",
+        "file": "formal_episodes/N099/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "307393649106b7de7a0a65512052fe250042727147aedea6dac6c9134ff1ba26",
+      "B": {
+        "episode_sha256": "df063309129eb25bbd50ba2765caf8bbdd8bd4abcf438f6dfd03a52c7e5a00c5",
+        "file": "formal_episodes/N099/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "85d50546de7644df8c878aa3b304f39fc98eec2481e168048fd1349f2733d37c",
+      "game_id": "31d0a763ab4e78a1d968612f6a6f7d4884e74eb8daf9a4fc7b1c3d94c4e72c43",
+      "order_hash": "1a05e06a163f9123ed5dc42038c8e3ef1ff84019da5de43d91a208d4b965986a",
+      "prefix_sha256": "e30cce199f4051c03245bf9fed02c57c3ccceb2327d86eeaa6a4d2d7038fe474",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N099"
+    },
+    {
+      "A": {
+        "episode_sha256": "3ba4ec152262191f0e127c47c72d47f35285881680ec2e1098bf08211287fc63",
+        "file": "formal_episodes/N058/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "cd8d7bca6ff18ed1076d23cacc5788af3f55a744124b2561229364f164265a67",
+      "B": {
+        "episode_sha256": "f080d7c5655243488d488b8e3bc34686bf1808080172123f353b96f42267d3dc",
+        "file": "formal_episodes/N058/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "1879ab9f958d18851e614232e8eaa7c6bc8274ed82cfee34572ca6c1db589805",
+      "game_id": "0f2db429df0d2b910f8bcfede03f66e1bf032c1e55e32090ce7ce64fb0163e65",
+      "order_hash": "1a0f73cd30d09948db917087419326307444f23d72a07ef0fdfabce11f5f6a09",
+      "prefix_sha256": "e513755c4bb480479b60447e0953e718995c43ce9830e003147f34a3d24750a0",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N058"
+    },
+    {
+      "A": {
+        "episode_sha256": "868e62d99e6cd0418317ba5b549433b92aa07b372135b1c5d059ed76f70987ab",
+        "file": "formal_episodes/N094/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "1aeb6adeda39aed7a1377f79407837fb743da219a36449f58d634cb8390b5b00",
+      "B": {
+        "episode_sha256": "7e80abad3dc12baf0174cc09cd18df64ccda919e06d834eeb04443cb2a0b1c55",
+        "file": "formal_episodes/N094/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "04467f962122b187f352b3a4ac47f3b7277ffad65302b733bed861a0287632ee",
+      "game_id": "95ce1eca55e1662ce72027099096e07db3b807a9bc083ece03c9388ab8196ec8",
+      "order_hash": "1a8bfc199e4de363e5832695f8f40796a572fbb4f13f6281ba6834eb1f9779c4",
+      "prefix_sha256": "5a3fba6f0c71e1efadc06354d8a3dcc3da8a36f86be860a3acd1e0615146c14d",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N094"
+    },
+    {
+      "A": {
+        "episode_sha256": "e88e73b61a793c39c3df6f6a7b514b7aea10cf0c752a7ac959d86f1bf50bf3ba",
+        "file": "formal_episodes/N111/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "bc87d9d141fffac5659f16053801bb27b41275c286a12e98d018cc9d227daea2",
+      "B": {
+        "episode_sha256": "abf298bb205044bb4b7e97e23cb1c8a46a5e5f028b2566a2e92e94b09f47595c",
+        "file": "formal_episodes/N111/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "c7e9e3f2995245bb3d1fa9527ba5b6206dc76c218feedbf4841ede2fae0de651",
+      "game_id": "a18a8288581e628c4b18ddce18ade980b1a413abd56402b369a3e313d190363b",
+      "order_hash": "1bfb123a536af037971f634020692ce682466ea5a71c5301d632e788ea287204",
+      "prefix_sha256": "1cfdb3b49bc9d99549e3b45000b1d4645da05fc7541c7b9fc03655b8a849fa2b",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N111"
+    },
+    {
+      "A": {
+        "episode_sha256": "399f598a4007e8d2e12a115e6bd05e00fe40e86853d18ae87d848bb7151edb13",
+        "file": "formal_episodes/N061/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "ab80e0fef18944d5622f49e7d8d8a3836fd7ef24ba85a4f04e97e0728954b0ca",
+      "B": {
+        "episode_sha256": "038c556ff408b88184a83bb26ed5528fdd85ab129168fbf04a4abe298e26f41f",
+        "file": "formal_episodes/N061/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "2eeff839c7936c0c5bb78d1d9292f9cbaeebf085a772ca2cee0130b632ef33b0",
+      "game_id": "87f885e78880182e213a2d9d1357e12b3dddacfe79de9df185e219fe18c94dc9",
+      "order_hash": "1cd07e3c800c7d30513ea8f7a7e56d7e121046af605da655f6e61c552eaf6066",
+      "prefix_sha256": "5ad043285fd1326cb98fb0752bdc4b9270a970654d9d40121f33c57935065553",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N061"
+    },
+    {
+      "A": {
+        "episode_sha256": "160dc7769c068bed028956923ae795ba3b7611cedc9dace26a22ac59c61490f9",
+        "file": "formal_episodes/N071/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "ae3764c35cf5bca7f519397dcf27b27c62c92c394fc614ac702cf386713ef5f3",
+      "B": {
+        "episode_sha256": "3805219d5e211d4f8fc5cd75b8f96f2c7cef0d2642103b8443285a017c0e5e9c",
+        "file": "formal_episodes/N071/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "bb9ae9d9ebb1037fec5ebe05cde1a9d4b186a69dc7638231b5e1cc46f8fe5e60",
+      "game_id": "c74a8feeecade5f881ed7408b122dada9ba354859eee6014696c5c296cf72df3",
+      "order_hash": "22c68b3f66db778351ab2f46adea7115dd210d9ace62cb04095092cb1e174135",
+      "prefix_sha256": "44a53546a060ee07d61652f26edadc646aff453f037f110862b1ed4969ca2bac",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N071"
+    },
+    {
+      "A": {
+        "episode_sha256": "9eb8e256292b461e3029c956c75150220fce78f61f194166d069bfca0bbfc72c",
+        "file": "formal_episodes/N043/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "3bf3f3c70520df3ce8fe8c2c5eaabad31d6ce23de2f62279db957d148dd2ce7e",
+      "B": {
+        "episode_sha256": "1a98de9a749ee7496b8de0e6b5d0cdef06fea11eeab63f5714a73fee0fcf790b",
+        "file": "formal_episodes/N043/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "17b77642278af2887ea651cdf59283b6b041481189cb6110eec69f37f1f01eae",
+      "game_id": "72e629d0f24e71d349b71834fa4ba814429a1a0f110d9b6cf88163c42437ad60",
+      "order_hash": "259ce481e8632cd3946c57d9c43172cb301682c05d217d53adc2e8f5fa554f27",
+      "prefix_sha256": "a3534300331a262900dc0a7b0a8f088ea4a13013f1015b87987613381d786391",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N043"
+    },
+    {
+      "A": {
+        "episode_sha256": "0a2ecb615d274edd23b874b7a8f7b6c99439228d7db89f97facd98c4be97e6d8",
+        "file": "formal_episodes/N063/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "be80f84a1562f6ab11eaa137d6836231ffb0dca75ac132342f21084eff1786b1",
+      "B": {
+        "episode_sha256": "7c8fcf4404c043205f134281ad0cc597d01601bbdfc378a494065d60ce13ef5a",
+        "file": "formal_episodes/N063/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "f821068c0140758e62507b3e85ceb5546f7fd4a50dacd5fdd2889294f3f70a08",
+      "game_id": "2974471b5b6058ca688246b9f025376aeef521653d54e59519121d28424712cb",
+      "order_hash": "265e9a44e06823d627e2eb385c1e47368b83375e21c36f519f1f86e5b381f1d9",
+      "prefix_sha256": "8a9390da80a54d3adb1724ad5c84166fac48bc5b105555eeb771c6d5eaefe1a2",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N063"
+    },
+    {
+      "A": {
+        "episode_sha256": "31e9bfe25e573fc9fe6fa743ed8a55138b3ff4c82d44eb822098e0b794d8bd73",
+        "file": "formal_episodes/N103/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "5eac8caf3c5afba644be03117277df1994e7f7dee31bf14dc1023365c14c215e",
+      "B": {
+        "episode_sha256": "e5256b157064a5f92bce608ca51d584a3eae9bbe9071efef7a7a176fbd38c0d3",
+        "file": "formal_episodes/N103/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "8d768122f1ba549f9049742b9a0af54c08f005058ddd28c5490d1523abddebc3",
+      "game_id": "937c0420522370b0b4dc6393e5d57bf1df2edd9c9646d6c87f24a95deda37477",
+      "order_hash": "292eb214c438aeae0e6bc9d5f16932c067f739827d39fc59124dc9ce6c1f6ce6",
+      "prefix_sha256": "ba02cbe70cf7c85ca9c72ee642b5a24eefd46fc332826b84865524fe033218fe",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N103"
+    },
+    {
+      "A": {
+        "episode_sha256": "9d274a49173b3c53cceb1914bc483ff18fbd78739a346ae892abea739568a96f",
+        "file": "formal_episodes/N106/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "471205f1bfe5e78076974bd2ca1a0ae71b09da8a6b6305b03ef6c06669003623",
+      "B": {
+        "episode_sha256": "64e107691fdf4319042a7050d63bd804f874b0d38026b0d48c97f8b876283e85",
+        "file": "formal_episodes/N106/H-B28-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "b9b3126a3fce90951c8363b207632b656b517676233379964fb9cd231ea95cd6",
+      "game_id": "f0f1d57badaf967522bec002f64aa13a7883b358a764bf157844596e194f104a",
+      "order_hash": "2ae1549820d1eba4809c0e3984bb0c514554f0b077cee29248d1054ee2914cad",
+      "prefix_sha256": "d0682b220d02e49cef7e733230eca016b3dbbb73c20a2405f4a40915d9ddb643",
+      "source": "B28-r3",
+      "source_sha256": "2adc60ddf2b7dbb37a8572ef092561b31841d1ffa0440ce3a8c0d2f1f84552ea",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N106"
+    },
+    {
+      "A": {
+        "episode_sha256": "781935e6ce55837ec5de2891c5bc79e3eb472e0cf753773e95f55889e47fd8d5",
+        "file": "formal_episodes/N114/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "d0a657f876c2af67fe7a416a6d80ee40460941667ee0ba08843cd57e8e5e8d79",
+      "B": {
+        "episode_sha256": "64d65a71f234480f1a5f17e724e942bc07786aba7acb373ee07ead8f90a13063",
+        "file": "formal_episodes/N114/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "241bad625cdaa2082f621c4935836bfc09bc76dcfa2216395e59e00381431473",
+      "game_id": "c67c8938eda10cc837fef4a5047fa815caf63291d689b18dac5e3bc5197c777f",
+      "order_hash": "30f806773cbdec2a9d67450c7791f0fe6714c2540f0ede09251b205b42193614",
+      "prefix_sha256": "afdca1ecf490013cc7a0f9958a1aabf68d02abd93b3e31e588c8eb2a5d5cb982",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N114"
+    },
+    {
+      "A": {
+        "episode_sha256": "bb387aaa308133e14e86a03f3299c2b46f025586ee45e239090394bc6c499fff",
+        "file": "formal_episodes/N039/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "c3864affc72bf3eb35e5b3ab4872f0d7f001ecfae69d2ab6fe176a49ea965593",
+      "B": {
+        "episode_sha256": "f3bb955f37f5b6610542d85d96f8819ddc7d419af740721d38c7a1f26f4a801d",
+        "file": "formal_episodes/N039/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "0b50ef35d2d48a58003d22a57a485f6d30d083206e17ead496a82393dbba4d9c",
+      "game_id": "6c45315eea8ec086911272327429f6384c67ccb10c9e6207486e5861821b86a8",
+      "order_hash": "31c574167164b40eddb12fb12c1f263c33759cbea3fd0c6c42936f59424aec0e",
+      "prefix_sha256": "621b3440d4db75829860b2dbae41c77a5a37a471df9468e13d2a8afbac608b61",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N039"
+    },
+    {
+      "A": {
+        "episode_sha256": "2f8096b6a0c73d81964a82533245d0b921b8d923747e3a71fdd8e26f338a1ca8",
+        "file": "formal_episodes/N060/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "6e8d43bf84e5ab6444be636b005c730ce5eaac8cc572ddd9f219195e0851bab1",
+      "B": {
+        "episode_sha256": "1fd590a1ca9cb074b7315e57c9ecb5ea925820bccbf1127f6fc91c9fd88c1429",
+        "file": "formal_episodes/N060/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "e1211f6600c3a51cbe0c58e7f71e0cfe3b34739eb87417ad42d516543e2209bb",
+      "game_id": "39700dfc27029a14fdfd525b8a74c5538192a920930213740ea30ec88f736d79",
+      "order_hash": "325dafcf214bd010a71370aa91f969e2a44b9e8b726911a687e781d355bb731c",
+      "prefix_sha256": "c9cfe1f71dca60459204dc6d90d2c0f0b8512eeb5b218315eb728a73a4baa9b7",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N060"
+    },
+    {
+      "A": {
+        "episode_sha256": "59ed82b849d521720df405bd38f1795cee23a8f08afd1f09b874a971e1d6ebc4",
+        "file": "formal_episodes/N013/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "7807f7ab154d7690f752502e1980864bdb10f2efe1a7b0db97694017b923784a",
+      "B": {
+        "episode_sha256": "8a96bf131ca3931fb5f67ad93b4ad205d2597805ecbdd5265efd6ad9b1a9bc74",
+        "file": "formal_episodes/N013/H-B22-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "ba862735aac8112fd2b431919a80fd12f89c17f6437e06fe61f9a629adac3a0a",
+      "game_id": "1a7848924c634231a5e558b2d0f2c21d9d3531ab51bc30bdde1f97b36a697a06",
+      "order_hash": "36e96caa655af39a57501e9746a203de963d359d5f8a6f203958dd113be5f2e9",
+      "prefix_sha256": "f6b289ed3067cf45fafa41889d03edfb93a505fec7eb70371af305d45bfb41aa",
+      "source": "B22-r2",
+      "source_sha256": "90371edf48828606f72ee7eae880b96efd604829b2fdce282fdfd4c56edc4839",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N013"
+    },
+    {
+      "A": {
+        "episode_sha256": "8b3a858f1798989d1c3d7c5b836d633086a2ab905cfa2f98ba74525dadee67c7",
+        "file": "formal_episodes/N091/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "eab55f8fa739dd16fd1702f19d4cd8ace7fa04e7f93e5ae97b9558487b0652a8",
+      "B": {
+        "episode_sha256": "74d4649e4721cba3eb7788f75c4620d12e92dccc1e09b6fb91cde68296fc7de6",
+        "file": "formal_episodes/N091/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "eeae923b5a7d38b31408d102eb8b385fed121d9eae3639066fb12442c39be880",
+      "game_id": "70ee78faeeac517e2061709bdfb72d36140eb056705694749c38716c8b7a99c9",
+      "order_hash": "3f97623455012ef9eafd5e2fcdfbb7914c4c8f6ef91ac29c9f0694aceca2abac",
+      "prefix_sha256": "ad44a903ee1e0f1270fd74ae583c105553363e26877b8b3cd82655a7498f1e5a",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N091"
+    },
+    {
+      "A": {
+        "episode_sha256": "95376c54287991aa51ca6992c3f7f7b1c0b52d17d33b03b74099913336555fd1",
+        "file": "formal_episodes/N120/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "372a9401ffcd4a9d2c3d2bee78be6d0200a0707a26d599823ed5465411f24c87",
+      "B": {
+        "episode_sha256": "69b47f70828a82b9e015a71f4cfc43ee4c797213c424885d183d7997eb784c28",
+        "file": "formal_episodes/N120/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "2cd35b1d96cbcbbe04b7c16836006e85c854cc874bf648121ef8f0ef318463e3",
+      "game_id": "db6a37777821f3e800282b0858150df40a8aa0a180490c1262c2a02e89721bc8",
+      "order_hash": "4166af0edea538ebbd9baf1abe8aef10988c214c16bb9314bce39a5204571bf9",
+      "prefix_sha256": "d068d74920c416e20ddd2630770689dfccc8487be10e79e3a8191fcbdaf723fa",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N120"
+    },
+    {
+      "A": {
+        "episode_sha256": "73ec3b743943542abe938d950a7055427f3c3c10f114c010dd62bcdb49495ff4",
+        "file": "formal_episodes/N004/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "3b880d25160d4a9a3c4ab3af4e5bd90f59826c4b794105be01fe386db1d09631",
+      "B": {
+        "episode_sha256": "b550d4087ad7f27e9b03accfcc1bc8ecc746fc8e9431a23e6afa57e694b59184",
+        "file": "formal_episodes/N004/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "9c5d4266f0a950938336cc57d12abbaab819d12d72fa7947ce35adcf028b2ed1",
+      "game_id": "7f8dec296fe08fcb2217b3d65d88ab6a4dc8b39625f9cc64a937c77af7f7b836",
+      "order_hash": "462767fc5ede74961331fa4f09661c256cb28773352b514c12db0bc8fe41cad9",
+      "prefix_sha256": "0a83ed4fd1b41fc2e6d1aa94246a1373b540650c3f089ef4ae7dad7d2070f625",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N004"
+    },
+    {
+      "A": {
+        "episode_sha256": "06090dadf0ec9cff055a421c5b67a82fd2e8f8413cfb276b4e551af7fbfcdbc0",
+        "file": "formal_episodes/N098/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "620cd9babeab452cfbffb389d592bded8efc53f5b9f4cb153da1ebc4512199f7",
+      "B": {
+        "episode_sha256": "40d781197a98b6a1ad2bbbafaec9d17811fd3de9c2b631f2828953ecabfd0e00",
+        "file": "formal_episodes/N098/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "ccc1a84482658fa06472b2c815eec26b8d6c372be905c18b4e1f72a4da9af26a",
+      "game_id": "4657723e3f2bf9f86e439e3fd1d011bc4311f11ec782f2de2ccec22ca1b1058a",
+      "order_hash": "472fe2aa7277b8fe9797ed49c20db99073163747bd5b6e08a77dfebbadbbadf2",
+      "prefix_sha256": "19ad2ca257ca361320a7f0d3670d42b9af217b0221ba2786870602b423339d63",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N098"
+    },
+    {
+      "A": {
+        "episode_sha256": "441ca83876f4c82aa3503b886c65b3f0137f4270d0a8efca1ffe50f00acd25b5",
+        "file": "formal_episodes/N068/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "1f357fb9cfb268307579e1e892d78ffc3ff5112f9e0c4a7ffebea9432589a8e7",
+      "B": {
+        "episode_sha256": "f57a8d74d0cffc5a641e406a44b0d1fa60a72e902837fe3ec86ac5ffd0027b49",
+        "file": "formal_episodes/N068/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "d7dccd4d485df5039724f2dd60deff9e66a8a97825f86aef71dfd7721b2f9b39",
+      "game_id": "bf33898cdea530228e59b30591a38039c1dce9f5d7eb34d6ac0501624e3e2946",
+      "order_hash": "48a2a2a7dcc7ff3d5fdf11e57ec4d8b9085d27c793b3dfd82fba5aa7488841c0",
+      "prefix_sha256": "19cdeef2b3630e1cbe0de9adb4d6d2efcb0e10532a1094a7647a9d7eb5709e4c",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N068"
+    },
+    {
+      "A": {
+        "episode_sha256": "36dbd08106c46f29bd5162cbf85a904507a22a2c443afff83cf59c5c19d87b52",
+        "file": "formal_episodes/N040/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "c534534a25cdd4634ec2303715c146415d26fb29e467fb6d552e66c687490610",
+      "B": {
+        "episode_sha256": "0cc535deeb22a8aa39da74f29da75ed1e2b1bb9efd0bdb3ccdf9a19fc23d8b84",
+        "file": "formal_episodes/N040/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "966a5dddab2ec4e75c7f66d38464284291b65180e6407bfc634060eebf5fe906",
+      "game_id": "d222b4f98e2e937f857b927c80a9223fb2b4c9e4ee96845f8447362dc966d686",
+      "order_hash": "4c04bb1c69561a400c4b36c68d04538e7afb2ce5b74d916e97ad8fd838615475",
+      "prefix_sha256": "71b7e0e382d532d99e13ee098137b99fc3c6a7480d71c7f0c78b8c8539698726",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N040"
+    },
+    {
+      "A": {
+        "episode_sha256": "78d9929539ddd13ecb03bc50b2db857423291f392e28af55e0ab73d6903226b4",
+        "file": "formal_episodes/N066/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "626a3a63e5b27e4cab43ac64a27c2caf766d8767e79b46f8af074dcfa6301455",
+      "B": {
+        "episode_sha256": "6cf7a88348d0a6613902ebe7653da6e8255121bf52ebeaa541b176828ed9b2b9",
+        "file": "formal_episodes/N066/H-B04-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "502d87c42230714503d88c938c56d6f7711c34a08554c711992bbd81dc2d5082",
+      "game_id": "94710dd2d40db0780ba4b47a1e3036a176db09a75d46c5e499c0037ff6e52e2a",
+      "order_hash": "4f45de01797bef399e478321a7eff175b75fe75683aacd05bddffbd65f398f9f",
+      "prefix_sha256": "63f947fd1aa357e7b45ea27afcfd566b05b6c1812760b2214f6ba98342dfa59f",
+      "source": "B04-r1",
+      "source_sha256": "3749603bf2948dfc7db420695583f6f327e8a6ea3cffc91090d79cecc7e986e0",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N066"
+    },
+    {
+      "A": {
+        "episode_sha256": "dad1dfc16d3961a7af2422456a25fc3b5bc1b47b877f1c5d5baafd64a2850256",
+        "file": "formal_episodes/N018/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "fc343ce5c123feb4c3e6d3564351a499d66f56a912b10f096fe76ba32b05af44",
+      "B": {
+        "episode_sha256": "d19b15ef40c0233952ade66607ef4a7e4c533155336e76b95ecd9c1ad73a5ba1",
+        "file": "formal_episodes/N018/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "50ad2b4a1192fdcbcfbddc3e9f3755e7a17e0a7966b3e6ed4337e77b6742ca0e",
+      "game_id": "726451ce437d8278639c87cdca7e44b13299f5b8a66a4b074688e6525a7cc017",
+      "order_hash": "5463916d8651e957f8fd78bf439bd95943101f5073a74563e6113c53e80e8cf4",
+      "prefix_sha256": "64a7e4fdf318b9b39f56136377287f951a0a74e1892e0a2213776875d593c9a8",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N018"
+    },
+    {
+      "A": {
+        "episode_sha256": "09ada7c5a54264747a02ed01cb84b2b365f53527f558c6710e986e02e0be51b3",
+        "file": "formal_episodes/N035/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "b32e4e4c8f82376949cd40a1544fcfb070e13b36830f9ed0f26b8a2f29530526",
+      "B": {
+        "episode_sha256": "db7549b6b0e9f5a8cd88d800565c6fedf046efb702e577c4380dc7540594c7b3",
+        "file": "formal_episodes/N035/H-B22-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "0295b3f8e05e03bd4b987bb395fb5504c0d5cc0fdf71ef958f7c28d0c80cfdb4",
+      "game_id": "3e47b1602e5b8b806d5c5717d76a41e5158358c7b2d51e8e7d9d76506636ec4f",
+      "order_hash": "574bb3fc85917e49156667c9d19131e70f73124eea52589e0b77ac4e0bf90abe",
+      "prefix_sha256": "e632ec3e5d3a9277ec7aed603b1ca468d7e1549c0941339553f36b815550091e",
+      "source": "B22-r1",
+      "source_sha256": "1ceb8fd7fbe7b77e07bc249b5a64a0e066e039b773dfe713467651a55c729478",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N035"
+    },
+    {
+      "A": {
+        "episode_sha256": "65a9aa69193a52cd0aa72709e67f97b1a801593893f1c767265bf32bf642ac4f",
+        "file": "formal_episodes/N012/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "f7fc1df1db2ef53846f2db31f35acde8a6c7fb3df1779c5a326b2d05085fc065",
+      "B": {
+        "episode_sha256": "e532d792a38284c749af5fa9ae171a0ec242c1415d7e0a760def44428cc5bc5f",
+        "file": "formal_episodes/N012/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "9ead226acb1df6b73468bc9e1f705addddcb48ad9754213b18350210b51dab0b",
+      "game_id": "97ee18bb1b95480d864bd3604b400e53831337b9c46637733623169c193a7c96",
+      "order_hash": "574eab4f86605e87811819fcb9458983222d7af68d1d6d3de2babc84146a949b",
+      "prefix_sha256": "06439f898639761de56965e7812c51038a00dd8db54ff2b9b301f1fe3b405dad",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N012"
+    },
+    {
+      "A": {
+        "episode_sha256": "47e3c0fa3feec45a9fd5c9e549e887d32c9eb08f3e87167f796d1acc621819da",
+        "file": "formal_episodes/N108/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "884cb74aa44d68aaf50979805a32b82d2f9b3d83009532769575b4d760e22051",
+      "B": {
+        "episode_sha256": "364afd2ac03a20e64aa72ee6eefa4386830d4f74e68171775d8c290c83a5b2f1",
+        "file": "formal_episodes/N108/H-B22-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "18aa9831fcfd594a4abbeddc59b0760e63d2de19b0ba381d4981e1d4b63351cb",
+      "game_id": "b8011fcedb21153dd065cc07a0122e0079b13980255143700f95f1d6f450f5ce",
+      "order_hash": "5cdbd3cca3a137e9d95e68ba82170b94f23b6c1d67b60d2251a5dc5cb6372de7",
+      "prefix_sha256": "cdd12d3cc6d3f6b4f5ee79ddeaf20a63800bcd1a9fafa2dea502d9d1f024e3a4",
+      "source": "B22-r2",
+      "source_sha256": "90371edf48828606f72ee7eae880b96efd604829b2fdce282fdfd4c56edc4839",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N108"
+    },
+    {
+      "A": {
+        "episode_sha256": "02e6f38a3e0331af2e40acfb4828d2081e97b1ec50677d7c3d682622906947ff",
+        "file": "formal_episodes/N031/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "0af659fad48cabd33a0570e53c5d0b77aa64caae3d88ef555399cbb88abb4c36",
+      "B": {
+        "episode_sha256": "edb90bfac5755292a7bae5c45de3c476d9f6d9672082fdd2355d9bc3b2163445",
+        "file": "formal_episodes/N031/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "c8551a3c63f586a03c08ccc777c8aaa81980da076f73d729994699cc234f12f8",
+      "game_id": "67687a4123030d273fc3df5cf2c348dff74acd98dee3510d8f183b8f658c2923",
+      "order_hash": "659e4c45c09c11f813e78cc678733e7c540a157f4d1ac7dd3f44fdd9386b6f49",
+      "prefix_sha256": "de3b96f51c10d0a7b25942d4e285036379a54d9f30890b4524161cba4cebe199",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N031"
+    },
+    {
+      "A": {
+        "episode_sha256": "2c093e9c42bb2cb025ad542b64a4bcba88bcd5ffd0717017363b9cf761eb7b5d",
+        "file": "formal_episodes/N101/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "ad7cb95d0684ae5fe5aabd44b585bc0dd11facabf8c45ef300ac1fe1ad81fa63",
+      "B": {
+        "episode_sha256": "9ab3b38b9d914f50e02d3e0957c3047d914b849991dc4d512ef721ad94173044",
+        "file": "formal_episodes/N101/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "70d9ca6a5e5ba1403890a3450f57b09d44597cacf9d317f8fd31a5ee79c2c9ec",
+      "game_id": "c671c8c4896ce533c06f6d5f89f747a6afa40cbb9e0f85329a93c09e0f0e0d89",
+      "order_hash": "66fe4230508a56c7eca93f2a25c546312ab7190ba9d9dd16ea74b122f744a975",
+      "prefix_sha256": "1f865a00a69864b7c9cf7c49273ea98cbe3a9d26bd184ed65417e4a973195ea8",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N101"
+    },
+    {
+      "A": {
+        "episode_sha256": "297a39da26e956a6b63bcf6b6815f8838719609713e73af28622429f1cc1dc8c",
+        "file": "formal_episodes/N065/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "9478edc1784e83754a360df3bae4bc9ccd2daf3e27efb1d4daaee7d4b75fa2e4",
+      "B": {
+        "episode_sha256": "07b0b93de1a678f2467c10f24752b22c6daad2581a802c24c75429c21f7285c9",
+        "file": "formal_episodes/N065/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "236ee0b0351974275657d99286ab0b84f903f55f7388d219af1869de19d85c57",
+      "game_id": "2ba42b6f30e1104e2f44bcca59ac0b8d72d586dead23ea0060ee10958ddfb182",
+      "order_hash": "694537fd3b09afafadc68374ae846f5e6ca976098fe189abf823d646e96c28ab",
+      "prefix_sha256": "8e7d686eeff8e3b72f084a81d3c33cdd7592972ebef1238271bbc843010bacff",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N065"
+    },
+    {
+      "A": {
+        "episode_sha256": "5bf682b0cae778b9374147d14376e40667a43781b62723a16512dc2da9b7e8ae",
+        "file": "formal_episodes/N021/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "727eb2b9a185830c7808996dffba43cf7136d731182eb2ce1885ff70ac33180a",
+      "B": {
+        "episode_sha256": "60b56e2d4821f3e5dcf5efdd22915ce54e1b1e3c30333a703a62dadb3abfe4ce",
+        "file": "formal_episodes/N021/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "d30b9234eb5e39450e6cd1b24af7cfe2166b1359d8d09f568373c366258e5ba8",
+      "game_id": "616169a0a5e4fd1cac750b99a4f316ffda3bb7abc9703c93a75eadd696b65133",
+      "order_hash": "6ba1a1580ef5cd11935ea38f115fad3dde4810f56e0da4ad0f4db0fe36021272",
+      "prefix_sha256": "8ab8c40513cfb0b7ba1efbeaf34f9a1a7478473cfefc4c74ed4d1221e6de8345",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N021"
+    },
+    {
+      "A": {
+        "episode_sha256": "32e42041a39cb37fd2ccc8b423341e9a2f527fe3f6d94940f08d6f54bb693ca3",
+        "file": "formal_episodes/N020/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "13b587e464f111dc6570046a61acd16abf72914ea819bad2da5d43c445dcb7dd",
+      "B": {
+        "episode_sha256": "a8aa0fbbf26ba73d4a98e2a2d3d9e1b1973b0f3224e6dc52b7df0311a4a927ed",
+        "file": "formal_episodes/N020/H-B13-r1.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "ed969dd79e60af8efb56bef8150e5240d1a89f79e1af12e5b770e111fe4cfda2",
+      "game_id": "cafb9512c2b80aafd6f15d34971208bc90ba881d10a56d661396a7f136ca9748",
+      "order_hash": "6cb91e533efb6913c6f0c92ee176043a4a9d3db9f0f8c0c69698268fe54f0d96",
+      "prefix_sha256": "ade588598884efecf46d5cebb7cb386f4ca9476e0042a54901d36dd7995a248a",
+      "source": "B13-r1",
+      "source_sha256": "0b87b4c31b988e16f291fb4c6dbbb5a959daaf61eb6ca02851f472cd55382ed7",
+      "static_ids": [
+        "static/pick_clean_then_place/0",
+        "static/pick_clean_then_place/1"
+      ],
+      "t": "N020"
+    },
+    {
+      "A": {
+        "episode_sha256": "b1ac361241cce1a7dc52808bf6d3ca783710cb141234f26dcc20cd47e63e9b25",
+        "file": "formal_episodes/N016/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "aefd79ae09ffc17fd6622a820c474d5b454f1d6c0627114b728e27d28bc5406c",
+      "B": {
+        "episode_sha256": "eef401d5eba5d598e8a9e22e99c4cd1ab53a4c61a2489ea500ff611e152028b9",
+        "file": "formal_episodes/N016/H-B06-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "6d1445ebba986ce24a7a5c3a27f7f20bc742f5554a1eb6526221c6ad5b739cef",
+      "game_id": "7196d277cb67c8285c9356cbdf625cdf458a88400cca24c948d0bf5b16e63d6c",
+      "order_hash": "715863bc97428eb880f04c8c26f766d78ddcaafc7b93b7d432abc36ef2c3d4ae",
+      "prefix_sha256": "3be4b67ebd8d57c841e6d85f432d4364f7eea51eef0bcd187632bb8a614f2b4a",
+      "source": "B06-r2",
+      "source_sha256": "3fd0b12ccda745f08ece342ccdc986df5e48899671365ff57803bfa6d63d15cb",
+      "static_ids": [
+        "static/look_at_obj/0",
+        "static/look_at_obj/1"
+      ],
+      "t": "N016"
+    },
+    {
+      "A": {
+        "episode_sha256": "682ef16ccfbeddca1d25a2443f64a8f1de63c9db5582c35acba0861dd81b4c45",
+        "file": "formal_episodes/N102/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "30cd2191d256f632eb62c42a278f479444a83850fa4aebf80a54518117e063be",
+      "B": {
+        "episode_sha256": "eaa7715dfec639a60d9af80de9f95ba47266e2de32ac7e018db3fb1c4700e9e4",
+        "file": "formal_episodes/N102/H-B22-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "36f2fe2c8d4d33ceac33676f260a2dd451d3ad9152130e535d537761e10c51f8",
+      "game_id": "73cce51b12542dda7aa53321ea201601ecbce0e20ef2392c417242836c5f8c12",
+      "order_hash": "73002ae0ae2c638141e82f63cc8b6ebab54f20b6cc9b3509938a06805237f68f",
+      "prefix_sha256": "a4764ee21e2f7c7b1c50e25f4d6d31b75a2f10285092fbd7ec8f9af588eef8d4",
+      "source": "B22-r2",
+      "source_sha256": "90371edf48828606f72ee7eae880b96efd604829b2fdce282fdfd4c56edc4839",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N102"
+    },
+    {
+      "A": {
+        "episode_sha256": "01604563ac6c035e8b55269c6438a950f87d2f2ad102658fb870d260dc7186e5",
+        "file": "formal_episodes/N010/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "84ffaf50781c3ed4bba5b4500507a79260267bcbba51cac1282161aeb3415c54",
+      "B": {
+        "episode_sha256": "d48976d999d9ecd55b672f589e3736aacb25ead8f48c60779ba19f12f7f557fc",
+        "file": "formal_episodes/N010/H-B22-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "e46517199e1945d4501a36e7a4593a7598424124a75820417b8fe0bfa2ccda65",
+      "game_id": "c5f9aa44a48e2f192b7fc9b4e45999137708e11cc81a4015173ca3a462aba196",
+      "order_hash": "758566b2817c4212ad6f88e06f21b160ce29b909d72e54f0fb3339174a684377",
+      "prefix_sha256": "73ab683c6c5841cd278705ae04ae25eadc76b44944677f0658c8cc5694df116f",
+      "source": "B22-r2",
+      "source_sha256": "90371edf48828606f72ee7eae880b96efd604829b2fdce282fdfd4c56edc4839",
+      "static_ids": [
+        "static/pick_cool_then_place/0",
+        "static/pick_cool_then_place/1"
+      ],
+      "t": "N010"
+    },
+    {
+      "A": {
+        "episode_sha256": "e5a3621d2a8f913109ef4f83d0174dffe9d3750a271f9a1253e02c525fb8b897",
+        "file": "formal_episodes/N045/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "429f0dceba55fe7bdf0a87d729591f88b9906ac1ded915088dd86aace1995eb5",
+      "B": {
+        "episode_sha256": "0d404973b334b757e71b5f67b281f8f3d51b7a64e2a6c567e7e69996295553e2",
+        "file": "formal_episodes/N045/H-B27-r2.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "14f225b6255034ce5c927c27a1c4957fa313a2e6caec44840c62beb12d691618",
+      "game_id": "e1fbc82bd1676cda28403b236d36039699854e5467fff5bf0c50864953be03b1",
+      "order_hash": "762a780edff1da56d8fe2b97af714b371b7adfed61222b6087120f3f09036f45",
+      "prefix_sha256": "b8da64e5d6ef40f94fdf27e538d0ab524ee9a6befcaecaf763d7b6a310a687f6",
+      "source": "B27-r2",
+      "source_sha256": "74a45446ed55d1d225e01d5d59961b48e4c940bf2563b5664082e24f8c85d968",
+      "static_ids": [
+        "static/pick_two_obj/0",
+        "static/pick_two_obj/1"
+      ],
+      "t": "N045"
+    },
+    {
+      "A": {
+        "episode_sha256": "cfcbd6f7eae56b9cae1700aa23a650c6f26ba9851f38f04528239b55ed01966e",
+        "file": "formal_episodes/N092/static.json.gz",
+        "kind": "static_suffix"
+      },
+      "A_request": "c4846e6112e2dcca0a32682a95a024364ba2a17b8d66188b3d0ed385caca91fe",
+      "B": {
+        "episode_sha256": "2297d8c70d26b4bcdf39a951b3edc0be7acb4e9e3b78a72d7d9083c0bb885763",
+        "file": "formal_episodes/N092/H-B01-r3.json.gz",
+        "kind": "history_suffix"
+      },
+      "B_request": "5dc42503bb6893b8630d5de5e7bce3979e1d7cfb2551f1ad106a898628a7eeb2",
+      "game_id": "82f5266b6b772628cc4b9be50308c56be5cdd108cd1963650cf9a4cf28350d47",
+      "order_hash": "7868306b4533fb2cd9aeff4ec2331889111dce62292c4b0b8514d7e61f7c1e8f",
+      "prefix_sha256": "04f632ae12f6cfe8eabcb7d992d5465240bb5eaaeebf60f9b30f1dc17f6d7059",
+      "source": "B01-r3",
+      "source_sha256": "3a21722c504682f749e8d002e47ca942c8fb7d58908370950077267fdce1e5f1",
+      "static_ids": [
+        "static/pick_and_place/0",
+        "static/pick_and_place/1"
+      ],
+      "t": "N092"
+    }
+  ],
+  "start": "eaacfd9ffe8e28b7da378dcdd5e7a7e9b6dec238"
+}
