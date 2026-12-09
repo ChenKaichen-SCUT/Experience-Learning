@@ -111,6 +111,15 @@ def render(plan, a, targets, position_table, interactions):
     ]
     cost = a["execution_costs"]
     actual = sum(v["episodes"] for v in cost.values())
+    matched = {c: p[c]["history_used_matched"] for c in COHORTS}
+    hnet = {c: v["new_wins"] - v["reference_wins"] for c, v in matched.items()}
+
+    def selective_result(c):
+        v = co[c]["helpful_vs_abstention"]["valid_labels"]["all"]
+        if v["mean"] is None:
+            return "不可估计"
+        return f"{100 * v['mean']:+.2f} pp（95% CI {ci([100 * x for x in v['target_95']])}）"
+
     slot_total = [
         r
         for r in position_table
@@ -118,7 +127,7 @@ def render(plan, a, targets, position_table, interactions):
     ]
     r = [
         "# ExpeL-2 · 成功轨迹在新任务中的实际迁移效果",
-        f"在同一冻结模型和完整 17 条 P1 规则下，两个诊断集分别测量了 {co['U']['cells']} 和 {co['V']['cells']} 个单位置替换。27 条成功轨迹中有 {len(opposite)} 条在不同目标游戏上同时出现过转胜和转败。下表按游戏报告原召回、匹配伴随示例后添加历史、以及静态顺序各自的影响。",
+        f"固定 17 条 P1 规则、示例位置及同伴后，实际召回历史在 valid_unseen 的 {matched['U']['n']} 题中净变化 {hnet['U']:+d} 题，在 valid_seen 的 {matched['V']['n']} 题中净变化 {hnet['V']:+d} 题。后一组的静态顺序分量为 {a['additive_decomposition']['V']['order_component_all']:+d} 题，计入顺序后原召回总体为 {a['additive_decomposition']['V']['retrieval_vs_native']:+d} 题。在完整单位置矩阵中，{len(opposite)}/27 条成功轨迹都在不同目标游戏上出现过转胜和转败。",
         pairs_table(
             p,
             [
@@ -127,7 +136,7 @@ def render(plan, a, targets, position_table, interactions):
                 ("order_component_all", "静态顺序分量"),
             ],
         ),
-        "每列的分母写在表内。匹配静态比较覆盖全部 205 道实际使用历史的题。顺序分量使用全部 262 题，对顺序相同的游戏记零。区间来自种子 42 的 10,000 次配对重采样，p 为双侧精确 McNemar。两个集合均已参与研究决策。",
+        "匹配静态比较覆盖全部 205 道实际使用历史的题。顺序分量使用全部 262 题，对顺序相同的游戏记零。区间来自种子 42 的 10,000 次配对重采样，p 为双侧精确 McNemar。两个集合均已参与研究决策。",
         "## 样本、执行与数据来源",
         table(
             [
@@ -159,6 +168,7 @@ def render(plan, a, targets, position_table, interactions):
         f"候选来自 90 条真实 ALF1 轨迹中的 27 次成功、14 个来源游戏。{sum(v['no_candidate_targets'] for v in co.values())} 个目标在原有同类过滤下没有历史候选，完整保留其基线和顺序诊断。{actual} 个不同的目标执行条件有回执，其中 {cost['new']['episodes']} 个本轮实跑，{cost['published']['episodes']} 个复用已发布执行。相同内容的来源尝试分别有矩阵行。共享执行同时要求同一游戏身份、reset、设置、两个示例的有序内容及完整首轮请求都相同。[冻结清单](intervention_manifest.json) · [逐题基线](experience_target_catalog.jsonl) · [执行回执索引](intervention_episodes.jsonl)",
         "执行使用同一 Qwen3-8B-Q4_K_M、原 40,960 上下文、贪心解码、原 ReAct 解析器与 20 环境步上限。保留静态示例、MPNet / FAISS 的平方 L2 距离和正式召回过滤。矩阵扩展到每个同类来源的所有成功尝试。统计展示的成本含每次完整模型响应的 token，用时沿用真实执行记录。[冻结配置](../resolved_config.yaml) · [运行与重现](../run_commands.md)",
         "## 召回差异的逐题分解",
+        f"本轮新增执行发出了 {cost['new']['requests_attempted']:,} 次模型请求。其中 {cost['new']['terminations'].get('native_context_exhausted', 0)} 个游戏条件在原生窗口耗尽时终止，其已执行动作及后端终止回执一同计入结果。",
         pairs_table(
             p,
             [
@@ -366,11 +376,11 @@ def render(plan, a, targets, position_table, interactions):
             f"3. **同一成功轨迹的跨目标表现。** {len(opposite)}/27 条在不同目标上出现相反方向，{len(neg)} 条总体净负同时至少帮助过一题。按两个位置的平均增益统计，超过半数适格目标受益的来源有 {len(maj)} 条。",
             f"4. **相似度与实际收益。** 以较近为高分，U、V 的目标内 ρ 分别为 {estimate_for('similarity', 'U')}、{estimate_for('similarity', 'V')}。{across_cohorts('similarity')} 较低排名候选获胜而所有第一名失败的目标×位置分别有 {lower[0]}、{lower[1]} 个。",
             f"5. **同源、同 embedding 的不同过程。** 对有多种可见轨迹文本的同来源，在 {same[0]}、{same[1]} 个目标×位置×来源条件中分别有 {sib[0]}、{sib[1]} 个出现胜负差异。逐字相同的尝试获得相同执行回执。",
-            f"6. **本轮来源覆盖标签的可识别性有限。** {ann['source']['logical']} 个逻辑标签的分布为 {label_distribution(ann['source']['labels'])}，对应目标内关联系数为 {estimate_for('coverage', 'U')} 和 {estimate_for('coverage', 'V')}。B13-r1 的独立检查见缺陷调查。",
+            f"6. **过程展示程度与收益。** {ann['source']['logical']} 条轨迹的盲评覆盖标签为 {label_distribution(ann['source']['labels'])}。U、V 能用覆盖标签做目标内对比的游戏数分别为 {co['U']['within_target']['coverage']['spearman']['targets']}、{co['V']['within_target']['coverage']['spearman']['targets']}。本轮标签无法检验过程展示充分性的作用。B13-r1 的可见轨迹提供了具体的漏判案例。",
             f"7. **模型能提出适用条件，条件的真实性仍需证据。** 适用性盲评的条件状态计数为 {label_distribution(ann['compatibility']['condition_status_logical_counts'])}。{ann['compatibility']['exact_quotes']}/{ann['compatibility']['evidence_quotes']} 段独立请求的引文可在可见输入中逐字找到。逐字匹配检验引文出处，不能证明推断正确。",
-            f"8. **适用性判断的目标内实测关联**为 U {estimate_for('compatibility', 'U')}、V {estimate_for('compatibility', 'V')}。两个集合分别有 {co['U']['within_target']['compatibility']['informative_target_slots']} 和 {co['V']['within_target']['compatibility']['informative_target_slots']} 个位置既有明确标签差异又有实测胜负差异。判别范围受标签分布限制。",
-            f"9. **后续研究依据。** B13-r1 的可见原文与盲评分歧支持调查逐项目标证据能否被自动核对。{variation} 后续正式方法需另行冻结，在新任务上评价。",
-            f"10. **原假设受到的限制。** 覆盖标签在全部来源中只有一个取值；最高相似度能否选对经验的直接反例数为 U {lower[0]}、V {lower[1]}。适用性标签与收益的两组对比给出以下边界。{across_cohorts('compatibility')} 当前结论限于这些任务、条件和冻结模型。",
+            f"8. **适用性判断能否预测收益。** 模型给出“误导”的次数为 {ann['compatibility']['labels'].get('misleading', 0)}，明确的正负判断缺少可比较的样本。同题同位置内，“帮助”组相对有效弃判组的平均胜率差为 U {selective_result('U')}、V {selective_result('V')}。这次盲评没有可靠地区分受益与受损候选。",
+            f"9. **后续研究依据。** B13-r1 的可见原文与盲评分歧支持调查逐项目标证据能否被自动核对。{variation}两批任务合计观察到 {sum(sib)} 个同源同距离、不同成功尝试改变目标胜负的条件。后续正式方法需另行冻结，在新任务上评价。",
+            f"10. **原假设受到的限制。** 两组分别有 {lower[0]}、{lower[1]} 个目标×位置由较低排名获胜、全部最高排名失败。另一项值得区分的结果是历史无效果反馈次数与收益的目标内 ρ，U 为 {estimate_for('no_effect_feedback', 'U')}，V 为 {estimate_for('no_effect_feedback', 'V')}。后一组的关联未在前一组复现，当前证据不足以把该计数用作通用筛选条件。",
             "每个结论所用的目标身份、来源与回执可从逐题表反查。已知案例的移除收益与损失在专项调查中逐题列出。[真实缺陷调查](EXPEL_2_FAILURE_INVESTIGATION.md)",
         ]
     )
@@ -399,7 +409,7 @@ def failure_report(a, interactions):
         f"冻结模型的盲评给出覆盖标签 **{judged['label']}**。它把清洗和放置合写为一个已展示目标，所引轨迹片段只覆盖清洗。它在 nonportable 字段复述整项目标，没有指出放置过程缺失。这是一条可核实的盲评错误；其余正式候选仍按同一计划完整执行。[完整模型原话与请求](source_experience_analysis.jsonl)",
         table(["来源盲评的目标原文", "模型状态", "模型引用的可见片段"], goal_records),
         "## 原召回位置与静态同伴",
-        "U 的 31 题和 V 的 27 题均由正式召回选中该案例。表中的“添加”表示保留原位置和另一示例，只把匹配的静态示例换成 B13-r1。矩阵位置 1 和位置 2 统一使用原 SS 作为对照。",
+        f"正式召回在 U 的 31 题和 V 的 27 题选中 B13-r1。保留原位置和同伴，把它换回匹配的静态示例后，U 有 {case['cohorts']['U']['actual']['negative']} 题恢复成功、{case['cohorts']['U']['actual']['positive']} 题失去成功，V 对应为 {case['cohorts']['V']['actual']['negative']} 题和 {case['cohorts']['V']['actual']['positive']} 题。表中“添加”按相反方向计数。统一位置 1 和位置 2 的替换都与各题原 SS 对照。",
         pairs_table(
             case["paired"],
             [

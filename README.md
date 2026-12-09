@@ -2,7 +2,7 @@
 
 ## ExpeL-2 · 成功经验的可迁移性与适用条件
 
-固定 17 条 P1 规则，对 1,167 个来源—目标组合分别在两个位置实测。保留原召回的示例位置和同伴后，两个诊断集分别在102 题中转胜 6 题、转败 23 题，以及 103 题中转胜 18 题、转败 15 题。27 条成功经验中，27 条在不同目标上产生过相反效果。[研究报告](experiments/expel_2/outputs/EXPEL_2_REPORT.md) · [真实缺陷调查](experiments/expel_2/outputs/EXPEL_2_FAILURE_INVESTIGATION.md) · [完整矩阵](experiments/expel_2/outputs/transfer_matrix.csv) · [复现与核验](experiments/expel_2/README.md)
+固定 17 条 P1 规则，对 1,167 个历史轨迹与目标任务的组合分别实测两个示例位置。保留原召回位置和同伴后，历史替换在 valid_unseen 的 102 题中转胜 6 题、转败 23 题，在 valid_seen 的 103 题中转胜 18 题、转败 15 题。静态示例顺序分别贡献净 −5 和 −10 题。全部 27 条成功轨迹都在不同目标上产生过正迁移和负迁移。[研究报告](experiments/expel_2/outputs/EXPEL_2_REPORT.md) · [真实缺陷调查](experiments/expel_2/outputs/EXPEL_2_FAILURE_INVESTIGATION.md) · [完整矩阵](experiments/expel_2/outputs/transfer_matrix.csv) · [复现与核验](experiments/expel_2/README.md)
 
 ## ExpeL-1 · 经验更新协议与任务迁移
 
