@@ -1,0 +1,289 @@
+{
+  "by_content": {
+    "B01-r3": {
+      "both_fail": 44,
+      "both_win": 42,
+      "gain": 18,
+      "loss": 6
+    },
+    "B02-r1": {
+      "both_fail": 39,
+      "both_win": 45,
+      "gain": 23,
+      "loss": 3
+    },
+    "B03-r3": {
+      "both_fail": 44,
+      "both_win": 41,
+      "gain": 18,
+      "loss": 7
+    },
+    "B04-r1": {
+      "both_fail": 34,
+      "both_win": 46,
+      "gain": 28,
+      "loss": 2
+    },
+    "B05-r2": {
+      "both_fail": 47,
+      "both_win": 37,
+      "gain": 15,
+      "loss": 11
+    },
+    "B06-r2": {
+      "both_fail": 12,
+      "both_win": 23,
+      "gain": 4,
+      "loss": 19
+    },
+    "B07-r1": {
+      "both_fail": 12,
+      "both_win": 19,
+      "gain": 4,
+      "loss": 23
+    },
+    "B07-r2": {
+      "both_fail": 11,
+      "both_win": 16,
+      "gain": 5,
+      "loss": 26
+    },
+    "B07-r3": {
+      "both_fail": 13,
+      "both_win": 19,
+      "gain": 3,
+      "loss": 23
+    },
+    "B08-r1": {
+      "both_fail": 10,
+      "both_win": 24,
+      "gain": 6,
+      "loss": 18
+    },
+    "B13-r1": {
+      "both_fail": 24,
+      "both_win": 57,
+      "gain": 14,
+      "loss": 21
+    },
+    "B22-r1": {
+      "both_fail": 10,
+      "both_win": 49,
+      "gain": 4,
+      "loss": 21
+    },
+    "B22-r2": {
+      "both_fail": 9,
+      "both_win": 53,
+      "gain": 5,
+      "loss": 17
+    },
+    "B26-r1": {
+      "both_fail": 40,
+      "both_win": 21,
+      "gain": 8,
+      "loss": 11
+    },
+    "B27-r2": {
+      "both_fail": 39,
+      "both_win": 19,
+      "gain": 9,
+      "loss": 13
+    },
+    "B28-r1": {
+      "both_fail": 40,
+      "both_win": 17,
+      "gain": 8,
+      "loss": 15
+    },
+    "B28-r2": {
+      "both_fail": 38,
+      "both_win": 17,
+      "gain": 10,
+      "loss": 15
+    },
+    "B28-r3": {
+      "both_fail": 36,
+      "both_win": 16,
+      "gain": 12,
+      "loss": 16
+    },
+    "B29-r1": {
+      "both_fail": 39,
+      "both_win": 16,
+      "gain": 9,
+      "loss": 16
+    }
+  },
+  "groups": {
+    "G4F": {
+      "both_fail": {
+        "behavior_diverged": 69,
+        "distinct_games": 70,
+        "first_action_changed": 43,
+        "mean_first_divergence": 2.347826086956522,
+        "mean_history_minus_static": {
+          "duplicate_actions": 0.5714285714285714,
+          "literal_no_effect": -0.44285714285714284,
+          "steps": -1.7,
+          "unchanged_visible": -0.34285714285714286
+        },
+        "mean_source_distance": 0.6282512786132949,
+        "mean_source_steps": 20.057142857142857,
+        "n": 70,
+        "source_contents": 9
+      },
+      "both_win": {
+        "behavior_diverged": 54,
+        "distinct_games": 84,
+        "first_action_changed": 37,
+        "mean_first_divergence": 2.259259259259259,
+        "mean_history_minus_static": {
+          "duplicate_actions": -0.03571428571428571,
+          "literal_no_effect": -0.5119047619047619,
+          "steps": -1.119047619047619,
+          "unchanged_visible": -0.2261904761904762
+        },
+        "mean_source_distance": 0.4247563824866943,
+        "mean_source_steps": 22.80952380952381,
+        "n": 84,
+        "source_contents": 8
+      },
+      "gain": {
+        "behavior_diverged": 19,
+        "distinct_games": 19,
+        "first_action_changed": 11,
+        "mean_first_divergence": 2.789473684210526,
+        "mean_history_minus_static": {
+          "duplicate_actions": -0.7894736842105263,
+          "literal_no_effect": -1.894736842105263,
+          "steps": 0.7368421052631579,
+          "unchanged_visible": -1
+        },
+        "mean_source_distance": 0.5177490162222009,
+        "mean_source_steps": 22.105263157894736,
+        "n": 19,
+        "source_contents": 6
+      },
+      "loss": {
+        "behavior_diverged": 51,
+        "distinct_games": 51,
+        "first_action_changed": 30,
+        "mean_first_divergence": 1.8235294117647058,
+        "mean_history_minus_static": {
+          "duplicate_actions": 0.5490196078431373,
+          "literal_no_effect": 1.1176470588235294,
+          "steps": -1.3137254901960784,
+          "unchanged_visible": 1.0588235294117647
+        },
+        "mean_source_distance": 0.45439083552828025,
+        "mean_source_steps": 20.529411764705884,
+        "n": 51,
+        "source_contents": 9
+      }
+    },
+    "all": {
+      "both_fail": {
+        "behavior_diverged": 483,
+        "distinct_games": 85,
+        "first_action_changed": 254,
+        "mean_first_divergence": 3.0745341614906834,
+        "mean_history_minus_static": {
+          "duplicate_actions": 0.3456561922365989,
+          "literal_no_effect": -0.20702402957486138,
+          "steps": -1.5841035120147875,
+          "unchanged_visible": 0.036968576709796676
+        },
+        "mean_source_distance": 0.7135639856130491,
+        "mean_source_steps": 21.813308687615528,
+        "n": 541,
+        "source_contents": 19
+      },
+      "both_win": {
+        "behavior_diverged": 410,
+        "distinct_games": 128,
+        "first_action_changed": 280,
+        "mean_first_divergence": 2.3146341463414632,
+        "mean_history_minus_static": {
+          "duplicate_actions": 0.13518197573656845,
+          "literal_no_effect": -0.2651646447140381,
+          "steps": -0.6169844020797227,
+          "unchanged_visible": -0.0831889081455806
+        },
+        "mean_source_distance": 0.5707572780087901,
+        "mean_source_steps": 23.584055459272097,
+        "n": 577,
+        "source_contents": 19
+      },
+      "gain": {
+        "behavior_diverged": 203,
+        "distinct_games": 66,
+        "first_action_changed": 138,
+        "mean_first_divergence": 2.3645320197044337,
+        "mean_history_minus_static": {
+          "duplicate_actions": 0.034482758620689655,
+          "literal_no_effect": -1.7142857142857142,
+          "steps": -0.8817733990147784,
+          "unchanged_visible": -0.7881773399014779
+        },
+        "mean_source_distance": 0.66606049232295,
+        "mean_source_steps": 20.970443349753694,
+        "n": 203,
+        "source_contents": 19
+      },
+      "loss": {
+        "behavior_diverged": 283,
+        "distinct_games": 84,
+        "first_action_changed": 177,
+        "mean_first_divergence": 1.9505300353356891,
+        "mean_history_minus_static": {
+          "duplicate_actions": 0.5441696113074205,
+          "literal_no_effect": 1.4734982332155477,
+          "steps": -0.833922261484099,
+          "unchanged_visible": 1.0706713780918728
+        },
+        "mean_source_distance": 0.5607219095680823,
+        "mean_source_steps": 27.102473498233216,
+        "n": 283,
+        "source_contents": 19
+      }
+    },
+    "avoided": {
+      "loss": {
+        "behavior_diverged": 37,
+        "distinct_games": 37,
+        "first_action_changed": 21,
+        "mean_first_divergence": 1.837837837837838,
+        "mean_history_minus_static": {
+          "duplicate_actions": 0.5675675675675675,
+          "literal_no_effect": 1.4054054054054055,
+          "steps": -1.3513513513513513,
+          "unchanged_visible": 1.1081081081081081
+        },
+        "mean_source_distance": 0.38951479099892283,
+        "mean_source_steps": 19.054054054054053,
+        "n": 37,
+        "source_contents": 5
+      }
+    },
+    "missed": {
+      "gain": {
+        "behavior_diverged": 11,
+        "distinct_games": 11,
+        "first_action_changed": 5,
+        "mean_first_divergence": 3,
+        "mean_history_minus_static": {
+          "duplicate_actions": -1,
+          "literal_no_effect": -2.3636363636363638,
+          "steps": 0.5454545454545454,
+          "unchanged_visible": -1.3636363636363635
+        },
+        "mean_source_distance": 0.37019575184041803,
+        "mean_source_steps": 20.09090909090909,
+        "n": 11,
+        "source_contents": 3
+      }
+    }
+  },
+  "visibility": "pre = source and visible target or train facts; post = descriptive execution only. Conditional delta needs both receipts."
+}

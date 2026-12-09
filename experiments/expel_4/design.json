@@ -1,0 +1,33 @@
+{
+  "start": "8abc0bc5459c9250c6c27ec13a92f1375d938b64",
+  "seed": 42,
+  "primary": "D4R dynamic Local-5 with static fallback. Primary unit independent game; report against both B1 and B2 and matched refusal.",
+  "fixed": "Qwen3-8B-Q4_K_M, 17 P1 rules, native prompts, greedy original 40960/20 backend, frozen MPNet+FAISS and 19 normalized histories. No additional token limits. No environment-specific features in core policies.",
+  "offline": "Same E3 12 splits, both slots separately, four probability cells (gain, loss, both_win, both_fail). Global, E3 original kernel, Local-1/3/5 (5 primary) for each exact usage. Uniform weight on k nearest, ties ascending feedback ID after squared distance, log boundary ties. F and R; unknown forced native G1, R abstains on unknown/non-positive. Ties in rounded (12 decimal) score by canonical ID.",
+  "state": "After third actual environment action with received feedback, before any fourth-step model call. Preserve thought/action/observation history, flags, remaining 17 steps, all 17 rules. Replace only first example; second stays static until end. No change to archived static common prefix. All true receipts must match on deterministic reset/replay.",
+  "exploration": "Sorted U then V stable task IDs; per (content,slot,companion) pick uniformly among minimum prior committed assignment count. One candidate for each live eligible game. RNG SHA256([42,'explore',game_id]); preserve propensity and order; states that fail verification are invalid, excluded and reported.",
+  "distance": "Squared L2 frozen unit MPNet vectors. I = native normalized visible initial text; D = .5*I + .5*mean(three aligned actual action and visible observation pair distances). No actor thoughts, hidden state, post-decision info or outcomes in features. Tokenize then window over native max_seq_length minus special tokens if needed; pool normalized chunk vectors by content-token count and renormalize. All input tokens accounted for. Squared distances rounded to 12 decimals.",
+  "state_scoring": "On C labels train global, I/D exponential kernels with train-only median positive pairwise distance of distinct represented training contexts; I/D Local-5. Supported candidates only; same four categories. Unknown/threshold/tie rules identical to offline. Static fallback when empty or stopped. Disagreement u=1[max posterior category<=.5], additionally report utility=0 and unknown separately.",
+  "independent": "Before formal inference: U and V entirely previously exposed, including prior validation screening. Inspect shipped valid_train before unused train, within partition order SHA256([42,split,path]); take first 128 after native eligibility, prior and intra-test identity/path/file/initial-goal/complete-visible/room+semantic-goal and static demonstration overlap checks. Include all 128 in all arms. No outcomes used. Use original eval mode for shipped valid_train by changing only the data directory. No test feedback enters database.",
+  "arms": [
+    "B0",
+    "B1",
+    "B2",
+    "D1",
+    "D2F",
+    "D2R",
+    "D3F",
+    "D3R",
+    "D4F",
+    "D4R",
+    "D5",
+    "I-KernelF",
+    "I-KernelR",
+    "D-KernelF",
+    "D-KernelR",
+    "Matched-R"
+  ],
+  "matched": "Among live supported test games use frozen D4F candidate identities; uniform fixed-size subset of same cardinality as D4R uses (RNG 42 in stable ID order). Never use unknown/empty/stopped. After freeze, exact conditional expectation and two-sided randomization p around expectation. Also assess candidate identity on common-use subset.",
+  "inference": "Game paired bootstrap 10000 fixed seed 42, text-cluster sensitivity, two-sided exact McNemar for binary, unadjusted; contextual prediction error, gain/loss calibration, discrimination across/within target, zero/unknown, effective support, distances/errors. Offline outcomes or sparse replay never substituted for formal execution.",
+  "freezes": "Design and source feedback/independent manifest before applicable execution. Freeze all selector code, C feedback, encodings and formal configuration before any formal actor request. Freeze all per-game actions and matched mask after shared prefixes and before any formal suffix/other baseline. Outcomes never ingested into selector."
+}
