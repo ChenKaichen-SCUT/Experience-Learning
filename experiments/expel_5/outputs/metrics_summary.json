@@ -1,0 +1,191 @@
+{
+  "advance": false,
+  "arms": {
+    "A": {
+      "n": 48,
+      "rate": 0.625,
+      "wins": 30
+    },
+    "B": {
+      "n": 48,
+      "rate": 0.5833333333333334,
+      "wins": 28
+    },
+    "C": {
+      "n": 48,
+      "rate": 0.6041666666666666,
+      "wins": 29
+    }
+  },
+  "batch": "pilot",
+  "extraction_status": {
+    "partial": 20,
+    "uncertain": 25,
+    "whole": 3
+  },
+  "gate_threshold_each": 5,
+  "lengths": {
+    "delivered_steps": {
+      "max": 38,
+      "mean": 13.833333333333334,
+      "median": 10.5,
+      "min": 2
+    },
+    "delivered_tokens": {
+      "max": 1091,
+      "mean": 542.0208333333334,
+      "median": 429.0,
+      "min": 149
+    },
+    "full_tokens": {
+      "max": 1091,
+      "mean": 695.2083333333334,
+      "median": 691.0,
+      "min": 361
+    },
+    "source_steps": {
+      "max": 38,
+      "mean": 20.270833333333332,
+      "median": 15.0,
+      "min": 10
+    }
+  },
+  "n": 48,
+  "new_wins_beyond_all_previously_tested_histories": [],
+  "old_ceiling": {
+    "counts": {
+      "all_tested_histories_failed": 32,
+      "an_observed_history_won": 12,
+      "no_tested_history": 6,
+      "static_win": 78
+    },
+    "distinct_conditions": 629,
+    "observed_union": 90
+  },
+  "paired": {
+    "C-A": {
+      "binary": true,
+      "both_fail": 16,
+      "both_win": 27,
+      "difference_pp": -2.083333333333333,
+      "distinct_texts": 48,
+      "game95_pp": [
+        -10.416666666666668,
+        6.25
+      ],
+      "less_successful_games": 3,
+      "mcnemar_exact": 1.0,
+      "more_successful_games": 2,
+      "n": 48,
+      "net": -1,
+      "visible_cluster95_pp": [
+        -10.416666666666668,
+        6.25
+      ]
+    },
+    "C-B": {
+      "binary": true,
+      "both_fail": 19,
+      "both_win": 28,
+      "difference_pp": 2.083333333333333,
+      "distinct_texts": 48,
+      "game95_pp": [
+        0.0,
+        6.25
+      ],
+      "less_successful_games": 0,
+      "mcnemar_exact": 1.0,
+      "more_successful_games": 1,
+      "n": 48,
+      "net": 1,
+      "visible_cluster95_pp": [
+        0.0,
+        6.25
+      ]
+    }
+  },
+  "patterns": {
+    "000": [
+      "N003",
+      "N004",
+      "N020",
+      "N021",
+      "N031",
+      "N040",
+      "N045",
+      "N063",
+      "N071",
+      "N072",
+      "N077",
+      "N095",
+      "N106",
+      "N110",
+      "N112",
+      "N114"
+    ],
+    "001": [],
+    "010": [],
+    "011": [
+      "N013",
+      "N060"
+    ],
+    "100": [
+      "N039",
+      "N082",
+      "N103"
+    ],
+    "101": [
+      "N092"
+    ],
+    "110": [],
+    "111": [
+      "N010",
+      "N012",
+      "N016",
+      "N018",
+      "N035",
+      "N037",
+      "N038",
+      "N043",
+      "N058",
+      "N061",
+      "N062",
+      "N065",
+      "N066",
+      "N068",
+      "N080",
+      "N091",
+      "N093",
+      "N094",
+      "N098",
+      "N099",
+      "N101",
+      "N102",
+      "N108",
+      "N111",
+      "N120",
+      "N121"
+    ]
+  },
+  "relevance": {
+    "changed_fourth_dispatch": 1,
+    "changed_fourth_replies": 9,
+    "full_contains_exact_proposal": 6,
+    "partial": 20,
+    "proposed": 48,
+    "span_contains_exact_proposal": 4
+  },
+  "source_frequency": {
+    "B01-r3": 8,
+    "B02-r1": 1,
+    "B04-r1": 3,
+    "B06-r2": 4,
+    "B13-r1": 11,
+    "B22-r1": 3,
+    "B22-r2": 4,
+    "B27-r2": 13,
+    "B28-r3": 1
+  },
+  "strict_partial": 20,
+  "unchanged_bytes": 28
+}

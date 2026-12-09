@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+## ExpeL-5 · 当前决策所需的局部经验
+
+固定同一历史来源和第三步状态，在 48 个诊断游戏上，静态对照、完整历史、局部历史分别成功 30、28、29 题。20 题收到严格子片段，28 题的示例与完整历史逐字相同。局部方法只恢复了 1 题静态对照原本能完成的游戏，没有解出任何两种对照均失败的游戏。未达到相对两组均净增 5 胜的推进门槛，保留的 63 题未启动。[研究报告](experiments/expel_5/outputs/EXPEL_5_REPORT.md) · [真实缺陷调查](experiments/expel_5/outputs/EXPEL_5_FAILURE_INVESTIGATION.md) · [逐题结果](experiments/expel_5/outputs/task_comparison.csv) · [代码与复现](experiments/expel_5/README.md)
+
 ## ExpeL-4 · 第三步的动态经验选择
 
 在 221 次同状态真实干预中，引入历史示例使 13 题转胜、22 题转败。在另外 128 个独立游戏上，动态可拒绝策略与仅用 P1 及原静态示例都为 78 胜，完整 ExpeL-P1 为 69 胜。加入前三步观察后，强制策略在 24 题更换了历史，只有 1 题转胜、1 题转败。动态拒绝比固定同使用率随机名单多 5 胜，相对全部同规模随机名单的期望多 1.57 胜，条件双侧 p = 0.451。尚未证明动态策略能稳定选对经验或提高相对静态对照的成功率。[研究报告](experiments/expel_4/outputs/EXPEL_4_REPORT.md) · [真实缺陷调查](experiments/expel_4/outputs/EXPEL_4_FAILURE_INVESTIGATION.md) · [逐题比较](experiments/expel_4/outputs/task_comparison.csv) · [代码与复现](experiments/expel_4/README.md)

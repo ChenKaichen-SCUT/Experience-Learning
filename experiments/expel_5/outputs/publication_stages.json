@@ -1,0 +1,31 @@
+[
+  {
+    "commit": "94bfed0b29831f987a1afcd5b0c1d9615b0bd4ee",
+    "files": [
+      "experiments/expel_5/PROTOCOL.zh.md",
+      "experiments/expel_5/design.json",
+      "experiments/expel_5/common5.py",
+      "experiments/expel_5/prepare_pilot.py",
+      "experiments/expel_5/extract_local_experience.py",
+      "experiments/expel_5/extractor_prompt.txt",
+      "experiments/expel_5/evaluate_local.py",
+      "experiments/expel_5/sequence5.py",
+      "experiments/expel_5/resolved_config.yaml",
+      "experiments/expel_5/outputs/design_freeze.json",
+      "experiments/expel_5/outputs/pilot_manifest.json",
+      "experiments/expel_5/outputs/extraction_requests.jsonl"
+    ],
+    "stage": "pilot_design_and_inputs"
+  },
+  {
+    "commit": "8e3c4d0dc8d2c65c08ded098b12affbe6b971409",
+    "files": [
+      "experiments/expel_5/outputs/extraction_freeze.json",
+      "experiments/expel_5/outputs/extraction_results.jsonl",
+      "experiments/expel_5/outputs/local_experiences.jsonl",
+      "experiments/expel_5/outputs/execution_plan.json",
+      "experiments/expel_5/outputs/model_runtime.json"
+    ],
+    "stage": "pilot_excerpts_before_continuations"
+  }
+]

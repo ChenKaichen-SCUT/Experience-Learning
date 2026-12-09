@@ -1,0 +1,18 @@
+{
+  "commit": "eaacfd9ffe8e28b7da378dcdd5e7a7e9b6dec238",
+  "full_stats": true,
+  "log": [
+    "Verified 90 source trajectories, 20 learning calls, 134 held-out games, 536 official outcomes and 10351 actor requests.",
+    "Verified P1: 20 new learning calls, 2 isolated learning probes, 908 new primary episodes, 17136 primary actor responses, 16 separate filtered episodes.",
+    "Verified 262 target identities, 205 original history targets, 2334 logical position cells, 2099 distinct actor episodes, 37319 actor HTTP requests and 657 distinct blind requests.",
+    "Verified isolated prediction replay for 204 scenarios and 188 distinct input packets.",
+    "Verified 262 games, 1604 distinct historical interventions, 12576 policy-game rows, 192 sampling configurations and all cost/efficiency tables. New environment attempts: 0.",
+    "Recomputed all paired game and visible-text bootstrap intervals.",
+    "Complete evidence census 1604",
+    "Completed five local/global/kernel policies, fixed positions and all frozen validation splits.",
+    "Analyzed independent games 128 D4R wins 78",
+    "Verified full HTTP chains, real prefix receipts and outcomes for 221 learning branches (2477 requests) and 629 independent conditions. Reconstructed 25 isolated prediction packets, matched refusal mask and 2048 paired game-policy rows.",
+    "Recomputed all paired game and visible-text bootstrap intervals."
+  ],
+  "prior_release_sha256": "eab186a7d10f1a00c3c9674a0fe30d8c859238bcd32fcac35cc290a148c6d2ba"
+}

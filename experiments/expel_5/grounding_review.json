@@ -1,0 +1,90 @@
+{
+  "scope": "Post-outcome single-reviewer descriptive audit of all 20 strict spans. Codes assess whether the historical actions, objects and outcomes claimed in the model selection_reason are demonstrated inside its chosen range. Not a semantic relevance gold standard, blinded assessment, training label or quality filter. No reassignment of spans.",
+  "categories": {
+    "supported": "The principal claimed historical process is present with matching objects and observations.",
+    "partial": "A substantive part is present but a claimed operation, object or necessary beginning is missing or different.",
+    "unsupported": "The range does not show the claimed distinctive process; generic orientation alone does not demonstrate it."
+  },
+  "pilot": {
+    "N080": {
+      "assessment": "supported",
+      "note": "两次获取 CD、搬运到书桌的操作和对应回执均在范围内。"
+    },
+    "N062": {
+      "assessment": "unsupported",
+      "note": "片段只有查看、检查物品栏、前往水槽。没有从冰箱取锅或清洗锅。"
+    },
+    "N038": {
+      "assessment": "partial",
+      "note": "到达边桌时看见 CD，但模型所说的拿取和搬运发生在选段以外。"
+    },
+    "N093": {
+      "assessment": "supported",
+      "note": "片段包含在台面找到、取走、清洗杯子的过程。源环境在清洗后记为成功。"
+    },
+    "N121": {
+      "assessment": "unsupported",
+      "note": "前三步没有取得遥控器或将其放在脚凳。第三步只到达浴盆。"
+    },
+    "N037": {
+      "assessment": "partial",
+      "note": "片段确有检查土豆，后续实际被取走和清洗的是杯子。"
+    },
+    "N099": {
+      "assessment": "supported",
+      "note": "台面取杯、到水槽和清洗杯子的动作及对应观察均可追溯。"
+    },
+    "N058": {
+      "assessment": "unsupported",
+      "note": "选段到达台面时看到蜡烛，没有在冰箱中找到、取出番茄。"
+    },
+    "N094": {
+      "assessment": "partial",
+      "note": "存在冷却并放置物品的过程，但实际操作的对象是锅，终点为餐桌。"
+    },
+    "N061": {
+      "assessment": "partial",
+      "note": "选段取到第一张 CD 并到达书桌，尚未把它放下。"
+    },
+    "N060": {
+      "assessment": "supported",
+      "note": "选段记录了两张 CD 分别被取得和移到书桌。"
+    },
+    "N120": {
+      "assessment": "supported",
+      "note": "打开柜子、取出卫生纸、到达台面并放置的过程完整出现。"
+    },
+    "N098": {
+      "assessment": "unsupported",
+      "note": "选段只检查物品栏并走到水槽，没有解释中所指的前往、打开冰箱。"
+    },
+    "N068": {
+      "assessment": "unsupported",
+      "note": "查看、检查物品栏和前往台面三步没有演示找到、取得和放置卫生纸。"
+    },
+    "N040": {
+      "assessment": "partial",
+      "note": "两次放置与第二次取 CD 在范围内，第一次取物在选段开始之前。"
+    },
+    "N035": {
+      "assessment": "unsupported",
+      "note": "片段没有找到或取走鸡蛋，也没有用冰箱冷却。"
+    },
+    "N108": {
+      "assessment": "partial",
+      "note": "冷却和搬回餐桌的过程在范围内，历史记录写的是 pot，解释称 pan。"
+    },
+    "N102": {
+      "assessment": "unsupported",
+      "note": "选段到达冰箱即结束，解释声称的从餐桌取锅、清洗、冷却和放置均没有出现。"
+    },
+    "N010": {
+      "assessment": "supported",
+      "note": "选段可查到在餐桌取锅、在冰箱冷却和最终在餐桌放下。"
+    },
+    "N092": {
+      "assessment": "unsupported",
+      "note": "前三步为查看、检查物品栏和前往台面，末步看到蜡烛，没有找到或拿起手巾。"
+    }
+  }
+}

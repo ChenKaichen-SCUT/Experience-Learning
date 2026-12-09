@@ -1,0 +1,75 @@
+{
+  "archived_proposal_equivalent": {
+    "input_tokens": 204075,
+    "output_tokens": 1335,
+    "refused_input_tokens": 0,
+    "requests": 79,
+    "responses": 79
+  },
+  "archived_proposal_response_seconds": 74.2456608999637,
+  "batch": "pilot",
+  "deployment_A": {
+    "input_tokens": 2307517,
+    "output_tokens": 18034,
+    "refused_input_tokens": 0,
+    "requests": 872,
+    "responses": 872
+  },
+  "deployment_B": {
+    "input_tokens": 2301039,
+    "output_tokens": 17501,
+    "refused_input_tokens": 0,
+    "requests": 868,
+    "responses": 868
+  },
+  "deployment_C_including_proposal_and_extract": {
+    "input_tokens": 2545696,
+    "output_tokens": 23902,
+    "refused_input_tokens": 0,
+    "requests": 998,
+    "responses": 998
+  },
+  "deployment_actor_path": {
+    "input_tokens": 2249128,
+    "output_tokens": 17639,
+    "refused_input_tokens": 0,
+    "requests": 871,
+    "responses": 871
+  },
+  "distinct_tokenizer_length_measurements": 25,
+  "extraction": {
+    "input_tokens": 92493,
+    "output_tokens": 4928,
+    "refused_input_tokens": 0,
+    "requests": 48,
+    "responses": 48
+  },
+  "extraction_response_seconds": 133.73390559997642,
+  "new_C_actor": {
+    "input_tokens": 467874,
+    "output_tokens": 3265,
+    "refused_input_tokens": 0,
+    "requests": 180,
+    "responses": 180
+  },
+  "new_C_actor_response_seconds": 89.86037169990595,
+  "new_C_branch_seconds_including_reset_replay_and_actor": 117.89924920003978,
+  "new_C_continuations": 20,
+  "new_full_environment_attempts": 0,
+  "new_research_total": {
+    "input_tokens": 560367,
+    "output_tokens": 8193,
+    "refused_input_tokens": 0,
+    "requests": 228,
+    "responses": 228
+  },
+  "new_suffix_actions": 112,
+  "prefix_replay_actions": 60,
+  "proposal_new_research_calls": 0,
+  "real_resets": 20,
+  "reused_A": 48,
+  "reused_B": 48,
+  "reused_B_for_C": 28,
+  "token_accounting": "Tokenizer length probes are separate from generation. Reused A/B and proposed decisions make no new inference in the study. Single-path deployment includes the full C actor path plus the static proposal and extraction.",
+  "unreceipted_extraction_attempts": 0
+}
