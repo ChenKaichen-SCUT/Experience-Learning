@@ -1,6 +1,7 @@
 """Verify the actual published Git objects in a new checkout without local game/model dependencies."""
 import argparse
 from datetime import datetime,timezone
+from pathlib import Path
 import os
 import re
 import subprocess
