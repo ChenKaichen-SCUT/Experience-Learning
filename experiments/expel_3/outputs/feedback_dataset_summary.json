@@ -1,0 +1,106 @@
+{
+  "baseline": "694a715b55066e20961d3ec5fe9dc211f9b75211",
+  "cohorts": {
+    "U": 134,
+    "V": 128
+  },
+  "content_aliases": {
+    "B01-r3": [
+      "B01-r3"
+    ],
+    "B02-r1": [
+      "B02-r1",
+      "B02-r2",
+      "B02-r3"
+    ],
+    "B03-r3": [
+      "B03-r3"
+    ],
+    "B04-r1": [
+      "B04-r1",
+      "B04-r2"
+    ],
+    "B05-r2": [
+      "B05-r2"
+    ],
+    "B06-r2": [
+      "B06-r2"
+    ],
+    "B07-r1": [
+      "B07-r1"
+    ],
+    "B07-r2": [
+      "B07-r2"
+    ],
+    "B07-r3": [
+      "B07-r3"
+    ],
+    "B08-r1": [
+      "B08-r1"
+    ],
+    "B13-r1": [
+      "B13-r1"
+    ],
+    "B22-r1": [
+      "B22-r1"
+    ],
+    "B22-r2": [
+      "B22-r2"
+    ],
+    "B26-r1": [
+      "B26-r1",
+      "B26-r2",
+      "B26-r3"
+    ],
+    "B27-r2": [
+      "B27-r2",
+      "B27-r3"
+    ],
+    "B28-r1": [
+      "B28-r1"
+    ],
+    "B28-r2": [
+      "B28-r2"
+    ],
+    "B28-r3": [
+      "B28-r3"
+    ],
+    "B29-r1": [
+      "B29-r1",
+      "B29-r2",
+      "B29-r3"
+    ]
+  },
+  "distinct_controls_all_games": 262,
+  "distinct_e2_executions_including_other_conditions": 2099,
+  "distinct_intervention_executions": 1604,
+  "distinct_matrix_and_all_controls": 1866,
+  "eligible_by_cohort": {
+    "U": 111,
+    "V": 113
+  },
+  "input_sha256": {
+    "experiments/expel_0/outputs/experience_pool.jsonl": "f4c83ff5a20d7d5368d160efa08b9522777f8658dd942e4b78330f9a108e62f8",
+    "experiments/expel_0/outputs/retrieval_catalog.json": "d35e1aa1de52ec4c72cd877704a1f038e5e3072dc110b1f1d293e2e17c2c39d1",
+    "experiments/expel_1/outputs/final_rules_p1.json": "8833fee6c844286509c254a016e32bc6ccd8ec341bc732bfc205526aa92678b3",
+    "experiments/expel_2/outputs/EXPEL_2_REPORT.md": "441f6ca4d8484808bcc6e1ef5ab17b511fb035438b18f3533e51958f565cb0fe",
+    "experiments/expel_2/outputs/experience_target_catalog.jsonl": "154bd55c536223a3a9fd353bff0c160217516e178fcc7f9290838f08b48ee3a4",
+    "experiments/expel_2/outputs/intervention_episodes.jsonl": "517878f4ebcdb9937e4f731350c41ffa80e06406c85fe25d63668404e8f6a774",
+    "experiments/expel_2/outputs/intervention_manifest.json": "888ff49276b858bbde5f67adee67283f795cbb1a67eda6bd25a596af285da0a5",
+    "experiments/expel_2/outputs/predictive_signal_analysis.json": "cd8eec649840c178014e0e366b43bc3acceb1beac967a360358e853d2037eb6e",
+    "experiments/expel_2/outputs/transfer_matrix.csv": "1ceb2764d6d95f32e7797153476a4cbf8a4ea7b19426d4d33820c1e44d63455b"
+  },
+  "logical_position_rows": 2334,
+  "logical_source_target_pairs": 1167,
+  "normalized_feedback": 1604,
+  "original_sources": 27,
+  "outcome_pairs": {
+    "both_fail": 541,
+    "both_win": 577,
+    "gain": 203,
+    "loss": 283
+  },
+  "predictor_inputs_exclude_original_arms_and_blind_annotations": true,
+  "rendered_history_contents": 19,
+  "total_games": 262
+}
