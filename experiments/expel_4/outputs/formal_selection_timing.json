@@ -1,0 +1,5 @@
+{
+  "isolated_policy_seconds": 0.326740599994082,
+  "scope": "Isolated scoring includes packet transport and process startup; total also includes sealed cohort randomization and full request/alias construction.",
+  "seconds": 0.770980100001907
+}
