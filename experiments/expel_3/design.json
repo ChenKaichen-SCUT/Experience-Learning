@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "baseline": "694a715b55066e20961d3ec5fe9dc211f9b75211",
+  "stage": "Before reading ExpeL-3 policy outcomes; both previously diagnosed cohorts",
+  "phase_a": "Paired actual outcomes; retain both_fail and both_win. Exact rendered example bytes, slot and companion content. One observation per game and distinct execution pair. Retain all aliases.",
+  "splits": "A=U to V, B=V to U. Exclude learning games matching test game identity or complete initial visible task text. Five folds separately inside U and V. Allocate intact visible-text groups in descending size, tie SHA256([42,text_hash]), to smallest fold, tie lower index. No outcome stratification.",
+  "features": "Frozen ExpeL candidate support. Encode the original visible goal and initial observation once via official_task with newlines replaced by spaces (the common welcome banner was removed in native retrieval). Frozen all-mpnet-base-v2 CPU, normalized vectors, squared Euclidean in binary64 rounded to 12 decimals. No test-set fitting.",
+  "candidates": "All eligible ExpeL-2 historical attempts, collapse identical rendered contents; canonical alias=smallest original trajectory ID. Other static slot always unchanged. Full ExpeL separately uses its native two examples.",
+  "strategies": {
+    "G0": "Both original static examples + 17 unmodified P1 rules.",
+    "G1": "Nearest original historical document by published squared distance then native document rank; use that document's native shortest attempt. Canonical ID breaks any remaining tie.",
+    "G2": "Equiprobable distinct rendered history. Seed 42 derived from full visible text hash; same draw across positions. Also exact uniform policy expectation.",
+    "G3": "Mean paired historical delta per canonical content, slot and companion.",
+    "G4": "Same rows, exp(-squared_distance / bandwidth) weighted mean. Bandwidth = median positive pairwise squared distance among unique sampled learning contexts; no nonzero distance => equal weights."
+  },
+  "decision": "Supported candidates only; ties in rounded (12 decimals) predicted delta by ascending canonical ID then position. If all unknown, forced policy uses G1 with explicitly unknown utility, optional policy keeps static. Refuse when best predicted utility <=0. No-candidate static fallback is not refusal. No learning from own test set.",
+  "primary": "G4 with abstention at prespecified slot 1. Also evaluate all fixed strategies at slot 2, never choose the better test slot for the primary claim. Secondary identity+slot G3/G4 forced and abstaining.",
+  "inference": "All and eligible-only, cross A/B, per-cohort grouped OOF, plus pooled descriptive. Positive and negative transfer vs G0. Game-paired percentile bootstrap 10000 draws seed 42, with visible-text cluster sensitivity. Two-sided exact McNemar on binary paired policies only. Unadjusted diagnostic comparisons. Exact random expectation gets paired CI but no McNemar. Ranking uses macro within-game tie-aware Spearman where defined and pair concordance for distinct outcomes (predictive ties=0.5). Report coverage and calibration, support and same-visible-context disagreements.",
+  "efficiency": {
+    "fractions": [
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "depths": [
+      "one",
+      "two",
+      "all"
+    ],
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71,
+      89,
+      107,
+      131
+    ],
+    "scope": "Both cross-cohort directions. Full factorial. Seeded nested sample of learning games (nearest integer half up, at least one). For each sampled game include static even without candidates. Random order of distinct canonical contents and one random slot per content for one/two. Complete arm includes all real slots. One and two are nested. Never charge repeated aliases. Actual distinct controls/interventions and real actor resource counts separately.",
+    "summary": "Per seed, direction, fixed slot, G3/G4 forced and abstaining. Means, sample SD, ranges. Means are not confidence intervals. Curves for learning coverage and distinct paid attempts. Do not select an optimal setting from these tests."
+  },
+  "zero_new_actor_or_analyst_calls": true
+}

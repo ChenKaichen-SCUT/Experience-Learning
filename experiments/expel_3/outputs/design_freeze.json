@@ -1,0 +1,21 @@
+{
+  "code": {
+    "PROTOCOL.zh.md": "4c5011ffa6e9dd63eefd1918fd5358ac89728e9d4d99b8c34fa7c51e275461d1",
+    "design.json": "ef183c460f4627d402659a7297e16d861f406fe75c778c149150534bb540f1ba",
+    "embeddings.py": "83a29a4547d54148857844f3ad78f66234810af80f975d7bee6109c9ee19ec7b",
+    "feedback_efficiency.py": "e1d202b06b7375a3d56fa64563f378aeca9ec4809667d57be76e5d41b9e4e843",
+    "io3.py": "f0d4bcede13ac145aba1136236298e3b485b4e989f145714d4209db24b8a5a36",
+    "policy3.py": "1f1b60c7ef1900f193e9365db4e3250b058eba5e81fd16594ec6e621de278fa5",
+    "predict.py": "42bcc67913263b49d90616945fac9813cbf921de77d67d69c6e28c1535f56e04",
+    "prepare_feedback.py": "fb2b602a8965973d816cedd849fd03f335dee702155079a3472e5a3e2987e280",
+    "split_feedback.py": "59ddf14a7fb86573ad64a4ee1a3d5ef47cfe2ee433c3c0bad22c044efbe1c643"
+  },
+  "data": {
+    "context_distances.json.gz": "d7994bc37774525fafe3fdb8d7b00caa5d74d90d3ed3eefc63ec7be884a8ab22",
+    "context_vectors.f32.gz": "72b5e2c28c7f82a9f14e0be2361f3bf1da44b70e053ad8047c0f5613e7861654",
+    "embedding_manifest.json": "980347d26c9d936f3f4bb8126fc6fa0bebd62988e49a684cd21c42ac0e64d653",
+    "feedback_dataset_summary.json": "975d6f10bcadf569107d0355e22f2670d1bc65892a6ea3c132545820e7bc299e",
+    "split_manifest.json": "fbd41c51f42b1fb09e1d3e2f6720349296f4a78eec2eafc92012d5ba3e59a0b4",
+    "visible_tasks.json": "ccdd538622540926a39d8308af482142e5a4aef76059cd01b31120888ac61784"
+  }
+}
