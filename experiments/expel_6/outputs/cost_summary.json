@@ -1,0 +1,118 @@
+{
+  "archived_A_paths": 32,
+  "arms": {
+    "B": {
+      "actor": {
+        "input_tokens": 1398188,
+        "output_tokens": 12434,
+        "refused_input_tokens": 0,
+        "requests": 528,
+        "responses": 528
+      },
+      "as_sec": 591.1727143999306,
+      "cache_hits": 0,
+      "chunked_queries": 0,
+      "environment_seconds": 13.433468100323807,
+      "native_fallbacks": 3,
+      "new_paths": 32,
+      "physical_events": {
+        "actual_action": 290,
+        "reset": 32
+      },
+      "query_encoding": 0,
+      "rank_sec": 0,
+      "retrieve_sec": 0,
+      "review": {
+        "input_tokens": 881328,
+        "output_tokens": 29363,
+        "refused_input_tokens": 0,
+        "requests": 290,
+        "responses": 290
+      },
+      "review_decisions": {
+        "keep": 211,
+        "replace": 31,
+        "same_command": 28,
+        "unprovided_reference": 20
+      },
+      "rs_sec": 1000.4574663999956,
+      "steps": 290,
+      "total": {
+        "input_tokens": 2279516,
+        "output_tokens": 41797,
+        "refused_input_tokens": 0,
+        "requests": 818,
+        "responses": 818
+      },
+      "unreceipted": 0,
+      "wall": 1641.978832600027
+    },
+    "C": {
+      "actor": {
+        "input_tokens": 1346031,
+        "output_tokens": 11076,
+        "refused_input_tokens": 0,
+        "requests": 508,
+        "responses": 508
+      },
+      "as_sec": 549.1189116003516,
+      "cache_hits": 3,
+      "chunked_queries": 1,
+      "environment_seconds": 12.991356599988649,
+      "native_fallbacks": 2,
+      "new_paths": 32,
+      "physical_events": {
+        "actual_action": 276,
+        "reset": 32
+      },
+      "query_encoding": 16.234923999931198,
+      "rank_sec": 1.4457226002996322,
+      "retrieve_sec": 18.05006160013727,
+      "review": {
+        "input_tokens": 1515421,
+        "output_tokens": 30343,
+        "refused_input_tokens": 0,
+        "requests": 276,
+        "responses": 276
+      },
+      "review_decisions": {
+        "keep": 196,
+        "replace": 39,
+        "same_command": 41
+      },
+      "rs_sec": 1358.0352159998438,
+      "steps": 276,
+      "total": {
+        "input_tokens": 2861452,
+        "output_tokens": 41419,
+        "refused_input_tokens": 0,
+        "requests": 784,
+        "responses": 784
+      },
+      "unreceipted": 0,
+      "wall": 1973.905733899941
+    }
+  },
+  "index_encoding_seconds": 16.474093099997845,
+  "index_segmented": 2,
+  "index_unique_texts": 83,
+  "learning": {
+    "input_tokens": 181389,
+    "output_tokens": 35083,
+    "refused_input_tokens": 0,
+    "requests": 83,
+    "responses": 83
+  },
+  "learning_environment_attempts": 0,
+  "learning_response_seconds": 813.4415202000528,
+  "learning_unreceipted": 0,
+  "new_A_calls": 0,
+  "new_complete_paths": 64,
+  "new_research_total": {
+    "input_tokens": 5322357,
+    "output_tokens": 118299,
+    "refused_input_tokens": 0,
+    "requests": 1685,
+    "responses": 1685
+  }
+}

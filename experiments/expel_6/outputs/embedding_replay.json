@@ -1,0 +1,10 @@
+{
+  "bank_index_sha256": "bbd0871ffefe798bd336a040c792df3f71b611dfc321b23de2959c114b806067",
+  "bank_texts": 83,
+  "comparison": "exact token metadata and float32 bytes",
+  "encoder_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "extra_Qwen_calls": 0,
+  "extra_environment_steps": 0,
+  "query_vectors_sha256": "faf8a6a4c706ce24c78049893e67a60e8f0ed43a225a3bb47856bb0726c39371",
+  "unique_queries": 273
+}

@@ -1,0 +1,371 @@
+{
+  "distinct_experiences_with_explicit_phrases": 5,
+  "explicit_branch_phrase_pattern": "\\b(?:success(?:ful)?|fail(?:ed|ure)|winning|losing)\\s+(?:branch|path|trajectory|outcome)\\b",
+  "fields_with_explicit_branch_phrases": [
+    {
+      "experience_id": "DE-4b1681355d0e18fd79d67c9d",
+      "field": "observable_conditions",
+      "index": 3,
+      "text": "The first different action in the success branch is going to countertop 1, where the soapbar is visible."
+    },
+    {
+      "experience_id": "DE-4b1681355d0e18fd79d67c9d",
+      "field": "observable_conditions",
+      "index": 4,
+      "text": "The first different action in the failure branch is going to cabinet 1, which is closed."
+    },
+    {
+      "experience_id": "DE-61f2429c515d802c22a3c0bc",
+      "field": "observable_conditions",
+      "index": 5,
+      "text": "The soapbottle 1 is on countertop 1 in the successful branch."
+    },
+    {
+      "experience_id": "DE-111245093fdeaa533cae8c4c",
+      "field": "observable_conditions",
+      "index": 0,
+      "text": "A spraybottle is visible on countertop 1 in the success branch."
+    },
+    {
+      "experience_id": "DE-111245093fdeaa533cae8c4c",
+      "field": "observable_conditions",
+      "index": 1,
+      "text": "A spraybottle is not visible on drawer 1, 2, 3, or 4 in the failure branch."
+    },
+    {
+      "experience_id": "DE-eb25e01d0c662c31dde40b2e",
+      "field": "observable_conditions",
+      "index": 0,
+      "text": "A pan is on stoveburner 4 in the success branch"
+    },
+    {
+      "experience_id": "DE-eb25e01d0c662c31dde40b2e",
+      "field": "observable_conditions",
+      "index": 1,
+      "text": "A pan is not directly visible on any surface in the failure branch"
+    },
+    {
+      "experience_id": "DE-eb25e01d0c662c31dde40b2e",
+      "field": "observable_conditions",
+      "index": 2,
+      "text": "The fridge is closed in the failure branch"
+    },
+    {
+      "experience_id": "DE-34158c0f1ecdc230949df468",
+      "field": "observable_conditions",
+      "index": 3,
+      "text": "You see a knife 1 on countertop 1 in the success branch."
+    },
+    {
+      "experience_id": "DE-34158c0f1ecdc230949df468",
+      "field": "observable_conditions",
+      "index": 4,
+      "text": "You see a closed cabinet 1 in the failure branch."
+    }
+  ],
+  "unprovided_reference_fallbacks": [
+    {
+      "ABC": "111",
+      "actual_wire": "go to stoveburner 2",
+      "arm": "B",
+      "different_spelling": false,
+      "first_BC_divergence": true,
+      "raw_action": "go to stoveburner 2",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 2,
+      "suggested_wire": "go to stoveburner 2",
+      "t": "N007"
+    },
+    {
+      "ABC": "111",
+      "actual_wire": "go to sinkbasin 1",
+      "arm": "B",
+      "different_spelling": true,
+      "first_BC_divergence": false,
+      "raw_action": "go to fridge 1",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 5,
+      "suggested_wire": "go to fridge 1",
+      "t": "N007"
+    },
+    {
+      "ABC": "000",
+      "actual_wire": "go to drawer 3",
+      "arm": "B",
+      "different_spelling": true,
+      "first_BC_divergence": true,
+      "raw_action": "go to cabinet 1",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1",
+        "demonstration_2"
+      ],
+      "step": 10,
+      "suggested_wire": "go to cabinet 1",
+      "t": "N011"
+    },
+    {
+      "ABC": "001",
+      "actual_wire": "go to cabinet 2",
+      "arm": "B",
+      "different_spelling": true,
+      "first_BC_divergence": true,
+      "raw_action": "take soapbottle 1 from cabinet 2",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 6,
+      "suggested_wire": "take soapbottle 1 from cabinet 2",
+      "t": "N014"
+    },
+    {
+      "ABC": "100",
+      "actual_wire": "go to diningtable 1",
+      "arm": "B",
+      "different_spelling": true,
+      "first_BC_divergence": false,
+      "raw_action": "go to fridge 1",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 3,
+      "suggested_wire": "go to fridge 1",
+      "t": "N015"
+    },
+    {
+      "ABC": "100",
+      "actual_wire": "go to countertop 1",
+      "arm": "B",
+      "different_spelling": true,
+      "first_BC_divergence": false,
+      "raw_action": "go to fridge 1",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 4,
+      "suggested_wire": "go to fridge 1",
+      "t": "N015"
+    },
+    {
+      "ABC": "100",
+      "actual_wire": "take pan 1 from countertop 2",
+      "arm": "B",
+      "different_spelling": false,
+      "first_BC_divergence": false,
+      "raw_action": "take pan 1 from countertop 2",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "original_P1_manual"
+      ],
+      "step": 8,
+      "suggested_wire": "take pan 1 from countertop 2",
+      "t": "N015"
+    },
+    {
+      "ABC": "100",
+      "actual_wire": "go to cabinet 2",
+      "arm": "B",
+      "different_spelling": false,
+      "first_BC_divergence": false,
+      "raw_action": "go to cabinet 2",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 10,
+      "suggested_wire": "go to cabinet 2",
+      "t": "N015"
+    },
+    {
+      "ABC": "100",
+      "actual_wire": "take statue 1 from drawer 4",
+      "arm": "B",
+      "different_spelling": false,
+      "first_BC_divergence": false,
+      "raw_action": "take statue 1 from drawer 4",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 10,
+      "suggested_wire": "take statue 1 from drawer 4",
+      "t": "N019"
+    },
+    {
+      "ABC": "000",
+      "actual_wire": "go to drawer 1",
+      "arm": "B",
+      "different_spelling": true,
+      "first_BC_divergence": true,
+      "raw_action": "look in drawer 1",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 4,
+      "suggested_wire": "look in drawer 1",
+      "t": "N044"
+    },
+    {
+      "ABC": "000",
+      "actual_wire": "go to drawer 2",
+      "arm": "B",
+      "different_spelling": false,
+      "first_BC_divergence": false,
+      "raw_action": "go to drawer 2",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 5,
+      "suggested_wire": "go to drawer 2",
+      "t": "N044"
+    },
+    {
+      "ABC": "000",
+      "actual_wire": "go to drawer 3",
+      "arm": "B",
+      "different_spelling": false,
+      "first_BC_divergence": false,
+      "raw_action": "go to drawer 3",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 7,
+      "suggested_wire": "go to drawer 3",
+      "t": "N044"
+    },
+    {
+      "ABC": "000",
+      "actual_wire": "go to cabinet 1",
+      "arm": "B",
+      "different_spelling": true,
+      "first_BC_divergence": false,
+      "raw_action": "take mug 1 from cabinet 1",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1",
+        "demonstration_2"
+      ],
+      "step": 8,
+      "suggested_wire": "take mug 1 from cabinet 1",
+      "t": "N046"
+    },
+    {
+      "ABC": "111",
+      "actual_wire": "move potato 1 to microwave 1",
+      "arm": "B",
+      "different_spelling": false,
+      "first_BC_divergence": false,
+      "raw_action": "put potato 1 in microwave 1",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "original_P1_manual"
+      ],
+      "step": 9,
+      "suggested_wire": "move potato 1 to microwave 1",
+      "t": "N049"
+    },
+    {
+      "ABC": "000",
+      "actual_wire": "take spraybottle 1 from cabinet 2",
+      "arm": "B",
+      "different_spelling": false,
+      "first_BC_divergence": false,
+      "raw_action": "take spraybottle 1 from cabinet 2",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 6,
+      "suggested_wire": "take spraybottle 1 from cabinet 2",
+      "t": "N070"
+    },
+    {
+      "ABC": "010",
+      "actual_wire": "go to drawer 2",
+      "arm": "B",
+      "different_spelling": true,
+      "first_BC_divergence": true,
+      "raw_action": "look around",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1",
+        "demonstration_2"
+      ],
+      "step": 3,
+      "suggested_wire": "look around",
+      "t": "N083"
+    },
+    {
+      "ABC": "010",
+      "actual_wire": "use desklamp 1",
+      "arm": "B",
+      "different_spelling": true,
+      "first_BC_divergence": false,
+      "raw_action": "look at tissuebox 1 with desklamp 1",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 7,
+      "suggested_wire": "look at tissuebox 1 with desklamp 1",
+      "t": "N083"
+    },
+    {
+      "ABC": "110",
+      "actual_wire": "heat tomato 1 with microwave 1",
+      "arm": "B",
+      "different_spelling": false,
+      "first_BC_divergence": false,
+      "raw_action": "heat tomato 1 with microwave 1",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 8,
+      "suggested_wire": "heat tomato 1 with microwave 1",
+      "t": "N088"
+    },
+    {
+      "ABC": "110",
+      "actual_wire": "go to garbagecan 1",
+      "arm": "B",
+      "different_spelling": true,
+      "first_BC_divergence": true,
+      "raw_action": "put tomato 1 in garbagecan 1",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 9,
+      "suggested_wire": "move tomato 1 to garbagecan 1",
+      "t": "N088"
+    },
+    {
+      "ABC": "001",
+      "actual_wire": "go to drawer 3",
+      "arm": "B",
+      "different_spelling": false,
+      "first_BC_divergence": true,
+      "raw_action": "go to drawer 3",
+      "raw_decision": "replace",
+      "raw_ids": [
+        "demonstration_1"
+      ],
+      "step": 7,
+      "suggested_wire": "go to drawer 3",
+      "t": "N107"
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+## ExpeL-6 · 从真实成败分叉学习决策经验
+
+从旧开发游戏的 424 个不同决策对照中，按事前规则选取 83 个，由冻结模型各学习一次。在 32 题配对诊断中，原静态 P1、每步仅加分析、分析时加入经验分别成功 18、17、15 题。经验组解出了两道前两组均失败的题，但相对仅加分析有 2 题转胜、4 题转败，未达到推进门槛。全部 64 条新路径已留存，未扩大实验。[研究报告](experiments/expel_6/outputs/EXPEL_6_REPORT.md) · [六道胜负变化的原因调查](experiments/expel_6/outputs/EXPEL_6_FAILURE_INVESTIGATION.md) · [逐题胜负](experiments/expel_6/outputs/task_comparison.csv) · [代码与核验](experiments/expel_6/README.md)
+
 ## ExpeL-5 · 当前决策所需的局部经验
 
 固定同一历史来源和第三步状态，在 48 个诊断游戏上，静态对照、完整历史、局部历史分别成功 30、28、29 题。20 题收到严格子片段，28 题的示例与完整历史逐字相同。局部方法只恢复了 1 题静态对照原本能完成的游戏，没有解出任何两种对照均失败的游戏。未达到相对两组均净增 5 胜的推进门槛，保留的 63 题未启动。[研究报告](experiments/expel_5/outputs/EXPEL_5_REPORT.md) · [真实缺陷调查](experiments/expel_5/outputs/EXPEL_5_FAILURE_INVESTIGATION.md) · [逐题结果](experiments/expel_5/outputs/task_comparison.csv) · [代码与复现](experiments/expel_5/README.md)

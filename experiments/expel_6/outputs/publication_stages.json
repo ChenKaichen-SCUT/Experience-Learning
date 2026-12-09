@@ -1,0 +1,53 @@
+[
+  {
+    "commit": "3b1fdf6105933a4b8c36b196e9caa3268672eb27",
+    "files": [
+      "experiments/expel_6/PROTOCOL.zh.md",
+      "experiments/expel_6/common6.py",
+      "experiments/expel_6/design.json",
+      "experiments/expel_6/learn_decision_experiences.py",
+      "experiments/expel_6/learn_prompt.txt",
+      "experiments/expel_6/outputs/decision_contrast_catalog.jsonl",
+      "experiments/expel_6/outputs/learning_freeze.json",
+      "experiments/expel_6/outputs/learning_manifest.json",
+      "experiments/expel_6/outputs/pilot_manifest.json",
+      "experiments/expel_6/prepare_decision_contrasts.py",
+      "experiments/expel_6/prepare_pilot.py",
+      "experiments/expel_6/review_prompt.txt"
+    ],
+    "stage": "learning_design_and_diagnostic_identities"
+  },
+  {
+    "commit": "bfc7dc77b2e509cc239cdf050b7e3197fc3d47ed",
+    "files": [
+      "experiments/expel_6/PROTOCOL.zh.md",
+      "experiments/expel_6/access6.py",
+      "experiments/expel_6/common6.py",
+      "experiments/expel_6/decision_memory.py",
+      "experiments/expel_6/design.json",
+      "experiments/expel_6/evaluate_decisions.py",
+      "experiments/expel_6/freeze6.py",
+      "experiments/expel_6/learn_decision_experiences.py",
+      "experiments/expel_6/learn_prompt.txt",
+      "experiments/expel_6/native_adapter.py",
+      "experiments/expel_6/outputs/bank_freeze.json",
+      "experiments/expel_6/outputs/decision_contrast_catalog.jsonl",
+      "experiments/expel_6/outputs/decision_experience_bank.jsonl",
+      "experiments/expel_6/outputs/decision_index.json.gz",
+      "experiments/expel_6/outputs/decision_learning_trace.jsonl",
+      "experiments/expel_6/outputs/formal_freeze.json",
+      "experiments/expel_6/outputs/learning_freeze.json",
+      "experiments/expel_6/outputs/learning_manifest.json",
+      "experiments/expel_6/outputs/model_runtime.json",
+      "experiments/expel_6/outputs/native_adapter_witness.json",
+      "experiments/expel_6/outputs/pilot_manifest.json",
+      "experiments/expel_6/prepare_decision_contrasts.py",
+      "experiments/expel_6/prepare_pilot.py",
+      "experiments/expel_6/resolved_config.yaml",
+      "experiments/expel_6/review_action.py",
+      "experiments/expel_6/review_prompt.txt",
+      "experiments/expel_6/sequence6.py"
+    ],
+    "stage": "bank_index_and_policy_before_test_dispatch"
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "advance": false,
+  "arms": {
+    "A": {
+      "n": 32,
+      "rate": 0.5625,
+      "wins": 18
+    },
+    "B": {
+      "n": 32,
+      "rate": 0.53125,
+      "wins": 17
+    },
+    "C": {
+      "n": 32,
+      "rate": 0.46875,
+      "wins": 15
+    }
+  },
+  "cited_counts": {
+    "DE-10cd4027ec9b6dac84680e86": 7,
+    "DE-111245093fdeaa533cae8c4c": 2,
+    "DE-2047b7356c2d10b56c625ecd": 11,
+    "DE-223d5839a22e8e6cca656c25": 18,
+    "DE-239f4e2413c443c9068cedc3": 2,
+    "DE-2b76b88200f088cc784ba896": 3,
+    "DE-2fc8809e9f20d23808b4cf22": 8,
+    "DE-3ddc3d88831d40ae61a8e0f6": 1,
+    "DE-4b1681355d0e18fd79d67c9d": 2,
+    "DE-54e499fdf7e7791b7594ab3b": 6,
+    "DE-61f2429c515d802c22a3c0bc": 4,
+    "DE-64724eb2a80e72494955a1f0": 2,
+    "DE-7ef6e363f34451d607e2a18e": 4,
+    "DE-81f38e6ea75bd1fdb5249ccd": 1,
+    "DE-831b645b73cb434eabff63f0": 1,
+    "DE-85decdc5ab6c3fd6509aa2ba": 2,
+    "DE-a035c6de81d17fbfa65dd89a": 3,
+    "DE-a2e40ef6c016ab08b12ae3d9": 5,
+    "DE-a7f8f1d6f8957320552b07fb": 2,
+    "DE-a806f4a8967d92f83183bfec": 2,
+    "DE-afbe62555e416f9bcb53487a": 1,
+    "DE-b8a00cdc4d6435df3af74059": 2,
+    "DE-cc9383e1858b932f0a8696f7": 2,
+    "DE-d02ad92b560e3c478cd53658": 1,
+    "DE-e7ba73610adb7c6e8dec8b45": 1,
+    "DE-e7e284a341c6c9b383c1c33d": 1,
+    "DE-eb25e01d0c662c31dde40b2e": 15,
+    "DE-f01b9a89e8b645b9376c3635": 8,
+    "DE-fa559f1c0927b5f8963a8da2": 2
+  },
+  "distinct_cited": 29,
+  "distinct_retrieved": 57,
+  "first_divergences": {
+    "C_changed": 13,
+    "C_cited": 14,
+    "identical_non_evidence_inputs": 17,
+    "kinds": {
+      "different_dispatch": 17,
+      "same_dispatched_trajectory": 15
+    },
+    "same_proposed": 17
+  },
+  "games_with_C_changed": 18,
+  "games_with_C_changed_and_same_BC": 12,
+  "learning_status": {
+    "abstracted": 83
+  },
+  "n": 32,
+  "paired": {
+    "B-A": {
+      "binary": true,
+      "both_fail": 11,
+      "both_win": 14,
+      "difference_pp": -3.125,
+      "distinct_texts": 32,
+      "game95_pp": [
+        -18.75,
+        12.5
+      ],
+      "less_successful_games": 4,
+      "mcnemar_exact": 1.0,
+      "more_successful_games": 3,
+      "n": 32,
+      "net": -1,
+      "visible_cluster95_pp": [
+        -18.75,
+        12.5
+      ]
+    },
+    "C-A": {
+      "binary": true,
+      "both_fail": 10,
+      "both_win": 11,
+      "difference_pp": -9.375,
+      "distinct_texts": 32,
+      "game95_pp": [
+        -31.25,
+        9.375
+      ],
+      "less_successful_games": 7,
+      "mcnemar_exact": 0.548828125,
+      "more_successful_games": 4,
+      "n": 32,
+      "net": -3,
+      "visible_cluster95_pp": [
+        -31.25,
+        9.375
+      ]
+    },
+    "C-B": {
+      "binary": true,
+      "both_fail": 13,
+      "both_win": 13,
+      "difference_pp": -6.25,
+      "distinct_texts": 32,
+      "game95_pp": [
+        -21.875,
+        9.375
+      ],
+      "less_successful_games": 4,
+      "mcnemar_exact": 0.6875,
+      "more_successful_games": 2,
+      "n": 32,
+      "net": -2,
+      "visible_cluster95_pp": [
+        -21.875,
+        9.375
+      ]
+    }
+  },
+  "patterns": {
+    "000": [
+      "N011",
+      "N034",
+      "N044",
+      "N046",
+      "N064",
+      "N070",
+      "N116",
+      "N122",
+      "N123"
+    ],
+    "001": [
+      "N014",
+      "N107"
+    ],
+    "010": [
+      "N083"
+    ],
+    "011": [
+      "N002",
+      "N027"
+    ],
+    "100": [
+      "N015",
+      "N019",
+      "N023",
+      "N118"
+    ],
+    "101": [],
+    "110": [
+      "N048",
+      "N085",
+      "N088"
+    ],
+    "111": [
+      "N005",
+      "N007",
+      "N029",
+      "N036",
+      "N049",
+      "N067",
+      "N079",
+      "N084",
+      "N090",
+      "N124",
+      "N127"
+    ]
+  },
+  "retrieved_counts": {
+    "DE-06c433080bc0f7efaa04f2b2": 1,
+    "DE-10cd4027ec9b6dac84680e86": 31,
+    "DE-111245093fdeaa533cae8c4c": 15,
+    "DE-13b091c37392128e1933ad40": 2,
+    "DE-189d2f3f42264ccab21fa634": 16,
+    "DE-1dbc0a681127f73827246ccd": 1,
+    "DE-1e00f0dca4789fb297e71912": 1,
+    "DE-2047b7356c2d10b56c625ecd": 38,
+    "DE-223d5839a22e8e6cca656c25": 73,
+    "DE-239f4e2413c443c9068cedc3": 13,
+    "DE-26b59e3ae4ce49dbc06a59ed": 27,
+    "DE-2b76b88200f088cc784ba896": 26,
+    "DE-2b7d2bdbbb2d62dbc1ba162b": 2,
+    "DE-2fc8809e9f20d23808b4cf22": 35,
+    "DE-31a9bcbac63a4176282f92d4": 2,
+    "DE-39315e4fc9376cb87c7b170e": 1,
+    "DE-3ddc3d88831d40ae61a8e0f6": 9,
+    "DE-42f0f4de6c292a6fe3267379": 16,
+    "DE-4b1681355d0e18fd79d67c9d": 5,
+    "DE-54e499fdf7e7791b7594ab3b": 21,
+    "DE-5910fde1e93542c580cc3f60": 6,
+    "DE-61f2429c515d802c22a3c0bc": 22,
+    "DE-627583f94feca64dbe835478": 2,
+    "DE-64724eb2a80e72494955a1f0": 8,
+    "DE-6843b4590495de6cbdec1670": 5,
+    "DE-7a420b4680a0e28cf19cd97e": 3,
+    "DE-7ef6e363f34451d607e2a18e": 39,
+    "DE-81f38e6ea75bd1fdb5249ccd": 21,
+    "DE-831b645b73cb434eabff63f0": 5,
+    "DE-85decdc5ab6c3fd6509aa2ba": 5,
+    "DE-8846f2163d932b700417bcda": 11,
+    "DE-95941a22f185d4d3962a55c2": 4,
+    "DE-9808fb1705c31f76ffdf7728": 4,
+    "DE-9b4cf4cdbfe88a3c8799708d": 3,
+    "DE-a035c6de81d17fbfa65dd89a": 13,
+    "DE-a1ffac8434507bba64cf83fb": 1,
+    "DE-a2e40ef6c016ab08b12ae3d9": 39,
+    "DE-a7f8f1d6f8957320552b07fb": 18,
+    "DE-a806f4a8967d92f83183bfec": 3,
+    "DE-aa5eb39def9c882f4608f826": 34,
+    "DE-ad872688c3f6950e56072bd2": 2,
+    "DE-afbe62555e416f9bcb53487a": 4,
+    "DE-b36d779a934f08333a1b75e7": 4,
+    "DE-b8a00cdc4d6435df3af74059": 3,
+    "DE-baf04e9175e9fb707f6d5dfe": 13,
+    "DE-cc25f8978a0fee22660d3892": 1,
+    "DE-cc9383e1858b932f0a8696f7": 34,
+    "DE-cd581faaa39103cb91c00033": 14,
+    "DE-d02ad92b560e3c478cd53658": 5,
+    "DE-d1410389d8148217c349c163": 1,
+    "DE-d551a4a8c4f8083778717a8e": 8,
+    "DE-e7ba73610adb7c6e8dec8b45": 1,
+    "DE-e7e284a341c6c9b383c1c33d": 10,
+    "DE-e9af0ba36e85971ab52d1fc1": 1,
+    "DE-eb25e01d0c662c31dde40b2e": 26,
+    "DE-f01b9a89e8b645b9376c3635": 108,
+    "DE-fa559f1c0927b5f8963a8da2": 12
+  },
+  "review_usage": {
+    "changed_on_C_loss": 33,
+    "changed_on_C_win": 6,
+    "changed_on_different_BC_outcome": 11,
+    "changed_on_same_BC_outcome": 28,
+    "changes_without_citation": 4,
+    "cites_and_changes": 35,
+    "cites_and_keeps": 40
+  }
+}
