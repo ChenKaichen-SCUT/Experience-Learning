@@ -1,0 +1,24 @@
+experiment: ExpeL-6
+baseline_commit: ab31057bdf3ebbd4778e9555a2b371200d16601c
+actor_learner_reviewer: Qwen3-8B-Q4_K_M
+native_context: 40960
+artificial_token_budget: null
+base_decode: {temperature: 0, top_k: 1, top_p: 1, min_p: 0, repeat_penalty: 1, seed: 42, max_tokens: -1, enable_thinking: false}
+native_actor_stop: ["\n", "\n\n"]
+structured_generation: same greedy configuration, no per-line actor stops
+environment_steps: 20
+P1_rules: 17
+training_cohorts: [U, V]
+training_contrasts: all unique ExpeL-4 discordant choices and one per up to 48 extra ExpeL-2 games
+pilot: 32 games from the 80 prior N identities outside the ExpeL-5 pilot
+sample_order: ascending SHA-256 of compact canonical JSON [42, game_id]
+A: archived static P1
+B: P1 proposals with optional review, empty historical evidence
+C: identical proposal and review flow with retrieved U/V decision experiences
+retrieval: three distinct IDs by squared L2 of normalized frozen all-mpnet-base-v2 vectors
+embedding_revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
+embedding_capacity: 384
+overlength: all input tokens in native-length segments, weighted normalized aggregation
+formal_opportunities: one review before each actual dispatch including native N/A
+promotion: C-A >= 4 wins, C-B >= 4 wins and ABC=001 in at least 2 games
+expansion: none in this experiment
