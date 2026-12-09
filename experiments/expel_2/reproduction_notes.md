@@ -8,6 +8,8 @@
 
 ## 如何追查一个矩阵格
 
+两组按冻结清单和真实 game ID 配对。V 组的 128 个目标沿用 V001 至 V140 的原始别名，序号有 12 个空档。例如 V050 在清单中排第 44，V140 排第 128。CSV 和图都使用实际入选的身份与顺序。[V 组原始清单](../expel_1/outputs/independent_manifest.json)
+
 1. 在 `transfer_matrix.csv` 选定 `target_task_id`、`source_trajectory_id`、`example_position`。同题静态对照在 `baseline_id`，替换组在 `intervention_id`。
 2. 在 `intervention_episodes.jsonl` 用上述执行 ID 定位路径、行号、完整回执内容哈希和真实用量。行号从 1 开始。
 3. `origin=published` 的路径指向之前发布的原始 JSONL。新增执行按目标存为 `episodes/<任务>.jsonl.gz`，每行含 `execution_id` 和未经删改的 `episode`。后者包含完整 reset、每次模型请求与响应、动作、逐步环境回包、终止状态和时间。
