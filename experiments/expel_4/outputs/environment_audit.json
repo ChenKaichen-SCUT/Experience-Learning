@@ -1,0 +1,9 @@
+{
+  "adaptation": "change only the configured evaluation data directory for the archived valid_train games; same TextWorld, decoding and stopping.",
+  "base_worker": "3b576ce576489655879b81258e30f5ae9407c8630688f8ad6f36e313543f95e1",
+  "image": "sha256:433bd0d1f2710140559c3ef0f1fe6af6ebab0ae418beca49eb382608a0724534",
+  "learning_runtime_digest": "3980f1ba7e4f46bbfa405cc04d90cb0ea0e8c1c3be9185c88766304e23564e74",
+  "worker_sha256": {
+    "valid_train": "43aea6a3c7f258f4bb83105e645fb3df67f4a3f6359bc2d263d170bc41325ea2"
+  }
+}

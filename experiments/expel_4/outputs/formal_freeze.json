@@ -1,0 +1,48 @@
+{
+  "arms": [
+    "B0",
+    "B1",
+    "B2",
+    "D1",
+    "D2F",
+    "D2R",
+    "D3F",
+    "D3R",
+    "D4F",
+    "D4R",
+    "D5",
+    "I-KernelF",
+    "I-KernelR",
+    "D-KernelF",
+    "D-KernelR",
+    "Matched-R"
+  ],
+  "code": {
+    "branch4.py": "ed58feba69d0eff2e938227a5b9391821b0b470b9d79c8aa28a69ba9eb4ec9a9",
+    "design.json": "ef59f3606d1f7df4625e1cb09d60955c2e48c2051f799401aa67d16fe8196eb8",
+    "diagnose_states.py": "a3b93539427c876710f315345b00e0497495d472ddab1a89a76b4ed85055467c",
+    "dynamic_selector.py": "a688a75f1c1e6360620b30ceeebb758f8e5ddaad3fd347b26e2c1eaf361f6eea",
+    "evaluate_dynamic.py": "a9fda5fedd9f7aa71fceb14c3e18a2717a36105f868bc31515c4feb6b8ff7809",
+    "independent4.py": "2b0c240ec31013c914724e3d792f2ef15e25ccc0961263bae7cc97b572cbbbed",
+    "matching4.py": "93264a40e20da1d643aa18bda4c3a5f493a6dd633f2d81aab2733ff0979673f0",
+    "prepare_decision_states.py": "327e42f603474fafcb1d886e5b360bb5a96aae75cded7a026241d25b078fc02b",
+    "retrieval4.py": "bf2c0fe065fbac7e8bf3107c2b9c619d0ded717f151d9ef2672339cd1cacb33e",
+    "shared4.py": "f2843910238832bd03342f1cc5c761ee0cb21896c27e0921ec39869847b4a206",
+    "state_context_encoder.py": "10bf05e65860860efc9315d9125190c6a65c71ac9b9c4f39e4add1f3556e1602",
+    "world4.py": "7d8a863aae9debbcf11fba6af7a604293622830ffe35601593587b1d2d9ea2cb"
+  },
+  "inputs": {
+    "collection_freeze.json": "b6d7542afd7e8ec523369bf33371e02bfe75f6a0818392bbe4324badb07ee80b",
+    "independent_resets.json": "05653a5e160e8199bb2134312913fedf03314e1b93907baf954c35ba43cc38fb",
+    "independent_test_manifest.json": "54c0c4d90ebbcd3782a8d33de90eb9292a71235023b86f5f6062511ca276df41",
+    "learning_encoding.json": "0564365f4a84c2dabfc66c2117d6089a51255624d92dc8d667f11eacc80ced86",
+    "learning_geometry.json.gz": "271cb35af6c30759fc6bcb8553c9905dbcc26694c5a6db30ed61f565f92e397d",
+    "prefix_verification.jsonl": "c3edb6258445ac4049fc593add43c43705f1d6ca4bd5d611b88ada3f63582a10",
+    "state_diagnostic_freeze.json": "17b17a6a542a3f367bd9c0832135e9a0d5e030fdc8e5c0e4e856ddc6c4f21b7d",
+    "state_diagnostics.json": "f73c996c80e1cf90a818b35126d04340143932b16ddffec3107512562c877bb8",
+    "state_feedback.jsonl": "82819a2824072d3cf814374b11603f601c3b892ba50c0c687d8883ac15cbd336",
+    "test_visible_catalog.json": "9e35052c9dc5388d1880aa253e2bf2344b2dbc52929d724122831fe579480695"
+  },
+  "model": "3980f1ba7e4f46bbfa405cc04d90cb0ea0e8c1c3be9185c88766304e23564e74",
+  "rules": "8833fee6c844286509c254a016e32bc6ccd8ec341bc732bfc205526aa92678b3"
+}

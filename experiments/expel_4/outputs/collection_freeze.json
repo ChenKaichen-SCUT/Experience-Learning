@@ -1,0 +1,18 @@
+{
+  "code": {
+    "branch4.py": "ed58feba69d0eff2e938227a5b9391821b0b470b9d79c8aa28a69ba9eb4ec9a9",
+    "collect_state_feedback.py": "2a1e09c45bff2c1bc3461f04daf28cd3c881eff18b9b21358f6d8587f9508402",
+    "design.json": "ef59f3606d1f7df4625e1cb09d60955c2e48c2051f799401aa67d16fe8196eb8",
+    "dynamic_selector.py": "a688a75f1c1e6360620b30ceeebb758f8e5ddaad3fd347b26e2c1eaf361f6eea",
+    "prepare_decision_states.py": "327e42f603474fafcb1d886e5b360bb5a96aae75cded7a026241d25b078fc02b",
+    "shared4.py": "f2843910238832bd03342f1cc5c761ee0cb21896c27e0921ec39869847b4a206",
+    "world4.py": "7d8a863aae9debbcf11fba6af7a604293622830ffe35601593587b1d2d9ea2cb"
+  },
+  "data": {
+    "decision_state_manifest.json": "31747be3a6213cbf991c853c7f30f94cbbce996d0541eeecdf2204bea61440f1",
+    "independent_test_manifest.json": "54c0c4d90ebbcd3782a8d33de90eb9292a71235023b86f5f6062511ca276df41",
+    "local_prediction_freeze.json": "df99e14c0c9e93332cb5316a4eb7282ca987e6d9e6590ee6f72b8d745025b402"
+  },
+  "rule_sha256": "8833fee6c844286509c254a016e32bc6ccd8ec341bc732bfc205526aa92678b3",
+  "runtime_sha256": "3980f1ba7e4f46bbfa405cc04d90cb0ea0e8c1c3be9185c88766304e23564e74"
+}

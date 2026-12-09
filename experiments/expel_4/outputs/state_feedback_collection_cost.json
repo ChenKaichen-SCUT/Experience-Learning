@@ -1,0 +1,31 @@
+{
+  "actual_replayed_actions": 789,
+  "branch_cost": {
+    "input_tokens": 7108007,
+    "output_tokens": 156722,
+    "refused_input_tokens": 0,
+    "requests": 2477,
+    "responses": 2477
+  },
+  "categories": {
+    "both_fail": 73,
+    "both_win": 113,
+    "gain": 13,
+    "loss": 22
+  },
+  "continuations": 221,
+  "game_states": 262,
+  "invalid_prefix": 0,
+  "new_branch_actions": 1513,
+  "new_complete_attempts": 0,
+  "per_valid_feedback": {
+    "input_tokens": 32162.927601809955,
+    "output_tokens": 709.1493212669683,
+    "refused_input_tokens": 0.0,
+    "requests": 11.20814479638009,
+    "responses": 11.20814479638009
+  },
+  "planned": 221,
+  "real_environment_resets": 263,
+  "valid_feedback": 221
+}
