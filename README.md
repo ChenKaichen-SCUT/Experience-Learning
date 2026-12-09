@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+## ExpeL-4 · 第三步的动态经验选择
+
+在 221 次同状态真实干预中，引入历史示例使 13 题转胜、22 题转败。在另外 128 个独立游戏上，动态可拒绝策略与仅用 P1 及原静态示例都为 78 胜，完整 ExpeL-P1 为 69 胜。加入前三步观察后，强制策略在 24 题更换了历史，只有 1 题转胜、1 题转败。动态拒绝比固定同使用率随机名单多 5 胜，相对全部同规模随机名单的期望多 1.57 胜，条件双侧 p = 0.451。尚未证明动态策略能稳定选对经验或提高相对静态对照的成功率。[研究报告](experiments/expel_4/outputs/EXPEL_4_REPORT.md) · [真实缺陷调查](experiments/expel_4/outputs/EXPEL_4_FAILURE_INVESTIGATION.md) · [逐题比较](experiments/expel_4/outputs/task_comparison.csv) · [代码与复现](experiments/expel_4/README.md)
+
 ## ExpeL-3 · 基于真实使用反馈的经验选择
 
 在 262 个已有游戏上封存预测后回放真实胜负。固定第一示例位置，允许情境反馈策略拒绝召回，使两个跨集合方向都比强制使用多完成 13 题。合计 156 胜，静态对照为 162 胜，完整 ExpeL-P1 为 133 胜。核验覆盖 1,604 个不同历史干预、两个方向的分组五折及 192 个采样配置。本轮新增环境尝试为零。[研究报告](experiments/expel_3/outputs/EXPEL_3_REPORT.md) · [真实失败调查](experiments/expel_3/outputs/EXPEL_3_FAILURE_INVESTIGATION.md) · [学习与成本曲线](experiments/expel_3/outputs/feedback_collection_cost.png) · [代码与复现](experiments/expel_3/README.md)

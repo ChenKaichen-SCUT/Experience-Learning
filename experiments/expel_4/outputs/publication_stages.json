@@ -1,0 +1,53 @@
+[
+  {
+    "commit": "ab3df2240a4c3c48cdee2876f9b969aca0d7c985",
+    "files": [
+      "experiments/expel_4/PROTOCOL.zh.md",
+      "experiments/expel_4/design.json",
+      "experiments/expel_4/dynamic_selector.py",
+      "experiments/expel_4/collect_state_feedback.py",
+      "experiments/expel_4/branch4.py",
+      "experiments/expel_4/world4.py",
+      "experiments/expel_4/outputs/decision_state_manifest.json",
+      "experiments/expel_4/outputs/learning_prefixes",
+      "experiments/expel_4/outputs/independent_test_manifest.json",
+      "experiments/expel_4/outputs/independent_resets.json",
+      "experiments/expel_4/outputs/local_prediction_freeze.json",
+      "experiments/expel_4/outputs/local_predictions"
+    ],
+    "stage": "design_and_new_games"
+  },
+  {
+    "commit": "03167e4c50b9f09d066384870f27185648542913",
+    "files": [
+      "experiments/expel_4/outputs/formal_freeze.json",
+      "experiments/expel_4/outputs/state_feedback.jsonl",
+      "experiments/expel_4/outputs/state_episodes",
+      "experiments/expel_4/outputs/prefix_verification.jsonl",
+      "experiments/expel_4/outputs/state_feedback_collection_cost.json",
+      "experiments/expel_4/outputs/state_diagnostics.json",
+      "experiments/expel_4/outputs/state_diagnostic_freeze.json",
+      "experiments/expel_4/outputs/learning_encoding.json",
+      "experiments/expel_4/outputs/test_visible_catalog.json",
+      "experiments/expel_4/outputs/collection_freeze.json",
+      "experiments/expel_4/resolved_config.yaml",
+      "experiments/expel_4/evaluate_dynamic.py",
+      "experiments/expel_4/state_context_encoder.py",
+      "experiments/expel_4/diagnose_states.py"
+    ],
+    "stage": "formal_algorithms_before_test_inference"
+  },
+  {
+    "commit": "b80d750e6cd1f6fca86130f4d697fab725eb74e4",
+    "files": [
+      "experiments/expel_4/outputs/formal_execution_plan.json",
+      "experiments/expel_4/outputs/test_prefixes",
+      "experiments/expel_4/outputs/matched_random_mask.json",
+      "experiments/expel_4/outputs/dynamic_selection_predictions.jsonl",
+      "experiments/expel_4/outputs/formal_selector_bundle.json.gz",
+      "experiments/expel_4/outputs/test_encoding.json",
+      "experiments/expel_4/outputs/test_decision_states.json"
+    ],
+    "stage": "actions_before_formal_suffixes"
+  }
+]

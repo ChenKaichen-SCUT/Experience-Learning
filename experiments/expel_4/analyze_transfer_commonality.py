@@ -15,7 +15,7 @@ def analyze():
     feedback=jl(THREE/"experience_feedback.jsonl")
     visible=get(THREE/"visible_tasks.json")
     src={r["trajectory_id"]:r for r in jl(ZERO/"experience_pool.jsonl")}
-    preds={(r["t"],r["mode"]):r for r in jl(THREE/"selection_predictions.jsonl") if r["split"] in ("A","B") and r["mode"]=="1"}
+    preds={(r["t"],r["mode"]):r for r in jl(THREE/"selection_predictions.jsonl") if r["split"] in ("A","B") and r["mode"] in ("1","2")}
     meta=get(TWO/"intervention_manifest.json")["example_metadata"]
     support=__import__("shared4").ungz(THREE/"prediction_support.json.gz")
     by_id={f["feedback_id"]:f for f in feedback}
@@ -32,8 +32,8 @@ def analyze():
         bs,es=b["trajectory"],e["trajectory"]
         first_diff=next((i for i,(a,c) in enumerate(zip(bs,es),1) if a["official_action"]!=c["official_action"] or a["environment"]["observation"]!=c["environment"]["observation"]),None)
         if first_diff is None and len(bs)!=len(es): first_diff=min(len(bs),len(es))+1
-        p=preds[t,"1"]
-        score=next((z for z in p["scores"] if z["h"]==h),None) if slot==1 else None
+        p=preds[t,str(slot)]
+        score=next(z for z in p["scores"] if z["h"]==h)
         on=bool(slot==1 and p["actions"]["G4F"][0]==h)
         refused=on and p["actions"]["G4R"][0] is None
         shares=[by_id[x]["outcome_pair"] for x in support[p["split"]]["support"][score["support"]]] if score else []
@@ -44,7 +44,8 @@ def analyze():
             pre=dict(source_steps=meta[h]["env_steps"],source_rendered_tokens=meta[h]["rendered_tokens"],source_repeated_actions=meta[h]["repeated_action_occurrences"],
                 source_repeated_observations=len(src_obs)-len(set(src_obs)),source_no_effect=meta[h]["no_effect_feedback"],
                 target_source_distance=next(v["distance"] for v in visible[t]["candidates"] if v["content"]==h),
-                learned_support=score["n"] if score else None,nearest_feedback_id=score["nearest_id"] if score else None,
+                visible_task_chars=len(visible[t]["description"]),target_observation_chars=len(visible[t]["initial"]),
+                historical_use_nearest_distance=score["nearest_d"],learned_support=score["n"] if score else None,nearest_feedback_id=score["nearest_id"] if score else None,
                 nearest_category=by_id[score["nearest_id"]]["outcome_pair"] if score else None,learning_category_counts=dict(Counter(shares))),
             post=dict(static=profile(b),history=profile(e),first_action_changed=bool(bs and es and bs[0]["official_action"]!=es[0]["official_action"]),
                 first_output_changed=b["model_calls"][0]["parsed_message"]!=e["model_calls"][0]["parsed_message"] if b["model_calls"] and e["model_calls"] else None,
@@ -61,6 +62,9 @@ def analyze():
             div=[r["post"]["first_behavior_divergence_step"] for r in group if r["post"]["first_behavior_divergence_step"] is not None]
             by[y]=dict(n=len(group),distinct_games=len({r["t"] for r in group}),source_contents=len({r["h"] for r in group}),
                 mean_source_steps=mean(r["pre"]["source_steps"] for r in group),mean_source_distance=mean(r["pre"]["target_source_distance"] for r in group),
+                pre_means={k:mean(r["pre"][k] for r in group) for k in ("source_rendered_tokens","source_repeated_actions","source_repeated_observations","source_no_effect","visible_task_chars","historical_use_nearest_distance","learned_support")},
+                training_feedback_disagrees=sum(len(r["pre"]["learning_category_counts"])>1 for r in group),
+                nearest_category_counts=dict(Counter(r["pre"]["nearest_category"] for r in group)),
                 first_action_changed=sum(r["post"]["first_action_changed"] for r in group),behavior_diverged=len(div),mean_first_divergence=mean(div) if div else None,
                 mean_history_minus_static={key:mean(r["post"]["history"][key]-r["post"]["static"][key] for r in group) for key in ("duplicate_actions","literal_no_effect","unchanged_visible","steps")})
         result[k]=by

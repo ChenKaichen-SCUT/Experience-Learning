@@ -1,0 +1,47 @@
+{
+  "accepted_branches_before_resume": 205,
+  "accepted_games_before_resume": 246,
+  "accounting": "The original request was written before HTTP. No response or native error was present at recovery. The three baseline actions were replayed and recorded. The request was the first new branch call. Only an unchanged retry with an actual receipt enters the paired outcome and receipted inference counts. An unmeasured amount of work on the interrupted request is possible.",
+  "call_index": 7,
+  "complete_game_events_before_resume": 988,
+  "completion_or_dispatch_observed": false,
+  "condition": "B28-r3",
+  "confirmed_suffix_actions_before_resume": 0,
+  "confirmed_suffix_model_responses_before_resume": 0,
+  "events_for_incomplete_game_before_resume": [
+    {
+      "condition": "B28-r3",
+      "kind": "reset",
+      "target": "V125"
+    },
+    {
+      "condition": "B28-r3",
+      "kind": "replay_action",
+      "receipt_sha256": "1b60a96d514fda97043130b0fce9227e316e0284173ee66efd5560060b2f9bb4",
+      "step": 1,
+      "target": "V125"
+    },
+    {
+      "condition": "B28-r3",
+      "kind": "replay_action",
+      "receipt_sha256": "87ac8b610d016952df8923a7da6a30f53472290226938cb4f32c815ddff41a4f",
+      "step": 2,
+      "target": "V125"
+    },
+    {
+      "condition": "B28-r3",
+      "kind": "replay_action",
+      "receipt_sha256": "4ab87cb3635dd5d329025f7b0d8001becfb51d346295f8557beaca3bc7162dc8",
+      "step": 3,
+      "target": "V125"
+    }
+  ],
+  "observed_utc": "2026-12-09T10:18:10.141531+00:00",
+  "phase": "learning_collection",
+  "request_payload_file": "interruptions/collection-V125-call-007.request.json.gz",
+  "request_raw_sha256": "5f3ec4e44d94913fe549f8a6959675c24bec5c68e9596ad75f6f0e111f2044d2",
+  "request_sha256": "c2f9430c82c4aa56d314e5fc66ba438e87af81543e94dc6c0bdd7eb4d151c028",
+  "target": "V125",
+  "unreceipted_attempt_seconds": null,
+  "unreceipted_attempt_tokens": null
+}

@@ -1,0 +1,17 @@
+{
+  "applied_mask_sha256": "bbe7e4676caccb17a88e63de49ed0afda23097c3e987ca3ae4dfe06668519c8c",
+  "conditional_two_sided_probability": 0.4511257180897713,
+  "eligible": 111,
+  "expected_matched_rate": 0.5971283783783784,
+  "expected_matched_wins": 76.43243243243244,
+  "fixed_seed_wins": 73,
+  "forced_supported_else_static_wins": 75,
+  "learned_uses": 58,
+  "learned_wins": 78,
+  "matched_actual_uses": 58,
+  "observed_extra_wins": 3,
+  "observed_minus_random_wins": 1.5675675675675675,
+  "random_withholding_expected_extra_wins": 1.4324324324324325,
+  "supported": 111,
+  "withheld": 53
+}

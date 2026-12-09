@@ -131,7 +131,23 @@
         "mean_source_distance": 0.6282512786132949,
         "mean_source_steps": 20.057142857142857,
         "n": 70,
-        "source_contents": 9
+        "nearest_category_counts": {
+          "both_fail": 15,
+          "both_win": 27,
+          "gain": 16,
+          "loss": 12
+        },
+        "pre_means": {
+          "historical_use_nearest_distance": 0.3115447090874286,
+          "learned_support": 23.214285714285715,
+          "source_no_effect": 4.628571428571429,
+          "source_rendered_tokens": 699.2857142857143,
+          "source_repeated_actions": 3.4,
+          "source_repeated_observations": 5.328571428571428,
+          "visible_task_chars": 411.24285714285713
+        },
+        "source_contents": 9,
+        "training_feedback_disagrees": 70
       },
       "both_win": {
         "behavior_diverged": 54,
@@ -147,7 +163,23 @@
         "mean_source_distance": 0.4247563824866943,
         "mean_source_steps": 22.80952380952381,
         "n": 84,
-        "source_contents": 8
+        "nearest_category_counts": {
+          "both_fail": 4,
+          "both_win": 41,
+          "gain": 24,
+          "loss": 15
+        },
+        "pre_means": {
+          "historical_use_nearest_distance": 0.21470883979510713,
+          "learned_support": 23.69047619047619,
+          "source_no_effect": 7.714285714285714,
+          "source_rendered_tokens": 783.2619047619048,
+          "source_repeated_actions": 3.6547619047619047,
+          "source_repeated_observations": 8.738095238095237,
+          "visible_task_chars": 463.9761904761905
+        },
+        "source_contents": 8,
+        "training_feedback_disagrees": 84
       },
       "gain": {
         "behavior_diverged": 19,
@@ -163,7 +195,23 @@
         "mean_source_distance": 0.5177490162222009,
         "mean_source_steps": 22.105263157894736,
         "n": 19,
-        "source_contents": 6
+        "nearest_category_counts": {
+          "both_fail": 1,
+          "both_win": 8,
+          "gain": 5,
+          "loss": 5
+        },
+        "pre_means": {
+          "historical_use_nearest_distance": 0.19253508244978948,
+          "learned_support": 26,
+          "source_no_effect": 6.2105263157894735,
+          "source_rendered_tokens": 782.2105263157895,
+          "source_repeated_actions": 3.6315789473684212,
+          "source_repeated_observations": 7.473684210526316,
+          "visible_task_chars": 424.2105263157895
+        },
+        "source_contents": 6,
+        "training_feedback_disagrees": 19
       },
       "loss": {
         "behavior_diverged": 51,
@@ -179,7 +227,23 @@
         "mean_source_distance": 0.45439083552828025,
         "mean_source_steps": 20.529411764705884,
         "n": 51,
-        "source_contents": 9
+        "nearest_category_counts": {
+          "both_fail": 14,
+          "both_win": 16,
+          "gain": 9,
+          "loss": 12
+        },
+        "pre_means": {
+          "historical_use_nearest_distance": 0.20825052734794117,
+          "learned_support": 21.823529411764707,
+          "source_no_effect": 6.8431372549019605,
+          "source_rendered_tokens": 702.0784313725491,
+          "source_repeated_actions": 3.372549019607843,
+          "source_repeated_observations": 7.450980392156863,
+          "visible_task_chars": 418.62745098039215
+        },
+        "source_contents": 9,
+        "training_feedback_disagrees": 51
       }
     },
     "all": {
@@ -197,7 +261,23 @@
         "mean_source_distance": 0.7135639856130491,
         "mean_source_steps": 21.813308687615528,
         "n": 541,
-        "source_contents": 19
+        "nearest_category_counts": {
+          "both_fail": 174,
+          "both_win": 193,
+          "gain": 72,
+          "loss": 102
+        },
+        "pre_means": {
+          "historical_use_nearest_distance": 0.3436824524516802,
+          "learned_support": 22.32532347504621,
+          "source_no_effect": 3.7375231053604434,
+          "source_rendered_tokens": 695.1940850277265,
+          "source_repeated_actions": 3.955637707948244,
+          "source_repeated_observations": 4.578558225508318,
+          "visible_task_chars": 403.6044362292052
+        },
+        "source_contents": 19,
+        "training_feedback_disagrees": 541
       },
       "both_win": {
         "behavior_diverged": 410,
@@ -213,7 +293,23 @@
         "mean_source_distance": 0.5707572780087901,
         "mean_source_steps": 23.584055459272097,
         "n": 577,
-        "source_contents": 19
+        "nearest_category_counts": {
+          "both_fail": 156,
+          "both_win": 253,
+          "gain": 85,
+          "loss": 83
+        },
+        "pre_means": {
+          "historical_use_nearest_distance": 0.2602119154645719,
+          "learned_support": 22.105719237435007,
+          "source_no_effect": 5.805892547660312,
+          "source_rendered_tokens": 746.1265164644714,
+          "source_repeated_actions": 3.8717504332755635,
+          "source_repeated_observations": 6.788561525129983,
+          "visible_task_chars": 402.6204506065858
+        },
+        "source_contents": 19,
+        "training_feedback_disagrees": 577
       },
       "gain": {
         "behavior_diverged": 203,
@@ -229,7 +325,23 @@
         "mean_source_distance": 0.66606049232295,
         "mean_source_steps": 20.970443349753694,
         "n": 203,
-        "source_contents": 19
+        "nearest_category_counts": {
+          "both_fail": 57,
+          "both_win": 74,
+          "gain": 41,
+          "loss": 31
+        },
+        "pre_means": {
+          "historical_use_nearest_distance": 0.291487641701867,
+          "learned_support": 23.35960591133005,
+          "source_no_effect": 4.019704433497537,
+          "source_rendered_tokens": 691.0738916256157,
+          "source_repeated_actions": 3.3891625615763545,
+          "source_repeated_observations": 4.753694581280788,
+          "visible_task_chars": 376.5911330049261
+        },
+        "source_contents": 19,
+        "training_feedback_disagrees": 203
       },
       "loss": {
         "behavior_diverged": 283,
@@ -245,7 +357,23 @@
         "mean_source_distance": 0.5607219095680823,
         "mean_source_steps": 27.102473498233216,
         "n": 283,
-        "source_contents": 19
+        "nearest_category_counts": {
+          "both_fail": 84,
+          "both_win": 83,
+          "gain": 35,
+          "loss": 81
+        },
+        "pre_means": {
+          "historical_use_nearest_distance": 0.24657463712413427,
+          "learned_support": 19.52296819787986,
+          "source_no_effect": 5.830388692579505,
+          "source_rendered_tokens": 794.660777385159,
+          "source_repeated_actions": 4.332155477031802,
+          "source_repeated_observations": 6.8021201413427566,
+          "visible_task_chars": 384.113074204947
+        },
+        "source_contents": 19,
+        "training_feedback_disagrees": 283
       }
     },
     "avoided": {
@@ -263,7 +391,23 @@
         "mean_source_distance": 0.38951479099892283,
         "mean_source_steps": 19.054054054054053,
         "n": 37,
-        "source_contents": 5
+        "nearest_category_counts": {
+          "both_fail": 7,
+          "both_win": 13,
+          "gain": 5,
+          "loss": 12
+        },
+        "pre_means": {
+          "historical_use_nearest_distance": 0.19017292466997296,
+          "learned_support": 20.81081081081081,
+          "source_no_effect": 7.45945945945946,
+          "source_rendered_tokens": 665,
+          "source_repeated_actions": 2.864864864864865,
+          "source_repeated_observations": 7.945945945945946,
+          "visible_task_chars": 438.1081081081081
+        },
+        "source_contents": 5,
+        "training_feedback_disagrees": 37
       }
     },
     "missed": {
@@ -281,7 +425,22 @@
         "mean_source_distance": 0.37019575184041803,
         "mean_source_steps": 20.09090909090909,
         "n": 11,
-        "source_contents": 3
+        "nearest_category_counts": {
+          "both_fail": 1,
+          "both_win": 5,
+          "loss": 5
+        },
+        "pre_means": {
+          "historical_use_nearest_distance": 0.106789322629,
+          "learned_support": 24.90909090909091,
+          "source_no_effect": 7.909090909090909,
+          "source_rendered_tokens": 742.8181818181819,
+          "source_repeated_actions": 2.6363636363636362,
+          "source_repeated_observations": 8.454545454545455,
+          "visible_task_chars": 491.3636363636364
+        },
+        "source_contents": 3,
+        "training_feedback_disagrees": 11
       }
     }
   },
