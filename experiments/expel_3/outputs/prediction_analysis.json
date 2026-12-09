@@ -1,0 +1,1564 @@
+{
+  "identical_visible_condition": {
+    "U": {
+      "differing_delta_groups": 133,
+      "examples": [
+        [
+          {
+            "delta": 0,
+            "feedback_id": "F0001",
+            "target": "U001"
+          },
+          {
+            "delta": -1,
+            "feedback_id": "F0381",
+            "target": "U070"
+          }
+        ],
+        [
+          {
+            "delta": 1,
+            "feedback_id": "F0002",
+            "target": "U001"
+          },
+          {
+            "delta": 0,
+            "feedback_id": "F0382",
+            "target": "U070"
+          }
+        ],
+        [
+          {
+            "delta": 0,
+            "feedback_id": "F0003",
+            "target": "U001"
+          },
+          {
+            "delta": -1,
+            "feedback_id": "F0383",
+            "target": "U070"
+          }
+        ]
+      ],
+      "games_in_differing_groups": 59,
+      "groups_with_both_gain_and_loss": 7,
+      "repeated_groups": 260
+    },
+    "V": {
+      "differing_delta_groups": 1,
+      "examples": [
+        [
+          {
+            "delta": 0,
+            "feedback_id": "F1308",
+            "target": "V095"
+          },
+          {
+            "delta": -1,
+            "feedback_id": "F1312",
+            "target": "V096"
+          }
+        ]
+      ],
+      "games_in_differing_groups": 2,
+      "groups_with_both_gain_and_loss": 0,
+      "repeated_groups": 4
+    }
+  },
+  "notes": "Calibration counts distinct target-condition cells descriptively; ranking and MSE first computed per game. Same visible input can refer to distinct verified games.",
+  "studies": {
+    "A": {
+      "1": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 239,
+              "gains": 17,
+              "games": 82,
+              "losses": 73,
+              "mean_delta": -0.23430962343096234,
+              "mean_pred": -0.2421533782001632
+            },
+            "positive": {
+              "cells": 155,
+              "gains": 29,
+              "games": 31,
+              "losses": 7,
+              "mean_delta": 0.14193548387096774,
+              "mean_pred": 0.1666666666666
+            },
+            "zero": {
+              "cells": 23,
+              "gains": 0,
+              "games": 23,
+              "losses": 4,
+              "mean_delta": -0.17391304347826086,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.49722222222222223,
+          "game_macro_mse": 0.29617118588435015,
+          "game_macro_spearman": 0.004109597313644602,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 31,
+            "-1,0": 48,
+            "-1,1": 5,
+            "0,-1": 37,
+            "0,0": 208,
+            "0,1": 42,
+            "1,-1": 8,
+            "1,0": 29,
+            "1,1": 9
+          },
+          "nearest_delta_match": 0.5947242206235012,
+          "nearest_opposite_sign": 13,
+          "orderable_games": 36,
+          "spearman_games": 36,
+          "support_count": {
+            "max": 31,
+            "mean": 21.0431654676259,
+            "median": 21,
+            "min": 17
+          },
+          "supported": 417,
+          "total_candidates": 417
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 250,
+              "gains": 17,
+              "games": 82,
+              "losses": 76,
+              "mean_delta": -0.236,
+              "mean_pred": -0.237686213814436
+            },
+            "positive": {
+              "cells": 167,
+              "gains": 29,
+              "games": 42,
+              "losses": 8,
+              "mean_delta": 0.12574850299401197,
+              "mean_pred": 0.1678837469303054
+            }
+          },
+          "game_macro_concordance": 0.45925925925925926,
+          "game_macro_mse": 0.3004074645669487,
+          "game_macro_spearman": -0.051507746408182585,
+          "mean_ess_fraction": 0.9440798929956187,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 31,
+            "-1,0": 48,
+            "-1,1": 5,
+            "0,-1": 37,
+            "0,0": 208,
+            "0,1": 42,
+            "1,-1": 8,
+            "1,0": 29,
+            "1,1": 9
+          },
+          "nearest_delta_match": 0.5947242206235012,
+          "nearest_opposite_sign": 13,
+          "orderable_games": 36,
+          "spearman_games": 36,
+          "support_count": {
+            "max": 31,
+            "mean": 21.0431654676259,
+            "median": 21,
+            "min": 17
+          },
+          "supported": 417,
+          "total_candidates": 417
+        },
+        "forced_identity_changes": {
+          "changes": 18,
+          "gain": 1,
+          "loss": 3,
+          "unchanged": 14
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 7,
+            "harm_prevented": 21,
+            "unchanged": 54
+          },
+          "G4": {
+            "benefit_missed": 7,
+            "harm_prevented": 20,
+            "unchanged": 44
+          }
+        }
+      },
+      "2": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 195,
+              "gains": 27,
+              "games": 82,
+              "losses": 21,
+              "mean_delta": 0.03076923076923077,
+              "mean_pred": -0.1431042778292154
+            },
+            "positive": {
+              "cells": 189,
+              "gains": 29,
+              "games": 65,
+              "losses": 15,
+              "mean_delta": 0.07407407407407407,
+              "mean_pred": 0.11290503855868783
+            },
+            "zero": {
+              "cells": 33,
+              "gains": 3,
+              "games": 11,
+              "losses": 11,
+              "mean_delta": -0.24242424242424243,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.4702842377260982,
+          "game_macro_mse": 0.23485909916568934,
+          "game_macro_spearman": -0.04116521543546928,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 8,
+            "-1,0": 32,
+            "-1,1": 7,
+            "0,-1": 60,
+            "0,0": 203,
+            "0,1": 48,
+            "1,-1": 10,
+            "1,0": 30,
+            "1,1": 19
+          },
+          "nearest_delta_match": 0.5515587529976019,
+          "nearest_opposite_sign": 17,
+          "orderable_games": 43,
+          "spearman_games": 43,
+          "support_count": {
+            "max": 31,
+            "mean": 21.0431654676259,
+            "median": 21,
+            "min": 17
+          },
+          "supported": 417,
+          "total_candidates": 417
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 211,
+              "gains": 28,
+              "games": 85,
+              "losses": 28,
+              "mean_delta": 0,
+              "mean_pred": -0.13670305138741706
+            },
+            "positive": {
+              "cells": 206,
+              "gains": 31,
+              "games": 65,
+              "losses": 19,
+              "mean_delta": 0.05825242718446602,
+              "mean_pred": 0.11342893037939321
+            }
+          },
+          "game_macro_concordance": 0.4977390180878553,
+          "game_macro_mse": 0.2356300310413382,
+          "game_macro_spearman": 0.007951876038411982,
+          "mean_ess_fraction": 0.9440798929956187,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 8,
+            "-1,0": 32,
+            "-1,1": 7,
+            "0,-1": 60,
+            "0,0": 203,
+            "0,1": 48,
+            "1,-1": 10,
+            "1,0": 30,
+            "1,1": 19
+          },
+          "nearest_delta_match": 0.5515587529976019,
+          "nearest_opposite_sign": 17,
+          "orderable_games": 43,
+          "spearman_games": 43,
+          "support_count": {
+            "max": 31,
+            "mean": 21.0431654676259,
+            "median": 21,
+            "min": 17
+          },
+          "supported": 417,
+          "total_candidates": 417
+        },
+        "forced_identity_changes": {
+          "changes": 1,
+          "unchanged": 1
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 4,
+            "harm_prevented": 3,
+            "unchanged": 41
+          },
+          "G4": {
+            "benefit_missed": 4,
+            "harm_prevented": 3,
+            "unchanged": 41
+          }
+        }
+      }
+    },
+    "B": {
+      "1": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 200,
+              "gains": 15,
+              "games": 56,
+              "losses": 63,
+              "mean_delta": -0.24,
+              "mean_pred": -0.417924901185825
+            },
+            "positive": {
+              "cells": 113,
+              "gains": 22,
+              "games": 41,
+              "losses": 9,
+              "mean_delta": 0.11504424778761062,
+              "mean_pred": 0.15726892477244248
+            },
+            "zero": {
+              "cells": 72,
+              "gains": 8,
+              "games": 72,
+              "losses": 20,
+              "mean_delta": -0.16666666666666666,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.5313063063063063,
+          "game_macro_mse": 0.33678996293440644,
+          "game_macro_spearman": 0.055013190646167276,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 33,
+            "-1,0": 50,
+            "-1,1": 9,
+            "0,-1": 59,
+            "0,0": 153,
+            "0,1": 36,
+            "1,-1": 6,
+            "1,0": 31,
+            "1,1": 8
+          },
+          "nearest_delta_match": 0.5038961038961038,
+          "nearest_opposite_sign": 15,
+          "orderable_games": 37,
+          "spearman_games": 37,
+          "support_count": {
+            "max": 31,
+            "mean": 22.792207792207794,
+            "median": 23,
+            "min": 11
+          },
+          "supported": 385,
+          "total_candidates": 385
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 237,
+              "gains": 20,
+              "games": 86,
+              "losses": 72,
+              "mean_delta": -0.21940928270042195,
+              "mean_pred": -0.353737504983654
+            },
+            "positive": {
+              "cells": 148,
+              "gains": 25,
+              "games": 48,
+              "losses": 20,
+              "mean_delta": 0.033783783783783786,
+              "mean_pred": 0.1399441706671284
+            }
+          },
+          "game_macro_concordance": 0.506981981981982,
+          "game_macro_mse": 0.339196339618887,
+          "game_macro_spearman": 0.01961775539229236,
+          "mean_ess_fraction": 0.9516874883265458,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 33,
+            "-1,0": 50,
+            "-1,1": 9,
+            "0,-1": 59,
+            "0,0": 153,
+            "0,1": 36,
+            "1,-1": 6,
+            "1,0": 31,
+            "1,1": 8
+          },
+          "nearest_delta_match": 0.5038961038961038,
+          "nearest_opposite_sign": 15,
+          "orderable_games": 37,
+          "spearman_games": 37,
+          "support_count": {
+            "max": 31,
+            "mean": 22.792207792207794,
+            "median": 23,
+            "min": 11
+          },
+          "supported": 385,
+          "total_candidates": 385
+        },
+        "forced_identity_changes": {
+          "changes": 2,
+          "loss": 2
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 4,
+            "harm_prevented": 19,
+            "unchanged": 47
+          },
+          "G4": {
+            "benefit_missed": 4,
+            "harm_prevented": 17,
+            "unchanged": 42
+          }
+        }
+      },
+      "2": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 155,
+              "gains": 23,
+              "games": 80,
+              "losses": 27,
+              "mean_delta": -0.025806451612903226,
+              "mean_pred": -0.16460209021387096
+            },
+            "positive": {
+              "cells": 212,
+              "gains": 28,
+              "games": 72,
+              "losses": 29,
+              "mean_delta": -0.0047169811320754715,
+              "mean_pred": 0.1186093738820566
+            },
+            "zero": {
+              "cells": 18,
+              "gains": 2,
+              "games": 18,
+              "losses": 4,
+              "mean_delta": -0.1111111111111111,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.45785984848484845,
+          "game_macro_mse": 0.3238322937618066,
+          "game_macro_spearman": -0.07379368314332156,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 9,
+            "-1,0": 37,
+            "-1,1": 14,
+            "0,-1": 29,
+            "0,0": 212,
+            "0,1": 31,
+            "1,-1": 7,
+            "1,0": 41,
+            "1,1": 5
+          },
+          "nearest_delta_match": 0.587012987012987,
+          "nearest_opposite_sign": 21,
+          "orderable_games": 44,
+          "spearman_games": 38,
+          "support_count": {
+            "max": 31,
+            "mean": 22.792207792207794,
+            "median": 23,
+            "min": 11
+          },
+          "supported": 385,
+          "total_candidates": 385
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 155,
+              "gains": 23,
+              "games": 77,
+              "losses": 26,
+              "mean_delta": -0.01935483870967742,
+              "mean_pred": -0.16178353404172258
+            },
+            "positive": {
+              "cells": 230,
+              "gains": 30,
+              "games": 87,
+              "losses": 34,
+              "mean_delta": -0.017391304347826087,
+              "mean_pred": 0.12066224938572175
+            }
+          },
+          "game_macro_concordance": 0.45340909090909093,
+          "game_macro_mse": 0.323680505840507,
+          "game_macro_spearman": -0.07625044765042853,
+          "mean_ess_fraction": 0.9516874883265458,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 9,
+            "-1,0": 37,
+            "-1,1": 14,
+            "0,-1": 29,
+            "0,0": 212,
+            "0,1": 31,
+            "1,-1": 7,
+            "1,0": 41,
+            "1,1": 5
+          },
+          "nearest_delta_match": 0.587012987012987,
+          "nearest_opposite_sign": 21,
+          "orderable_games": 44,
+          "spearman_games": 44,
+          "support_count": {
+            "max": 31,
+            "mean": 22.792207792207794,
+            "median": 23,
+            "min": 11
+          },
+          "supported": 385,
+          "total_candidates": 385
+        },
+        "forced_identity_changes": {
+          "changes": 11,
+          "gain": 2,
+          "loss": 2,
+          "unchanged": 7
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 4,
+            "harm_prevented": 10,
+            "unchanged": 25
+          },
+          "G4": {
+            "benefit_missed": 2,
+            "harm_prevented": 6,
+            "unchanged": 16
+          }
+        }
+      }
+    },
+    "CV_U": {
+      "1": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 225,
+              "gains": 17,
+              "games": 80,
+              "losses": 62,
+              "mean_delta": -0.2,
+              "mean_pred": -0.31902577401561333
+            },
+            "positive": {
+              "cells": 132,
+              "gains": 24,
+              "games": 38,
+              "losses": 22,
+              "mean_delta": 0.015151515151515152,
+              "mean_pred": 0.1725943646995606
+            },
+            "zero": {
+              "cells": 28,
+              "gains": 4,
+              "games": 28,
+              "losses": 8,
+              "mean_delta": -0.14285714285714285,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.5773648648648648,
+          "game_macro_mse": 0.34480964092734323,
+          "game_macro_spearman": 0.11827779838832883,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 28,
+            "-1,0": 55,
+            "-1,1": 9,
+            "0,-1": 67,
+            "0,0": 154,
+            "0,1": 27,
+            "1,-1": 9,
+            "1,0": 28,
+            "1,1": 8
+          },
+          "nearest_delta_match": 0.4935064935064935,
+          "nearest_opposite_sign": 18,
+          "orderable_games": 37,
+          "spearman_games": 37,
+          "support_count": {
+            "max": 30,
+            "mean": 15.745454545454546,
+            "median": 15,
+            "min": 11
+          },
+          "supported": 385,
+          "total_candidates": 385
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 239,
+              "gains": 19,
+              "games": 89,
+              "losses": 69,
+              "mean_delta": -0.20920502092050208,
+              "mean_pred": -0.29909746711225105
+            },
+            "positive": {
+              "cells": 146,
+              "gains": 26,
+              "games": 40,
+              "losses": 23,
+              "mean_delta": 0.02054794520547945,
+              "mean_pred": 0.15386880845685616
+            }
+          },
+          "game_macro_concordance": 0.5560810810810811,
+          "game_macro_mse": 0.3405023320550666,
+          "game_macro_spearman": 0.0728064343209957,
+          "mean_ess_fraction": 0.9211275093679302,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 28,
+            "-1,0": 55,
+            "-1,1": 9,
+            "0,-1": 67,
+            "0,0": 154,
+            "0,1": 27,
+            "1,-1": 9,
+            "1,0": 28,
+            "1,1": 8
+          },
+          "nearest_delta_match": 0.4935064935064935,
+          "nearest_opposite_sign": 18,
+          "orderable_games": 37,
+          "spearman_games": 37,
+          "support_count": {
+            "max": 30,
+            "mean": 15.745454545454546,
+            "median": 15,
+            "min": 11
+          },
+          "supported": 385,
+          "total_candidates": 385
+        },
+        "forced_identity_changes": {
+          "changes": 7,
+          "gain": 1,
+          "loss": 1,
+          "unchanged": 5
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 5,
+            "harm_prevented": 16,
+            "unchanged": 52
+          },
+          "G4": {
+            "benefit_missed": 5,
+            "harm_prevented": 17,
+            "unchanged": 49
+          }
+        }
+      },
+      "2": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 188,
+              "gains": 27,
+              "games": 84,
+              "losses": 35,
+              "mean_delta": -0.0425531914893617,
+              "mean_pred": -0.1446821582798617
+            },
+            "positive": {
+              "cells": 143,
+              "gains": 18,
+              "games": 47,
+              "losses": 19,
+              "mean_delta": -0.006993006993006993,
+              "mean_pred": 0.12799652734927972
+            },
+            "zero": {
+              "cells": 54,
+              "gains": 8,
+              "games": 31,
+              "losses": 6,
+              "mean_delta": 0.037037037037037035,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.5132575757575758,
+          "game_macro_mse": 0.3243486023271943,
+          "game_macro_spearman": 0.02542219217366408,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 18,
+            "-1,0": 33,
+            "-1,1": 9,
+            "0,-1": 69,
+            "0,0": 173,
+            "0,1": 30,
+            "1,-1": 15,
+            "1,0": 36,
+            "1,1": 2
+          },
+          "nearest_delta_match": 0.5012987012987012,
+          "nearest_opposite_sign": 24,
+          "orderable_games": 44,
+          "spearman_games": 44,
+          "support_count": {
+            "max": 30,
+            "mean": 15.745454545454546,
+            "median": 15,
+            "min": 11
+          },
+          "supported": 385,
+          "total_candidates": 385
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 228,
+              "gains": 34,
+              "games": 85,
+              "losses": 37,
+              "mean_delta": -0.013157894736842105,
+              "mean_pred": -0.1306876813961491
+            },
+            "positive": {
+              "cells": 157,
+              "gains": 19,
+              "games": 54,
+              "losses": 23,
+              "mean_delta": -0.025477707006369428,
+              "mean_pred": 0.12220020699073886
+            }
+          },
+          "game_macro_concordance": 0.500189393939394,
+          "game_macro_mse": 0.32938723841800377,
+          "game_macro_spearman": 0.003355361055131253,
+          "mean_ess_fraction": 0.9211275093679302,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 18,
+            "-1,0": 33,
+            "-1,1": 9,
+            "0,-1": 69,
+            "0,0": 173,
+            "0,1": 30,
+            "1,-1": 15,
+            "1,0": 36,
+            "1,1": 2
+          },
+          "nearest_delta_match": 0.5012987012987012,
+          "nearest_opposite_sign": 24,
+          "orderable_games": 44,
+          "spearman_games": 44,
+          "support_count": {
+            "max": 30,
+            "mean": 15.745454545454546,
+            "median": 15,
+            "min": 11
+          },
+          "supported": 385,
+          "total_candidates": 385
+        },
+        "forced_identity_changes": {
+          "changes": 13,
+          "loss": 6,
+          "unchanged": 7
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 9,
+            "harm_prevented": 6,
+            "unchanged": 49
+          },
+          "G4": {
+            "benefit_missed": 8,
+            "harm_prevented": 6,
+            "unchanged": 43
+          }
+        }
+      }
+    },
+    "CV_V": {
+      "1": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 211,
+              "gains": 17,
+              "games": 85,
+              "losses": 64,
+              "mean_delta": -0.22274881516587677,
+              "mean_pred": -0.29043710746678675
+            },
+            "positive": {
+              "cells": 156,
+              "gains": 24,
+              "games": 58,
+              "losses": 12,
+              "mean_delta": 0.07692307692307693,
+              "mean_pred": 0.16571756132096155
+            },
+            "zero": {
+              "cells": 50,
+              "gains": 5,
+              "games": 29,
+              "losses": 8,
+              "mean_delta": -0.06,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.7016975308641975,
+          "game_macro_mse": 0.27460365910163675,
+          "game_macro_spearman": 0.336142307396023,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 42,
+            "-1,0": 36,
+            "-1,1": 6,
+            "0,-1": 34,
+            "0,0": 210,
+            "0,1": 43,
+            "1,-1": 1,
+            "1,0": 35,
+            "1,1": 10
+          },
+          "nearest_delta_match": 0.6282973621103117,
+          "nearest_opposite_sign": 7,
+          "orderable_games": 36,
+          "spearman_games": 34,
+          "support_count": {
+            "max": 27,
+            "mean": 18.599520383693047,
+            "median": 19,
+            "min": 7
+          },
+          "supported": 417,
+          "total_candidates": 417
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 220,
+              "gains": 17,
+              "games": 92,
+              "losses": 67,
+              "mean_delta": -0.22727272727272727,
+              "mean_pred": -0.27455629686479543
+            },
+            "positive": {
+              "cells": 197,
+              "gains": 29,
+              "games": 63,
+              "losses": 17,
+              "mean_delta": 0.06091370558375635,
+              "mean_pred": 0.14318322353659899
+            }
+          },
+          "game_macro_concordance": 0.7109567901234568,
+          "game_macro_mse": 0.2720943698832111,
+          "game_macro_spearman": 0.3433315302609541,
+          "mean_ess_fraction": 0.9505061631996222,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 42,
+            "-1,0": 36,
+            "-1,1": 6,
+            "0,-1": 34,
+            "0,0": 210,
+            "0,1": 43,
+            "1,-1": 1,
+            "1,0": 35,
+            "1,1": 10
+          },
+          "nearest_delta_match": 0.6282973621103117,
+          "nearest_opposite_sign": 7,
+          "orderable_games": 36,
+          "spearman_games": 34,
+          "support_count": {
+            "max": 27,
+            "mean": 18.599520383693047,
+            "median": 19,
+            "min": 7
+          },
+          "supported": 417,
+          "total_candidates": 417
+        },
+        "forced_identity_changes": {
+          "changes": 11,
+          "gain": 5,
+          "unchanged": 6
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 7,
+            "harm_prevented": 17,
+            "unchanged": 31
+          },
+          "G4": {
+            "benefit_missed": 6,
+            "harm_prevented": 18,
+            "unchanged": 26
+          }
+        }
+      },
+      "2": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 133,
+              "gains": 14,
+              "games": 67,
+              "losses": 21,
+              "mean_delta": -0.05263157894736842,
+              "mean_pred": -0.1549809439107594
+            },
+            "positive": {
+              "cells": 226,
+              "gains": 35,
+              "games": 84,
+              "losses": 20,
+              "mean_delta": 0.06637168141592921,
+              "mean_pred": 0.13748754656086284
+            },
+            "zero": {
+              "cells": 58,
+              "gains": 10,
+              "games": 43,
+              "losses": 6,
+              "mean_delta": 0.06896551724137931,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.569735142118863,
+          "game_macro_mse": 0.22591449925041018,
+          "game_macro_spearman": 0.09310671667953127,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 2,
+            "-1,0": 38,
+            "-1,1": 7,
+            "0,-1": 29,
+            "0,0": 238,
+            "0,1": 44,
+            "1,-1": 1,
+            "1,0": 49,
+            "1,1": 9
+          },
+          "nearest_delta_match": 0.5971223021582733,
+          "nearest_opposite_sign": 8,
+          "orderable_games": 43,
+          "spearman_games": 43,
+          "support_count": {
+            "max": 27,
+            "mean": 18.599520383693047,
+            "median": 19,
+            "min": 7
+          },
+          "supported": 417,
+          "total_candidates": 417
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 148,
+              "gains": 17,
+              "games": 70,
+              "losses": 23,
+              "mean_delta": -0.04054054054054054,
+              "mean_pred": -0.1344914753475
+            },
+            "positive": {
+              "cells": 269,
+              "gains": 42,
+              "games": 88,
+              "losses": 24,
+              "mean_delta": 0.06691449814126393,
+              "mean_pred": 0.12589849758879554
+            }
+          },
+          "game_macro_concordance": 0.5556847545219639,
+          "game_macro_mse": 0.22608778606392768,
+          "game_macro_spearman": 0.06773033316725811,
+          "mean_ess_fraction": 0.9505061631996222,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 2,
+            "-1,0": 38,
+            "-1,1": 7,
+            "0,-1": 29,
+            "0,0": 238,
+            "0,1": 44,
+            "1,-1": 1,
+            "1,0": 49,
+            "1,1": 9
+          },
+          "nearest_delta_match": 0.5971223021582733,
+          "nearest_opposite_sign": 8,
+          "orderable_games": 43,
+          "spearman_games": 43,
+          "support_count": {
+            "max": 27,
+            "mean": 18.599520383693047,
+            "median": 19,
+            "min": 7
+          },
+          "supported": 417,
+          "total_candidates": 417
+        },
+        "forced_identity_changes": {
+          "changes": 9,
+          "gain": 1,
+          "unchanged": 8
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 1,
+            "harm_prevented": 7,
+            "unchanged": 21
+          },
+          "G4": {
+            "benefit_missed": 1,
+            "harm_prevented": 5,
+            "unchanged": 19
+          }
+        }
+      }
+    },
+    "cross262": {
+      "1": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 439,
+              "gains": 32,
+              "games": 138,
+              "losses": 136,
+              "mean_delta": -0.23690205011389523,
+              "mean_pred": -0.3222315207904419
+            },
+            "positive": {
+              "cells": 268,
+              "gains": 51,
+              "games": 72,
+              "losses": 16,
+              "mean_delta": 0.13059701492537312,
+              "mean_pred": 0.16270418594257088
+            },
+            "zero": {
+              "cells": 95,
+              "gains": 8,
+              "games": 95,
+              "losses": 24,
+              "mean_delta": -0.16842105263157894,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.5144977168949771,
+          "game_macro_mse": 0.316299240583262,
+          "game_macro_spearman": 0.029910048728758836,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 64,
+            "-1,0": 98,
+            "-1,1": 14,
+            "0,-1": 96,
+            "0,0": 361,
+            "0,1": 78,
+            "1,-1": 14,
+            "1,0": 60,
+            "1,1": 17
+          },
+          "nearest_delta_match": 0.5511221945137157,
+          "nearest_opposite_sign": 28,
+          "orderable_games": 73,
+          "spearman_games": 73,
+          "support_count": {
+            "max": 31,
+            "mean": 21.882793017456358,
+            "median": 23.0,
+            "min": 11
+          },
+          "supported": 802,
+          "total_candidates": 802
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 487,
+              "gains": 37,
+              "games": 168,
+              "losses": 148,
+              "mean_delta": -0.22792607802874743,
+              "mean_pred": -0.2941629201945277
+            },
+            "positive": {
+              "cells": 315,
+              "gains": 54,
+              "games": 90,
+              "losses": 28,
+              "mean_delta": 0.08253968253968254,
+              "mean_pred": 0.15475658093998731
+            }
+          },
+          "game_macro_concordance": 0.4834474885844749,
+          "game_macro_mse": 0.3196287374721503,
+          "game_macro_spearman": -0.015457834536708983,
+          "mean_ess_fraction": 0.9477319181856523,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 64,
+            "-1,0": 98,
+            "-1,1": 14,
+            "0,-1": 96,
+            "0,0": 361,
+            "0,1": 78,
+            "1,-1": 14,
+            "1,0": 60,
+            "1,1": 17
+          },
+          "nearest_delta_match": 0.5511221945137157,
+          "nearest_opposite_sign": 28,
+          "orderable_games": 73,
+          "spearman_games": 73,
+          "support_count": {
+            "max": 31,
+            "mean": 21.882793017456358,
+            "median": 23.0,
+            "min": 11
+          },
+          "supported": 802,
+          "total_candidates": 802
+        },
+        "forced_identity_changes": {
+          "changes": 20,
+          "gain": 1,
+          "loss": 5,
+          "unchanged": 14
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 11,
+            "harm_prevented": 40,
+            "unchanged": 101
+          },
+          "G4": {
+            "benefit_missed": 11,
+            "harm_prevented": 37,
+            "unchanged": 86
+          }
+        }
+      },
+      "2": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 350,
+              "gains": 50,
+              "games": 162,
+              "losses": 48,
+              "mean_delta": 0.005714285714285714,
+              "mean_pred": -0.15262473759956285
+            },
+            "positive": {
+              "cells": 401,
+              "gains": 57,
+              "games": 137,
+              "losses": 44,
+              "mean_delta": 0.032418952618453865,
+              "mean_pred": 0.11592079688425935
+            },
+            "zero": {
+              "cells": 51,
+              "gains": 5,
+              "games": 29,
+              "losses": 15,
+              "mean_delta": -0.19607843137254902,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.4640006385696041,
+          "game_macro_mse": 0.27894849470215816,
+          "game_macro_spearman": -0.05647239781693084,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 17,
+            "-1,0": 69,
+            "-1,1": 21,
+            "0,-1": 89,
+            "0,0": 415,
+            "0,1": 79,
+            "1,-1": 17,
+            "1,0": 71,
+            "1,1": 24
+          },
+          "nearest_delta_match": 0.5685785536159601,
+          "nearest_opposite_sign": 38,
+          "orderable_games": 87,
+          "spearman_games": 81,
+          "support_count": {
+            "max": 31,
+            "mean": 21.882793017456358,
+            "median": 23.0,
+            "min": 11
+          },
+          "supported": 802,
+          "total_candidates": 802
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 366,
+              "gains": 51,
+              "games": 162,
+              "losses": 54,
+              "mean_delta": -0.00819672131147541,
+              "mean_pred": -0.14732456726560655
+            },
+            "positive": {
+              "cells": 436,
+              "gains": 61,
+              "games": 152,
+              "losses": 53,
+              "mean_delta": 0.01834862385321101,
+              "mean_pred": 0.11724467205704357
+            }
+          },
+          "game_macro_concordance": 0.47531928480204344,
+          "game_macro_mse": 0.2792621859641406,
+          "game_macro_spearman": -0.03463320720651885,
+          "mean_ess_fraction": 0.9477319181856523,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 17,
+            "-1,0": 69,
+            "-1,1": 21,
+            "0,-1": 89,
+            "0,0": 415,
+            "0,1": 79,
+            "1,-1": 17,
+            "1,0": 71,
+            "1,1": 24
+          },
+          "nearest_delta_match": 0.5685785536159601,
+          "nearest_opposite_sign": 38,
+          "orderable_games": 87,
+          "spearman_games": 87,
+          "support_count": {
+            "max": 31,
+            "mean": 21.882793017456358,
+            "median": 23.0,
+            "min": 11
+          },
+          "supported": 802,
+          "total_candidates": 802
+        },
+        "forced_identity_changes": {
+          "changes": 12,
+          "gain": 2,
+          "loss": 2,
+          "unchanged": 8
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 8,
+            "harm_prevented": 13,
+            "unchanged": 66
+          },
+          "G4": {
+            "benefit_missed": 6,
+            "harm_prevented": 9,
+            "unchanged": 57
+          }
+        }
+      }
+    },
+    "cv262": {
+      "1": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 436,
+              "gains": 34,
+              "games": 165,
+              "losses": 126,
+              "mean_delta": -0.21100917431192662,
+              "mean_pred": -0.30519043309404814
+            },
+            "positive": {
+              "cells": 288,
+              "gains": 48,
+              "games": 96,
+              "losses": 34,
+              "mean_delta": 0.04861111111111111,
+              "mean_pred": 0.16886942953615278
+            },
+            "zero": {
+              "cells": 78,
+              "gains": 9,
+              "games": 57,
+              "losses": 16,
+              "mean_delta": -0.08974358974358974,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.638679604261796,
+          "game_macro_mse": 0.30939323045276806,
+          "game_macro_spearman": 0.22260728157511198,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 70,
+            "-1,0": 91,
+            "-1,1": 15,
+            "0,-1": 101,
+            "0,0": 364,
+            "0,1": 70,
+            "1,-1": 10,
+            "1,0": 63,
+            "1,1": 18
+          },
+          "nearest_delta_match": 0.5635910224438903,
+          "nearest_opposite_sign": 25,
+          "orderable_games": 73,
+          "spearman_games": 71,
+          "support_count": {
+            "max": 30,
+            "mean": 17.22942643391521,
+            "median": 17.0,
+            "min": 7
+          },
+          "supported": 802,
+          "total_candidates": 802
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 459,
+              "gains": 36,
+              "games": 181,
+              "losses": 136,
+              "mean_delta": -0.2178649237472767,
+              "mean_pred": -0.2873348147060632
+            },
+            "positive": {
+              "cells": 343,
+              "gains": 55,
+              "games": 103,
+              "losses": 40,
+              "mean_delta": 0.043731778425655975,
+              "mean_pred": 0.1477316066221895
+            }
+          },
+          "game_macro_concordance": 0.6324581430745815,
+          "game_macro_mse": 0.30599295828087164,
+          "game_macro_spearman": 0.20235366336266591,
+          "mean_ess_fraction": 0.9364029440908922,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 70,
+            "-1,0": 91,
+            "-1,1": 15,
+            "0,-1": 101,
+            "0,0": 364,
+            "0,1": 70,
+            "1,-1": 10,
+            "1,0": 63,
+            "1,1": 18
+          },
+          "nearest_delta_match": 0.5635910224438903,
+          "nearest_opposite_sign": 25,
+          "orderable_games": 73,
+          "spearman_games": 71,
+          "support_count": {
+            "max": 30,
+            "mean": 17.22942643391521,
+            "median": 17.0,
+            "min": 7
+          },
+          "supported": 802,
+          "total_candidates": 802
+        },
+        "forced_identity_changes": {
+          "changes": 18,
+          "gain": 6,
+          "loss": 1,
+          "unchanged": 11
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 12,
+            "harm_prevented": 33,
+            "unchanged": 83
+          },
+          "G4": {
+            "benefit_missed": 11,
+            "harm_prevented": 35,
+            "unchanged": 75
+          }
+        }
+      },
+      "2": {
+        "G3": {
+          "calibration": {
+            "negative": {
+              "cells": 321,
+              "gains": 41,
+              "games": 151,
+              "losses": 56,
+              "mean_delta": -0.04672897196261682,
+              "mean_pred": -0.14894925637615264
+            },
+            "positive": {
+              "cells": 369,
+              "gains": 53,
+              "games": 131,
+              "losses": 39,
+              "mean_delta": 0.037940379403794036,
+              "mean_pred": 0.13380945510488346
+            },
+            "zero": {
+              "cells": 112,
+              "gains": 18,
+              "games": 74,
+              "losses": 12,
+              "mean_delta": 0.05357142857142857,
+              "mean_pred": 0.0
+            }
+          },
+          "game_macro_concordance": 0.5411717752234994,
+          "game_macro_mse": 0.27469211282863804,
+          "game_macro_spearman": 0.058875462906449016,
+          "mean_ess_fraction": 1.0,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 20,
+            "-1,0": 71,
+            "-1,1": 16,
+            "0,-1": 98,
+            "0,0": 411,
+            "0,1": 74,
+            "1,-1": 16,
+            "1,0": 85,
+            "1,1": 11
+          },
+          "nearest_delta_match": 0.5511221945137157,
+          "nearest_opposite_sign": 32,
+          "orderable_games": 87,
+          "spearman_games": 87,
+          "support_count": {
+            "max": 30,
+            "mean": 17.22942643391521,
+            "median": 17.0,
+            "min": 7
+          },
+          "supported": 802,
+          "total_candidates": 802
+        },
+        "G4": {
+          "calibration": {
+            "negative": {
+              "cells": 376,
+              "gains": 51,
+              "games": 155,
+              "losses": 60,
+              "mean_delta": -0.023936170212765957,
+              "mean_pred": -0.1321849194408298
+            },
+            "positive": {
+              "cells": 426,
+              "gains": 61,
+              "games": 142,
+              "losses": 47,
+              "mean_delta": 0.03286384976525822,
+              "mean_pred": 0.12453551255617841
+            }
+          },
+          "game_macro_concordance": 0.5276181353767561,
+          "game_macro_mse": 0.2772763539715279,
+          "game_macro_spearman": 0.035172876007102,
+          "mean_ess_fraction": 0.9364029440908922,
+          "missing_rate": 0.0,
+          "nearest_delta_contingency": {
+            "-1,-1": 20,
+            "-1,0": 71,
+            "-1,1": 16,
+            "0,-1": 98,
+            "0,0": 411,
+            "0,1": 74,
+            "1,-1": 16,
+            "1,0": 85,
+            "1,1": 11
+          },
+          "nearest_delta_match": 0.5511221945137157,
+          "nearest_opposite_sign": 32,
+          "orderable_games": 87,
+          "spearman_games": 87,
+          "support_count": {
+            "max": 30,
+            "mean": 17.22942643391521,
+            "median": 17.0,
+            "min": 7
+          },
+          "supported": 802,
+          "total_candidates": 802
+        },
+        "forced_identity_changes": {
+          "changes": 22,
+          "gain": 1,
+          "loss": 6,
+          "unchanged": 15
+        },
+        "refusal_breakdown": {
+          "G3": {
+            "benefit_missed": 10,
+            "harm_prevented": 13,
+            "unchanged": 70
+          },
+          "G4": {
+            "benefit_missed": 9,
+            "harm_prevented": 11,
+            "unchanged": 62
+          }
+        }
+      }
+    }
+  }
+}

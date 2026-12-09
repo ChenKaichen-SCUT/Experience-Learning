@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+## ExpeL-3 · 基于真实使用反馈的经验选择
+
+在 262 个已有游戏上封存预测后回放真实胜负。固定第一示例位置，允许情境反馈策略拒绝召回，使两个跨集合方向都比强制使用多完成 13 题。合计 156 胜，静态对照为 162 胜，完整 ExpeL-P1 为 133 胜。核验覆盖 1,604 个不同历史干预、两个方向的分组五折及 192 个采样配置。本轮新增环境尝试为零。[研究报告](experiments/expel_3/outputs/EXPEL_3_REPORT.md) · [真实失败调查](experiments/expel_3/outputs/EXPEL_3_FAILURE_INVESTIGATION.md) · [学习与成本曲线](experiments/expel_3/outputs/feedback_collection_cost.png) · [代码与复现](experiments/expel_3/README.md)
+
 ## ExpeL-2 · 成功经验的可迁移性与适用条件
 
 固定 17 条 P1 规则，对 1,167 个历史轨迹与目标任务的组合分别实测两个示例位置。保留原召回位置和同伴后，历史替换在 valid_unseen 的 102 题中转胜 6 题、转败 23 题，在 valid_seen 的 103 题中转胜 18 题、转败 15 题。静态示例顺序分别贡献净 −5 和 −10 题。全部 27 条成功轨迹都在不同目标上产生过正迁移和负迁移。[研究报告](experiments/expel_2/outputs/EXPEL_2_REPORT.md) · [真实缺陷调查](experiments/expel_2/outputs/EXPEL_2_FAILURE_INVESTIGATION.md) · [完整矩阵](experiments/expel_2/outputs/transfer_matrix.csv) · [复现与核验](experiments/expel_2/README.md)

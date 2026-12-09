@@ -1,0 +1,157 @@
+{
+  "interpretation": "Post-hoc explanatory randomization conditional on observed forced outcomes and learned refusal count in each cohort. No new policy was trained or selected.",
+  "studies": {
+    "A": {
+      "1": {
+        "G3": {
+          "conditional_two_sided_probability": 0.018368303674813232,
+          "eligible": 113,
+          "observed_extra_wins": 14,
+          "observed_minus_random_wins": 6.017699115044247,
+          "random_withholding_expected_extra_wins": 7.982300884955753,
+          "withheld": 82
+        },
+        "G4": {
+          "conditional_two_sided_probability": 0.10837775877832725,
+          "eligible": 113,
+          "observed_extra_wins": 13,
+          "observed_minus_random_wins": 4.831858407079647,
+          "random_withholding_expected_extra_wins": 8.168141592920353,
+          "withheld": 71
+        }
+      },
+      "2": {
+        "G3": {
+          "conditional_two_sided_probability": 0.8384238448344709,
+          "eligible": 113,
+          "observed_extra_wins": -1,
+          "observed_minus_random_wins": 0.6991150442477876,
+          "random_withholding_expected_extra_wins": -1.6991150442477876,
+          "withheld": 48
+        },
+        "G4": {
+          "conditional_two_sided_probability": 0.8384238448344709,
+          "eligible": 113,
+          "observed_extra_wins": -1,
+          "observed_minus_random_wins": 0.6991150442477876,
+          "random_withholding_expected_extra_wins": -1.6991150442477876,
+          "withheld": 48
+        }
+      }
+    },
+    "B": {
+      "1": {
+        "G3": {
+          "conditional_two_sided_probability": 0.13436543765314257,
+          "eligible": 111,
+          "observed_extra_wins": 15,
+          "observed_minus_random_wins": 4.2792792792792795,
+          "random_withholding_expected_extra_wins": 10.72072072072072,
+          "withheld": 70
+        },
+        "G4": {
+          "conditional_two_sided_probability": 0.4782440260240687,
+          "eligible": 111,
+          "observed_extra_wins": 13,
+          "observed_minus_random_wins": 2.216216216216216,
+          "random_withholding_expected_extra_wins": 10.783783783783784,
+          "withheld": 63
+        }
+      },
+      "2": {
+        "G3": {
+          "conditional_two_sided_probability": 0.3739963167179523,
+          "eligible": 111,
+          "observed_extra_wins": 6,
+          "observed_minus_random_wins": 2.8378378378378377,
+          "random_withholding_expected_extra_wins": 3.1621621621621623,
+          "withheld": 39
+        },
+        "G4": {
+          "conditional_two_sided_probability": 0.41568353758126747,
+          "eligible": 111,
+          "observed_extra_wins": 4,
+          "observed_minus_random_wins": 2.054054054054054,
+          "random_withholding_expected_extra_wins": 1.945945945945946,
+          "withheld": 24
+        }
+      }
+    },
+    "CV_U": {
+      "1": {
+        "G3": {
+          "conditional_two_sided_probability": 1.0,
+          "eligible": 111,
+          "observed_extra_wins": 11,
+          "observed_minus_random_wins": 0.4774774774774766,
+          "random_withholding_expected_extra_wins": 10.522522522522523,
+          "withheld": 73
+        },
+        "G4": {
+          "conditional_two_sided_probability": 0.6042396614275266,
+          "eligible": 111,
+          "observed_extra_wins": 12,
+          "observed_minus_random_wins": 1.7657657657657655,
+          "random_withholding_expected_extra_wins": 10.234234234234235,
+          "withheld": 71
+        }
+      },
+      "2": {
+        "G3": {
+          "conditional_two_sided_probability": 0.45502056365492827,
+          "eligible": 111,
+          "observed_extra_wins": -3,
+          "observed_minus_random_wins": -2.4234234234234235,
+          "random_withholding_expected_extra_wins": -0.5765765765765766,
+          "withheld": 64
+        },
+        "G4": {
+          "conditional_two_sided_probability": 0.09736973486424161,
+          "eligible": 111,
+          "observed_extra_wins": -2,
+          "observed_minus_random_wins": -4.5675675675675675,
+          "random_withholding_expected_extra_wins": 2.5675675675675675,
+          "withheld": 57
+        }
+      }
+    },
+    "CV_V": {
+      "1": {
+        "G3": {
+          "conditional_two_sided_probability": 0.023137969082919013,
+          "eligible": 113,
+          "observed_extra_wins": 10,
+          "observed_minus_random_wins": 7.079646017699115,
+          "random_withholding_expected_extra_wins": 2.920353982300885,
+          "withheld": 55
+        },
+        "G4": {
+          "conditional_two_sided_probability": 0.00025117930500611523,
+          "eligible": 113,
+          "observed_extra_wins": 12,
+          "observed_minus_random_wins": 11.557522123893806,
+          "random_withholding_expected_extra_wins": 0.4424778761061947,
+          "withheld": 50
+        }
+      },
+      "2": {
+        "G3": {
+          "conditional_two_sided_probability": 0.00012728317857989326,
+          "eligible": 113,
+          "observed_extra_wins": 6,
+          "observed_minus_random_wins": 8.56637168141593,
+          "random_withholding_expected_extra_wins": -2.566371681415929,
+          "withheld": 29
+        },
+        "G4": {
+          "conditional_two_sided_probability": 0.0038387867090776268,
+          "eligible": 113,
+          "observed_extra_wins": 4,
+          "observed_minus_random_wins": 6.433628318584071,
+          "random_withholding_expected_extra_wins": -2.433628318584071,
+          "withheld": 25
+        }
+      }
+    }
+  }
+}

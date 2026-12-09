@@ -1,0 +1,203 @@
+{
+  "all_same_visible_opposite_sign_groups": [
+    [
+      {
+        "content": "B07-r2",
+        "delta": 1,
+        "feedback_id": "F0006",
+        "matrix_csv_lines": [
+          7
+        ],
+        "slot": 2,
+        "target": "U001"
+      },
+      {
+        "content": "B07-r2",
+        "delta": -1,
+        "feedback_id": "F0386",
+        "matrix_csv_lines": [
+          535
+        ],
+        "slot": 2,
+        "target": "U070"
+      }
+    ],
+    [
+      {
+        "content": "B01-r3",
+        "delta": -1,
+        "feedback_id": "F0123",
+        "matrix_csv_lines": [
+          164
+        ],
+        "slot": 1,
+        "target": "U028"
+      },
+      {
+        "content": "B01-r3",
+        "delta": 0,
+        "feedback_id": "F0133",
+        "matrix_csv_lines": [
+          180
+        ],
+        "slot": 1,
+        "target": "U029"
+      },
+      {
+        "content": "B01-r3",
+        "delta": 1,
+        "feedback_id": "F0489",
+        "matrix_csv_lines": [
+          676
+        ],
+        "slot": 1,
+        "target": "U091"
+      }
+    ],
+    [
+      {
+        "content": "B05-r2",
+        "delta": -1,
+        "feedback_id": "F0131",
+        "matrix_csv_lines": [
+          178
+        ],
+        "slot": 1,
+        "target": "U028"
+      },
+      {
+        "content": "B05-r2",
+        "delta": 0,
+        "feedback_id": "F0141",
+        "matrix_csv_lines": [
+          194
+        ],
+        "slot": 1,
+        "target": "U029"
+      },
+      {
+        "content": "B05-r2",
+        "delta": 1,
+        "feedback_id": "F0497",
+        "matrix_csv_lines": [
+          690
+        ],
+        "slot": 1,
+        "target": "U091"
+      }
+    ],
+    [
+      {
+        "content": "B28-r1",
+        "delta": 1,
+        "feedback_id": "F0176",
+        "matrix_csv_lines": [
+          241
+        ],
+        "slot": 2,
+        "target": "U036"
+      },
+      {
+        "content": "B28-r1",
+        "delta": -1,
+        "feedback_id": "F0306",
+        "matrix_csv_lines": [
+          439
+        ],
+        "slot": 2,
+        "target": "U056"
+      }
+    ],
+    [
+      {
+        "content": "B13-r1",
+        "delta": -1,
+        "feedback_id": "F0030",
+        "matrix_csv_lines": [
+          41
+        ],
+        "slot": 2,
+        "target": "U005"
+      },
+      {
+        "content": "B13-r1",
+        "delta": 1,
+        "feedback_id": "F0598",
+        "matrix_csv_lines": [
+          807
+        ],
+        "slot": 2,
+        "target": "U108"
+      }
+    ],
+    [
+      {
+        "content": "B07-r3",
+        "delta": 1,
+        "feedback_id": "F0192",
+        "matrix_csv_lines": [
+          261
+        ],
+        "slot": 2,
+        "target": "U039"
+      },
+      {
+        "content": "B07-r3",
+        "delta": -1,
+        "feedback_id": "F0584",
+        "matrix_csv_lines": [
+          793
+        ],
+        "slot": 2,
+        "target": "U105"
+      }
+    ],
+    [
+      {
+        "content": "B28-r2",
+        "delta": -1,
+        "feedback_id": "F0017",
+        "matrix_csv_lines": [
+          24
+        ],
+        "slot": 1,
+        "target": "U002"
+      },
+      {
+        "content": "B28-r2",
+        "delta": 1,
+        "feedback_id": "F0567",
+        "matrix_csv_lines": [
+          772
+        ],
+        "slot": 1,
+        "target": "U103"
+      },
+      {
+        "content": "B28-r2",
+        "delta": 0,
+        "feedback_id": "F0605",
+        "matrix_csv_lines": [
+          820
+        ],
+        "slot": 1,
+        "target": "U109"
+      }
+    ]
+  ],
+  "notes": "One point per identical content / slot / companion. Shared games across conditions preclude independent-condition significance tests.",
+  "slots": {
+    "1": {
+      "at_least_one_zero": 4,
+      "conditions": 19,
+      "opposite_sign": 1,
+      "spearman": 0.706662503955711
+    },
+    "2": {
+      "at_least_one_zero": 4,
+      "conditions": 19,
+      "opposite_sign": 7,
+      "spearman": 0.0022123971773865153
+    }
+  }
+}
