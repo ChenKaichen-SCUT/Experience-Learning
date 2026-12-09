@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+## ExpeL-2 · 成功经验的可迁移性与适用条件
+
+固定 17 条 P1 规则，对 1,167 个来源—目标组合分别在两个位置实测。保留原召回的示例位置和同伴后，两个诊断集分别在102 题中转胜 6 题、转败 23 题，以及 103 题中转胜 18 题、转败 15 题。27 条成功经验中，27 条在不同目标上产生过相反效果。[研究报告](experiments/expel_2/outputs/EXPEL_2_REPORT.md) · [真实缺陷调查](experiments/expel_2/outputs/EXPEL_2_FAILURE_INVESTIGATION.md) · [完整矩阵](experiments/expel_2/outputs/transfer_matrix.csv) · [复现与核验](experiments/expel_2/README.md)
+
 ## ExpeL-1 · 经验更新协议与任务迁移
 
 在同一份历史数据上明确操作语法后，18 次成败比较中实际写入的提议从 6/62 增至 55/65。仅规则组在已知 134 题诊断集从 60 胜增至 83 胜，在独立 128 题 valid_seen 集从 74 胜变为 79 胜，后者配对区间跨零。完整 ExpeL 在两组游戏分别为 61 → 61 胜和 75 → 72 胜。本轮共新增 908 次正式游戏尝试。[实验报告](experiments/expel_1/outputs/EXPEL_1_REPORT.md) · [真实失败调查](experiments/expel_1/outputs/EXPEL_1_FAILURE_INVESTIGATION.md) · [逐题结果](experiments/expel_1/outputs/task_comparison.csv) · [复现与原始记录](experiments/expel_1/README.md) · [项目研究原则](AGENTS.md)
