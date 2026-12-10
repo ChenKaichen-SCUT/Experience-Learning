@@ -51,7 +51,8 @@ def audit():
     def sub(rows,c):return [r for r in rows if r["t"].startswith(c)]
     d={c:counts(sub(ns,c),sub(es,c),sub(ps,c)) for c in ("","U","V","N")}
     bygame={c:counts(sub(ns,c),sub(es,c),sub(ps,c)) for c in sorted({n["t"] for n in ns})}
-    summary=dict(all=d.pop(""),cohorts=d,source_receipts=3845,complete_paths=len(lines(OUT/"witness_paths.jsonl.gz")),
+    paths=lines(OUT/"witness_paths.jsonl.gz")
+    summary=dict(all=d.pop(""),cohorts=d,source_receipts=len({q["episode_hash"] for p in paths for q in p["source_receipt_refs"]}),complete_paths=len(paths),
         by_game=bygame)
     plans=get(E7/"split_manifest.json")["plans"]; train={}
     for s in SPLITS:

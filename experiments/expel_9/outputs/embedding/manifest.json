@@ -1,0 +1,99 @@
+{
+  "encoding": "Frozen original CPU MPNet; all native content tokens, native pooling, length-weighted across chunks.",
+  "fields": [
+    "goal",
+    "opening",
+    "latest",
+    "history"
+  ],
+  "longest_content_tokens": 729,
+  "missing": 2358,
+  "missing_text_digest": "2e0df3cdd506c1938f22ee22b1322572eb50ff9479cd29bc15cff93fcdcca657",
+  "native_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "old_manifest": "5c69935dd91e65d46f1f354d7d20f2da869f0024861b068619cb833f2f45eb35",
+  "parts": {
+    "part-0000": {
+      "metadata": "9151f17a96698aa7f64f55b9a59b8621e8154256e306d4fcca9cc9753ade3c9f",
+      "vectors": "d9515aaaeb4e6bd57f3ec97eb01d1e1ef2029fd05a8558cee90ec67340554669"
+    },
+    "part-0001": {
+      "metadata": "1c6db10062a32615e734bb1d2c90bdccf814d0c27cace90c7adba3685c9de1a6",
+      "vectors": "8382c18e5efc699d4b3148cafbac75883d0bd37f356523f6a038dae362bf542d"
+    },
+    "part-0002": {
+      "metadata": "7244cb7218a2fd14d0a4fdd2bc78d04d2893ea629a251cc05f9c43dff89341ff",
+      "vectors": "fcd88aa70675147640415539811b631a01063db01c15580b828cfd103803e3d9"
+    },
+    "part-0003": {
+      "metadata": "fd66bd71ed7597369108a9097ac18d43a01465f40a50ec12a3f74b5083f3e9f2",
+      "vectors": "62fe92551699d2452406549fb34861bee11b4ba3c1be2072d840f4293a98c16a"
+    },
+    "part-0004": {
+      "metadata": "842441cb71c49fa42ccb9232c697549955b608fd1665c24fedc310d330f9dd89",
+      "vectors": "89ceec80597cfb9f8473706d281a4154eebd1bf2dc1d5f1ebec305cccb7afba6"
+    },
+    "part-0005": {
+      "metadata": "59423848a92fb40043408d5690d3906189518ac9ab5752719561a7b75e875f34",
+      "vectors": "724c1aea1ae7ba1a93192df74c1efbf6472449a274126e00e39ea19b0438c273"
+    },
+    "part-0006": {
+      "metadata": "f153d581a7a86a6dcdf0bdb087754be94ba1c96af5f5b1d521b0e0d303245435",
+      "vectors": "82afe05955d8597771a45ea863287d101b99fa78955cef8659e200150db7677d"
+    },
+    "part-0007": {
+      "metadata": "a717bfcc4618db1843e8d5ad3b5c885d411541e73a06bf175e91056866333d71",
+      "vectors": "0e6c2d2f1f5a5e8da855ee8494cdf1eaac1e7f9a83c56c209acb2571cb89aaa5"
+    },
+    "part-0008": {
+      "metadata": "f750fd1a4ccd01dec17b8cd8d45dfb8069f397b3e6830ec37009305d2feaae4a",
+      "vectors": "e6af1b4a8aa4d3d26a9d333544167a4b17763e85b21ba8fcbc4c59724c9d60f4"
+    },
+    "part-0009": {
+      "metadata": "784b8e3843aa8d307923637c9ac1c909c0294a246ad567066bc4cd4b58a066d2",
+      "vectors": "bffb6ecce149c804a3541b541b5d4b6fcf0d6243d515cbdba2bc88e5f0544e9f"
+    },
+    "part-0010": {
+      "metadata": "315fe1b5ee2f8f43ec12129e231fedaab46cc71a1bb4d4b3b0cbeebde9952067",
+      "vectors": "f9d67bee4c5f8ea7caa12f56b6fbb749b0d85dbdcc4e18499bacd7b2bda37cfe"
+    },
+    "part-0011": {
+      "metadata": "7c8a865cdca287e466d75a118766510b6a2caef01557ce7841189fc403dd2d7d",
+      "vectors": "e55de7fb0d4fef2a128ec6bc87664349e89e01b9f2e78b8f65c1ef2dd0df9230"
+    },
+    "part-0012": {
+      "metadata": "649cd9a0f53ffab731fa8933f2a6e675b89bc5a2fa7e312e8afd391bd5f0a09f",
+      "vectors": "780c870d2e7133fa8395ce1ed38b9612c18e3974b627c528563627620025ebfb"
+    },
+    "part-0013": {
+      "metadata": "c127d81ba59a5555cd6b7ff524d408b492b737175cced5c715cd922fe860b33b",
+      "vectors": "16550dff45a94c7301dcc5e078324483f383c46a13a96e29b56999d5d2c98f94"
+    },
+    "part-0014": {
+      "metadata": "4392764fcf87e70f8c670d43128d061953ad53b6e15e4888d7d140abda4dbb0c",
+      "vectors": "1f984debeff026d30e7f8cf51693e0d6bda7f2b4f2118421b1fd5d9bc1554216"
+    },
+    "part-0015": {
+      "metadata": "0973d3e3d58c2089ed40c2f0050efda898ac388c7df58926e62b50694d331cf3",
+      "vectors": "6fd11bb060e8e12a6b4ea17709896ac685d9a4dde1444004f26227eead66744c"
+    },
+    "part-0016": {
+      "metadata": "8a03ca153165f991389909740ddf00c9dd2632f3b61d4d049714c892b65730ae",
+      "vectors": "e17034ae35aaba4b6cbe73d1efc780715cbce5889e02b5fae96b87b38d427bcb"
+    },
+    "part-0017": {
+      "metadata": "f6855c075b6c169cea74e3f4aeda50a24a01f57fad087b1dcfe7f702fa786b34",
+      "vectors": "4d7c9b12e0c3fff7a8e46a9e7201b96282322861abff5044017305bc8d34fd6d"
+    },
+    "part-0018": {
+      "metadata": "0629975b69c9a3b67fccada92c216a43992e58f71a0388030fe994a9cf1e4481",
+      "vectors": "868786003d6e6587a311d89a31ff40dc8a294cddbbd046d0050e1b745309319b"
+    }
+  },
+  "reused_e7_input_keys": 20051,
+  "segmented": 817,
+  "segments": 3175,
+  "shard_size": 128,
+  "shards": 19,
+  "sum_native_shard_seconds": 1016.2136161000526,
+  "unique_texts": 22409
+}

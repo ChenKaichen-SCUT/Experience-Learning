@@ -1,0 +1,5 @@
+{
+  "backend": "pinned local CPU MPNet, four Torch threads per worker",
+  "wall_seconds": 559.8524947999977,
+  "workers": 2
+}

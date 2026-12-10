@@ -1,0 +1,37 @@
+{
+  "checkpoint": "72d749f562e60f43908d8d41f74adf7319a15bc73f94dfd7aabb2f7e0bbc04df",
+  "code": {
+    "analyze_results.py": "a67443aded72b65fb56266f57213f40f4c208347f2c1c55b35148a721edb7da7",
+    "audit_progress_labels.py": "9f3a23053c33ff521175d28f63efe0c0d01a10ee9dce588d595a5ce486343bb8",
+    "build_progress_graph.py": "1c320472891b5a6f6188980d88b6051e2abe0f9a24423a52bf71d7e9f9c6112a",
+    "build_progress_labels.py": "ce4cdb8f069065bbdfad3b0ba349187c0d14ce7ce7bfb724db66ad2653a1677f",
+    "common9.py": "96e692caa524df9e19d70cc5881e247997fcda661902be543c2639ab1d869b9a",
+    "design.json": "775c568dcded2d6062c54c3b970f17e291a4f6e97d1eac50ee793f7c7f87e942",
+    "evaluate_progress.py": "5723c66c869220e764fc0473b335e38e47bb0817884d23ccc518b01c99f19efa",
+    "freezes.py": "de0de2ea67ecce0a786a72750e3bbc48fb3c242d17d29d32f0b15c2643fcb357",
+    "learning9.py": "148644e35367e9cd8e75094e3211fffc018d9041b8f8036da53f501b86af3e68",
+    "metrics9.py": "aedf2c933c693175655b4f58cc2a9ba038d2a5553d689b1816b069dbff4cf4d1",
+    "prepare_splits.py": "ae1baeebe9cd55eb5cb4e209bddeaa095d280e9e467d334d4638ec88f41bfccd",
+    "relative_progress_predictor.py": "1af2cfa64a25c076c1e7fe6f17e54c3e19ead4ba97e3c825c3407d031bfa6c8d",
+    "state_distance_predictor.py": "b7dfe8c076d71c3aea45bead4bb18a68a1a80890d542d0829c360b61ef0e4ba9",
+    "state_texts.py": "4d19c05f33ca9335ec008063f38d7bafe280f06880857a6436fede562236625c"
+  },
+  "embedding": "aa23cece7fee06ae0915ea862ebb5d0871a7ba2d0d04f3f183312f58698f13a6",
+  "features": {
+    "state_features/N.jsonl.gz": "2988208160787fc4a233fbc778f1d51c22204288072a79219d0f8a203808be91",
+    "state_features/U.jsonl.gz": "2245f0fae51dff5a434445a8c1e0d786435305b6eca028fae40e71f4056b7e1c",
+    "state_features/V.jsonl.gz": "03f44dfe4a9dbb1adabb1db455581b5a5c18c6650772bfe6448c5f6d5b87c05d"
+  },
+  "labels": {
+    "progress_candidate_pairs.jsonl.gz": "84e5627808ccdec3fe99cc768dcef308f5b16d1c22a39d552dacc95f9dc8af68",
+    "progress_dataset_summary.json": "e81a764099473603693b05b0d5a0df03d9f5d2d205edf620e0ca6193ed34194c",
+    "progress_graph.jsonl.gz": "fee8f73936428a238d1ac6f8ab9362c657eaa044c25dfa91039532ece6d66935",
+    "progress_label_stability.json": "720121e61826214ff0951834fe97699bd519baec61c21957dea933681a987f85",
+    "state_distance_labels.jsonl.gz": "645375e83efb0bf119b6f7441e306a00574d8cf36ea6ca8b13eeca2e86048755",
+    "transition_progress_labels.jsonl.gz": "7153bb68fa711acf4ff808d1c56619d21dec587114ef20332b4307e606858023",
+    "witness_paths.jsonl.gz": "a6c247eb6cc9416ff8a2daf6903fb703ce2b28187bf6fc95b8361f48d257bd8e",
+    "witness_sensitivity.jsonl.gz": "8fe42b1f1101ec7a7a18457c33b1b7607e5e5fbf8eeb48806911ebfab6ed2343"
+  },
+  "splits": "ba0b5580714565815a4c2f4dd8fb030b26c8a97fea140aaad8c02459362f10b0",
+  "stage": "before D or P fit"
+}
