@@ -1,0 +1,57 @@
+{
+  "seed": 42,
+  "controlled": {
+    "games": 16,
+    "per_static_stratum": 8,
+    "order": "ascending SHA256(canonical JSON [42,game_id,state_id,pair_id]) within stratum, at most one per game; preflight only replaces technically unrecoverable prefixes",
+    "policies": [
+      "pi1=frozen native P1 static",
+      "pi2=frozen native E0 static"
+    ],
+    "branches": [
+      "E",
+      "P"
+    ],
+    "context": "native static materials then actual dispatched commands and original visible feedback; no historical thoughts or dynamic interventions"
+  },
+  "arbiter": {
+    "source": "unique real N continuations excluding validation games, matching initial rooms and new games",
+    "features": [
+      "risk_gap",
+      "progress_gap",
+      "mean_risk"
+    ],
+    "target": "0.5+0.5*(qP-qE)",
+    "normalization": "weighted population moments; each game, then state, then pair equal; weights mean one",
+    "regularization": "C=1 L2 logistic, unpenalized intercept",
+    "seed": 42,
+    "threshold": "strictly >0.5 chooses P; score ties keep original",
+    "minimum": "10 nonzero-gap games plus both directions"
+  },
+  "gate": {
+    "progress": "pi1 >=4 unequal double successes: fraction P shorter >=0.60; else >=2 P rescues and P wins >= E wins",
+    "joint": "pi1 joint successes >= E and >=2 distinct improvements (rescue or shorter double success); pi2 net vs E > -2",
+    "combine": "both conditions and adequate historical training support"
+  },
+  "formal": {
+    "games": 32,
+    "order": "valid_train first then train; sorted by SHA256(canonical JSON [42,true game_id]); exclude prior identities, exposure, semantic fingerprints, static matches and identical visible openings",
+    "arms": [
+      "A original static P1",
+      "B two candidates, E",
+      "C same two candidates, frozen arbiter"
+    ],
+    "primary": "C-A >=4, C-B >=3, at least 2 C-only wins; game-paired percentile bootstrap 10000 seed 42",
+    "candidates": "exactly one extra greedy Qwen proposal per dispatch, native parser/canonicalization; no resampling"
+  },
+  "model": {
+    "seed": 42,
+    "temperature": 0,
+    "top_k": 1,
+    "max_tokens": -1,
+    "context": 40960,
+    "physical_steps": 20,
+    "environment_seed": 1729
+  },
+  "diagnostic": "D_hat only after real forced action before continuation; distance after fork excludes forced action"
+}

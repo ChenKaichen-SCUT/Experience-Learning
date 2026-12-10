@@ -1,0 +1,31 @@
+{
+  "base": "9929df5e80cd8560e5cc79cdc4dee1ea0c30be55",
+  "git_trees_including_reports_data_code_models": {
+    "expel_7": "c45ca675cf959a7edf482f25405d7329a70c78a6",
+    "expel_8": "582ec7f86366643f681ebc0596570fd43a78253c",
+    "expel_9": "80c875e04d2e4df0104dc8af03ff5989fc50a179"
+  },
+  "sha256": {
+    "experiments/expel_7/outputs/feature_freeze.json": "ca2c71c3a82c4a13de0c82a607a6ec788116aa5bc5c65460c63a244c237fea50",
+    "experiments/expel_7/outputs/models/UV_N/M2/parameters.npz": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323",
+    "experiments/expel_7/outputs/predictions/UV_N/manifest.json": "f2e2cd524501786ff55dbc879c8da59a934a8fc739db4ead10f621b793e1e41a",
+    "experiments/expel_7/outputs/trained_predictor_manifest.json": "e89a47079df2d2173c807249cf58280133ed7e8da522f78bc42e49c32274ac69",
+    "experiments/expel_8/outputs/candidate_value_comparison.csv": "742d2409bedf55c7f18a842ed8749f1fe602d616af19462b5f06179cb1fb8915",
+    "experiments/expel_8/outputs/value_dataset.jsonl.gz": "3e2e0b439948cd04eefddb2e86736d89c59982f0e38af8a92c43e34164039776",
+    "experiments/expel_9/outputs/action_progress_predictions.jsonl.gz": "3abae2bc713c5a78fd2acd45d37754bf2f70cb59b61e9db833fa5effda1bf1fb",
+    "experiments/expel_9/outputs/algorithm_freeze.json": "5cc413e1cbcc173c3e388b1a94231fa1ad1908350efb354e7402d3dc8a4ec1c3",
+    "experiments/expel_9/outputs/candidate_progress_comparison.csv": "52ea4fba2ad815cb114ed3ecb5be77415768a08762b22815a869b478c4610ea5",
+    "experiments/expel_9/outputs/checkpoint_manifest.json": "72d749f562e60f43908d8d41f74adf7319a15bc73f94dfd7aabb2f7e0bbc04df",
+    "experiments/expel_9/outputs/models/UV_N/progress.npz": "d134484d889be28d6cc75973f107d22264f23b51a3bda443728667db9d92ab78",
+    "experiments/expel_9/outputs/models/UV_N/state.npz": "dfb4c9d0667cc5501b456baf3878b3bbf6021e9aa48c11e1bd4697ba389172e9",
+    "experiments/expel_9/outputs/progress_candidate_pairs.jsonl.gz": "84e5627808ccdec3fe99cc768dcef308f5b16d1c22a39d552dacc95f9dc8af68",
+    "experiments/expel_9/outputs/progress_graph.jsonl.gz": "fee8f73936428a238d1ac6f8ab9362c657eaa044c25dfa91039532ece6d66935",
+    "experiments/expel_9/outputs/progress_split_manifest.json": "ba0b5580714565815a4c2f4dd8fb030b26c8a97fea140aaad8c02459362f10b0",
+    "experiments/expel_9/outputs/relative_progress_model_manifest.json": "d693ce9be39957d5054d3160259b123b096e5265c8eed2dafca0b6583038290e",
+    "experiments/expel_9/outputs/state_distance_model_manifest.json": "04313033c33c07adc12d0ac8e02c294b176c87920390f82e376b83480be61b30"
+  },
+  "tags": {
+    "expel-7-action-effect-v1": "55c97fa57e674375f5d7d40b513af867ed719dfe",
+    "expel-9-task-progress-v1": "9929df5e80cd8560e5cc79cdc4dee1ea0c30be55"
+  }
+}
