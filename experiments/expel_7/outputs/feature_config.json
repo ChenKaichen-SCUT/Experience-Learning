@@ -1,0 +1,53 @@
+{
+  "capacity": 384,
+  "content_per_segment": 382,
+  "device": "cpu",
+  "dims": 768,
+  "field_blocks": {
+    "M0": [
+      "task",
+      "opening",
+      "candidate"
+    ],
+    "M1": [
+      "task",
+      "opening",
+      "candidate",
+      "latest"
+    ],
+    "M2": [
+      "task",
+      "opening",
+      "candidate",
+      "latest",
+      "history",
+      "repeat_feedback"
+    ]
+  },
+  "history_format": "Step n, action, visible observation in original order, one full history per candidate state",
+  "logistic_C": 1,
+  "missing_text": "all-zero vector",
+  "model": "all-mpnet-base-v2",
+  "numeric": {
+    "M0": [
+      "step"
+    ],
+    "M1": [
+      "step"
+    ],
+    "M2": [
+      "step",
+      "past_count",
+      "repeat_distance"
+    ]
+  },
+  "nystroem_max": 512,
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "ridge_alpha": 1,
+  "seed": 42,
+  "seed_for_width": 42,
+  "segmentation": "Consecutive nonoverlapping content-token windows, add native specials; length-weighted mean of normalized MPNet vectors then L2 normalize. Learned order can be lost by pooling.",
+  "threshold": 0.5,
+  "training_only_numeric_scaling": true,
+  "width_sample_pairs": 20000
+}

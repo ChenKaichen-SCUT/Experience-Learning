@@ -1,0 +1,20 @@
+experiment: ExpeL-7
+start: 4fc215c08599c21dc95daaba0e8e9f7c2d332894
+offline_only: true
+new_Qwen_generations: 0
+new_environment_calls: 0
+seed: 42
+validation: [UV_N, U_V, V_U]
+exclude_training_overlap: [true_game_identity, exact_opening_without_goal, exact_opening_plus_goal]
+text_encoder: frozen all-mpnet-base-v2 CPU
+encoder_revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
+native_capacity_including_specials: 384
+extra_token_budget: null
+history: all prior dispatched commands and actor-visible observations, original order and step numbers
+targets: [explicit_no_effect_from_raw_receipt, vector_of_actual_actor_visible_feedback]
+numeric_scaling: training_only
+nystroem: {kernel: rbf, landmarks_max: 512, bandwidth_pair_draws: 20000, seed: 42}
+logistic: {C: 1, solver: lbfgs, threshold: 0.5}
+ridge: {alpha: 1, fit_intercept: true}
+bootstrap: {unit: true_game, paired: true, draws: 10000, seed: 42}
+automatic_online_pilot: false
