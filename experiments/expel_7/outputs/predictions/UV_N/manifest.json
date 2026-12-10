@@ -1,0 +1,135 @@
+{
+  "count": 11385,
+  "feature_packet": "ba24bc21579b83eb927fcb42b8bc1fc838409cfa1d93a03d7614ac91c030c527",
+  "forecasts": "7d5c22cfb417d12ad423b302a08829b98ec415376e355884460a612ab2fc97c3",
+  "models": "e89a47079df2d2173c807249cf58280133ed7e8da522f78bc42e49c32274ac69",
+  "seconds": 2.6472683000029065,
+  "seconds_by_mode": {
+    "M0": 0.6416886000079103,
+    "M1": 0.6724890999903437,
+    "M2": 0.7370344999944791
+  },
+  "shards": [
+    {
+      "file": "M0-000.f32.gz",
+      "rows": 512,
+      "sha256": "84ee798b7449052c7b23d10e365073d8ec0cda4706641d9f280185fffa5fe2d2"
+    },
+    {
+      "file": "M0-001.f32.gz",
+      "rows": 512,
+      "sha256": "d739bf0559aa90ebb05fe872268bd8c7709c5db528c6387e59c535b5bdfb2e61"
+    },
+    {
+      "file": "M0-002.f32.gz",
+      "rows": 512,
+      "sha256": "ca35834a70f0b01491ddcb255f218a6808dffc537750171f5795be2ed5a8ff2c"
+    },
+    {
+      "file": "M0-003.f32.gz",
+      "rows": 512,
+      "sha256": "5b8a1ea3af7d0a0281555e144a832f59cc48cb2474d0dfe0be135743b04cdf93"
+    },
+    {
+      "file": "M0-004.f32.gz",
+      "rows": 512,
+      "sha256": "bd46a3c1293617e3c3b5f08cb5e26c29f14ce18cb76229c8e3aabf7396047fa0"
+    },
+    {
+      "file": "M0-005.f32.gz",
+      "rows": 512,
+      "sha256": "004cb42a9dc738b1f007334bcfd88e2ff53df8e600a8cc7a408644f83a8cc2d9"
+    },
+    {
+      "file": "M0-006.f32.gz",
+      "rows": 512,
+      "sha256": "9278b40183b13d28a0cd9f121d3539be5e7e1751ec5e1615dc2e048bf184887e"
+    },
+    {
+      "file": "M0-007.f32.gz",
+      "rows": 211,
+      "sha256": "bb63babf9ce1791ed733af1e0be19bf87710dc4f31b5688e8572e8280478283e"
+    },
+    {
+      "file": "M1-000.f32.gz",
+      "rows": 512,
+      "sha256": "930d6a0d4c06651d3b5609ae957f8b23194a5dcc8e5406419f940dd824036963"
+    },
+    {
+      "file": "M1-001.f32.gz",
+      "rows": 512,
+      "sha256": "bf45809e6d7a9f9c835689b631cc9130ba875dc389ddf7f155dba50032c6c028"
+    },
+    {
+      "file": "M1-002.f32.gz",
+      "rows": 512,
+      "sha256": "3502a9263628ebdbff66db03f33d70cce26c7c0d706f55004901839a8376bdfc"
+    },
+    {
+      "file": "M1-003.f32.gz",
+      "rows": 512,
+      "sha256": "5c43926fb261267a99f535c73fd57af63b1dec50b5b1e5ed305fd2b968d585fa"
+    },
+    {
+      "file": "M1-004.f32.gz",
+      "rows": 512,
+      "sha256": "7bb7b56bd592d22ba67093c137578132a89d621c52985c2790a6af7b6a53dc57"
+    },
+    {
+      "file": "M1-005.f32.gz",
+      "rows": 512,
+      "sha256": "e9f53a2ea694592184549acb27cd86a1326f6c2bfbeb693faba35bf27d914ea6"
+    },
+    {
+      "file": "M1-006.f32.gz",
+      "rows": 512,
+      "sha256": "80795b0bba76be919390e3c362613acbca7a90d3262807b40f33209fee0b0774"
+    },
+    {
+      "file": "M1-007.f32.gz",
+      "rows": 211,
+      "sha256": "0c0a1eee76352249fca62a64dc72b4624e41ad21d27b5f08d25ed7c434a4ced1"
+    },
+    {
+      "file": "M2-000.f32.gz",
+      "rows": 512,
+      "sha256": "13a2b4cdde6ddce0254a4395f2b2e24dc34a82d5e6a0ba790db576517dbf2f12"
+    },
+    {
+      "file": "M2-001.f32.gz",
+      "rows": 512,
+      "sha256": "e5190a42034555033ca274ba2799ab43035c6ee10134035de160b0f61d9eb63c"
+    },
+    {
+      "file": "M2-002.f32.gz",
+      "rows": 512,
+      "sha256": "ad84277fa4bba9619345bfc5eadbadd55ea8b6e448ccef0fb60c2585ebe80aa5"
+    },
+    {
+      "file": "M2-003.f32.gz",
+      "rows": 512,
+      "sha256": "3561516d4ad462d79fc9f86f6c273927c079814b75526343e6cae35424f0a419"
+    },
+    {
+      "file": "M2-004.f32.gz",
+      "rows": 512,
+      "sha256": "3ed8daa8c642d47e866808b872460bb8947f793f2aaef899c0f11bde81c50f6a"
+    },
+    {
+      "file": "M2-005.f32.gz",
+      "rows": 512,
+      "sha256": "a8de366630afbf0aa26e81b8d62a8dfa25bbedb29c5266244e57b7930b7b15cf"
+    },
+    {
+      "file": "M2-006.f32.gz",
+      "rows": 512,
+      "sha256": "687bf84918e20863b14d40c3d44ed3a5df26fb1169936abd9a6305b6323be677"
+    },
+    {
+      "file": "M2-007.f32.gz",
+      "rows": 211,
+      "sha256": "9e6d88b09dbbaee778f0f2fdabd834840ece9c691a669655e853f46358541c31"
+    }
+  ],
+  "split": "UV_N"
+}
