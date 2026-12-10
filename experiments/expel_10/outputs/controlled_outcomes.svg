@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="583" viewBox="0 0 810 583" role="img" aria-labelledby="title desc"><title id="title">Controlled outcomes across two continuation policies</title><desc id="desc">Sixteen games. Each successful branch shows its real remaining actions. A cross denotes failure.</desc><rect width="100%" height="100%" fill="#fbfaf6"/><g font-family="Segoe UI,Arial,sans-serif" fill="#1e2c35">
+<text x="20" y="30" text-anchor="start" font-weight="650" font-size="22">Controlled outcomes on the same 16 games</text>
+<text x="20" y="52" text-anchor="start" font-size="14">Green cells show a win and its remaining actions. A cross marks an unsuccessful continuation.</text>
+<text x="45" y="87" text-anchor="middle" font-weight="650" font-size="14">Game</text>
+<text x="148" y="87" text-anchor="middle" font-weight="650" font-size="14">Static P1</text>
+<text x="242" y="87" text-anchor="middle" font-weight="650" font-size="14">Prefix</text>
+<text x="335" y="87" text-anchor="middle" font-weight="650" font-size="14">Arbiter</text>
+<text x="433" y="87" text-anchor="middle" font-weight="650" font-size="14">π1 · E</text>
+<text x="516" y="87" text-anchor="middle" font-weight="650" font-size="14">π1 · P</text>
+<text x="625" y="87" text-anchor="middle" font-weight="650" font-size="14">π2 · E</text>
+<text x="706" y="87" text-anchor="middle" font-weight="650" font-size="14">π2 · P</text>
+<rect x="10" y="100" width="762" height="25" rx="3" fill="#f0efea"/>
+<text x="45" y="117" text-anchor="middle" font-size="14">N011</text>
+<text x="148" y="117" text-anchor="middle" font-size="14">failed</text>
+<text x="242" y="117" text-anchor="middle" font-size="14">7</text>
+<text x="335" y="117" text-anchor="middle" font-size="14">P</text>
+<rect x="405" y="101" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="433" y="117" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="488" y="101" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="117" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="101" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="625" y="117" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="678" y="101" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="117" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<text x="45" y="144" text-anchor="middle" font-size="14">N107</text>
+<text x="148" y="144" text-anchor="middle" font-size="14">failed</text>
+<text x="242" y="144" text-anchor="middle" font-size="14">4</text>
+<text x="335" y="144" text-anchor="middle" font-size="14">E</text>
+<rect x="405" y="128" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="433" y="144" text-anchor="middle" font-weight="600" font-size="14">4</text>
+<rect x="488" y="128" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="144" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="128" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="625" y="144" text-anchor="middle" font-weight="600" font-size="14">8</text>
+<rect x="678" y="128" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="144" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="10" y="154" width="762" height="25" rx="3" fill="#f0efea"/>
+<text x="45" y="171" text-anchor="middle" font-size="14">N114</text>
+<text x="148" y="171" text-anchor="middle" font-size="14">failed</text>
+<text x="242" y="171" text-anchor="middle" font-size="14">0</text>
+<text x="335" y="171" text-anchor="middle" font-size="14">P</text>
+<rect x="405" y="155" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="433" y="171" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="488" y="155" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="171" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="155" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="625" y="171" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="678" y="155" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="171" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<text x="45" y="198" text-anchor="middle" font-size="14">N122</text>
+<text x="148" y="198" text-anchor="middle" font-size="14">failed</text>
+<text x="242" y="198" text-anchor="middle" font-size="14">13</text>
+<text x="335" y="198" text-anchor="middle" font-size="14">E</text>
+<rect x="405" y="182" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="433" y="198" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="488" y="182" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="198" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="182" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="625" y="198" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="678" y="182" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="198" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="10" y="208" width="762" height="25" rx="3" fill="#f0efea"/>
+<text x="45" y="225" text-anchor="middle" font-size="14">N012</text>
+<text x="148" y="225" text-anchor="middle" font-size="14">won</text>
+<text x="242" y="225" text-anchor="middle" font-size="14">3</text>
+<text x="335" y="225" text-anchor="middle" font-size="14">E</text>
+<rect x="405" y="209" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="433" y="225" text-anchor="middle" font-weight="600" font-size="14">10</text>
+<rect x="488" y="209" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="225" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="209" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="625" y="225" text-anchor="middle" font-weight="600" font-size="14">9</text>
+<rect x="678" y="209" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="225" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<text x="45" y="252" text-anchor="middle" font-size="14">N034</text>
+<text x="148" y="252" text-anchor="middle" font-size="14">failed</text>
+<text x="242" y="252" text-anchor="middle" font-size="14">1</text>
+<text x="335" y="252" text-anchor="middle" font-size="14">E</text>
+<rect x="405" y="236" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="433" y="252" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="488" y="236" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="252" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="236" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="625" y="252" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="678" y="236" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="252" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="10" y="262" width="762" height="25" rx="3" fill="#f0efea"/>
+<text x="45" y="279" text-anchor="middle" font-size="14">N042</text>
+<text x="148" y="279" text-anchor="middle" font-size="14">failed</text>
+<text x="242" y="279" text-anchor="middle" font-size="14">12</text>
+<text x="335" y="279" text-anchor="middle" font-size="14">E</text>
+<rect x="405" y="263" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="433" y="279" text-anchor="middle" font-weight="600" font-size="14">5</text>
+<rect x="488" y="263" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="279" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="263" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="625" y="279" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="678" y="263" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="279" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<text x="45" y="306" text-anchor="middle" font-size="14">N064</text>
+<text x="148" y="306" text-anchor="middle" font-size="14">failed</text>
+<text x="242" y="306" text-anchor="middle" font-size="14">1</text>
+<text x="335" y="306" text-anchor="middle" font-size="14">P</text>
+<rect x="405" y="290" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="433" y="306" text-anchor="middle" font-weight="600" font-size="14">8</text>
+<rect x="488" y="290" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="306" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="290" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="625" y="306" text-anchor="middle" font-weight="600" font-size="14">16</text>
+<rect x="678" y="290" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="706" y="306" text-anchor="middle" font-weight="600" font-size="14">18</text>
+<rect x="10" y="316" width="762" height="25" rx="3" fill="#f0efea"/>
+<text x="45" y="333" text-anchor="middle" font-size="14">N112</text>
+<text x="148" y="333" text-anchor="middle" font-size="14">failed</text>
+<text x="242" y="333" text-anchor="middle" font-size="14">3</text>
+<text x="335" y="333" text-anchor="middle" font-size="14">E</text>
+<rect x="405" y="317" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="433" y="333" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="488" y="317" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="333" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="317" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="625" y="333" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="678" y="317" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="333" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<text x="45" y="360" text-anchor="middle" font-size="14">N061</text>
+<text x="148" y="360" text-anchor="middle" font-size="14">won</text>
+<text x="242" y="360" text-anchor="middle" font-size="14">7</text>
+<text x="335" y="360" text-anchor="middle" font-size="14">P</text>
+<rect x="405" y="344" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="433" y="360" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="488" y="344" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="516" y="360" text-anchor="middle" font-weight="600" font-size="14">8</text>
+<rect x="597" y="344" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="625" y="360" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="678" y="344" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="360" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="10" y="370" width="762" height="25" rx="3" fill="#f0efea"/>
+<text x="45" y="387" text-anchor="middle" font-size="14">N005</text>
+<text x="148" y="387" text-anchor="middle" font-size="14">won</text>
+<text x="242" y="387" text-anchor="middle" font-size="14">0</text>
+<text x="335" y="387" text-anchor="middle" font-size="14">E</text>
+<rect x="405" y="371" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="433" y="387" text-anchor="middle" font-weight="600" font-size="14">9</text>
+<rect x="488" y="371" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="516" y="387" text-anchor="middle" font-weight="600" font-size="14">6</text>
+<rect x="597" y="371" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="625" y="387" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="678" y="371" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="706" y="387" text-anchor="middle" font-weight="600" font-size="14">6</text>
+<text x="45" y="414" text-anchor="middle" font-size="14">N088</text>
+<text x="148" y="414" text-anchor="middle" font-size="14">won</text>
+<text x="242" y="414" text-anchor="middle" font-size="14">8</text>
+<text x="335" y="414" text-anchor="middle" font-size="14">E</text>
+<rect x="405" y="398" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="433" y="414" text-anchor="middle" font-weight="600" font-size="14">1</text>
+<rect x="488" y="398" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="516" y="414" text-anchor="middle" font-weight="600" font-size="14">3</text>
+<rect x="597" y="398" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="625" y="414" text-anchor="middle" font-weight="600" font-size="14">1</text>
+<rect x="678" y="398" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="414" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="10" y="424" width="762" height="25" rx="3" fill="#f0efea"/>
+<text x="45" y="441" text-anchor="middle" font-size="14">N092</text>
+<text x="148" y="441" text-anchor="middle" font-size="14">won</text>
+<text x="242" y="441" text-anchor="middle" font-size="14">4</text>
+<text x="335" y="441" text-anchor="middle" font-size="14">E</text>
+<rect x="405" y="425" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="433" y="441" text-anchor="middle" font-weight="600" font-size="14">0</text>
+<rect x="488" y="425" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="441" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="425" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="625" y="441" text-anchor="middle" font-weight="600" font-size="14">0</text>
+<rect x="678" y="425" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="441" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<text x="45" y="468" text-anchor="middle" font-size="14">N007</text>
+<text x="148" y="468" text-anchor="middle" font-size="14">won</text>
+<text x="242" y="468" text-anchor="middle" font-size="14">1</text>
+<text x="335" y="468" text-anchor="middle" font-size="14">P</text>
+<rect x="405" y="452" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="433" y="468" text-anchor="middle" font-weight="600" font-size="14">11</text>
+<rect x="488" y="452" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="516" y="468" text-anchor="middle" font-weight="600" font-size="14">11</text>
+<rect x="597" y="452" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="625" y="468" text-anchor="middle" font-weight="600" font-size="14">15</text>
+<rect x="678" y="452" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="706" y="468" text-anchor="middle" font-weight="600" font-size="14">10</text>
+<rect x="10" y="478" width="762" height="25" rx="3" fill="#f0efea"/>
+<text x="45" y="495" text-anchor="middle" font-size="14">N111</text>
+<text x="148" y="495" text-anchor="middle" font-size="14">won</text>
+<text x="242" y="495" text-anchor="middle" font-size="14">6</text>
+<text x="335" y="495" text-anchor="middle" font-size="14">P</text>
+<rect x="405" y="479" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="433" y="495" text-anchor="middle" font-weight="600" font-size="14">1</text>
+<rect x="488" y="479" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="516" y="495" text-anchor="middle" font-weight="600" font-size="14">2</text>
+<rect x="597" y="479" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="625" y="495" text-anchor="middle" font-weight="600" font-size="14">1</text>
+<rect x="678" y="479" width="56" height="23" rx="4" fill="#c2e4d6"/>
+<text x="706" y="495" text-anchor="middle" font-weight="600" font-size="14">2</text>
+<text x="45" y="522" text-anchor="middle" font-size="14">N015</text>
+<text x="148" y="522" text-anchor="middle" font-size="14">won</text>
+<text x="242" y="522" text-anchor="middle" font-size="14">3</text>
+<text x="335" y="522" text-anchor="middle" font-size="14">E</text>
+<rect x="405" y="506" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="433" y="522" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="488" y="506" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="516" y="522" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="597" y="506" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="625" y="522" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<rect x="678" y="506" width="56" height="23" rx="4" fill="#e7e9ea"/>
+<text x="706" y="522" text-anchor="middle" font-weight="600" font-size="14">×</text>
+<text x="20" y="566" text-anchor="start" font-size="13">π1 uses the original learned P1 rules. π2 uses the same frozen actor and demonstrations without P1 rules.</text>
+</g></svg>
