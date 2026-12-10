@@ -1,0 +1,2 @@
+# Store only the nine published light predictor parameter archives.
+!outputs/models/*/*/parameters.npz

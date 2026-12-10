@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="325" viewBox="0 0 900 325" role="img" aria-labelledby="t desc">
+<title id="t">N 组离线验证的两个主要指标</title><desc id="desc">各游戏权重相同，误差线表示游戏级百分位区间。左图 Brier 分数越低越好，右图同状态动作排序一致率越高越好。</desc>
+<rect width="900" height="325" rx="10" fill="#f7f9fc"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif" fill="#192a40">
+<text x="27.0" y="36.0" text-anchor="start" font-size="22" font-weight="700" fill="#192a40">N 组 · 游戏等权的离线验证</text>
+<text x="27.0" y="79.0" text-anchor="start" font-size="17" font-weight="700" fill="#192a40">无效果概率误差 · 越低越好</text>
+<line x1="74.00" x2="74.00" y1="109.00" y2="233.00" stroke="#d9e0e9" stroke-width="1"/>
+<text x="74.0" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#192a40">0.00</text>
+<line x1="161.25" x2="161.25" y1="109.00" y2="233.00" stroke="#d9e0e9" stroke-width="1"/>
+<text x="161.2" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#192a40">0.04</text>
+<line x1="248.50" x2="248.50" y1="109.00" y2="233.00" stroke="#d9e0e9" stroke-width="1"/>
+<text x="248.5" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#192a40">0.08</text>
+<line x1="335.75" x2="335.75" y1="109.00" y2="233.00" stroke="#d9e0e9" stroke-width="1"/>
+<text x="335.7" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#192a40">0.12</text>
+<line x1="423.00" x2="423.00" y1="109.00" y2="233.00" stroke="#d9e0e9" stroke-width="1"/>
+<text x="423.0" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#192a40">0.16</text>
+<line x1="395.69" x2="395.69" y1="104.00" y2="232.00" stroke="#737e8b" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="26.0" y="289.0" text-anchor="start" font-size="12" font-weight="400" fill="#526478">灰虚线为训练频率参照</text>
+<text x="26.0" y="138.0" text-anchor="start" font-size="15" font-weight="700" fill="#192a40">M0</text>
+<line x1="282.41" x2="338.20" y1="133.00" y2="133.00" stroke="#536579" stroke-width="3"/>
+<line x1="282.41" x2="282.41" y1="127.00" y2="139.00" stroke="#536579" stroke-width="2"/>
+<line x1="338.20" x2="338.20" y1="127.00" y2="139.00" stroke="#536579" stroke-width="2"/>
+<circle cx="309.64" cy="133" r="5.2" fill="#536579" />
+<text x="26.0" y="176.0" text-anchor="start" font-size="15" font-weight="700" fill="#192a40">M1</text>
+<line x1="221.36" x2="263.35" y1="171.00" y2="171.00" stroke="#237a78" stroke-width="3"/>
+<line x1="221.36" x2="221.36" y1="165.00" y2="177.00" stroke="#237a78" stroke-width="2"/>
+<line x1="263.35" x2="263.35" y1="165.00" y2="177.00" stroke="#237a78" stroke-width="2"/>
+<circle cx="241.87" cy="171" r="5.2" fill="#237a78" />
+<text x="26.0" y="214.0" text-anchor="start" font-size="15" font-weight="700" fill="#192a40">M2</text>
+<line x1="205.60" x2="241.19" y1="209.00" y2="209.00" stroke="#204ea2" stroke-width="3"/>
+<line x1="205.60" x2="205.60" y1="203.00" y2="215.00" stroke="#204ea2" stroke-width="2"/>
+<line x1="241.19" x2="241.19" y1="203.00" y2="215.00" stroke="#204ea2" stroke-width="2"/>
+<circle cx="222.71" cy="209" r="5.2" fill="#204ea2" />
+<text x="477.0" y="79.0" text-anchor="start" font-size="17" font-weight="700" fill="#192a40">同状态动作排序 · 越高越好</text>
+<line x1="524.00" x2="524.00" y1="109.00" y2="233.00" stroke="#d9e0e9" stroke-width="1"/>
+<text x="524.0" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#192a40">0%</text>
+<line x1="611.25" x2="611.25" y1="109.00" y2="233.00" stroke="#d9e0e9" stroke-width="1"/>
+<text x="611.2" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#192a40">25%</text>
+<line x1="698.50" x2="698.50" y1="109.00" y2="233.00" stroke="#d9e0e9" stroke-width="1"/>
+<text x="698.5" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#192a40">50%</text>
+<line x1="785.75" x2="785.75" y1="109.00" y2="233.00" stroke="#d9e0e9" stroke-width="1"/>
+<text x="785.8" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#192a40">75%</text>
+<line x1="873.00" x2="873.00" y1="109.00" y2="233.00" stroke="#d9e0e9" stroke-width="1"/>
+<text x="873.0" y="257.0" text-anchor="middle" font-size="13" font-weight="400" fill="#192a40">100%</text>
+<line x1="698.50" x2="698.50" y1="104.00" y2="232.00" stroke="#737e8b" stroke-width="1.4" stroke-dasharray="4 4"/>
+<line x1="733.40" x2="733.40" y1="104.00" y2="232.00" stroke="#a06b21" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="476.0" y="289.0" text-anchor="start" font-size="12" font-weight="400" fill="#526478">灰虚线 50% 随机排序    ·    棕虚线 60% 推进门槛</text>
+<text x="476.0" y="138.0" text-anchor="start" font-size="15" font-weight="700" fill="#192a40">M0</text>
+<line x1="818.99" x2="857.51" y1="133.00" y2="133.00" stroke="#536579" stroke-width="3"/>
+<line x1="818.99" x2="818.99" y1="127.00" y2="139.00" stroke="#536579" stroke-width="2"/>
+<line x1="857.51" x2="857.51" y1="127.00" y2="139.00" stroke="#536579" stroke-width="2"/>
+<circle cx="839.84" cy="133" r="5.2" fill="#536579" />
+<text x="476.0" y="176.0" text-anchor="start" font-size="15" font-weight="700" fill="#192a40">M1</text>
+<line x1="820.35" x2="860.23" y1="171.00" y2="171.00" stroke="#237a78" stroke-width="3"/>
+<line x1="820.35" x2="820.35" y1="165.00" y2="177.00" stroke="#237a78" stroke-width="2"/>
+<line x1="860.23" x2="860.23" y1="165.00" y2="177.00" stroke="#237a78" stroke-width="2"/>
+<circle cx="841.88" cy="171" r="5.2" fill="#237a78" />
+<text x="476.0" y="214.0" text-anchor="start" font-size="15" font-weight="700" fill="#192a40">M2</text>
+<line x1="845.05" x2="871.49" y1="209.00" y2="209.00" stroke="#204ea2" stroke-width="3"/>
+<line x1="845.05" x2="845.05" y1="203.00" y2="215.00" stroke="#204ea2" stroke-width="2"/>
+<line x1="871.49" x2="871.49" y1="203.00" y2="215.00" stroke="#204ea2" stroke-width="2"/>
+<circle cx="860.16" cy="209" r="5.2" fill="#204ea2" />
+<text x="26.0" y="313.0" text-anchor="start" font-size="12" font-weight="400" fill="#526478">点为观测值，线为游戏级 95% 区间。方法间差异须看正文的配对区间。</text>
+</g></svg>

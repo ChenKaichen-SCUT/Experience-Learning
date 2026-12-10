@@ -1,0 +1,289 @@
+{
+  "N_largest_correct_gap": {
+    "before": {
+      "executed_history": [
+        {
+          "dispatched_command": "go to coffeetable 1",
+          "step": 1,
+          "visible_observation": "You arrive at coffeetable 1. On the coffeetable 1, you see a houseplant 2, and a plate 2."
+        },
+        {
+          "dispatched_command": "go to coffeetable 2",
+          "step": 2,
+          "visible_observation": "You arrive at coffeetable 2. On the coffeetable 2, you see a candle 2, a newspaper 1, a television 1, a tissuebox 2, a tissuebox 1, and a watch 1."
+        },
+        {
+          "dispatched_command": "take tissuebox 1 from coffeetable 2",
+          "step": 3,
+          "visible_observation": "You pick up the tissuebox 1 from the coffeetable 2."
+        },
+        {
+          "dispatched_command": "go to diningtable 1",
+          "step": 4,
+          "visible_observation": "You arrive at diningtable 1. On the diningtable 1, you see a box 1, a candle 1, a laptop 1, a plate 3, a plate 1, a remotecontrol 1, a statue 2, a statue 1, a watch 3, and a watch 2."
+        },
+        {
+          "dispatched_command": "move tissuebox 1 to diningtable 1",
+          "step": 5,
+          "visible_observation": "You move the tissuebox 1 to the diningtable 1."
+        },
+        {
+          "dispatched_command": "go to sidetable 1",
+          "step": 6,
+          "visible_observation": "You arrive at sidetable 1. On the sidetable 1, you see a candle 3."
+        },
+        {
+          "dispatched_command": "go to sidetable 2",
+          "step": 7,
+          "visible_observation": "You arrive at sidetable 2. On the sidetable 2."
+        },
+        {
+          "dispatched_command": "take tissuebox 2 from sidetable 2",
+          "step": 8,
+          "visible_observation": "Nothing happens."
+        }
+      ],
+      "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a coffeetable 2, a coffeetable 1, a diningtable 1, a garbagecan 1, a sidetable 2, a sidetable 1, and a sofa 1.",
+      "latest_observation": "Nothing happens.",
+      "task": "Your task is to: put two tissuebox in diningtable."
+    },
+    "pair": {
+      "A": {
+        "action": "take tissuebox 2 from sidetable 2",
+        "input_id": "ccfac00d74d49c944c2a4491b34c0a69856baeee310ec643d7ea366a103f602a",
+        "receipt_sha256": "0846c047b4d9ea2009450a310316f24759abc001cb44793f283bfc05c1ce93a2",
+        "transition_id": "a6843baa675e5b65823e51c4f6a286a5abe847531cddd7527ec583c9a5dcd16a",
+        "visible": "Nothing happens.",
+        "y_no_effect": 1
+      },
+      "B": {
+        "action": "look",
+        "input_id": "adb64242c26cab4af1cdad10fc8bda75b2e67a9994ed66b5f369dfa52ef6a73f",
+        "receipt_sha256": "638da7f8ef5852cab354eef684b4d02b85d827a2745add360713f06487840c79",
+        "transition_id": "d00888669bd1103430b65e178daa933d887efd5285fc6e831cacbb9f6fa0a3eb",
+        "visible": "You are facing the sidetable 2. Next to it.",
+        "y_no_effect": 0
+      },
+      "decision_step": 9,
+      "game_id": "39700dfc27029a14fdfd525b8a74c5538192a920930213740ea30ec88f736d79",
+      "pair_id": "430b6b03e49cceb9263269fe994ead1d01a1254dcf364b070cf8f02f39d15254",
+      "reset": "6a9725e896ff6a6c29ea03753dcc5c434674d9d161b24ac9dee5876a18780be6",
+      "scores": {
+        "M0": {
+          "observation_score": 1.0,
+          "own_cosine_sum": 1.4586655384254614,
+          "p_A": 0.2561376690864563,
+          "p_B": 0.03364049643278122,
+          "risk_order_score": 1.0,
+          "swapped_cosine_sum": 0.5171590573755563
+        },
+        "M1": {
+          "observation_score": 1.0,
+          "own_cosine_sum": 1.7351045367835112,
+          "p_A": 0.6364055871963501,
+          "p_B": 0.06296169012784958,
+          "risk_order_score": 1.0,
+          "swapped_cosine_sum": 0.39190993218480696
+        },
+        "M2": {
+          "observation_score": 1.0,
+          "own_cosine_sum": 1.806838843274289,
+          "p_A": 0.9472534656524658,
+          "p_B": 0.0813923180103302,
+          "risk_order_score": 1.0,
+          "swapped_cosine_sum": 0.3499557499302481
+        }
+      },
+      "split": "UV_N",
+      "state_id": "a77131e302441d1d5541d3367c30edf203448ce70c720be96ac04044c1faf2b0",
+      "t": "N060",
+      "verified_prefix_sha256": "0a21e930999e36249ea45ca0bf60c2ebd31749b2dec99b68a3fd8208445ed025"
+    }
+  },
+  "N_largest_reversed_gap": {
+    "before": {
+      "executed_history": [
+        {
+          "dispatched_command": "go to drawer 1",
+          "step": 1,
+          "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+        },
+        {
+          "dispatched_command": "open drawer 1",
+          "step": 2,
+          "visible_observation": "You open the drawer 1. The drawer 1 is open."
+        },
+        {
+          "dispatched_command": "go to drawer 2",
+          "step": 3,
+          "visible_observation": "You arrive at drawer 2. The drawer 2 is closed."
+        },
+        {
+          "dispatched_command": "open drawer 2",
+          "step": 4,
+          "visible_observation": "You open the drawer 2. The drawer 2 is open."
+        },
+        {
+          "dispatched_command": "go to drawer 3",
+          "step": 5,
+          "visible_observation": "You arrive at drawer 3. The drawer 3 is closed."
+        },
+        {
+          "dispatched_command": "open drawer 3",
+          "step": 6,
+          "visible_observation": "You open the drawer 3. The drawer 3 is open. In it, you see a creditcard 2."
+        },
+        {
+          "dispatched_command": "go to drawer 4",
+          "step": 7,
+          "visible_observation": "You arrive at drawer 4. On the drawer 4."
+        },
+        {
+          "dispatched_command": "open drawer 4",
+          "step": 8,
+          "visible_observation": "Nothing happens."
+        },
+        {
+          "dispatched_command": "go to drawer 5",
+          "step": 9,
+          "visible_observation": "Nothing happens."
+        },
+        {
+          "dispatched_command": "open drawer 5",
+          "step": 10,
+          "visible_observation": "Nothing happens."
+        },
+        {
+          "dispatched_command": "go to desk 1",
+          "step": 11,
+          "visible_observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 1, a bowl 3, a bowl 2, a bowl 1, a keychain 3, a keychain 2, a pencil 2, and a pencil 1."
+        },
+        {
+          "dispatched_command": "take bowl 1 from desk 1",
+          "step": 12,
+          "visible_observation": "You pick up the bowl 1 from the desk 1."
+        }
+      ],
+      "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a laundryhamper 1, and a shelf 1.",
+      "latest_observation": "You pick up the bowl 1 from the desk 1.",
+      "task": "Your task is to: examine the bowl with the desklamp."
+    },
+    "pair": {
+      "A": {
+        "action": "go to desk 1",
+        "input_id": "9790de6dda0b61df9ba5d720bbf4dc5b864683313a0523f7b3d386a312ac5482",
+        "receipt_sha256": "858f96612feb53399163c51c2f2bb40239bf58b8d93ac408977043d157a702a6",
+        "transition_id": "4f52576c0711d977d00c362c40f3162f9072de809919320a9d015b6217191336",
+        "visible": "Nothing happens.",
+        "y_no_effect": 1
+      },
+      "B": {
+        "action": "examine desk 1",
+        "input_id": "54621209ea07943447d21c1ee54c8b4cb1499e516cb247f520fbd54cabb1c9e6",
+        "receipt_sha256": "e3cf93bfefb9e82b3d6bbd544a0f2018f271e646d06342726e6207975e9046ef",
+        "transition_id": "d6579f1f98ed02cdca7f9e6c96e04d7e4fe62c0a30b6fcaf38425883fc079c67",
+        "visible": "On the desk 1, you see a alarmclock 1, a book 1, a bowl 3, a bowl 2, a keychain 3, a keychain 2, a pencil 2, and a pencil 1.",
+        "y_no_effect": 0
+      },
+      "decision_step": 13,
+      "game_id": "4664daf8f9c3d2d35824771b511e212bd7a205f048d802243e30df3c8fe4c95a",
+      "pair_id": "dbff2f442df6861be60f5b92c2b70a608e056917c25a832cad1f423bb09b04c0",
+      "reset": "a590abeb7f89c3df59860d454435bad188ec44aadb0c1018b7d518e483ba0da9",
+      "scores": {
+        "M0": {
+          "observation_score": 0.0,
+          "own_cosine_sum": 0.8302005765574303,
+          "p_A": 0.07218587398529053,
+          "p_B": 0.45450785756111145,
+          "risk_order_score": 0.0,
+          "swapped_cosine_sum": 1.7042456388299418
+        },
+        "M1": {
+          "observation_score": 0.0,
+          "own_cosine_sum": 0.8250852311041397,
+          "p_A": 0.07455455511808395,
+          "p_B": 0.3773356080055237,
+          "risk_order_score": 0.0,
+          "swapped_cosine_sum": 1.7500945620680937
+        },
+        "M2": {
+          "observation_score": 0.0,
+          "own_cosine_sum": 0.9434733039872567,
+          "p_A": 0.25803759694099426,
+          "p_B": 0.31438252329826355,
+          "risk_order_score": 0.0,
+          "swapped_cosine_sum": 1.715638129105146
+        }
+      },
+      "split": "UV_N",
+      "state_id": "a0ab981a72244af839f173e28f3a5390ab3c8f002eba3173e8afcdd46ce5694a",
+      "t": "N069",
+      "verified_prefix_sha256": "64d934ef3ddbd1d23b9a546592b47d7f82048c6ffa9e828eb7baf1e64affde4b"
+    }
+  },
+  "immediate_order_correct_lower_risk_loses": {
+    "before": {
+      "executed_history": [],
+      "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+      "latest_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+      "task": "Your task is to: put a clean bowl in cabinet."
+    },
+    "contrast": {
+      "cell": "success_only_no_effect",
+      "contrast_id": "CT-e71abca38e7784b7feb0e18d",
+      "failure_transition": "f7d0cc10bacc445cddedf7421286b822aa4363b48cdbcdae34d3e4abf7248d88",
+      "game_id": "7486da72c82f20b32f97bcf0b31fe5f78ee7ad49781a4ab66eda70453f993e65",
+      "models": {
+        "M0": {
+          "both_immediate_classifications_correct": true,
+          "immediate_order_score": 1.0,
+          "lower_predicted_risk_selects_terminal_success": 0.0,
+          "mean_brier": 0.09222977109808753,
+          "p_failure_branch": 0.05939088016748428,
+          "p_success_branch": 0.5746386647224426
+        },
+        "M1": {
+          "both_immediate_classifications_correct": false,
+          "immediate_order_score": 1.0,
+          "lower_predicted_risk_selects_terminal_success": 0.0,
+          "mean_brier": 0.16157932178811496,
+          "p_failure_branch": 0.058490902185440063,
+          "p_success_branch": 0.43454667925834656
+        },
+        "M2": {
+          "both_immediate_classifications_correct": false,
+          "immediate_order_score": 1.0,
+          "lower_predicted_risk_selects_terminal_success": 0.0,
+          "mean_brier": 0.15030533493962953,
+          "p_failure_branch": 0.07334568351507187,
+          "p_success_branch": 0.4566482901573181
+        }
+      },
+      "step": 1,
+      "success_transition": "e19842a83393e467c83b311b522c686d275eec63cb45c404fbaa8911b561fcea",
+      "t": "U128"
+    },
+    "failure_branch": {
+      "action": {
+        "dispatched_command": "go to countertop 1"
+      },
+      "after": {
+        "done": false,
+        "raw_environment_observation": "You arrive at countertop 1. On the countertop 1, you see a creditcard 1, a egg 3, and a glassbottle 1.",
+        "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a creditcard 1, a egg 3, and a glassbottle 1.",
+        "won": false
+      }
+    },
+    "success_branch": {
+      "action": {
+        "dispatched_command": "N/A"
+      },
+      "after": {
+        "done": false,
+        "raw_environment_observation": "Nothing happens.",
+        "visible_observation": "You are thinking too many times without taking action.",
+        "won": false
+      }
+    }
+  }
+}

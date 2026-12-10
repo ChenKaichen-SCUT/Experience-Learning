@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "E6_pre_dispatch_hashes": 566,
+    "E6_replaced_dispatches": 70,
+    "checked_dispatches": 39333,
+    "episodes": 3845,
+    "native_wire_differs_from_official_spelling": 2406,
+    "without_environment_steps": 0
+  },
+  "interpretation": "Source locators prove dispatched commands; incomplete native proposals have no step and are not labeled.",
+  "missing_or_unverifiable": [],
+  "terminal_reasons": {
+    "environment_won": 2024,
+    "max_steps": 528,
+    "native_context_exhausted": 20,
+    "repeated_action": 1273
+  }
+}

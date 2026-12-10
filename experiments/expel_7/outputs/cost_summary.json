@@ -1,0 +1,89 @@
+{
+  "QA_native_seconds": 144.51786419999553,
+  "dataset_custody_seconds": 10.754530700010946,
+  "embedding_stages": {
+    "N_feedback": {
+      "chunked": 0,
+      "chunks": 949,
+      "count": 949,
+      "seconds": 27.795530700008385
+    },
+    "fit_UV_N": {
+      "chunked": 0,
+      "chunks": 1487,
+      "count": 1487,
+      "seconds": 50.479344699997455
+    },
+    "fit_U_V": {
+      "chunked": 0,
+      "chunks": 1217,
+      "count": 1217,
+      "seconds": 43.088003099983325
+    },
+    "fit_V_U": {
+      "chunked": 0,
+      "chunks": 1203,
+      "count": 1203,
+      "seconds": 90.3333659999771
+    },
+    "inputs": {
+      "chunked": 2766,
+      "chunks": 24281,
+      "count": 21515,
+      "seconds": 3078.6645653999876
+    }
+  },
+  "evaluation_seconds": 4.606473899999401,
+  "external_fits": 9,
+  "fit_seconds": {
+    "UV_N": {
+      "M0": 1.6740397000103258,
+      "M1": 2.0425185000058264,
+      "M2": 2.574406400002772
+    },
+    "U_V": {
+      "M0": 1.5700730000098702,
+      "M1": 1.9148706000123639,
+      "M2": 2.4687627000093926
+    },
+    "V_U": {
+      "M0": 1.5593520000111312,
+      "M1": 1.9500861999986228,
+      "M2": 2.4174294999975245
+    }
+  },
+  "forecast_seconds": {
+    "UV_N": 2.6472683000029065,
+    "U_V": 4.887287000019569,
+    "V_U": 5.187275200005388
+  },
+  "heads_per_fit": 2,
+  "model_parameters_modified": {
+    "MPNet": false,
+    "Qwen": false
+  },
+  "new_Qwen_generation_calls": 0,
+  "new_Qwen_input_tokens": 0,
+  "new_Qwen_output_tokens": 0,
+  "new_environment_executions": 0,
+  "parallel_input_shard_workers": [
+    {
+      "assigned": [
+        30,
+        58
+      ],
+      "encoded": 7168,
+      "seconds": 2914.8365443999937
+    },
+    {
+      "assigned": [
+        58,
+        85
+      ],
+      "encoded": 6667,
+      "seconds": 2747.2683657000016
+    }
+  ],
+  "runtime_note": "Elapsed wall time per stage; parallel input workers overlap the input coordinator. Training/forecast phases are sequential. QA is separate from research execution.",
+  "stored_forecasts": 61506
+}

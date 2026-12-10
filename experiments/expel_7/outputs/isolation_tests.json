@@ -1,0 +1,95 @@
+[
+  {
+    "denied": [
+      "labels/U.jsonl.gz",
+      "labels/V.jsonl.gz",
+      "labels/N.jsonl.gz",
+      "transition_dataset.jsonl.gz",
+      "source_episode_index.jsonl.gz",
+      "metrics_summary.json",
+      "embeddings/N_feedback/manifest.json",
+      "training/U_V.jsonl.gz",
+      "training/V_U.jsonl.gz"
+    ],
+    "operation": "fit",
+    "split": "UV_N"
+  },
+  {
+    "denied": [
+      "labels/U.jsonl.gz",
+      "labels/V.jsonl.gz",
+      "labels/N.jsonl.gz",
+      "transition_dataset.jsonl.gz",
+      "source_episode_index.jsonl.gz",
+      "metrics_summary.json",
+      "embeddings/N_feedback/manifest.json",
+      "training/UV_N.jsonl.gz",
+      "training/U_V.jsonl.gz",
+      "training/V_U.jsonl.gz"
+    ],
+    "operation": "predict",
+    "split": "UV_N"
+  },
+  {
+    "denied": [
+      "labels/U.jsonl.gz",
+      "labels/V.jsonl.gz",
+      "labels/N.jsonl.gz",
+      "transition_dataset.jsonl.gz",
+      "source_episode_index.jsonl.gz",
+      "metrics_summary.json",
+      "embeddings/N_feedback/manifest.json",
+      "training/UV_N.jsonl.gz",
+      "training/V_U.jsonl.gz"
+    ],
+    "operation": "fit",
+    "split": "U_V"
+  },
+  {
+    "denied": [
+      "labels/U.jsonl.gz",
+      "labels/V.jsonl.gz",
+      "labels/N.jsonl.gz",
+      "transition_dataset.jsonl.gz",
+      "source_episode_index.jsonl.gz",
+      "metrics_summary.json",
+      "embeddings/N_feedback/manifest.json",
+      "training/UV_N.jsonl.gz",
+      "training/U_V.jsonl.gz",
+      "training/V_U.jsonl.gz"
+    ],
+    "operation": "predict",
+    "split": "U_V"
+  },
+  {
+    "denied": [
+      "labels/U.jsonl.gz",
+      "labels/V.jsonl.gz",
+      "labels/N.jsonl.gz",
+      "transition_dataset.jsonl.gz",
+      "source_episode_index.jsonl.gz",
+      "metrics_summary.json",
+      "embeddings/N_feedback/manifest.json",
+      "training/UV_N.jsonl.gz",
+      "training/U_V.jsonl.gz"
+    ],
+    "operation": "fit",
+    "split": "V_U"
+  },
+  {
+    "denied": [
+      "labels/U.jsonl.gz",
+      "labels/V.jsonl.gz",
+      "labels/N.jsonl.gz",
+      "transition_dataset.jsonl.gz",
+      "source_episode_index.jsonl.gz",
+      "metrics_summary.json",
+      "embeddings/N_feedback/manifest.json",
+      "training/UV_N.jsonl.gz",
+      "training/U_V.jsonl.gz",
+      "training/V_U.jsonl.gz"
+    ],
+    "operation": "predict",
+    "split": "V_U"
+  }
+]

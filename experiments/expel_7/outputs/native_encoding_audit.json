@@ -1,0 +1,53 @@
+{
+  "additional_Qwen_calls": 0,
+  "additional_environment_steps": 0,
+  "mode": "seeded_and_longest_whole_batches",
+  "results": {
+    "N_feedback": {
+      "exact_reencoded_vectors": 512,
+      "max_tokens": 113,
+      "selected_native_batches": [
+        1,
+        2
+      ],
+      "tokenizations": 949
+    },
+    "fit_UV_N": {
+      "exact_reencoded_vectors": 463,
+      "max_tokens": 106,
+      "selected_native_batches": [
+        1,
+        5
+      ],
+      "tokenizations": 1487
+    },
+    "fit_U_V": {
+      "exact_reencoded_vectors": 449,
+      "max_tokens": 106,
+      "selected_native_batches": [
+        1,
+        4
+      ],
+      "tokenizations": 1217
+    },
+    "fit_V_U": {
+      "exact_reencoded_vectors": 435,
+      "max_tokens": 151,
+      "selected_native_batches": [
+        1,
+        4
+      ],
+      "tokenizations": 1203
+    },
+    "inputs": {
+      "exact_reencoded_vectors": 512,
+      "max_tokens": 697,
+      "selected_native_batches": [
+        65,
+        71
+      ],
+      "tokenizations": 21515
+    }
+  },
+  "seconds": 144.51786419999553
+}

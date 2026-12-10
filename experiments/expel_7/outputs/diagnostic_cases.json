@@ -1,0 +1,2013 @@
+{
+  "UV_N": {
+    "forecasts": [
+      {
+        "M2_squared_l2": 0.03981565199136771,
+        "action": {
+          "dispatched_command": "take cd 3 from drawer 4"
+        },
+        "actual": "Nothing happens.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to drawer 1",
+              "step": 1,
+              "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 1",
+              "step": 2,
+              "visible_observation": "You open the drawer 1. The drawer 1 is open."
+            },
+            {
+              "dispatched_command": "go to drawer 2",
+              "step": 3,
+              "visible_observation": "You arrive at drawer 2. The drawer 2 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 2",
+              "step": 4,
+              "visible_observation": "You open the drawer 2. The drawer 2 is open."
+            },
+            {
+              "dispatched_command": "go to drawer 3",
+              "step": 5,
+              "visible_observation": "You arrive at drawer 3. The drawer 3 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 3",
+              "step": 6,
+              "visible_observation": "You open the drawer 3. The drawer 3 is open. In it, you see a pencil 2."
+            },
+            {
+              "dispatched_command": "go to drawer 4",
+              "step": 7,
+              "visible_observation": "You arrive at drawer 4. The drawer 4 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 4",
+              "step": 8,
+              "visible_observation": "You open the drawer 4. The drawer 4 is open."
+            },
+            {
+              "dispatched_command": "take cd 3 from drawer 4",
+              "step": 9,
+              "visible_observation": "Nothing happens."
+            },
+            {
+              "dispatched_command": "N/A",
+              "step": 10,
+              "visible_observation": "You are thinking too many times without taking action."
+            },
+            {
+              "dispatched_command": "take cd 3 from drawer 4",
+              "step": 11,
+              "visible_observation": "Nothing happens."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bed 2, a bed 1, a desk 1, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a safe 1, a sidetable 2, and a sidetable 1.",
+          "latest_observation": "Nothing happens.",
+          "task": "Your task is to: look at cd under the desklamp."
+        },
+        "case": "confident_correct",
+        "cosine": {
+          "M0": 0.9763059236743936,
+          "M1": 0.9877378813000868,
+          "M2": 0.9925732224901205
+        },
+        "game": "N044",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9925732224901207,
+          "text": "Nothing happens.",
+          "transition_id": "00166323e6fc367074f1bfc4fb52f0b2eb529ebb4d8b0cfd9a1280a634fcfa49"
+        },
+        "probability": {
+          "M0": 0.772217333316803,
+          "M1": 0.8996744155883789,
+          "M2": 0.9911311864852905
+        },
+        "raw": "Nothing happens.",
+        "transition_id": "811c8962a59a886b7735888583c7bf72f3e40593fac4e6eb0d60a575864c80d2",
+        "y": 1
+      },
+      {
+        "M2_squared_l2": 1.104410924174252,
+        "action": {
+          "dispatched_command": "go to cabinet 4"
+        },
+        "actual": "Nothing happens.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to countertop 1",
+              "step": 1,
+              "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a candle 2, and a soapbar 1."
+            },
+            {
+              "dispatched_command": "go to sinkbasin 1",
+              "step": 2,
+              "visible_observation": "You arrive at sinkbasin 1. On the sinkbasin 1."
+            },
+            {
+              "dispatched_command": "go to sinkbasin 2",
+              "step": 3,
+              "visible_observation": "You arrive at sinkbasin 2. On the sinkbasin 2."
+            },
+            {
+              "dispatched_command": "go to cabinet 1",
+              "step": 4,
+              "visible_observation": "You arrive at cabinet 1. The cabinet 1 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 1",
+              "step": 5,
+              "visible_observation": "You open the cabinet 1. The cabinet 1 is open. In it, you see a toiletpaper 1."
+            },
+            {
+              "dispatched_command": "go to cabinet 2",
+              "step": 6,
+              "visible_observation": "You arrive at cabinet 2. The cabinet 2 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 2",
+              "step": 7,
+              "visible_observation": "You open the cabinet 2. The cabinet 2 is open. In it, you see a candle 3, and a candle 1."
+            },
+            {
+              "dispatched_command": "go to cabinet 3",
+              "step": 8,
+              "visible_observation": "You arrive at cabinet 3. The cabinet 3 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 3",
+              "step": 9,
+              "visible_observation": "You open the cabinet 3. The cabinet 3 is open. In it, you see a cloth 1."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.",
+          "latest_observation": "You open the cabinet 3. The cabinet 3 is open. In it, you see a cloth 1.",
+          "task": "Your task is to: put two soapbottle in cabinet."
+        },
+        "case": "confident_wrong",
+        "cosine": {
+          "M0": 0.44015002882663584,
+          "M1": 0.3552896102849521,
+          "M2": 0.35749554224657976
+        },
+        "game": "N030",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9435773662426357,
+          "text": "You arrive at cabinet 3. The cabinet 3 is closed.",
+          "transition_id": "01d2b031585e0e6fc4efd32fc3878810dfe0ce9e22a4e9980b0d6c46ad825b40"
+        },
+        "probability": {
+          "M0": 0.09868014603853226,
+          "M1": 0.050990406423807144,
+          "M2": 0.04360593482851982
+        },
+        "raw": "Nothing happens.",
+        "transition_id": "9987c695755cc74669e6085901715ae8e88162d2d9be3e3d2d4f58ceffbab501",
+        "y": 1
+      },
+      {
+        "M2_squared_l2": 0.005880078244746751,
+        "action": {
+          "dispatched_command": "go to drawer 1"
+        },
+        "actual": "Nothing happens.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to drawer 1",
+              "step": 1,
+              "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 1",
+              "step": 2,
+              "visible_observation": "You open the drawer 1. The drawer 1 is open."
+            },
+            {
+              "dispatched_command": "take creditcard 1 from drawer 1",
+              "step": 3,
+              "visible_observation": "Nothing happens."
+            },
+            {
+              "dispatched_command": "go to drawer 1",
+              "step": 4,
+              "visible_observation": "Nothing happens."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.",
+          "latest_observation": "Nothing happens.",
+          "task": "Your task is to: put a creditcard in sofa."
+        },
+        "case": "closest_observation",
+        "cosine": {
+          "M0": 0.38199313858570677,
+          "M1": 0.475594682227785,
+          "M2": 0.9971603398639393
+        },
+        "game": "N064",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9971603398639391,
+          "text": "Nothing happens.",
+          "transition_id": "00166323e6fc367074f1bfc4fb52f0b2eb529ebb4d8b0cfd9a1280a634fcfa49"
+        },
+        "probability": {
+          "M0": 0.09784045070409775,
+          "M1": 0.1857435703277588,
+          "M2": 0.9669975638389587
+        },
+        "raw": "Nothing happens.",
+        "transition_id": "06d9d221b30bf8ecbd604e400a35cc4e847777c0a1c55d9053f7b4ca39b1d683",
+        "y": 1
+      },
+      {
+        "M2_squared_l2": 1.4499432754875747,
+        "action": {
+          "dispatched_command": "move tomato 1 to microwave 1"
+        },
+        "actual": "Nothing happens.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to countertop 1",
+              "step": 1,
+              "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a apple 1, a bowl 2, a bread 1, a butterknife 1, a cup 1, a dishsponge 2, a lettuce 1, a peppershaker 2, a peppershaker 1, a spatula 1, a spoon 1, and a tomato 1."
+            },
+            {
+              "dispatched_command": "take tomato 1 from countertop 1",
+              "step": 2,
+              "visible_observation": "You pick up the tomato 1 from the countertop 1."
+            },
+            {
+              "dispatched_command": "go to fridge 1",
+              "step": 3,
+              "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+            },
+            {
+              "dispatched_command": "open fridge 1",
+              "step": 4,
+              "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a mug 2, and a potato 2."
+            },
+            {
+              "dispatched_command": "cool tomato 1 with fridge 1",
+              "step": 5,
+              "visible_observation": "You cool the tomato 1 using the fridge 1."
+            },
+            {
+              "dispatched_command": "go to microwave 1",
+              "step": 6,
+              "visible_observation": "You arrive at microwave 1. The microwave 1 is closed."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+          "latest_observation": "You arrive at microwave 1. The microwave 1 is closed.",
+          "task": "Your task is to: put a cool tomato in microwave."
+        },
+        "case": "least_similar_observation",
+        "cosine": {
+          "M0": 0.3191313156201694,
+          "M1": 0.11956841115608416,
+          "M2": 0.11017961813946181
+        },
+        "game": "N006",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.7329681005568726,
+          "text": "Task is SOLVED.",
+          "transition_id": "00ce8adb727010805e8f6191f6464fcf5a2a6c5b13d6d3bbc8d5641be96b1be0"
+        },
+        "probability": {
+          "M0": 0.14979161322116852,
+          "M1": 0.07729693502187729,
+          "M2": 0.07281454652547836
+        },
+        "raw": "Nothing happens.",
+        "transition_id": "c4094831e92b4fb6931a85c500f7a278e7ddf01beafc812a9fe6e3d29f3d754e",
+        "y": 1
+      }
+    ],
+    "same_action": [
+      {
+        "action": "go to cabinet 1",
+        "case": "largest_gap",
+        "gap_M2": 0.9430534504354,
+        "no_effect": {
+          "action": {
+            "dispatched_command": "go to cabinet 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "Nothing happens.",
+            "visible_observation": "Nothing happens.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to fridge 1",
+                "step": 1,
+                "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+              },
+              {
+                "dispatched_command": "open fridge 1",
+                "step": 2,
+                "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a egg 1, a lettuce 3, a lettuce 2, and a lettuce 1."
+              },
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 3,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a dishsponge 1, a fork 1, a knife 2, a knife 1, a papertowelroll 1, a soapbottle 1, a spoon 1, a tomato 2, and a vase 2."
+              },
+              {
+                "dispatched_command": "go to countertop 2",
+                "step": 4,
+                "visible_observation": "You arrive at countertop 2. On the countertop 2, you see a bread 1, a butterknife 1, a fork 2, a potato 1, a statue 2, and a vase 3."
+              },
+              {
+                "dispatched_command": "go to cabinet 1",
+                "step": 5,
+                "visible_observation": "You arrive at cabinet 1. The cabinet 1 is closed."
+              },
+              {
+                "dispatched_command": "open cabinet 1",
+                "step": 6,
+                "visible_observation": "You open the cabinet 1. The cabinet 1 is open."
+              },
+              {
+                "dispatched_command": "take mug 1 from cabinet 1",
+                "step": 7,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "go to cabinet 1",
+                "step": 8,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "take mug 1 from cabinet 1",
+                "step": 9,
+                "visible_observation": "Nothing happens."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "Nothing happens.",
+            "task": "Your task is to: put a hot mug in coffeemachine."
+          },
+          "game": "N046",
+          "risk": {
+            "M0": 0.07427550107240677,
+            "M1": 0.19142916798591614,
+            "M2": 0.9601973295211792
+          },
+          "transition_id": "e0a452d7642c6e5389127e24753bf157480ae321b1007f4d0c3df19fe373e4d7"
+        },
+        "other": {
+          "action": {
+            "dispatched_command": "go to cabinet 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "You arrive at cabinet 1. The cabinet 1 is closed.",
+            "visible_observation": "You arrive at cabinet 1. The cabinet 1 is closed.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to fridge 1",
+                "step": 1,
+                "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+              },
+              {
+                "dispatched_command": "open fridge 1",
+                "step": 2,
+                "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a egg 1, a lettuce 3, a lettuce 2, and a lettuce 1."
+              },
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 3,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a dishsponge 1, a fork 1, a knife 2, a knife 1, a papertowelroll 1, a soapbottle 1, a spoon 1, a tomato 2, and a vase 2."
+              },
+              {
+                "dispatched_command": "go to countertop 2",
+                "step": 4,
+                "visible_observation": "You arrive at countertop 2. On the countertop 2, you see a bread 1, a butterknife 1, a fork 2, a potato 1, a statue 2, and a vase 3."
+              },
+              {
+                "dispatched_command": "go to countertop 3",
+                "step": 5,
+                "visible_observation": "You arrive at countertop 3. On the countertop 3, you see a bowl 3, a butterknife 2, a houseplant 1, a knife 3, a ladle 1, and a spatula 1."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "You arrive at countertop 3. On the countertop 3, you see a bowl 3, a butterknife 2, a houseplant 1, a knife 3, a ladle 1, and a spatula 1.",
+            "task": "Your task is to: put a hot mug in coffeemachine."
+          },
+          "game": "N046",
+          "risk": {
+            "M0": 0.0789819285273552,
+            "M1": 0.021702032536268234,
+            "M2": 0.01714387908577919
+          },
+          "transition_id": "90440f123e8da4520c244a37887ed44e730ef3cdf97b1a87d2be3d0a3257d32b"
+        }
+      },
+      {
+        "action": "move tomato 1 to microwave 1",
+        "case": "smallest_gap",
+        "gap_M2": -0.725861556828022,
+        "no_effect": {
+          "action": {
+            "dispatched_command": "move tomato 1 to microwave 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "Nothing happens.",
+            "visible_observation": "Nothing happens.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 1,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a butterknife 2, a butterknife 1, a lettuce 3, a pan 1, a papertowelroll 1, a spoon 2, a statue 1, a tomato 1, and a vase 2."
+              },
+              {
+                "dispatched_command": "take tomato 1 from countertop 1",
+                "step": 2,
+                "visible_observation": "You pick up the tomato 1 from the countertop 1."
+              },
+              {
+                "dispatched_command": "go to fridge 1",
+                "step": 3,
+                "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+              },
+              {
+                "dispatched_command": "open fridge 1",
+                "step": 4,
+                "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a apple 2, a apple 1, a bowl 1, a lettuce 2, a lettuce 1, a plate 1, and a potato 1."
+              },
+              {
+                "dispatched_command": "cool tomato 1 with fridge 1",
+                "step": 5,
+                "visible_observation": "You cool the tomato 1 using the fridge 1."
+              },
+              {
+                "dispatched_command": "go to microwave 1",
+                "step": 6,
+                "visible_observation": "You arrive at microwave 1. The microwave 1 is closed."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "You arrive at microwave 1. The microwave 1 is closed.",
+            "task": "Your task is to: cool some tomato and put it in microwave."
+          },
+          "game": "N111",
+          "risk": {
+            "M0": 0.1699385792016983,
+            "M1": 0.08187498152256012,
+            "M2": 0.07519739121198654
+          },
+          "transition_id": "00d351f9f2b72b93e4d75ca7f0fd276d7d0a1d3c81f0d6db22695933e0541472"
+        },
+        "other": {
+          "action": {
+            "dispatched_command": "move tomato 1 to microwave 1"
+          },
+          "actual": {
+            "done": true,
+            "raw_environment_observation": "You move the tomato 1 to the microwave 1.",
+            "visible_observation": "Task is SOLVED.",
+            "won": true
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 1,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a butterknife 2, a butterknife 1, a lettuce 3, a pan 1, a papertowelroll 1, a spoon 2, a statue 1, a tomato 1, and a vase 2."
+              },
+              {
+                "dispatched_command": "take tomato 1 from countertop 1",
+                "step": 2,
+                "visible_observation": "You pick up the tomato 1 from the countertop 1."
+              },
+              {
+                "dispatched_command": "go to fridge 1",
+                "step": 3,
+                "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+              },
+              {
+                "dispatched_command": "open fridge 1",
+                "step": 4,
+                "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a apple 2, a apple 1, a bowl 1, a lettuce 2, a lettuce 1, a plate 1, and a potato 1."
+              },
+              {
+                "dispatched_command": "cool tomato 1 with fridge 1",
+                "step": 5,
+                "visible_observation": "You cool the tomato 1 using the fridge 1."
+              },
+              {
+                "dispatched_command": "go to microwave 1",
+                "step": 6,
+                "visible_observation": "You arrive at microwave 1. The microwave 1 is closed."
+              },
+              {
+                "dispatched_command": "move tomato 1 to microwave 1",
+                "step": 7,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "open microwave 1",
+                "step": 8,
+                "visible_observation": "You open the microwave 1. The microwave 1 is open."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "You open the microwave 1. The microwave 1 is open.",
+            "task": "Your task is to: cool some tomato and put it in microwave."
+          },
+          "game": "N111",
+          "risk": {
+            "M0": 0.20033930242061615,
+            "M1": 0.20292745530605316,
+            "M2": 0.8010589480400085
+          },
+          "transition_id": "c4ce3560cc07fb6304805f3ac8ef1a6527a3b1fef5e18fc97e25110b5aa1bb97"
+        }
+      },
+      {
+        "action": "move bowl 1 to shelf 1",
+        "case": "fixed_step_different_observation",
+        "gap_M2": 0.8897410444915295,
+        "no_effect": {
+          "action": {
+            "dispatched_command": "move bowl 1 to shelf 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "Nothing happens.",
+            "visible_observation": "Nothing happens.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 1,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a apple 2, a cup 1, a knife 1, a ladle 3, a pan 1, a saltshaker 2, a spatula 1, a spoon 2, and a tomato 1."
+              },
+              {
+                "dispatched_command": "go to diningtable 1",
+                "step": 2,
+                "visible_observation": "You arrive at diningtable 1. On the diningtable 1, you see a apple 1, a bread 1, a butterknife 2, a butterknife 1, a dishsponge 2, a fork 1, a knife 2, a ladle 1, a mug 2, a plate 3, a potato 2, a potato 1, a soapbottle 1, a spoon 1, and a winebottle 2."
+              },
+              {
+                "dispatched_command": "go to sinkbasin 1",
+                "step": 3,
+                "visible_observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a apple 3, a egg 2, a potato 3, and a spoon 3."
+              },
+              {
+                "dispatched_command": "go to cabinet 1",
+                "step": 4,
+                "visible_observation": "You arrive at cabinet 1. The cabinet 1 is closed."
+              },
+              {
+                "dispatched_command": "open cabinet 1",
+                "step": 5,
+                "visible_observation": "You open the cabinet 1. The cabinet 1 is open. In it, you see a bowl 1."
+              },
+              {
+                "dispatched_command": "take bowl 1 from cabinet 1",
+                "step": 6,
+                "visible_observation": "You pick up the bowl 1 from the cabinet 1."
+              },
+              {
+                "dispatched_command": "go to fridge 1",
+                "step": 7,
+                "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+              },
+              {
+                "dispatched_command": "open fridge 1",
+                "step": 8,
+                "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a lettuce 1, and a plate 2."
+              },
+              {
+                "dispatched_command": "move bowl 1 to shelf 1",
+                "step": 9,
+                "visible_observation": "Nothing happens."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "Nothing happens.",
+            "task": "Your task is to: put a cool bowl in shelf."
+          },
+          "game": "N085",
+          "risk": {
+            "M0": 0.14421287178993225,
+            "M1": 0.5359705686569214,
+            "M2": 0.9385437369346619
+          },
+          "transition_id": "eccef2b401bc4ede009e1d6756219f481cd7fe4fd20d0c940e217ff9bd598fa9"
+        },
+        "other": {
+          "action": {
+            "dispatched_command": "move bowl 1 to shelf 1"
+          },
+          "actual": {
+            "done": true,
+            "raw_environment_observation": "You move the bowl 1 to the shelf 1.",
+            "visible_observation": "Task is SOLVED.",
+            "won": true
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 1,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a apple 2, a cup 1, a knife 1, a ladle 3, a pan 1, a saltshaker 2, a spatula 1, a spoon 2, and a tomato 1."
+              },
+              {
+                "dispatched_command": "go to cabinet 1",
+                "step": 2,
+                "visible_observation": "You arrive at cabinet 1. The cabinet 1 is closed."
+              },
+              {
+                "dispatched_command": "open cabinet 1",
+                "step": 3,
+                "visible_observation": "You open the cabinet 1. The cabinet 1 is open. In it, you see a bowl 1."
+              },
+              {
+                "dispatched_command": "take bowl 1 from cabinet 1",
+                "step": 4,
+                "visible_observation": "You pick up the bowl 1 from the cabinet 1."
+              },
+              {
+                "dispatched_command": "go to fridge 1",
+                "step": 5,
+                "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+              },
+              {
+                "dispatched_command": "open fridge 1",
+                "step": 6,
+                "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a lettuce 1, and a plate 2."
+              },
+              {
+                "dispatched_command": "go to fridge 1",
+                "step": 7,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "cool bowl 1 with fridge 1",
+                "step": 8,
+                "visible_observation": "You cool the bowl 1 using the fridge 1."
+              },
+              {
+                "dispatched_command": "go to shelf 1",
+                "step": 9,
+                "visible_observation": "You arrive at shelf 1. On the shelf 1, you see a cup 2, a saltshaker 1, and a winebottle 1."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "You arrive at shelf 1. On the shelf 1, you see a cup 2, a saltshaker 1, and a winebottle 1.",
+            "task": "Your task is to: put a cool bowl in shelf."
+          },
+          "game": "N085",
+          "risk": {
+            "M0": 0.14421287178993225,
+            "M1": 0.04896269738674164,
+            "M2": 0.0488026924431324
+          },
+          "transition_id": "49d14a938f3658c8a9604c417b2f5b4576693abd16030466d671384d81a4542b"
+        }
+      }
+    ]
+  },
+  "U_V": {
+    "forecasts": [
+      {
+        "M2_squared_l2": 0.3132494865074974,
+        "action": {
+          "dispatched_command": "go to shelf 1"
+        },
+        "actual": "You arrive at shelf 1. On the shelf 1, you see a cloth 1, a soapbottle 1, a tissuebox 1, and a toiletpaper 1.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to cabinet 1",
+              "step": 1,
+              "visible_observation": "You arrive at cabinet 1. The cabinet 1 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 1",
+              "step": 2,
+              "visible_observation": "You open the cabinet 1. The cabinet 1 is open. In it, you see a tissuebox 2."
+            },
+            {
+              "dispatched_command": "go to cabinet 2",
+              "step": 3,
+              "visible_observation": "You arrive at cabinet 2. The cabinet 2 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 2",
+              "step": 4,
+              "visible_observation": "You open the cabinet 2. The cabinet 2 is open. In it, you see a toiletpaper 2."
+            },
+            {
+              "dispatched_command": "go to cabinet 3",
+              "step": 5,
+              "visible_observation": "You arrive at cabinet 3. The cabinet 3 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 3",
+              "step": 6,
+              "visible_observation": "You open the cabinet 3. The cabinet 3 is open. In it, you see a spraybottle 2."
+            },
+            {
+              "dispatched_command": "take spraybottle 2 from cabinet 3",
+              "step": 7,
+              "visible_observation": "You pick up the spraybottle 2 from the cabinet 3."
+            },
+            {
+              "dispatched_command": "go to toilet 1",
+              "step": 8,
+              "visible_observation": "You arrive at toilet 1. On the toilet 1, you see a cloth 3."
+            },
+            {
+              "dispatched_command": "move spraybottle 2 to toilet 1",
+              "step": 9,
+              "visible_observation": "You move the spraybottle 2 to the toilet 1."
+            },
+            {
+              "dispatched_command": "go to cabinet 4",
+              "step": 10,
+              "visible_observation": "You arrive at cabinet 4. The cabinet 4 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 4",
+              "step": 11,
+              "visible_observation": "You open the cabinet 4. The cabinet 4 is open. In it, you see a candle 2."
+            },
+            {
+              "dispatched_command": "go to countertop 1",
+              "step": 12,
+              "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, and a soapbottle 2."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a shelf 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, a towelholder 2, and a towelholder 1.",
+          "latest_observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, and a soapbottle 2.",
+          "task": "Your task is to: find two spraybottle and put them in toilet."
+        },
+        "case": "confident_correct",
+        "cosine": {
+          "M0": 0.8636394913306105,
+          "M1": 0.8396831262473761,
+          "M2": 0.8324992387643406
+        },
+        "game": "V134",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9106080956997269,
+          "text": "You arrive at shelf 1. On the shelf 1.",
+          "transition_id": "03bbab0237272f6346ebef5146c55350cb8ddfdb3f537213bbe6380d07287657"
+        },
+        "probability": {
+          "M0": 0.03578604385256767,
+          "M1": 0.00825834646821022,
+          "M2": 0.009606410749256611
+        },
+        "raw": "You arrive at shelf 1. On the shelf 1, you see a cloth 1, a soapbottle 1, a tissuebox 1, and a toiletpaper 1.",
+        "transition_id": "a109d326b6c41571fc6b8f170652b400267307daaeda67c2a8dc67f55a095643",
+        "y": 0
+      },
+      {
+        "M2_squared_l2": 1.724389092870382,
+        "action": {
+          "dispatched_command": "go to countertop 2"
+        },
+        "actual": "Nothing happens.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to countertop 1",
+              "step": 1,
+              "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a fork 2, a knife 1, a mug 1, a plate 1, a spatula 1, a tomato 1, a winebottle 2, and a winebottle 1."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+          "latest_observation": "You arrive at countertop 1. On the countertop 1, you see a fork 2, a knife 1, a mug 1, a plate 1, a spatula 1, a tomato 1, a winebottle 2, and a winebottle 1.",
+          "task": "Your task is to: put a cool bowl in cabinet."
+        },
+        "case": "confident_wrong",
+        "cosine": {
+          "M0": 0.15761569784038187,
+          "M1": 0.10695501239361249,
+          "M2": 0.09023644596460337
+        },
+        "game": "V080",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9576132375924904,
+          "text": "You arrive at countertop 2. On the countertop 2, you see a bowl 3, a bread 2, a cellphone 1, a creditcard 1, a fork 2, a glassbottle 1, a knife 1, a potato 1, a spatula 1, a spoon 3, and a spoon 1.",
+          "transition_id": "46dd2a681ddb073c886c31c6eaa82b7c8a03768928f122bdced7124ac023a6a6"
+        },
+        "probability": {
+          "M0": 0.03794055059552193,
+          "M1": 0.01839545927941799,
+          "M2": 0.01648949459195137
+        },
+        "raw": "Nothing happens.",
+        "transition_id": "6325bc00a878f31d4226a052282a0ef55929b84e2f3ba012d45dff35258b46c7",
+        "y": 1
+      },
+      {
+        "M2_squared_l2": 0.003655649414003983,
+        "action": {
+          "dispatched_command": "take spraybottle 1 from drawer 1"
+        },
+        "actual": "Nothing happens.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to drawer 1",
+              "step": 1,
+              "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 1",
+              "step": 2,
+              "visible_observation": "You open the drawer 1. The drawer 1 is open."
+            },
+            {
+              "dispatched_command": "take spraybottle 1 from drawer 1",
+              "step": 3,
+              "visible_observation": "Nothing happens."
+            },
+            {
+              "dispatched_command": "look",
+              "step": 4,
+              "visible_observation": "You are facing the drawer 1. Next to it."
+            },
+            {
+              "dispatched_command": "take spraybottle 1 from drawer 1",
+              "step": 5,
+              "visible_observation": "Nothing happens."
+            },
+            {
+              "dispatched_command": "close drawer 1",
+              "step": 6,
+              "visible_observation": "You close the drawer 1."
+            },
+            {
+              "dispatched_command": "open drawer 1",
+              "step": 7,
+              "visible_observation": "You open the drawer 1. The drawer 1 is open."
+            },
+            {
+              "dispatched_command": "take spraybottle 1 from drawer 1",
+              "step": 8,
+              "visible_observation": "Nothing happens."
+            },
+            {
+              "dispatched_command": "look",
+              "step": 9,
+              "visible_observation": "You are facing the drawer 1. Next to it."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a countertop 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, a towelholder 2, and a towelholder 1.",
+          "latest_observation": "You are facing the drawer 1. Next to it.",
+          "task": "Your task is to: put a spraybottle in garbagecan."
+        },
+        "case": "closest_observation",
+        "cosine": {
+          "M0": 0.8574728898035713,
+          "M1": 0.9242936750213553,
+          "M2": 0.9981710244780843
+        },
+        "game": "V039",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9981710244780833,
+          "text": "Nothing happens.",
+          "transition_id": "00602d4f680ca74b845c66ef93c31a2814fa75027d30cdffe01b12b1befb3e48"
+        },
+        "probability": {
+          "M0": 0.3077561557292938,
+          "M1": 0.569280743598938,
+          "M2": 0.903340220451355
+        },
+        "raw": "Nothing happens.",
+        "transition_id": "9182a67944044f45277b9d7569b30d22df6be84efa61de990bf392c6846eff1d",
+        "y": 1
+      },
+      {
+        "M2_squared_l2": 1.7013668477462365,
+        "action": {
+          "dispatched_command": "examine sidetable 3"
+        },
+        "actual": "On the sidetable 3, you see a desklamp 1, and a houseplant 1.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to sidetable 1",
+              "step": 1,
+              "visible_observation": "You arrive at sidetable 1. On the sidetable 1, you see a statue 1."
+            },
+            {
+              "dispatched_command": "go to sidetable 2",
+              "step": 2,
+              "visible_observation": "You arrive at sidetable 2. On the sidetable 2, you see a creditcard 3, a statue 2, and a watch 2."
+            },
+            {
+              "dispatched_command": "go to sidetable 3",
+              "step": 3,
+              "visible_observation": "You arrive at sidetable 3. On the sidetable 3, you see a desklamp 1, and a houseplant 1."
+            },
+            {
+              "dispatched_command": "use desklamp 1",
+              "step": 4,
+              "visible_observation": "You turn on the desklamp 1."
+            },
+            {
+              "dispatched_command": "look",
+              "step": 5,
+              "visible_observation": "You are facing the sidetable 3. Next to it."
+            },
+            {
+              "dispatched_command": "look under desklamp 1",
+              "step": 6,
+              "visible_observation": "Nothing happens."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a ottoman 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.",
+          "latest_observation": "Nothing happens.",
+          "task": "Your task is to: look at box under the desklamp."
+        },
+        "case": "least_similar_observation",
+        "cosine": {
+          "M0": 0.051962632133761996,
+          "M1": 0.034085156931602134,
+          "M2": 0.0694756354017597
+        },
+        "game": "V004",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9806182972986708,
+          "text": "Nothing happens.",
+          "transition_id": "00602d4f680ca74b845c66ef93c31a2814fa75027d30cdffe01b12b1befb3e48"
+        },
+        "probability": {
+          "M0": 0.858435869216919,
+          "M1": 0.896731436252594,
+          "M2": 0.7888705134391785
+        },
+        "raw": "On the sidetable 3, you see a desklamp 1, and a houseplant 1.",
+        "transition_id": "024dc7fe2e3df77c52c548dabffecf6dedf6069d927abd66f77de785dd45af8b",
+        "y": 0
+      }
+    ],
+    "same_action": [
+      {
+        "action": "go to cabinet 1",
+        "case": "largest_gap",
+        "gap_M2": 0.9287225306034088,
+        "no_effect": {
+          "action": {
+            "dispatched_command": "go to cabinet 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "Nothing happens.",
+            "visible_observation": "Nothing happens.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 1,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a bread 1, and a knife 1."
+              },
+              {
+                "dispatched_command": "go to countertop 2",
+                "step": 2,
+                "visible_observation": "You arrive at countertop 2. On the countertop 2, you see a knife 2, a peppershaker 1, a plate 1, and a spatula 1."
+              },
+              {
+                "dispatched_command": "go to countertop 3",
+                "step": 3,
+                "visible_observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 1, a dishsponge 1, a knife 3, a pan 1, and a peppershaker 2."
+              },
+              {
+                "dispatched_command": "go to fridge 1",
+                "step": 4,
+                "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+              },
+              {
+                "dispatched_command": "open fridge 1",
+                "step": 5,
+                "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a potato 2, a potato 1, a tomato 3, a tomato 2, and a tomato 1."
+              },
+              {
+                "dispatched_command": "go to cabinet 1",
+                "step": 6,
+                "visible_observation": "You arrive at cabinet 1. The cabinet 1 is closed."
+              },
+              {
+                "dispatched_command": "open cabinet 1",
+                "step": 7,
+                "visible_observation": "You open the cabinet 1. The cabinet 1 is open."
+              },
+              {
+                "dispatched_command": "take egg 1 from cabinet 1",
+                "step": 8,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "look",
+                "step": 9,
+                "visible_observation": "You are facing the cabinet 1. Next to it."
+              },
+              {
+                "dispatched_command": "go to cabinet 1",
+                "step": 10,
+                "visible_observation": "Nothing happens."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "Nothing happens.",
+            "task": "Your task is to: put a cool egg in microwave."
+          },
+          "game": "V084",
+          "risk": {
+            "M0": 0.04132305085659027,
+            "M1": 0.14647860825061798,
+            "M2": 0.9468178153038025
+          },
+          "transition_id": "4de4c157a02b1ec09c4dedbb03876a01c8c058bb4457a2e01e57cccd12735406"
+        },
+        "other": {
+          "action": {
+            "dispatched_command": "go to cabinet 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "You arrive at cabinet 1. The cabinet 1 is closed.",
+            "visible_observation": "You arrive at cabinet 1. The cabinet 1 is closed.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 1,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a bread 1, and a knife 1."
+              },
+              {
+                "dispatched_command": "go to countertop 2",
+                "step": 2,
+                "visible_observation": "You arrive at countertop 2. On the countertop 2, you see a knife 2, a peppershaker 1, a plate 1, and a spatula 1."
+              },
+              {
+                "dispatched_command": "go to countertop 3",
+                "step": 3,
+                "visible_observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 1, a dishsponge 1, a knife 3, a pan 1, and a peppershaker 2."
+              },
+              {
+                "dispatched_command": "go to fridge 1",
+                "step": 4,
+                "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+              },
+              {
+                "dispatched_command": "open fridge 1",
+                "step": 5,
+                "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a potato 2, a potato 1, a tomato 3, a tomato 2, and a tomato 1."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a potato 2, a potato 1, a tomato 3, a tomato 2, and a tomato 1.",
+            "task": "Your task is to: put a cool egg in microwave."
+          },
+          "game": "V084",
+          "risk": {
+            "M0": 0.0384184792637825,
+            "M1": 0.024965111166238785,
+            "M2": 0.018095284700393677
+          },
+          "transition_id": "37aaa694f9948810d6b88a905ce1f5c7a1603c956577c64aff6ece05dadb2d50"
+        }
+      },
+      {
+        "action": "go to desk 1",
+        "case": "smallest_gap",
+        "gap_M2": -0.6970533952116966,
+        "no_effect": {
+          "action": {
+            "dispatched_command": "go to desk 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "Nothing happens.",
+            "visible_observation": "Nothing happens.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "look",
+                "step": 1,
+                "visible_observation": "You are in the middle of a room. Looking quickly around you."
+              },
+              {
+                "dispatched_command": "go to desk 1",
+                "step": 2,
+                "visible_observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 1, a desklamp 1, a keychain 1, and a pencil 3."
+              },
+              {
+                "dispatched_command": "look at desklamp 1",
+                "step": 3,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "go to desklamp 1",
+                "step": 4,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "examine desklamp 1",
+                "step": 5,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "use desklamp 1",
+                "step": 6,
+                "visible_observation": "You turn on the desklamp 1."
+              },
+              {
+                "dispatched_command": "look",
+                "step": 7,
+                "visible_observation": "You are facing the desk 1. Next to it."
+              },
+              {
+                "dispatched_command": "go to desklamp 1",
+                "step": 8,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "look",
+                "step": 9,
+                "visible_observation": "You are facing the desk 1. Next to it."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, and a garbagecan 1.",
+            "latest_observation": "You are facing the desk 1. Next to it.",
+            "task": "Your task is to: look at cd under the desklamp."
+          },
+          "game": "V006",
+          "risk": {
+            "M0": 0.10923118144273758,
+            "M1": 0.2579597234725952,
+            "M2": 0.08856401592493057
+          },
+          "transition_id": "d79052493c2b35dacc2cf269db6007816b0ab3228863b4474835135bb78cd365"
+        },
+        "other": {
+          "action": {
+            "dispatched_command": "go to desk 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 1, a desklamp 1, a keychain 1, and a pencil 3.",
+            "visible_observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 1, a desklamp 1, a keychain 1, and a pencil 3.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "look",
+                "step": 1,
+                "visible_observation": "You are in the middle of a room. Looking quickly around you."
+              },
+              {
+                "dispatched_command": "go to desk 1",
+                "step": 2,
+                "visible_observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 1, a desklamp 1, a keychain 1, and a pencil 3."
+              },
+              {
+                "dispatched_command": "look at desklamp 1",
+                "step": 3,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "go to desklamp 1",
+                "step": 4,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "examine desklamp 1",
+                "step": 5,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "use desklamp 1",
+                "step": 6,
+                "visible_observation": "You turn on the desklamp 1."
+              },
+              {
+                "dispatched_command": "look",
+                "step": 7,
+                "visible_observation": "You are facing the desk 1. Next to it."
+              },
+              {
+                "dispatched_command": "go to desklamp 1",
+                "step": 8,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "look",
+                "step": 9,
+                "visible_observation": "You are facing the desk 1. Next to it."
+              },
+              {
+                "dispatched_command": "go to desk 1",
+                "step": 10,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "look at desklamp 1",
+                "step": 11,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "go to dresser 1",
+                "step": 12,
+                "visible_observation": "You arrive at dresser 1. On the dresser 1, you see a pen 2, and a pencil 2."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, and a garbagecan 1.",
+            "latest_observation": "You arrive at dresser 1. On the dresser 1, you see a pen 2, and a pencil 2.",
+            "task": "Your task is to: look at cd under the desklamp."
+          },
+          "game": "V006",
+          "risk": {
+            "M0": 0.08787745982408524,
+            "M1": 0.05030204728245735,
+            "M2": 0.7856174111366272
+          },
+          "transition_id": "1f49fda725110891ca63d9c495beecee68246ea84259e850e61d12f2bc2a9559"
+        }
+      },
+      {
+        "action": "take spraybottle 2 from sidetable 1",
+        "case": "fixed_step_different_observation",
+        "gap_M2": 0.7205971777439117,
+        "no_effect": {
+          "action": {
+            "dispatched_command": "take spraybottle 2 from sidetable 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "Nothing happens.",
+            "visible_observation": "Nothing happens.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to drawer 1",
+                "step": 1,
+                "visible_observation": "You arrive at drawer 1. On the drawer 1, you see a toiletpaper 1."
+              },
+              {
+                "dispatched_command": "go to drawer 2",
+                "step": 2,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "go to sidetable 1",
+                "step": 3,
+                "visible_observation": "You arrive at sidetable 1. On the sidetable 1, you see a spraybottle 2, a spraybottle 1, and a tissuebox 1."
+              },
+              {
+                "dispatched_command": "take spraybottle 1 from sidetable 1",
+                "step": 4,
+                "visible_observation": "You pick up the spraybottle 1 from the sidetable 1."
+              },
+              {
+                "dispatched_command": "go to garbagecan 1",
+                "step": 5,
+                "visible_observation": "You arrive at garbagecan 1. On the garbagecan 1."
+              },
+              {
+                "dispatched_command": "move spraybottle 1 to garbagecan 1",
+                "step": 6,
+                "visible_observation": "You move the spraybottle 1 to the garbagecan 1."
+              },
+              {
+                "dispatched_command": "take spraybottle 2 from sidetable 1",
+                "step": 7,
+                "visible_observation": "Nothing happens."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a sidetable 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.",
+            "latest_observation": "Nothing happens.",
+            "task": "Your task is to: put two spraybottle in garbagecan."
+          },
+          "game": "V133",
+          "risk": {
+            "M0": 0.5326507687568665,
+            "M1": 0.7775838971138,
+            "M2": 0.9661294221878052
+          },
+          "transition_id": "1269dfe7b34e71e5c1cb5ba67bf158f04b1966e73b558d018426e4df05b89f24"
+        },
+        "other": {
+          "action": {
+            "dispatched_command": "take spraybottle 2 from sidetable 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "You pick up the spraybottle 2 from the sidetable 1.",
+            "visible_observation": "You pick up the spraybottle 2 from the sidetable 1.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to drawer 1",
+                "step": 1,
+                "visible_observation": "You arrive at drawer 1. On the drawer 1, you see a toiletpaper 1."
+              },
+              {
+                "dispatched_command": "go to drawer 2",
+                "step": 2,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "go to sidetable 1",
+                "step": 3,
+                "visible_observation": "You arrive at sidetable 1. On the sidetable 1, you see a spraybottle 2, a spraybottle 1, and a tissuebox 1."
+              },
+              {
+                "dispatched_command": "take spraybottle 1 from sidetable 1",
+                "step": 4,
+                "visible_observation": "You pick up the spraybottle 1 from the sidetable 1."
+              },
+              {
+                "dispatched_command": "go to garbagecan 1",
+                "step": 5,
+                "visible_observation": "You arrive at garbagecan 1. On the garbagecan 1."
+              },
+              {
+                "dispatched_command": "move spraybottle 1 to garbagecan 1",
+                "step": 6,
+                "visible_observation": "You move the spraybottle 1 to the garbagecan 1."
+              },
+              {
+                "dispatched_command": "go to sidetable 1",
+                "step": 7,
+                "visible_observation": "You arrive at sidetable 1. On the sidetable 1, you see a spraybottle 2, and a tissuebox 1."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a sidetable 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.",
+            "latest_observation": "You arrive at sidetable 1. On the sidetable 1, you see a spraybottle 2, and a tissuebox 1.",
+            "task": "Your task is to: put two spraybottle in garbagecan."
+          },
+          "game": "V133",
+          "risk": {
+            "M0": 0.5326507687568665,
+            "M1": 0.2515774667263031,
+            "M2": 0.24553224444389343
+          },
+          "transition_id": "4203fb53659c1652395f9cbdf6d7cde3cc40d925c049b3804417deb694fdb3e8"
+        }
+      }
+    ]
+  },
+  "V_U": {
+    "forecasts": [
+      {
+        "M2_squared_l2": 0.1695320638837327,
+        "action": {
+          "dispatched_command": "go to sinkbasin 1"
+        },
+        "actual": "You arrive at sinkbasin 1. On the sinkbasin 1.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to cabinet 1",
+              "step": 1,
+              "visible_observation": "You arrive at cabinet 1. The cabinet 1 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 1",
+              "step": 2,
+              "visible_observation": "You open the cabinet 1. The cabinet 1 is open. In it, you see a candle 2, and a cloth 1."
+            },
+            {
+              "dispatched_command": "go to cabinet 2",
+              "step": 3,
+              "visible_observation": "You arrive at cabinet 2. The cabinet 2 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 2",
+              "step": 4,
+              "visible_observation": "You open the cabinet 2. The cabinet 2 is open. In it, you see a soapbottle 2."
+            },
+            {
+              "dispatched_command": "go to cabinet 3",
+              "step": 5,
+              "visible_observation": "You arrive at cabinet 3. The cabinet 3 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 3",
+              "step": 6,
+              "visible_observation": "You open the cabinet 3. The cabinet 3 is open. In it, you see a spraybottle 1."
+            },
+            {
+              "dispatched_command": "go to cabinet 4",
+              "step": 7,
+              "visible_observation": "You arrive at cabinet 4. The cabinet 4 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 4",
+              "step": 8,
+              "visible_observation": "You open the cabinet 4. The cabinet 4 is open. In it, you see a cloth 2, and a soapbottle 3."
+            },
+            {
+              "dispatched_command": "go to countertop 1",
+              "step": 9,
+              "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, a soapbottle 1, a spraybottle 2, and a toiletpaper 1."
+            },
+            {
+              "dispatched_command": "take toiletpaper 1 from countertop 1",
+              "step": 10,
+              "visible_observation": "You pick up the toiletpaper 1 from the countertop 1."
+            },
+            {
+              "dispatched_command": "go to cabinet 1",
+              "step": 11,
+              "visible_observation": "You arrive at cabinet 1. The cabinet 1 is open. In it, you see a candle 2, and a cloth 1."
+            },
+            {
+              "dispatched_command": "move toiletpaper 1 to cabinet 1",
+              "step": 12,
+              "visible_observation": "You move the toiletpaper 1 to the cabinet 1."
+            },
+            {
+              "dispatched_command": "go to countertop 1",
+              "step": 13,
+              "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, a soapbottle 1, and a spraybottle 2."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.",
+          "latest_observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, a soapbottle 1, and a spraybottle 2.",
+          "task": "Your task is to: find two toiletpaper and put them in cabinet."
+        },
+        "case": "confident_correct",
+        "cosine": {
+          "M0": 0.9500846526731646,
+          "M1": 0.9259779809748507,
+          "M2": 0.9165646369934104
+        },
+        "game": "U115",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9230859535444553,
+          "text": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a sink 1.",
+          "transition_id": "5ad4bca9b88ec358a5856d4ea5f9427530c5e256f10f046eb0c95d5abe69fd85"
+        },
+        "probability": {
+          "M0": 0.030470147728919983,
+          "M1": 0.008107844740152359,
+          "M2": 0.010956930927932262
+        },
+        "raw": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "transition_id": "c18f284896170d786d9c28580a468174d6c5fab01b71d9df2601b549b529a0a8",
+        "y": 0
+      },
+      {
+        "M2_squared_l2": 1.4945471405688466,
+        "action": {
+          "dispatched_command": "go to diningtable 1"
+        },
+        "actual": "Nothing happens.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to fridge 1",
+              "step": 1,
+              "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+            },
+            {
+              "dispatched_command": "open fridge 1",
+              "step": 2,
+              "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a apple 1, a cup 2, a cup 1, a lettuce 2, a potato 2, and a potato 1."
+            },
+            {
+              "dispatched_command": "go to countertop 1",
+              "step": 3,
+              "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a cellphone 3, a pan 1, and a peppershaker 2."
+            },
+            {
+              "dispatched_command": "go to countertop 2",
+              "step": 4,
+              "visible_observation": "You arrive at countertop 2. On the countertop 2, you see a bread 1, a cellphone 1, a creditcard 2, a creditcard 1, a lettuce 1, a mug 1, a spoon 1, and a statue 1."
+            },
+            {
+              "dispatched_command": "go to countertop 3",
+              "step": 5,
+              "visible_observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 1, a fork 1, a glassbottle 3, a houseplant 1, a knife 1, a lettuce 3, a saltshaker 3, a soapbottle 1, a spoon 2, and a tomato 1."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+          "latest_observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 1, a fork 1, a glassbottle 3, a houseplant 1, a knife 1, a lettuce 3, a saltshaker 3, a soapbottle 1, a spoon 2, and a tomato 1.",
+          "task": "Your task is to: heat some egg and put it in garbagecan."
+        },
+        "case": "confident_wrong",
+        "cosine": {
+          "M0": 0.3353837431346456,
+          "M1": 0.19043344417395666,
+          "M2": 0.1266869899692273
+        },
+        "game": "U050",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9330564985484661,
+          "text": "You arrive at diningtable 1. On the diningtable 1, you see a apple 3, a bowl 2, a bread 2, a egg 3, a knife 2, a mug 2, a pan 1, a peppershaker 3, a peppershaker 2, a plate 3, a saltshaker 3, and a soapbottle 1.",
+          "transition_id": "2eb2b0d251cd081d3ba6aa3ca8f2a7bd3f7ae8fe968d9c7908be069795a18f69"
+        },
+        "probability": {
+          "M0": 0.12085370719432831,
+          "M1": 0.02721279300749302,
+          "M2": 0.021858442574739456
+        },
+        "raw": "Nothing happens.",
+        "transition_id": "7708323ba9953becb0e3cf78abcbe8ab1dcb691723d01e4b7276f38fb0b91d79",
+        "y": 1
+      },
+      {
+        "M2_squared_l2": 0.00693797585685514,
+        "action": {
+          "dispatched_command": "take pan 1 from cabinet 2"
+        },
+        "actual": "Nothing happens.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to cabinet 1",
+              "step": 1,
+              "visible_observation": "You arrive at cabinet 1. On the cabinet 1, you see a plate 1, and a vase 1."
+            },
+            {
+              "dispatched_command": "go to cabinet 2",
+              "step": 2,
+              "visible_observation": "You arrive at cabinet 2. The cabinet 2 is closed."
+            },
+            {
+              "dispatched_command": "open cabinet 2",
+              "step": 3,
+              "visible_observation": "You open the cabinet 2. The cabinet 2 is open."
+            },
+            {
+              "dispatched_command": "take pan 1 from cabinet 2",
+              "step": 4,
+              "visible_observation": "Nothing happens."
+            },
+            {
+              "dispatched_command": "look",
+              "step": 5,
+              "visible_observation": "You are facing the cabinet 2. Next to it."
+            },
+            {
+              "dispatched_command": "take pan 1 from cabinet 2",
+              "step": 6,
+              "visible_observation": "Nothing happens."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+          "latest_observation": "Nothing happens.",
+          "task": "Your task is to: clean some pan and put it in countertop."
+        },
+        "case": "closest_observation",
+        "cosine": {
+          "M0": 0.9747122548668121,
+          "M1": 0.9894916283033983,
+          "M2": 0.997316025245623
+        },
+        "game": "U007",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9973160252456232,
+          "text": "Nothing happens.",
+          "transition_id": "00166323e6fc367074f1bfc4fb52f0b2eb529ebb4d8b0cfd9a1280a634fcfa49"
+        },
+        "probability": {
+          "M0": 0.6603270769119263,
+          "M1": 0.8639476299285889,
+          "M2": 0.9811786413192749
+        },
+        "raw": "Nothing happens.",
+        "transition_id": "d2da3fa9ed945c4cbc122005c018f20e1f681593c73af62a55ec4f939fbe1e32",
+        "y": 1
+      },
+      {
+        "M2_squared_l2": 1.4945471405688466,
+        "action": {
+          "dispatched_command": "go to diningtable 1"
+        },
+        "actual": "Nothing happens.",
+        "before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to fridge 1",
+              "step": 1,
+              "visible_observation": "You arrive at fridge 1. The fridge 1 is closed."
+            },
+            {
+              "dispatched_command": "open fridge 1",
+              "step": 2,
+              "visible_observation": "You open the fridge 1. The fridge 1 is open. In it, you see a apple 1, a cup 2, a cup 1, a lettuce 2, a potato 2, and a potato 1."
+            },
+            {
+              "dispatched_command": "go to countertop 1",
+              "step": 3,
+              "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a cellphone 3, a pan 1, and a peppershaker 2."
+            },
+            {
+              "dispatched_command": "go to countertop 2",
+              "step": 4,
+              "visible_observation": "You arrive at countertop 2. On the countertop 2, you see a bread 1, a cellphone 1, a creditcard 2, a creditcard 1, a lettuce 1, a mug 1, a spoon 1, and a statue 1."
+            },
+            {
+              "dispatched_command": "go to countertop 3",
+              "step": 5,
+              "visible_observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 1, a fork 1, a glassbottle 3, a houseplant 1, a knife 1, a lettuce 3, a saltshaker 3, a soapbottle 1, a spoon 2, and a tomato 1."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+          "latest_observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 1, a fork 1, a glassbottle 3, a houseplant 1, a knife 1, a lettuce 3, a saltshaker 3, a soapbottle 1, a spoon 2, and a tomato 1.",
+          "task": "Your task is to: heat some egg and put it in garbagecan."
+        },
+        "case": "least_similar_observation",
+        "cosine": {
+          "M0": 0.3353837431346456,
+          "M1": 0.19043344417395666,
+          "M2": 0.1266869899692273
+        },
+        "game": "U050",
+        "nearest_eligible_training_feedback": {
+          "cosine": 0.9330564985484661,
+          "text": "You arrive at diningtable 1. On the diningtable 1, you see a apple 3, a bowl 2, a bread 2, a egg 3, a knife 2, a mug 2, a pan 1, a peppershaker 3, a peppershaker 2, a plate 3, a saltshaker 3, and a soapbottle 1.",
+          "transition_id": "2eb2b0d251cd081d3ba6aa3ca8f2a7bd3f7ae8fe968d9c7908be069795a18f69"
+        },
+        "probability": {
+          "M0": 0.12085370719432831,
+          "M1": 0.02721279300749302,
+          "M2": 0.021858442574739456
+        },
+        "raw": "Nothing happens.",
+        "transition_id": "7708323ba9953becb0e3cf78abcbe8ab1dcb691723d01e4b7276f38fb0b91d79",
+        "y": 1
+      }
+    ],
+    "same_action": [
+      {
+        "action": "go to shelf 1",
+        "case": "largest_gap",
+        "gap_M2": 0.9266993440687656,
+        "no_effect": {
+          "action": {
+            "dispatched_command": "go to shelf 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "Nothing happens.",
+            "visible_observation": "Nothing happens.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 1,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a mug 1, and a soapbottle 2."
+              },
+              {
+                "dispatched_command": "go to countertop 2",
+                "step": 2,
+                "visible_observation": "You arrive at countertop 2. On the countertop 2, you see a apple 2, a bowl 2, a bread 2, a bread 1, a creditcard 3, a creditcard 2, a fork 1, a knife 1, and a lettuce 1."
+              },
+              {
+                "dispatched_command": "go to countertop 3",
+                "step": 3,
+                "visible_observation": "You arrive at countertop 3. On the countertop 3, you see a apple 3, a butterknife 1, a cellphone 1, a houseplant 1, a knife 2, a plate 3, a spoon 3, a spoon 2, a statue 1, and a vase 2."
+              },
+              {
+                "dispatched_command": "go to shelf 1",
+                "step": 4,
+                "visible_observation": "You arrive at shelf 1. On the shelf 1."
+              },
+              {
+                "dispatched_command": "take saltshaker 1 from shelf 1",
+                "step": 5,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "go to shelf 1",
+                "step": 6,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "take saltshaker 1 from shelf 1",
+                "step": 7,
+                "visible_observation": "Nothing happens."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "Nothing happens.",
+            "task": "Your task is to: put some saltshaker on cabinet."
+          },
+          "game": "U029",
+          "risk": {
+            "M0": 0.09247088432312012,
+            "M1": 0.23874427378177643,
+            "M2": 0.9472001791000366
+          },
+          "transition_id": "bac8c8cac5fb8e1416b48f4cec57f83d2b1a8a7916bd2a0b6c40e59e7e4f825c"
+        },
+        "other": {
+          "action": {
+            "dispatched_command": "go to shelf 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "You arrive at shelf 1. On the shelf 1, you see nothing.",
+            "visible_observation": "You arrive at shelf 1. On the shelf 1.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 1,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a mug 1, and a soapbottle 2."
+              },
+              {
+                "dispatched_command": "go to countertop 2",
+                "step": 2,
+                "visible_observation": "You arrive at countertop 2. On the countertop 2, you see a apple 2, a bowl 2, a bread 2, a bread 1, a creditcard 3, a creditcard 2, a fork 1, a knife 1, and a lettuce 1."
+              },
+              {
+                "dispatched_command": "go to countertop 3",
+                "step": 3,
+                "visible_observation": "You arrive at countertop 3. On the countertop 3, you see a apple 3, a butterknife 1, a cellphone 1, a houseplant 1, a knife 2, a plate 3, a spoon 3, a spoon 2, a statue 1, and a vase 2."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "You arrive at countertop 3. On the countertop 3, you see a apple 3, a butterknife 1, a cellphone 1, a houseplant 1, a knife 2, a plate 3, a spoon 3, a spoon 2, a statue 1, and a vase 2.",
+            "task": "Your task is to: put some saltshaker on cabinet."
+          },
+          "game": "U029",
+          "risk": {
+            "M0": 0.08828136324882507,
+            "M1": 0.02129318192601204,
+            "M2": 0.02050083503127098
+          },
+          "transition_id": "ca7ddc361698fcf31e3745e1e8a7a804dd4039b8dda9d72be5f71fdb913815b4"
+        }
+      },
+      {
+        "action": "use desklamp 1",
+        "case": "smallest_gap",
+        "gap_M2": -0.7565547376871109,
+        "no_effect": {
+          "action": {
+            "dispatched_command": "use desklamp 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "Nothing happens.",
+            "visible_observation": "Nothing happens.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to desk 1",
+                "step": 1,
+                "visible_observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 2, a cellphone 2, a desklamp 1, a keychain 2, a mug 1, and a pencil 3."
+              },
+              {
+                "dispatched_command": "take pencil 3 from desk 1",
+                "step": 2,
+                "visible_observation": "You pick up the pencil 3 from the desk 1."
+              },
+              {
+                "dispatched_command": "go to desk 2",
+                "step": 3,
+                "visible_observation": "You arrive at desk 2. On the desk 2, you see a book 2, a bowl 2, a bowl 1, a cd 2, a mug 3, and a pencil 4."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 2, a desk 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a safe 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.",
+            "latest_observation": "You arrive at desk 2. On the desk 2, you see a book 2, a bowl 2, a bowl 1, a cd 2, a mug 3, and a pencil 4.",
+            "task": "Your task is to: examine the pencil with the desklamp."
+          },
+          "game": "U083",
+          "risk": {
+            "M0": 0.32435768842697144,
+            "M1": 0.19039487838745117,
+            "M2": 0.177069291472435
+          },
+          "transition_id": "2ddb8d1b3e1e5850ccb7342b3283e9c277c56ffc079c347408358443abd66337"
+        },
+        "other": {
+          "action": {
+            "dispatched_command": "use desklamp 1"
+          },
+          "actual": {
+            "done": true,
+            "raw_environment_observation": "You turn on the desklamp 1.",
+            "visible_observation": "Task is SOLVED.",
+            "won": true
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to desk 1",
+                "step": 1,
+                "visible_observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 2, a cellphone 2, a desklamp 1, a keychain 2, a mug 1, and a pencil 3."
+              },
+              {
+                "dispatched_command": "take pencil 3 from desk 1",
+                "step": 2,
+                "visible_observation": "You pick up the pencil 3 from the desk 1."
+              },
+              {
+                "dispatched_command": "go to desk 2",
+                "step": 3,
+                "visible_observation": "You arrive at desk 2. On the desk 2, you see a book 2, a bowl 2, a bowl 1, a cd 2, a mug 3, and a pencil 4."
+              },
+              {
+                "dispatched_command": "use desklamp 1",
+                "step": 4,
+                "visible_observation": "Nothing happens."
+              },
+              {
+                "dispatched_command": "go to desk 1",
+                "step": 5,
+                "visible_observation": "You arrive at desk 1. On the desk 1, you see a alarmclock 2, a cellphone 2, a desklamp 1, a keychain 2, and a mug 1."
+              },
+              {
+                "dispatched_command": "examine desklamp 1",
+                "step": 6,
+                "visible_observation": "Nothing happens."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 2, a desk 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a safe 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.",
+            "latest_observation": "Nothing happens.",
+            "task": "Your task is to: examine the pencil with the desklamp."
+          },
+          "game": "U083",
+          "risk": {
+            "M0": 0.36015838384628296,
+            "M1": 0.531322717666626,
+            "M2": 0.9336240291595459
+          },
+          "transition_id": "63c28e5e3561ed3d804777074d8b2009c9fda6472114a5d3a2b389ef98c25a9f"
+        }
+      },
+      {
+        "action": "take peppershaker 2 from cabinet 1",
+        "case": "fixed_step_different_observation",
+        "gap_M2": 0.8792208358645439,
+        "no_effect": {
+          "action": {
+            "dispatched_command": "take peppershaker 2 from cabinet 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "Nothing happens.",
+            "visible_observation": "Nothing happens.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 1,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a egg 1, and a potato 3."
+              },
+              {
+                "dispatched_command": "go to countertop 2",
+                "step": 2,
+                "visible_observation": "You arrive at countertop 2. On the countertop 2, you see a apple 1, a bread 2, a bread 1, a butterknife 2, a butterknife 1, a glassbottle 2, a papertowelroll 1, a potato 1, and a soapbottle 1."
+              },
+              {
+                "dispatched_command": "go to countertop 3",
+                "step": 3,
+                "visible_observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 3, a cellphone 1, a fork 1, a houseplant 1, a knife 2, a knife 1, a lettuce 2, a peppershaker 4, a pot 2, a statue 2, and a statue 1."
+              },
+              {
+                "dispatched_command": "take peppershaker 4 from countertop 3",
+                "step": 4,
+                "visible_observation": "You pick up the peppershaker 4 from the countertop 3."
+              },
+              {
+                "dispatched_command": "go to drawer 1",
+                "step": 5,
+                "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+              },
+              {
+                "dispatched_command": "open drawer 1",
+                "step": 6,
+                "visible_observation": "You open the drawer 1. The drawer 1 is open. In it, you see a creditcard 1, and a spatula 1."
+              },
+              {
+                "dispatched_command": "go to cabinet 1",
+                "step": 7,
+                "visible_observation": "You arrive at cabinet 1. On the cabinet 1, you see a dishsponge 1, a glassbottle 1, and a peppershaker 2."
+              },
+              {
+                "dispatched_command": "take peppershaker 2 from cabinet 1",
+                "step": 8,
+                "visible_observation": "Nothing happens."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "Nothing happens.",
+            "task": "Your task is to: find two peppershaker and put them in drawer."
+          },
+          "game": "U125",
+          "risk": {
+            "M0": 0.5150989890098572,
+            "M1": 0.7884208559989929,
+            "M2": 0.967115581035614
+          },
+          "transition_id": "97b63e7c5c240020838c61dad915f3ccfbea789f2296573973512dfe4b2f29e6"
+        },
+        "other": {
+          "action": {
+            "dispatched_command": "take peppershaker 2 from cabinet 1"
+          },
+          "actual": {
+            "done": false,
+            "raw_environment_observation": "You pick up the peppershaker 2 from the cabinet 1.",
+            "visible_observation": "You pick up the peppershaker 2 from the cabinet 1.",
+            "won": false
+          },
+          "before": {
+            "executed_history": [
+              {
+                "dispatched_command": "go to countertop 1",
+                "step": 1,
+                "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a egg 1, and a potato 3."
+              },
+              {
+                "dispatched_command": "go to countertop 2",
+                "step": 2,
+                "visible_observation": "You arrive at countertop 2. On the countertop 2, you see a apple 1, a bread 2, a bread 1, a butterknife 2, a butterknife 1, a glassbottle 2, a papertowelroll 1, a potato 1, and a soapbottle 1."
+              },
+              {
+                "dispatched_command": "go to countertop 3",
+                "step": 3,
+                "visible_observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 3, a cellphone 1, a fork 1, a houseplant 1, a knife 2, a knife 1, a lettuce 2, a peppershaker 4, a pot 2, a statue 2, and a statue 1."
+              },
+              {
+                "dispatched_command": "take peppershaker 4 from countertop 3",
+                "step": 4,
+                "visible_observation": "You pick up the peppershaker 4 from the countertop 3."
+              },
+              {
+                "dispatched_command": "go to drawer 1",
+                "step": 5,
+                "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+              },
+              {
+                "dispatched_command": "open drawer 1",
+                "step": 6,
+                "visible_observation": "You open the drawer 1. The drawer 1 is open. In it, you see a creditcard 1, and a spatula 1."
+              },
+              {
+                "dispatched_command": "move peppershaker 4 to drawer 1",
+                "step": 7,
+                "visible_observation": "You move the peppershaker 4 to the drawer 1."
+              },
+              {
+                "dispatched_command": "go to cabinet 1",
+                "step": 8,
+                "visible_observation": "You arrive at cabinet 1. On the cabinet 1, you see a dishsponge 1, a glassbottle 1, and a peppershaker 2."
+              }
+            ],
+            "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+            "latest_observation": "You arrive at cabinet 1. On the cabinet 1, you see a dishsponge 1, a glassbottle 1, and a peppershaker 2.",
+            "task": "Your task is to: find two peppershaker and put them in drawer."
+          },
+          "game": "U125",
+          "risk": {
+            "M0": 0.5150989890098572,
+            "M1": 0.14325447380542755,
+            "M2": 0.0878947451710701
+          },
+          "transition_id": "3c6c075fbef54c83b53e2a42ce498985114fad6875f31d7760406fc17b9bc5ff"
+        }
+      }
+    ]
+  }
+}
