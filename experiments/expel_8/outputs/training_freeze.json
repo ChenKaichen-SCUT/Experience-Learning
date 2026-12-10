@@ -1,0 +1,22 @@
+{
+  "checkpoint_sha256": "9cc4d07dd0308faef8d26aa65c12a2c085a2d51a30b5a90bb17eb703555b3951",
+  "code": {
+    "analyze_results.py": "42cf5b4e6b062925dcd42e6a60f78248298573ea47bb36b58d88bbb86587baec",
+    "build_value_dataset.py": "1c1d5965aff5e098f6ebddde16058b7b80a4ec1f3c46ef26e00efeec1ce5a31d",
+    "common8.py": "48aa04f5652d23235331bb36a7920dd26225295e6d69b05d1b671e23b139c95b",
+    "design.json": "d22cf18e7fddaba4686b7177de7342458b7d4a0dfce82bc5b5e44cbb9cb69652",
+    "evaluate_value_ranking.py": "e6e7f1ab310227f55327416b3bb39778c8cf081023d11ab964e9844194b5a4b5",
+    "freezes.py": "2711ce0a3b5c6b6364b1301c03508ac808fd73bda1cc90f4851e810359a59e90",
+    "joint_effect_value_predictor.py": "2846f3daf42b3ea483a570bdc6461f86269ded8955314ee2b550a99e3584c5a5",
+    "prepare_value_splits.py": "78e4efa53c85d70d497ad2bff27e4798706ad08c2daa3eb60504d6b8d164f94e",
+    "task_value_predictor.py": "f0fd6b07b0b59b50ba5aec22aa4d0f6f7f64e8a6a8af032c05ae36d45dbada2f"
+  },
+  "dataset": "3e2e0b439948cd04eefddb2e86736d89c59982f0e38af8a92c43e34164039776",
+  "split_sha256": "8fdeeb829927007ba6f50ac79c6032751f5f5853427daa997298d9f044db6353",
+  "stage": "before fitting any ExpeL-8 head",
+  "training_packets": {
+    "UV_N": "f3dc7d653947f981a736add9aaab69c5de04a78879c309aabd88e9c8660deca1",
+    "U_V": "fbc483961ddcaf8df888de05d6b271da056a6ff8185b3e4f4d2f7f050815b5cf",
+    "V_U": "3afaf5abb9a8e7577101903d5f8becd1d692feefe26e178bc475962b2b5bf1e9"
+  }
+}
