@@ -1,0 +1,36 @@
+{
+  "chunked": 0,
+  "chunks": 1217,
+  "count": 1217,
+  "metadata": "f3190cd9188119ddd5706fc7c0fbaf2c2e2c841e7af52b4463b772616c01b7e1",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "seconds": 43.088003099983325,
+  "shards": [
+    {
+      "file": "part-0000.f32.gz",
+      "rows": 256,
+      "sha256": "fdf335cea2ff2370f3a47d8bf8a5f24b4ea029c64f71e9fcd317383841181430"
+    },
+    {
+      "file": "part-0001.f32.gz",
+      "rows": 256,
+      "sha256": "a3672889a34b224da7ab9dcc7c9c67e3b044ebdf3ac7f48d971cbdf7035eab51"
+    },
+    {
+      "file": "part-0002.f32.gz",
+      "rows": 256,
+      "sha256": "c7fe3ef8c2466876477b344b75ba8522a645211b894c18bbaab4cd0ce710919e"
+    },
+    {
+      "file": "part-0003.f32.gz",
+      "rows": 256,
+      "sha256": "c81eeca7f3f6f1c442784a8e6ba97461da825a22da99099b863d5581ef49c9b5"
+    },
+    {
+      "file": "part-0004.f32.gz",
+      "rows": 193,
+      "sha256": "695035a9a56e49f62ee6625c0adc958ef415a5c0d7619c21b72f134856c521c9"
+    }
+  ],
+  "stage": "fit_U_V"
+}
