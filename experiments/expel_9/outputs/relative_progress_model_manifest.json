@@ -1,0 +1,27 @@
+{
+  "algorithm": "5cc413e1cbcc173c3e388b1a94231fa1ad1908350efb354e7402d3dc8a4ec1c3",
+  "models": {
+    "UV_N": {
+      "audit": "11381bde500006ae1fea291eff6a420e45cae68e883dda36d09d6b6d68c335ae",
+      "geometry_source": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323",
+      "parameters": "d134484d889be28d6cc75973f107d22264f23b51a3bda443728667db9d92ab78",
+      "receipt": "6afbad472d55e2a54ef060f948363f2134b5f4028a7a1b32a3771a2c0016ed64",
+      "training_packet": "6be511ff6c19cb59072917bc690f38da363f7b38302e534f8eddeb87a03c6805"
+    },
+    "U_V": {
+      "audit": "a0ffd0a30642e7b81eaf7cdb698e56c841f6ac90573fc172cc3a2d724b484808",
+      "geometry_source": "fb49498dc8392696cfdb5a179f173b293296812b98c704b168b166cab4185bc4",
+      "parameters": "0cd7d62d79d23566efc9b8dc178c6a2dadd979bd0f21e0d13a8a3eb402148db2",
+      "receipt": "14f2dd980308f70956b7e91078a961ca7a2bd3dfdf3e300698d2980b8da822f7",
+      "training_packet": "b84fcd46dcd196ca759c6e20060d95772e4951f2795769cc12eed09f168d34c3"
+    },
+    "V_U": {
+      "audit": "57d950c136e6b402438d608c783a3ca08e897648738ecdf04deba94e80692c6b",
+      "geometry_source": "5e5b55f68985ab94f12b27b41160053d28cab27a732759524ee9bd965c271369",
+      "parameters": "453bd262d34cff4c0809e48d4442474cdbefa7c337cc7acb80022b6caa33dd3c",
+      "receipt": "fdfd5ac433d7b6e36aa658cb3ee841d7eaebf8e17880e4a24553886f0350f19f",
+      "training_packet": "50a29971708706104dfaab024a09898d6735a26b3e5705b6e2f12e45841663d8"
+    }
+  },
+  "stage": "before held-out prediction"
+}

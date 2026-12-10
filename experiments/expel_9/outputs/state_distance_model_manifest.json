@@ -1,0 +1,27 @@
+{
+  "algorithm": "5cc413e1cbcc173c3e388b1a94231fa1ad1908350efb354e7402d3dc8a4ec1c3",
+  "models": {
+    "UV_N": {
+      "audit": "846628cedc63783d507c2fd2f5193b58ac1fb7a8a0f563bb1598e7c9028ce894",
+      "geometry_source": "independent state-only map",
+      "parameters": "dfb4c9d0667cc5501b456baf3878b3bbf6021e9aa48c11e1bd4697ba389172e9",
+      "receipt": "8091350c47577d1b6db686021ddb03099facad4c5b19cf3f7be81ed41965e19a",
+      "training_packet": "315fd3f9b65fd7fc01d1a2d74e25bda9a4d9605c60165bfceea2b7e98ee19498"
+    },
+    "U_V": {
+      "audit": "f5476aabe15177a03d280f2d68307c327084a5c6aec9da8aca55e2239da2f2b0",
+      "geometry_source": "independent state-only map",
+      "parameters": "a72804a5f3fdd5d5662d8848985710cab0f8e12770dd949f046c0803f10030d5",
+      "receipt": "02582c12f01337ec6959889381d92dba00b44cf9796961c797a5c4f0842183e3",
+      "training_packet": "a5b10d4f2ce5f91cfeca76bccb9a9596c2728bdb251519698229e7491140b7dc"
+    },
+    "V_U": {
+      "audit": "5f83b4be2d7573b27c9d5565b6619332d7ea77e0e4fa002c3f89d6b19365bca1",
+      "geometry_source": "independent state-only map",
+      "parameters": "37e9e1396f8404905d3bd9b4ed0ff3230f702478df3a1b8bb1734f17e6866389",
+      "receipt": "f02b337de3ebe32580613d3a200521769544e348cd269cc9837865863da9b1e0",
+      "training_packet": "7294d65905251d4c8d6c1e3df235ad0b2b29a62e88fb0f555aabd4e08555d51c"
+    }
+  },
+  "stage": "before held-out prediction"
+}

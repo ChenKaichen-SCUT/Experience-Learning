@@ -1,0 +1,14 @@
+{
+  "alpha": 1,
+  "games": 125,
+  "intercept": false,
+  "pairs": 446,
+  "parameters": "d134484d889be28d6cc75973f107d22264f23b51a3bda443728667db9d92ab78",
+  "parents": 284,
+  "seconds": 0.7356396999966819,
+  "source_M2": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323",
+  "split": "UV_N",
+  "training_packet": "6be511ff6c19cb59072917bc690f38da363f7b38302e534f8eddeb87a03c6805",
+  "weight_mean": 1.0,
+  "zero_gap_pairs": 45
+}
