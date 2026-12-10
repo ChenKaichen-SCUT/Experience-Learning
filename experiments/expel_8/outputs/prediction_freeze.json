@@ -1,0 +1,31 @@
+{
+  "forecasts": {
+    "joint_predictions.jsonl.gz": "a26c4eac5337ecbb49bf199837505a94c56499b5932cd85847fce0fe8baa3650",
+    "value_predictions.jsonl.gz": "d1e196e22157f8a5ce30b78e91ee4511692776fdc54daa31730835011431784f"
+  },
+  "models": "d5b2240bdf706865e7defb605acc0a061d2987cee84606d5a2368152ec5c6293",
+  "splits": {
+    "UV_N": {
+      "cost.json": "95efcbce6a80e8491d8f3a05aef89749e11ac6255c44318372507a2fe57661c3",
+      "geometry.jsonl.gz": "f80dde65342243e3c2bc3db3a6bbc30c28a91aad88e62ed65301a47d61155734",
+      "joint.jsonl.gz": "d4582ee2f850095387f76bf451fc025f1c06247a5a7d92cc8cbcdf0e14c59edc",
+      "read_audit.json": "49effcdfa2353c684a195b4dea3ad245533edf9411a6be3990d6bd859940e9bf",
+      "value.jsonl.gz": "c46bbdd677c7ffacce6be4c948365b8db3089d3b7c111e4d4afe0b7be8ca7e4b"
+    },
+    "U_V": {
+      "cost.json": "86d8ad8423e87e76a7c70e5736601d5e0dc3785c27b6153624de20c55ccda438",
+      "geometry.jsonl.gz": "f3134135f2c3701cb5d52664ea5ad88b4c2ecb46a36f98899fee48760bf21732",
+      "joint.jsonl.gz": "8e11763e850efdab53891ca97633208d9fab3d0f515dbc67d3f5547b00816e95",
+      "read_audit.json": "241f96729c36e41dae7585e34e5725edc4068b3078a64be221f3ffe4073036e5",
+      "value.jsonl.gz": "cc2a26fa06a2c0ce09b5def82a6d2c20bbef27e0a8fef26c3f58e6efce63c8c7"
+    },
+    "V_U": {
+      "cost.json": "17086cf9f495d7f4cad501171081ff891cd6eb22bea5060a9eaa66889a7a482d",
+      "geometry.jsonl.gz": "e391f3c0b11836d6acfaf9357c3951420725982b8d83323a23e81bcfa685b7cc",
+      "joint.jsonl.gz": "ffc3ab635f0527a1b7b332d96bcc4b3643f1a18a38651d0c6151f13fe6da9ef0",
+      "read_audit.json": "77e481e62de0cc48ffd615a19ec9cd1ea64ac4c0dd4c8706434989f122e18146",
+      "value.jsonl.gz": "6726fcc8a05f11987cc82b5df58ee5cd396c3a3629fe61752e40a21989277ffc"
+    }
+  },
+  "stage": "before outcome-scoring program"
+}
