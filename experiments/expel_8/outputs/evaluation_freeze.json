@@ -1,0 +1,15 @@
+{
+  "dataset": "3e2e0b439948cd04eefddb2e86736d89c59982f0e38af8a92c43e34164039776",
+  "outputs": {
+    "calibration.csv": "37773e111fe01a640dcfc5aa5b6dcef0aa8ff046c9e51c11314267b5684dc193",
+    "candidate_game_metrics.csv": "a7e97602283946fdcb08d0831c5227b3a548b46a53a2ece5fab494e031e02312",
+    "candidate_value_comparison.csv": "742d2409bedf55c7f18a842ed8749f1fe602d616af19462b5f06179cb1fb8915",
+    "failure_evidence.json": "b9e35f6f3061792beea652287cf1e4f56d44e5ce423d1f3a1eaffd91234b1728",
+    "metrics_summary.json": "c4b2f3c10da90629e1055e33a4f41b8ef2c6e7f9bfaecf7b4e47dbb05f337ce7",
+    "terminal_contrast_results.jsonl.gz": "d879d4d6c39a3a49332a8ac73daea1e341351605ca24eb37a7c274cce3957b35"
+  },
+  "paired_game_resamples": 10000,
+  "prediction_freeze": "782a35abb2c85b365ee6d3a109f737c656dcfd57e8efb98174bf918855829422",
+  "seed": 42,
+  "stage": "evaluation complete before interpretation"
+}
