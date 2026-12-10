@@ -1,0 +1,50 @@
+{
+  "E7": {
+    "embeddings/inputs/manifest.json": "5c69935dd91e65d46f1f354d7d20f2da869f0024861b068619cb833f2f45eb35",
+    "feature_freeze.json": "ca2c71c3a82c4a13de0c82a607a6ec788116aa5bc5c65460c63a244c237fea50",
+    "features/N.jsonl.gz": "ba24bc21579b83eb927fcb42b8bc1fc838409cfa1d93a03d7614ac91c030c527",
+    "features/U.jsonl.gz": "67174fd2b702ca9c56c174a37699edd12267c0a680cdc105a0ac1123958a0f09",
+    "features/V.jsonl.gz": "75b1510dd14b922221a03ecb0a982841bce4f796fc4451e4689d4d94b64e91e7",
+    "game_identities.json": "9de687921066e5d00c1fa14727295594ba4def544d1a7b5da8ac711b25d7f915",
+    "models/UV_N/M2/parameters.npz": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323",
+    "models/U_V/M2/parameters.npz": "fb49498dc8392696cfdb5a179f173b293296812b98c704b168b166cab4185bc4",
+    "models/V_U/M2/parameters.npz": "5e5b55f68985ab94f12b27b41160053d28cab27a732759524ee9bd965c271369",
+    "predictions/UV_N/forecasts.jsonl.gz": "7d5c22cfb417d12ad423b302a08829b98ec415376e355884460a612ab2fc97c3",
+    "predictions/U_V/forecasts.jsonl.gz": "98eb882f4ebcc4e4df9890c4decbffb1b9d026d87f56f61b8ea60a9faf26fd16",
+    "predictions/V_U/forecasts.jsonl.gz": "2dce003cf3c4bed3c8818953ba81dfd9d2b74b0b75955fb3a4a4ef9e7e40b109",
+    "source_episode_index.jsonl.gz": "ac87c18b2a8fbe61acf0fc3ccad98dfeb892eab24e3b1fa872c9226a2d964c36",
+    "split_manifest.json": "4b46fc2b45c74201d0c2ac25a36dba157bfef0d16958722d6e57d2f221108a60",
+    "trained_predictor_manifest.json": "e89a47079df2d2173c807249cf58280133ed7e8da522f78bc42e49c32274ac69",
+    "transition_dataset.jsonl.gz": "c8a4c4486a52e4792925beb69238a35a581f2a8af2637d7bc355e59093abe435"
+  },
+  "E8": {
+    "candidate_value_comparison.csv": "742d2409bedf55c7f18a842ed8749f1fe602d616af19462b5f06179cb1fb8915",
+    "continuation_paths.jsonl.gz": "14b996d44a9a34f6001ff487ebe1b5da34b8fec62645532b82d6268b213b3888",
+    "joint_predictions.jsonl.gz": "a26c4eac5337ecbb49bf199837505a94c56499b5932cd85847fce0fe8baa3650",
+    "prediction_freeze.json": "782a35abb2c85b365ee6d3a109f737c656dcfd57e8efb98174bf918855829422",
+    "raw_receipt_files.json": "8728dabe980504d231b7a585c08db5656fd807afe4986c875bc72c174d10e656",
+    "release_manifest.json": "03ec7f8148ba38663aa680315265d34787be6f1dc2da3392834df2034613d9e4",
+    "terminal_contrast_results.jsonl.gz": "d879d4d6c39a3a49332a8ac73daea1e341351605ca24eb37a7c274cce3957b35",
+    "value_dataset.jsonl.gz": "3e2e0b439948cd04eefddb2e86736d89c59982f0e38af8a92c43e34164039776",
+    "value_model_manifest.json": "d5b2240bdf706865e7defb605acc0a061d2987cee84606d5a2368152ec5c6293",
+    "value_split_manifest.json": "8fdeeb829927007ba6f50ac79c6032751f5f5853427daa997298d9f044db6353"
+  },
+  "base": "0885b99b4aa573957b8d6a3f7157526936c859f2",
+  "design": "775c568dcded2d6062c54c3b970f17e291a4f6e97d1eac50ee793f7c7f87e942",
+  "old_trees": {
+    "7": "c45ca675cf959a7edf482f25405d7329a70c78a6",
+    "8": "582ec7f86366643f681ebc0596570fd43a78253c"
+  },
+  "other": {
+    "experiments/expel_0/outputs/environment_info.json": "49834490606a578843c17b47de07fe1c5d155c2962112842d41bae5e632bebf2",
+    "experiments/expel_2/outputs/experience_target_catalog.jsonl": "154bd55c536223a3a9fd353bff0c160217516e178fcc7f9290838f08b48ee3a4",
+    "experiments/expel_4/outputs/task_comparison.csv": "59cd8e65c46d94aeedc7dfdd9c97b6988cdc2d483a90621bc95a90988d490d70"
+  },
+  "remote": "https://github.com/ChenKaichen-SCUT/Experience-Learning.git",
+  "remote_refs_at_start": {
+    "refs/heads/main": "0885b99b4aa573957b8d6a3f7157526936c859f2",
+    "refs/tags/expel-7-action-effect-v1": "fb29eaaec5e40d5ba8fcba5e2d8f9ccf134edcd8",
+    "refs/tags/expel-7-action-effect-v1^{}": "55c97fa57e674375f5d7d40b513af867ed719dfe"
+  },
+  "tag": "expel-7-action-effect-v1"
+}
