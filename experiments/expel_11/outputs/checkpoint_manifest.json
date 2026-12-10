@@ -1,0 +1,58 @@
+{
+  "base": "42df4bd4b3d94cfd9fea278e317a8d5a81f536ad",
+  "feature_code": {
+    "analyze_results.py": "53200b0ed3dc4fec374de158fd2c129b32ad8748941a491caa2ee283148c7b52",
+    "build_transition_dataset.py": "2bad66dcc63ddccb0dda87854d222c8272a4e4f0bad087bf3353c6f3317b14c3",
+    "common7.py": "da466cd1e07ede8da7db6d84bca58a64f57d7d0f186208111ef17996e5c6edcb",
+    "effect_predictor.py": "db260b8b866f1337eb28156d29c4d2df93ef77d5964ba9376a83ccc290885b5e",
+    "encode_input_parts.py": "62788ad216641c420c9343c397851de18e71beb01a60a077d0bb446a830fca17",
+    "evaluate_candidate_pairs.py": "2fb0a8a2b8a74f7833e4d0039422fcade74b9a173f94dd2268f59cc1ce39a226",
+    "evaluate_predictions.py": "e10abd10ee4a1315c084c16c2de5e7123cada15680d501d94b921cf290ecb130",
+    "evaluate_terminal.py": "31200ae28a38d7a51a21bbe237db5dd413e4026539b64f94d5c4f890b9635934",
+    "freezes.py": "5ad2bea2197c2426b68cb43bfd20a15fb0386660eeb8c8124beb7dc86513ef91",
+    "sequence7.py": "218973d8df908a32227392f73e4e015f14aa9968d3b09a2cfd891937e5c77117",
+    "split_transitions.py": "ebc1ab12217ec6c6e3c25ceb9d8b8802081e95e5dca1732ff11db8d149651e40",
+    "state_action_encoder.py": "2f6530b47b262e991f5568bc35895090ed21cf861d03952c3f117f6df98d599c"
+  },
+  "files": {
+    "experiments/expel_0/outputs/environment_info.json": "49834490606a578843c17b47de07fe1c5d155c2962112842d41bae5e632bebf2",
+    "experiments/expel_1/outputs/final_rules_p1.json": "8833fee6c844286509c254a016e32bc6ccd8ec341bc732bfc205526aa92678b3",
+    "experiments/expel_10/outputs/agent_execution_episodes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/expel_10/outputs/formal_evaluation_freeze.json": "5f8f370f2feafea28ed22d6c4e7dad8be7e57346652056030402dc33c38c8ace",
+    "experiments/expel_10/outputs/formal_summary.json": "008bca6af931104517b81a50fd54eea11eea1c87a1117da02af6c650f761f2eb",
+    "experiments/expel_10/outputs/new_game_manifest.json": "6aaeb3580a9e67cbe9913604ab70a2f386bd5709d13d903b70f25996dc159f91",
+    "experiments/expel_10/outputs/new_resets.json.gz": "a699f921337ec279ef52f449c565491a6d0ff8ab43f3b54897d7e2a700b43721",
+    "experiments/expel_4/outputs/model_runtime.json": "3980f1ba7e4f46bbfa405cc04d90cb0ea0e8c1c3be9185c88766304e23564e74",
+    "experiments/expel_6/outputs/native_adapter_witness.json": "22af493a9452c1bafc639f3f77871a4c7f94afa3fe6b41885f81ce8cd8f2961c",
+    "experiments/expel_7/outputs/embeddings/inputs/manifest.json": "5c69935dd91e65d46f1f354d7d20f2da869f0024861b068619cb833f2f45eb35",
+    "experiments/expel_7/outputs/feature_config.json": "f6862c6261d526e65ec7231e5732500075bc4289cb3b72a050bc4dac83a98c44",
+    "experiments/expel_7/outputs/feature_freeze.json": "ca2c71c3a82c4a13de0c82a607a6ec788116aa5bc5c65460c63a244c237fea50",
+    "experiments/expel_7/outputs/models/UV_N/M2/parameters.npz": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323",
+    "experiments/expel_7/outputs/trained_predictor_manifest.json": "e89a47079df2d2173c807249cf58280133ed7e8da522f78bc42e49c32274ac69",
+    "experiments/expel_7/outputs/training/UV_N.jsonl.gz": "1b8e06fc0ad1317638e6b0a53f42b707ab8f669fac49276d06344fc1fd525f9a"
+  },
+  "games": 32,
+  "local_content_attestation": "All 32 game, initial-state and metadata files checked at registration.",
+  "new_screening_resets": 0,
+  "openings": {
+    "174350824457abb7ed5a045f677dfebd5e2fcc6bcac3c13ab71f5fb209b87a0d": 1,
+    "6b59fb493c24e1b231c8a150ab1aeb9c672df442fbe46104b04adb787284e2cc": 1,
+    "6b5fc3cb06992652cadf13b507cc74e90120ec4603e133a5737a0bd669dc34bb": 3,
+    "80f59d26c640527a34d2cc3c4676b73d6e2eddc0b8a7ee4f1faeeee162150ab1": 2,
+    "8484cf74a23bfcf4a217f94cb418ec415e8590976161e1440a2b3620aed76d17": 3,
+    "bafc12469e923711f25bb13b95431edf771c908de24c73cebf74bac00b1a0839": 8,
+    "ddbea20577908e49acd3181ddd6ea78e1977fa90f660e35344bdd9eaf08f5065": 11,
+    "f7739fc958fb5a15e928b67524dc501e3ca21041d3d1fd70ede60ae5d2b85ee8": 3
+  },
+  "original_manifest_unchanged": true,
+  "prior_formal_paths": 0,
+  "prior_rows": 506,
+  "sources": {
+    "train": 31,
+    "valid_train": 1
+  },
+  "tags": {
+    "expel-7-action-effect-v1": "55c97fa57e674375f5d7d40b513af867ed719dfe",
+    "expel-9-task-progress-v1": "9929df5e80cd8560e5cc79cdc4dee1ea0c30be55"
+  }
+}

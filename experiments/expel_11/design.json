@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "groups": {
+    "A": "unaltered native static P1 ReAct",
+    "B": "static P1 ReAct with a pre-dispatch adaptive risk decision"
+  },
+  "frozen": "UV_N/M2 only. No progress, value, or arbitration model.",
+  "trigger_min": 0.5,
+  "alternative_risk_exclusive_max": 0.5,
+  "minimum_absolute_risk_reduction": 0.2,
+  "candidate": "Exactly one original ExpeL-10 generic Qwen alternative on trigger. Native parser and final native spelling. No retry or trial execution.",
+  "history": "On retain leave messages byte-for-byte intact, including N/A thought fallback. On genuine dispatch change replace only staged action, or append a marked-by-log action after genuine native fallback thoughts. Candidate does not alter base history.",
+  "cache": "Only same-game byte-identical complete base request, runtime and seed may reuse a base-model response. No Qwen input includes scores or future observations.",
+  "groups_order": "A then B on each split, registered game order in both arms; independent physical reset for every arm/game.",
+  "budget": {
+    "paths": 64,
+    "games": 32,
+    "physical_actions_per_game": 20,
+    "native_context": 40960,
+    "max_tokens": -1
+  },
+  "primary": {
+    "outcome": "actual final environment won",
+    "progression_minimum_net_wins": 4,
+    "paired_percentile_bootstrap": 10000,
+    "exact_mcnemar": "two-sided exact binomial on discordant games",
+    "room_sensitivity": "leave one opening group out; report remaining paired difference and each group's net"
+  },
+  "diagnostics": {
+    "high_risk_min": 0.5,
+    "calibration": "all executed actions and within-game mean then equal games; high/low outcomes, Brier, true stops. Unknown unexecuted feedback stays null.",
+    "first_fork": "first actual dispatch difference only, match all earlier raw receipts, displayed feedback, base request and response, native proposal; compare actual immediate effect and terminal outcome",
+    "cases": "after result freeze, smallest SHA256([42,category,game_id]) within rescue, harm, failed-B with correctly predicted feedback; describe only observed paths"
+  },
+  "research_scope": "Common state, action, observation, feedback. No household decision rules."
+}
