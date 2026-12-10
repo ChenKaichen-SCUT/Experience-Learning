@@ -1,0 +1,26 @@
+{
+  "checkpoint": "55c97fa57e674375f5d7d40b513af867ed719dfe",
+  "tag": "expel-7-action-effect-v1",
+  "population": "Every recorded alternative in the ExpeL-7 archive. Split by its original game/reset lists. N is a cross-game diagnostic reused in project history.",
+  "condition": "Exact game, reset digest, verified receipt-chain prefix, full visible state and exact dispatched action. Unexecuted candidates have no label. IDs link records and never enter the predictor.",
+  "continuation": "Deduplicate by ordered actual commands, visible responses and full environment receipt hashes after the current action. Include the empty tail. Never split identical evidence by file, experiment, stop reason or terminal class. Require consistent terminal outcome for identical observations. Retain every source and all stop reasons.",
+  "targets": "Fraction of distinct observed continuations ending in success for each condition. Historical policy-conditional association; no independent causal interpretation.",
+  "directions": ["UV_N", "U_V", "V_U"],
+  "inputs": "Only ExpeL-7 frozen M2 text vectors and numeric features. Apply split-specific stored scaler, gamma, landmarks and normalization unchanged. Use sealed ExpeL-7 M2 held-out no-effect probabilities. No updated base parameters.",
+  "heads": ["V", "V_no_effect", "V_other"],
+  "fit": {"solver":"lbfgs","penalty":"L2","C":1,"intercept":true,"tolerance":0.000001,"max_iterations":1000,"seed":42,"threads":4},
+  "weights": "Within each head's eligible population, give equal mass per game, then state, then observed candidate. Split a candidate's mass between its nonzero success/failure outcomes by its distinct-continuation fraction. Scale total mass to the number of eligible candidate conditions (average total weight per condition = 1, independent of the number of mixed labels). No class rebalance.",
+  "methods": {"E":"1 - archived p_no_effect (ranking only)","V":"direct sigmoid head","J":"p_no_effect * V_no_effect + (1 - p_no_effect) * V_other"},
+  "support": "For each conditional head count training games and conditions with the exact command, and record the largest frozen RBF kernel similarity to a training landmark carrying that feedback type. Reference intervals use training queries with landmarks of their own game excluded. These are descriptive and never filter predictions.",
+  "primary": "All same true state and receipt-prefix executed pairs with unequal observed fractions (integer cross-products); half credit for exactly tied scores. Mean eligible pairs within game and mean over eligible games. Report raw wins/ties/losses, states, games, equal-fraction exclusions and random 0.50.",
+  "intervals": "Two-sided 95% percentile bootstrap; 10000 same-game paired resamples, sorted game IDs, NumPy default_rng seed 42; differences computed before resampling.",
+  "strata": ["immediate category same or different, plus both other / both no effect","both pure opposed or at least one mixed","one or both singleton vs both repeated","all 424 old opposite-terminal contrasts separately, held out by game"],
+  "probability": "All held-out conditions, with equal game, then state, then candidate weights. Brier is expected squared error over distinct Bernoulli continuations; also square error to the fraction. Reference is the equally weighted training-game/state/action observed frequency. Calibration bins are fixed deciles of predicted probability, final bin includes 1.",
+  "gates": {
+    "value": "V or J main >= 0.60, lower95 > 0.50, paired lower95 versus E > 0, neither development direction has upper95 < 0 for that gain or upper95 < 0.50 on absolute agreement.",
+    "complement": "Main J minus V >= 0.02 absolute and paired lower95 > 0. No clear deterioration in the equal-immediate subset, defined as a decrease of at least 0.02 with paired upper95 < 0. Always report that subset interval; lack of significant deterioration does not prove equivalence.",
+    "decision": "No autonomous online experiment. An eligible method can motivate separate preregistration only."
+  },
+  "failure_audit": "After scoring, select strongest signed wrong/right pair gaps, V/J disagreements, mixed tails, conditional training support and compressed representation ambiguities deterministically. Report observational limitations. No feature, threshold or rule changes from held-out errors.",
+  "boundary": "Offline only; no Qwen, environment calls, candidate sampling, new embedding runs or ExpeL-7 retraining. Custodian may construct labels, isolated fit can only open its own training packet; prediction can see neither training outcomes nor held-out feedback/terminal packets; evaluation opens them only after model and forecast seals."
+}

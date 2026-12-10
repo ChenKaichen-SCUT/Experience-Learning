@@ -1,0 +1,52 @@
+{
+  "all_nine_model_hashes": {
+    "UV_N": {
+      "M0": "d3fd9100e72067e3745752ef8e1548664218b9a367f31ff94f175569ce9d240d",
+      "M1": "638eaf4a7fb74d7756fc9c75cd76edc189a0a6a8d144aac563925303e3d1c51f",
+      "M2": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323"
+    },
+    "U_V": {
+      "M0": "a1ba981a4f33e34273aa953b3faee132384aabc862137eb0525acaba3897f00b",
+      "M1": "2e0d16e2d30e33113f895630bd5aec2e9a00e8ced74579e372d854f8ebfee5dd",
+      "M2": "fb49498dc8392696cfdb5a179f173b293296812b98c704b168b166cab4185bc4"
+    },
+    "V_U": {
+      "M0": "cf02e2ca3c7ad837ac318981963bc2ac09975b0084dfdefce91915846fb5855f",
+      "M1": "19f8e49fa8969dc7dfd38b87ed87f46d7a50889838bb76215b18f757b086d409",
+      "M2": "5e5b55f68985ab94f12b27b41160053d28cab27a732759524ee9bd965c271369"
+    }
+  },
+  "annotated_tag_object": "fb29eaaec5e40d5ba8fcba5e2d8f9ccf134edcd8",
+  "commit": "55c97fa57e674375f5d7d40b513af867ed719dfe",
+  "expel7_tree": "c45ca675cf959a7edf482f25405d7329a70c78a6",
+  "preregistration_sha256": "d22cf18e7fddaba4686b7177de7342458b7d4a0dfce82bc5b5e44cbb9cb69652",
+  "referenced_files": {
+    "candidate_effect_pairs.jsonl.gz": "6b3937b36e3ae8ccb9edb9c4c6770ba115af7674fd129d024966862a5c835b84",
+    "embeddings/inputs/manifest.json": "5c69935dd91e65d46f1f354d7d20f2da869f0024861b068619cb833f2f45eb35",
+    "feature_config.json": "f6862c6261d526e65ec7231e5732500075bc4289cb3b72a050bc4dac83a98c44",
+    "feature_freeze.json": "ca2c71c3a82c4a13de0c82a607a6ec788116aa5bc5c65460c63a244c237fea50",
+    "features/N.jsonl.gz": "ba24bc21579b83eb927fcb42b8bc1fc838409cfa1d93a03d7614ac91c030c527",
+    "features/U.jsonl.gz": "67174fd2b702ca9c56c174a37699edd12267c0a680cdc105a0ac1123958a0f09",
+    "features/V.jsonl.gz": "75b1510dd14b922221a03ecb0a982841bce4f796fc4451e4689d4d94b64e91e7",
+    "game_identities.json": "9de687921066e5d00c1fa14727295594ba4def544d1a7b5da8ac711b25d7f915",
+    "models/UV_N/M2/fit.json": "28ee83adc60c339f2bcd76fbbbada6eee5a358d6833ab4043a791c8827b3fdc0",
+    "models/UV_N/M2/parameters.npz": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323",
+    "models/U_V/M2/fit.json": "16dadc12e5eaf71771e109ddeae71feefea54c8257789cf95487dd176361dffb",
+    "models/U_V/M2/parameters.npz": "fb49498dc8392696cfdb5a179f173b293296812b98c704b168b166cab4185bc4",
+    "models/V_U/M2/fit.json": "b117615c70aaba4ba798b4488d650b46d503c59cb17051a4cc15bb9f490ed4b8",
+    "models/V_U/M2/parameters.npz": "5e5b55f68985ab94f12b27b41160053d28cab27a732759524ee9bd965c271369",
+    "predictions/UV_N/forecasts.jsonl.gz": "7d5c22cfb417d12ad423b302a08829b98ec415376e355884460a612ab2fc97c3",
+    "predictions/U_V/forecasts.jsonl.gz": "98eb882f4ebcc4e4df9890c4decbffb1b9d026d87f56f61b8ea60a9faf26fd16",
+    "predictions/V_U/forecasts.jsonl.gz": "2dce003cf3c4bed3c8818953ba81dfd9d2b74b0b75955fb3a4a4ef9e7e40b109",
+    "release_manifest.json": "258427c9c2ad201e0d0a20c0cb2a6c6ef77d2c4734989aa8db73facef0358f74",
+    "source_episode_index.jsonl.gz": "ac87c18b2a8fbe61acf0fc3ccad98dfeb892eab24e3b1fa872c9226a2d964c36",
+    "split_manifest.json": "4b46fc2b45c74201d0c2ac25a36dba157bfef0d16958722d6e57d2f221108a60",
+    "terminal_contrast_results.jsonl.gz": "4963b691974984a18323756145ec13cb448d1141fbecd42a45bbe4819cbdee00",
+    "trained_predictor_manifest.json": "e89a47079df2d2173c807249cf58280133ed7e8da522f78bc42e49c32274ac69",
+    "transition_dataset.jsonl.gz": "c8a4c4486a52e4792925beb69238a35a581f2a8af2637d7bc355e59093abe435"
+  },
+  "remote": "https://github.com/ChenKaichen-SCUT/Experience-Learning.git",
+  "remote_peeled_commit": "55c97fa57e674375f5d7d40b513af867ed719dfe",
+  "tag": "expel-7-action-effect-v1",
+  "tracked_milestone_files": 347
+}
