@@ -1,0 +1,13 @@
+{
+  "Qwen_calls": 0,
+  "actions": 0,
+  "receipted_resets": 1441,
+  "scope": "Identity screening only. Reused persisted identical reset receipts after restart. No actor, no branch, at most one in-flight reset per interrupted serial worker.",
+  "transport_evidence": [
+    {
+      "last_line": "write /dev/stdout: The pipe is being closed.",
+      "sha256": "cddff465fe68de73db5c87dac8e9fa778fbe659634108ccdb435f77319bcbc86"
+    }
+  ],
+  "unreceipted_reset_upper_bound": 1
+}
