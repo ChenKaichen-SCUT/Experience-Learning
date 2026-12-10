@@ -1,0 +1,27 @@
+{
+  "actual_Qwen_calls": 0,
+  "actual_environment_actions": 0,
+  "checks": {
+    "alternative at exclusive ceiling": "passed",
+    "detached one-shot candidate native parsing, spelling and unchanged static actor": "passed",
+    "end-to-end accepted N/A replacement sealed before environment, authentic base thoughts": "passed",
+    "end-to-end retained real historical episode, exact requests and deterministic transport reuse": "passed",
+    "future feedback, win and hidden fields rejected": "passed",
+    "high risk one alternative": "passed",
+    "insufficient reduction": "passed",
+    "invalid alternative": "passed",
+    "low risk no candidate": "passed",
+    "nonfinite alternative": "passed",
+    "nonfinite original": "passed",
+    "recoverable technical faults preserve original": "passed",
+    "repeat decision uses final action, native maximum and context rules": "passed",
+    "replacement and native fallback stage only final dispatch and actual observation": "passed",
+    "retained normalization alias and N/A preserve next native request byte-for-byte": "passed",
+    "same dispatched action": "passed",
+    "trigger and exact minimum reduction": "passed"
+  },
+  "count": 17,
+  "formal_games_used": 0,
+  "historical_fixture": "experiments/expel_4/outputs/formal_episodes/N001/static.json.gz",
+  "source_sha256": "29fa8868b413e552825cf0c9ff7233d1b4183f5802ad445ab9d90c57f3a808c2"
+}
