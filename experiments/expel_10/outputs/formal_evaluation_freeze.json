@@ -1,0 +1,46 @@
+{
+  "arms": [
+    "A",
+    "B",
+    "C"
+  ],
+  "eligible": false,
+  "files": {
+    "experiments/expel_10/analyze_formal.py": "7216087ebe1fd2de007d7e555f32d32e9872f49aaef4f17435333f664b9dc79a",
+    "experiments/expel_10/candidate_generator.py": "cc0d9526f2595a83298e55e75c09117f6a5a2d2cb91e711b4a04cd4ae1aeb14f",
+    "experiments/expel_10/continuation_policy.py": "5d5d37d8bd5db8cf87e3b4c43a7730cf0965c6b07ade6580dae2454ad84f550d",
+    "experiments/expel_10/design.json": "93cad4fbe1f93646e313bbae39878f34402b6d0065aef302f33dccbd8d0664c9",
+    "experiments/expel_10/evaluate_agent.py": "856ad235fa2ac37340d8d2b40e1c4f5b59fa608d474d33f94172da2b548989d0",
+    "experiments/expel_10/execution_journal.py": "96ea710ebaf1152e96807ab06a1c67d36b39a617fc31eaf5317ec35d269c632e",
+    "experiments/expel_10/joint_policy.py": "cd4d7eed52f195cccc9698ba0988b75f2dddf6ffeb8e818493d011ef8b1eac32",
+    "experiments/expel_10/online_predictor.py": "d558f67e6e5940457a29b48ee1e315f95f2b6c377c55d19adb71922fddde7320",
+    "experiments/expel_10/outputs/arbitration_model_manifest.json": "6355fe640403e49fe7400525125364499ea18abd9124e986b53a525a87a87e92",
+    "experiments/expel_10/outputs/arbitration_parameters.npz": "4dc8133f16423814423392312eb0f347909b05c859adeee6dc867d98f66a9377",
+    "experiments/expel_10/outputs/controlled_execution_freeze.json": "2c1580feadb4aadfe456ac1baa0cb10188346d08ce0c9a7b4d00751384190c30",
+    "experiments/expel_10/outputs/controlled_summary.json": "ca538611ef1cfed1cd24c404900cb15fa3d06c013d8d7b27e468db1b46194dc3",
+    "experiments/expel_10/outputs/new_game_manifest.json": "6aaeb3580a9e67cbe9913604ab70a2f386bd5709d13d903b70f25996dc159f91",
+    "experiments/expel_10/outputs/new_resets.json.gz": "a699f921337ec279ef52f449c565491a6d0ff8ab43f3b54897d7e2a700b43721",
+    "experiments/expel_10/outputs/prospective_pool.json": "1156c05a1d29fad5bd878b64ef4c0599ac40ddd647f84883ae659baff464de06"
+  },
+  "gate": {
+    "adequate_historical_training": true,
+    "eligible_to_run_formal": false,
+    "pi1_joint_pass": false,
+    "pi2_no_large_loss": true,
+    "progress_criterion": "fallback_rescues",
+    "progress_pass": false
+  },
+  "new_games": 32,
+  "protocol": {
+    "arms": [
+      "A original static P1",
+      "B two candidates, E",
+      "C same two candidates, frozen arbiter"
+    ],
+    "candidates": "exactly one extra greedy Qwen proposal per dispatch, native parser/canonicalization; no resampling",
+    "games": 32,
+    "order": "valid_train first then train; sorted by SHA256(canonical JSON [42,true game_id]); exclude prior identities, exposure, semantic fingerprints, static matches and identical visible openings",
+    "primary": "C-A >=4, C-B >=3, at least 2 C-only wins; game-paired percentile bootstrap 10000 seed 42"
+  },
+  "steps": 20
+}
