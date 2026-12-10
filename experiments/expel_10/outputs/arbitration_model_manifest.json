@@ -1,0 +1,92 @@
+{
+  "E_higher": 25,
+  "P_higher": 25,
+  "coefficients": [
+    0.05608306255100486,
+    0.06787382001105577,
+    -0.3210149851813901
+  ],
+  "configuration": {
+    "features": [
+      "risk_gap",
+      "progress_gap",
+      "mean_risk"
+    ],
+    "minimum": "10 nonzero-gap games plus both directions",
+    "normalization": "weighted population moments; each game, then state, then pair equal; weights mean one",
+    "regularization": "C=1 L2 logistic, unpenalized intercept",
+    "seed": 42,
+    "source": "unique real N continuations excluding validation games, matching initial rooms and new games",
+    "target": "0.5+0.5*(qP-qE)",
+    "threshold": "strictly >0.5 chooses P; score ties keep original"
+  },
+  "excluded": {
+    "excluded_prospective_superset_count": 3521,
+    "excluded_prospective_superset_sha256": "98a63f2e9bff1de23eba088d1140dd8503245ab95500b7755706c2ba0e6dec3f",
+    "matching_opening_extra_games": [
+      "05b2a8aa2f4833342ce11724082855de95b9db04e6762a04e38fea94dd300622",
+      "3ae129e9a9b7dde7e4a864a6d2806a8a8e4c92a914fc14cb1b45cb639d1f3184",
+      "3df891e1485fe21aa81d9f076c0f01443798110b333564e6bb37bbf597e9ea0e",
+      "3e47b1602e5b8b806d5c5717d76a41e5158358c7b2d51e8e7d9d76506636ec4f",
+      "3f1a40a737a85764ff957873456e219a9ea1402f6c3299d5d989a34a76d95910",
+      "4664daf8f9c3d2d35824771b511e212bd7a205f048d802243e30df3c8fe4c95a",
+      "59ce397971b087a0a6cf7aa58561c21537872d17deefe351edcf473029b34663",
+      "6142e2f576ef3c9559498202adc03f43366902d1d9728cef0d8a76afc45d4954",
+      "69d47470bb1acd87b7a500ebbfff6e5d5c51812e64844e47168ce7355eb5a5dd",
+      "73cce51b12542dda7aa53321ea201601ecbce0e20ef2392c417242836c5f8c12",
+      "7c95312c39f1b2c7ad805695d3cb39149ec3e7c5c76878184be890aa8fa12c80",
+      "937c0420522370b0b4dc6393e5d57bf1df2edd9c9646d6c87f24a95deda37477",
+      "a2fb7d5a7e9c41ab8ac7c74bdd30aa4e73b557cd806aa898d71e8dc58a43a0f2",
+      "bf33898cdea530228e59b30591a38039c1dce9f5d7eb34d6ac0501624e3e2946",
+      "c671c8c4896ce533c06f6d5f89f747a6afa40cbb9e0f85329a93c09e0f0e0d89",
+      "e1fbc82bd1676cda28403b236d36039699854e5467fff5bf0c50864953be03b1",
+      "eaf03c06b1ed1ded9c2fed70342567ca93d886f209dd78f4d832feb0157c3e6e",
+      "eaf91e4938ce498ac7d63cee01db3a289dc645d74c48f295e22604cc763203c4",
+      "efc81cc0c64a9981ad352dadcfbee44da07e1928efaac072c2221b290823e9e4"
+    ],
+    "validation_games": [
+      "0fd56f6902d6dbcdb575a5e6ab36309189cfd67c179ea64ccb1a156fed89cf6b",
+      "2de747b7963906a3126e9f1bafc92d2094b409acab9e6f6b4430fa7186a8580c",
+      "3f0466c4c042af4bde5ef6595b74f409e529f13ab4b476a9a96371b99efc0c75",
+      "819f5987d7c3c372573422eb43de3c03e22ce12dc8fdfcefa02d8aa37c26247f",
+      "82f5266b6b772628cc4b9be50308c56be5cdd108cd1963650cf9a4cf28350d47",
+      "87f885e78880182e213a2d9d1357e12b3dddacfe79de9df185e219fe18c94dc9",
+      "97ee18bb1b95480d864bd3604b400e53831337b9c46637733623169c193a7c96",
+      "a18a8288581e628c4b18ddce18ade980b1a413abd56402b369a3e313d190363b",
+      "b360f16a9b981aec03d3d37f85e156db73e01971a47c3376b69651442b0cceab",
+      "bd1dc68b72166827d33cf989805be4ad9a0ef858b46dced625872f4e6f1fb42f",
+      "c1572584edb1f8ee5cabc8bc2aa51c9604e3f31e114d7b44f99be234204dda09",
+      "c67c8938eda10cc837fef4a5047fa815caf63291d689b18dac5e3bc5197c777f",
+      "d7d14fd7dfb7b1120ea8fec721bc8298c6f8db41c3fe843fc86b7bf5bd5094d1",
+      "e77ed59b47429c59f81ef228233f1ca4a8a78471a47f3d0b4239738f9e4027fd",
+      "f5637d62d4a1ac97c0b7e3cee23d79031a14faaa54f5f634fd08d192d8e39094",
+      "f9993cefd4abfe509bcad3f7c3fb9dd71601f7b81a7a610b68de9148c8895c74"
+    ]
+  },
+  "fit_seconds": 0.5713796999771148,
+  "games": 54,
+  "intercept": -0.06796884873165884,
+  "means": [
+    0.24762959840013782,
+    0.8796866760930799,
+    0.2882157262671479
+  ],
+  "new_identity_superset": "1156c05a1d29fad5bd878b64ef4c0599ac40ddd647f84883ae659baff464de06",
+  "nonzero_gap_games": 26,
+  "parameters": "4dc8133f16423814423392312eb0f347909b05c859adeee6dc867d98f66a9377",
+  "preflight_manifest": "3f56bc3c650a2719f65558a283d88f144416bcdb8b2d5fa32127c97f89a158c4",
+  "progress_preference_games": 19,
+  "risk_preference_games": 18,
+  "rows": 122,
+  "scales": [
+    0.26200906782485583,
+    0.6998100062509509,
+    0.21569486164021964
+  ],
+  "states": 97,
+  "supports_evaluation": true,
+  "ties": 72,
+  "training_sha256": "227424d4913dc35f12fd4fdd08d0127e3f254348f037a700505dbbb27797f420",
+  "training_source": "experiments/expel_8/outputs/value_dataset.jsonl.gz",
+  "training_source_sha256": "3e2e0b439948cd04eefddb2e86736d89c59982f0e38af8a92c43e34164039776"
+}
