@@ -1,0 +1,37 @@
+{
+  "models": {
+    "relative_progress_model_manifest.json": "d693ce9be39957d5054d3160259b123b096e5265c8eed2dafca0b6583038290e",
+    "state_distance_model_manifest.json": "04313033c33c07adc12d0ac8e02c294b176c87920390f82e376b83480be61b30"
+  },
+  "parts": {
+    "UV_N": {
+      "progress.jsonl.gz": "4f6b16984fdc5da922048797d9be93964c0a3314926ad2656aed2710df336550",
+      "progress_audit.json": "8f5da378cef413c6ea07e35190af6fc2f7cc3ee4ba1b295878c8649481b511dd",
+      "progress_cost.json": "c5ced59bcb4243e6f2777c8b527db7898f2bddf0283399eebbad73f1d1a23329",
+      "state.jsonl.gz": "366f20e61fe526c184c7a656c88a9ce94f19af6fcfa5b03a13b347ec0059a73e",
+      "state_audit.json": "99592989e279d7ceb56ea078373d7d6043376b782cc2905545dd047e66758a20",
+      "state_cost.json": "726a6971fddd8865f745e6ad7efb41b2c956ca8601801baab87bb9616ac74942"
+    },
+    "U_V": {
+      "progress.jsonl.gz": "5067e6e99305527dc95a33289049c5ca0d0f76290fcae0da80d3aa1546783d88",
+      "progress_audit.json": "aab968034855b3a032396623ffbd3b5fca44ca38da1c60198f78fe1b1739769d",
+      "progress_cost.json": "de0d8a08ac38cbabf5c628de6c03ea11509c84eedfb8abfd9b16b4f8e089aa7d",
+      "state.jsonl.gz": "66c52a04be5b1deddd85c11909c341439acccc427d323ede5db70705a2855e4f",
+      "state_audit.json": "77ecde954f48b8f6f3d2edbc8d395b98201e9e6d9a5f72af3dd74b06b3082f30",
+      "state_cost.json": "4f55153b8807e683dffcb600eb0a02bfe3a22fa4ced578b28c06d9e1c20fd0f7"
+    },
+    "V_U": {
+      "progress.jsonl.gz": "04fcfd4a19771b7aa04490a459222128d7c3ec5f1a6bd891083a59bfcc2c1f1f",
+      "progress_audit.json": "ff41b2234dd57ab4a296bb4b4f4c5e16846b638a97e602568ced5602cb9a0e6b",
+      "progress_cost.json": "8e66e3ca60c1ac3a1f2b4e79b05f93084a2a2a3d273b06751310c47734300548",
+      "state.jsonl.gz": "18b9ed3204eaca09f7ed340b110ae26e85eefdde9bd98cab3162ec640f3df079",
+      "state_audit.json": "b7f1eba0ffa44a64115b7b16dbc7e1f6b692c7270cb770c84f4ec52c76df0ea4",
+      "state_cost.json": "7d37756131333ceb5d848da5cd803e408335084ae0f89d129ce1436776ae8af2"
+    }
+  },
+  "predictions": {
+    "action_progress_predictions.jsonl.gz": "3abae2bc713c5a78fd2acd45d37754bf2f70cb59b61e9db833fa5effda1bf1fb",
+    "state_distance_predictions.jsonl.gz": "3c03cad9f2b4c72f71dc518380c2e22ce72cf22e58e652caa69b9ef4abee3fd1"
+  },
+  "stage": "before reading test distance, terminal or pair labels for scoring"
+}
