@@ -1,0 +1,94 @@
+[
+  {
+    "commit": "50532dafff615352fa6be1da26353c8803660dbf",
+    "files": [
+      "experiments/expel_8/.gitignore",
+      "experiments/expel_8/PROTOCOL.zh.md",
+      "experiments/expel_8/checkpoint.py",
+      "experiments/expel_8/common8.py",
+      "experiments/expel_8/design.json",
+      "experiments/expel_8/outputs/checkpoint_manifest.json"
+    ],
+    "stage": "preregistration"
+  },
+  {
+    "commit": "899abeccd9f2bbd0a7999772f22f84506f502895",
+    "files": [
+      "experiments/expel_8/analyze_results.py",
+      "experiments/expel_8/build_value_dataset.py",
+      "experiments/expel_8/evaluate_value_ranking.py",
+      "experiments/expel_8/freezes.py",
+      "experiments/expel_8/joint_effect_value_predictor.py",
+      "experiments/expel_8/outputs/continuation_paths.jsonl.gz",
+      "experiments/expel_8/outputs/costs/data_build.json",
+      "experiments/expel_8/outputs/costs/split.json",
+      "experiments/expel_8/outputs/training/UV_N.jsonl.gz",
+      "experiments/expel_8/outputs/training/U_V.jsonl.gz",
+      "experiments/expel_8/outputs/training/V_U.jsonl.gz",
+      "experiments/expel_8/outputs/training_freeze.json",
+      "experiments/expel_8/outputs/value_dataset.jsonl.gz",
+      "experiments/expel_8/outputs/value_dataset_summary.json",
+      "experiments/expel_8/outputs/value_split_manifest.json",
+      "experiments/expel_8/prepare_value_splits.py",
+      "experiments/expel_8/task_value_predictor.py"
+    ],
+    "stage": "data_and_code_before_fit"
+  },
+  {
+    "commit": "90847dc6d71eacc6f68ded0232bafba7556bda9f",
+    "files": [
+      "experiments/expel_8/outputs/models/UV_N/fit.json",
+      "experiments/expel_8/outputs/models/UV_N/parameters.npz",
+      "experiments/expel_8/outputs/models/UV_N/read_audit.json",
+      "experiments/expel_8/outputs/models/UV_N/support.json",
+      "experiments/expel_8/outputs/models/U_V/fit.json",
+      "experiments/expel_8/outputs/models/U_V/parameters.npz",
+      "experiments/expel_8/outputs/models/U_V/read_audit.json",
+      "experiments/expel_8/outputs/models/U_V/support.json",
+      "experiments/expel_8/outputs/models/V_U/fit.json",
+      "experiments/expel_8/outputs/models/V_U/parameters.npz",
+      "experiments/expel_8/outputs/models/V_U/read_audit.json",
+      "experiments/expel_8/outputs/models/V_U/support.json",
+      "experiments/expel_8/outputs/value_model_manifest.json"
+    ],
+    "stage": "models_before_prediction"
+  },
+  {
+    "commit": "27b5f276aa79bc0cc802f3c9db4d3ac4e257be6e",
+    "files": [
+      "experiments/expel_8/outputs/joint_predictions.jsonl.gz",
+      "experiments/expel_8/outputs/prediction_freeze.json",
+      "experiments/expel_8/outputs/predictions/UV_N/cost.json",
+      "experiments/expel_8/outputs/predictions/UV_N/geometry.jsonl.gz",
+      "experiments/expel_8/outputs/predictions/UV_N/joint.jsonl.gz",
+      "experiments/expel_8/outputs/predictions/UV_N/read_audit.json",
+      "experiments/expel_8/outputs/predictions/UV_N/value.jsonl.gz",
+      "experiments/expel_8/outputs/predictions/U_V/cost.json",
+      "experiments/expel_8/outputs/predictions/U_V/geometry.jsonl.gz",
+      "experiments/expel_8/outputs/predictions/U_V/joint.jsonl.gz",
+      "experiments/expel_8/outputs/predictions/U_V/read_audit.json",
+      "experiments/expel_8/outputs/predictions/U_V/value.jsonl.gz",
+      "experiments/expel_8/outputs/predictions/V_U/cost.json",
+      "experiments/expel_8/outputs/predictions/V_U/geometry.jsonl.gz",
+      "experiments/expel_8/outputs/predictions/V_U/joint.jsonl.gz",
+      "experiments/expel_8/outputs/predictions/V_U/read_audit.json",
+      "experiments/expel_8/outputs/predictions/V_U/value.jsonl.gz",
+      "experiments/expel_8/outputs/value_predictions.jsonl.gz"
+    ],
+    "stage": "predictions_before_scoring"
+  },
+  {
+    "commit": "d59f49872ea0f03b84439240cee981acee6bb9a5",
+    "files": [
+      "experiments/expel_8/outputs/calibration.csv",
+      "experiments/expel_8/outputs/candidate_game_metrics.csv",
+      "experiments/expel_8/outputs/candidate_value_comparison.csv",
+      "experiments/expel_8/outputs/evaluation_freeze.json",
+      "experiments/expel_8/outputs/failure_evidence.json",
+      "experiments/expel_8/outputs/metrics_summary.json",
+      "experiments/expel_8/outputs/terminal_contrast_results.jsonl.gz",
+      "experiments/expel_8/seal_evaluation.py"
+    ],
+    "stage": "outcome_evaluation_before_interpretation"
+  }
+]

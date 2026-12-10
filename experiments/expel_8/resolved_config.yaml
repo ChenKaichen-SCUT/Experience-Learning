@@ -1,0 +1,47 @@
+experiment: ExpeL-8
+base_commit: 55c97fa57e674375f5d7d40b513af867ed719dfe
+annotated_tag: expel-7-action-effect-v1
+preregistered_design: design.json
+old_experiment_directory: ../expel_7
+split_manifest: outputs/value_split_manifest.json
+source: verified_reset_and_full_receipt_prefix
+action: actually_dispatched_only
+label: successful_distinct_executed_tails_divided_by_all_distinct_executed_tails
+tail_deduplication_ignores: [alias, archive_path, experiment_arm, termination_reason, terminal_class]
+split_order: [UV_N, U_V, V_U]
+train_game_counts: [157, 134, 128]
+test_game_counts: [128, 128, 134]
+main_initial_observation_exclusions: 105
+representation: M2
+encoder: sentence-transformers/all-mpnet-base-v2
+encoder_revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
+new_embeddings: false
+reuse: [native_full_text_embeddings, numeric_scaler, rbf_gamma, nystrom_landmarks, nystrom_normalization, sealed_M2_risk]
+landmarks_per_split: 512
+heads: [V, V_no_effect, V_other]
+optimizer: scipy.optimize.minimize/L-BFGS-B
+initialization: all_zero_deterministic
+logistic_C: 1
+l2_intercept: false
+gtol: 0.000001
+ftol: 64_machine_eps_float64
+maxiter: 1000
+weight_mass: number_of_eligible_conditions_per_head
+weight_order: [equal_game, equal_state_within_game, equal_observed_action_within_state, distinct_tail_fraction]
+methods:
+  E: "1 - archived no-effect risk; ranking only"
+  V: direct_value
+  J: "p * value_given_no_effect + (1-p) * value_given_other_feedback"
+primary: game_equal_mean_pairwise_agreement_at_verified_same_state
+prediction_tie_credit: 0.5
+equal_observed_fractions: archive_and_exclude_from_discriminating_pairs
+bootstrap: {unit: game, paired: true, replications: 10000, seed: 42, interval: percentile_95}
+calibration: fixed_width_0.1_bins
+min_agreement_to_advance: 0.60
+min_increment_for_material_joint_gain: 0.02
+additional_gate_requirements: design.json
+threads_numeric: 4
+online_runs: 0
+qwen_calls: 0
+environment_calls: 0
+extra_token_budget: null

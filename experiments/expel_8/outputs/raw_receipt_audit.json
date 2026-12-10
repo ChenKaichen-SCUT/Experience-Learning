@@ -1,0 +1,10 @@
+{
+  "conditions": 20502,
+  "distinct_condition_tails": 28008,
+  "original_dispatched_positions": 39333,
+  "proof": "Exact source membership, ordered executed suffixes, receipt hashes, stop reasons and terminal classes all match.",
+  "raw_bytes": 255924714,
+  "raw_files": 1169,
+  "raw_locators": 3845,
+  "unique_episode_payloads": 3845
+}

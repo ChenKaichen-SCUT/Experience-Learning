@@ -1,0 +1,39 @@
+{
+  "byte_identical": {
+    "all_held_out_predictions": {
+      "joint_predictions.jsonl.gz": "a26c4eac5337ecbb49bf199837505a94c56499b5932cd85847fce0fe8baa3650",
+      "predictions/UV_N/geometry.jsonl.gz": "f80dde65342243e3c2bc3db3a6bbc30c28a91aad88e62ed65301a47d61155734",
+      "predictions/U_V/geometry.jsonl.gz": "f3134135f2c3701cb5d52664ea5ad88b4c2ecb46a36f98899fee48760bf21732",
+      "predictions/V_U/geometry.jsonl.gz": "e391f3c0b11836d6acfaf9357c3951420725982b8d83323a23e81bcfa685b7cc",
+      "value_predictions.jsonl.gz": "d1e196e22157f8a5ce30b78e91ee4511692776fdc54daa31730835011431784f"
+    },
+    "evaluation": {
+      "calibration.csv": "37773e111fe01a640dcfc5aa5b6dcef0aa8ff046c9e51c11314267b5684dc193",
+      "candidate_game_metrics.csv": "a7e97602283946fdcb08d0831c5227b3a548b46a53a2ece5fab494e031e02312",
+      "candidate_value_comparison.csv": "742d2409bedf55c7f18a842ed8749f1fe602d616af19462b5f06179cb1fb8915",
+      "failure_evidence.json": "b9e35f6f3061792beea652287cf1e4f56d44e5ce423d1f3a1eaffd91234b1728",
+      "metrics_summary.json": "c4b2f3c10da90629e1055e33a4f41b8ef2c6e7f9bfaecf7b4e47dbb05f337ce7",
+      "terminal_contrast_results.jsonl.gz": "d879d4d6c39a3a49332a8ac73daea1e341351605ca24eb37a7c274cce3957b35"
+    },
+    "parameters_and_support": {
+      "models/UV_N/parameters.npz": "fb6b9c2525f993c6de9553bdcf49b49a205d1da12f91bb67e4ff655428e320ca",
+      "models/UV_N/support.json": "e3e96ac15424918e32a3f1e88fc6c5969e7909624457bfa0cbf55afbc17daf55",
+      "models/U_V/parameters.npz": "95c0f07e5aaffeb8eb9fd956e3e9cad2f58e108e37ad8146001b2cc6bb5e061a",
+      "models/U_V/support.json": "96bf826b2796f3a06620ebeb0cf7da082af8ff033c6d7199dfe0d3cf6806c8b9",
+      "models/V_U/parameters.npz": "0c56ad0b594d8bba0f3b16c54f7bd8dd9c9c80c393c7c1c1dd523898841d153f",
+      "models/V_U/support.json": "ba90affd7720c0297b6bc94b37f9dbf9b69cffe22a02a3a6e4caff3e2e5af11d"
+    },
+    "reconstructed": {
+      "continuation_paths.jsonl.gz": "14b996d44a9a34f6001ff487ebe1b5da34b8fec62645532b82d6268b213b3888",
+      "training/UV_N.jsonl.gz": "f3dc7d653947f981a736add9aaab69c5de04a78879c309aabd88e9c8660deca1",
+      "training/U_V.jsonl.gz": "fbc483961ddcaf8df888de05d6b271da056a6ff8185b3e4f4d2f7f050815b5cf",
+      "training/V_U.jsonl.gz": "3afaf5abb9a8e7577101903d5f8becd1d692feefe26e178bc475962b2b5bf1e9",
+      "value_dataset.jsonl.gz": "3e2e0b439948cd04eefddb2e86736d89c59982f0e38af8a92c43e34164039776",
+      "value_dataset_summary.json": "1a04f51f400db8cb1d396d0f5fb599ef95c430a12520ac2ab54af79438576a91",
+      "value_split_manifest.json": "8fdeeb829927007ba6f50ac79c6032751f5f5853427daa997298d9f044db6353"
+    }
+  },
+  "environment_calls": 0,
+  "mode": "Independent ExpeL-8 rebuild, fit, forecast and outcome scoring in an empty directory with the published checkpoint. Wall-clock timing excluded.",
+  "qwen_calls": 0
+}

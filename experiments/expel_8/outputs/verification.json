@@ -1,0 +1,56 @@
+{
+  "denied_data_access_tests_by_stage_and_direction": 6,
+  "environment_calls": 0,
+  "independent_primary_bootstrap_directions": 3,
+  "independent_weighted_gradient_and_intercept": "passed",
+  "new_value_heads": 9,
+  "numeric_replay": {
+    "UV_N": {
+      "candidate_distances": 379,
+      "conditions_fit": 10036,
+      "forecasts": 3795,
+      "heads": 3
+    },
+    "U_V": {
+      "candidate_distances": 1155,
+      "conditions_fit": 8683,
+      "forecasts": 8024,
+      "heads": 3
+    },
+    "V_U": {
+      "candidate_distances": 1142,
+      "conditions_fit": 8024,
+      "forecasts": 8683,
+      "heads": 3
+    }
+  },
+  "old_expel7_parameter_hashes": 9,
+  "original_terminal_contrasts": 424,
+  "qwen_calls": 0,
+  "raw_audit": {
+    "conditions": 20502,
+    "distinct_condition_tails": 28008,
+    "original_dispatched_positions": 39333,
+    "proof": "Exact source membership, ordered executed suffixes, receipt hashes, stop reasons and terminal classes all match.",
+    "raw_bytes": 255924714,
+    "raw_files": 1169,
+    "raw_locators": 3845,
+    "unique_episode_payloads": 3845
+  },
+  "rebuilt_scientific_artifacts_identical": [
+    "value_dataset.jsonl.gz",
+    "continuation_paths.jsonl.gz",
+    "value_dataset_summary.json",
+    "value_split_manifest.json",
+    "training/UV_N.jsonl.gz",
+    "training/U_V.jsonl.gz",
+    "training/V_U.jsonl.gz",
+    "calibration.csv",
+    "candidate_game_metrics.csv",
+    "candidate_value_comparison.csv",
+    "failure_evidence.json",
+    "metrics_summary.json",
+    "terminal_contrast_results.jsonl.gz"
+  ],
+  "stages": "five immutable commits"
+}

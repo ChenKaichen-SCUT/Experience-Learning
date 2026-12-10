@@ -1,0 +1,54 @@
+{
+  "by_direction": {
+    "UV_N": {
+      "head_optimization_seconds": {
+        "V": 0.11017699999501929,
+        "V_no_effect": 0.015285900008166209,
+        "V_other": 0.07718890000251122
+      },
+      "predict_seconds": 0.9309389000118244,
+      "train_seconds": 1.7504890999989584
+    },
+    "U_V": {
+      "head_optimization_seconds": {
+        "V": 0.11202050000429153,
+        "V_no_effect": 0.014693800010718405,
+        "V_other": 0.059172899986151606
+      },
+      "predict_seconds": 1.3973873000068124,
+      "train_seconds": 1.2577167999988887
+    },
+    "V_U": {
+      "head_optimization_seconds": {
+        "V": 0.07245890001649968,
+        "V_no_effect": 0.018002400000113994,
+        "V_other": 0.0493080000160262
+      },
+      "predict_seconds": 1.481325399974594,
+      "train_seconds": 1.178171800012933
+    }
+  },
+  "candidate_forecast_total_seconds": 3.8096515999932308,
+  "data_reconstruction_seconds": 3.6679937999870162,
+  "device": "CPU",
+  "new_MPNet_encodings": 0,
+  "new_Qwen_generations": 0,
+  "new_environment_executions": 0,
+  "new_parameters_all_splits": 4617,
+  "new_parameters_float64_bytes": 36936,
+  "new_parameters_per_head": 513,
+  "numpy": "2.4.2",
+  "online_games": 0,
+  "optimizer_only_seconds": 0.5283083000394981,
+  "prior_E7_training_runs": 0,
+  "python": "3.13.12",
+  "scipy": "1.17.1",
+  "scope": "Elapsed computation inside the recorded scientific workers; pool setup, verification replays, documentation, Git and network outside these timings. Reproduction checks are not new training data or experiments.",
+  "split_preparation_seconds": 1.0722415000200272,
+  "threadpoolctl": "3.6.0",
+  "threads": 4,
+  "token_budget_added": false,
+  "total_data_seconds": 4.740235300007043,
+  "train_total_seconds": 4.18637770001078,
+  "trained_heads": 9
+}

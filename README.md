@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+## ExpeL-8 · 真实后续执行与候选动作的任务价值
+
+从 2,419 条不同历史路径重建 28,008 个条件内续程。在 N 组 65 个提供有效对照的游戏、172 对同状态候选中，仅按行动风险、直接任务价值、联合价值的游戏等权排序一致率分别为 63.56%、60.57%、63.26%。联合方法在即时反馈类别相同的 100 对中达到 71.67%，但主验证相对风险排序没有可靠改善。未启动在线任务验证，新增 Qwen 调用和环境执行均为零。[研究报告](experiments/expel_8/outputs/EXPEL_8_REPORT.md) · [失败调查](experiments/expel_8/outputs/EXPEL_8_FAILURE_INVESTIGATION.md) · [逐对数据](experiments/expel_8/outputs/candidate_value_comparison.csv) · [模型与复现](experiments/expel_8/README.md)
+
 ## ExpeL-7 · 从真实状态转移预测行动效果
 
 在 390 个旧游戏中核验出 20,502 条规范状态转移。使用当前观察和完整历史后，128 个 N 游戏的游戏等权 Brier 从 0.1080 降至 0.0682。对同一状态下具有不同实际效果的候选动作，M2 排对 152/156，游戏等权一致率为 96.32%，静态情境 M0 为 90.50%。四项离线推进条件均达到。在另外 424 个终局成败不同的历史分叉中，按 M2 较低风险只选对 224 个最终成功分支。本轮未调用 Qwen，未执行环境。[研究报告](experiments/expel_7/outputs/EXPEL_7_REPORT.md) · [失败与适用边界](experiments/expel_7/outputs/EXPEL_7_FAILURE_INVESTIGATION.md) · [工程回归](experiments/expel_7/outputs/engineering_fix_report.md) · [模型、数据与复现](experiments/expel_7/README.md)
