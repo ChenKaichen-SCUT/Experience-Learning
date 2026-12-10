@@ -1,0 +1,79 @@
+{
+  "E7_retraining": 0,
+  "E8_reruns": 0,
+  "action_ridge_coefficients_per_split": 512,
+  "data_and_packet_seconds": 7.298552500025835,
+  "extra_token_budget": false,
+  "fit_seconds": {
+    "UV_N": {
+      "progress": 0.7356396999966819,
+      "state": 2.2927127000002656
+    },
+    "U_V": {
+      "progress": 0.6541173000005074,
+      "state": 2.272828400018625
+    },
+    "V_U": {
+      "progress": 0.6668613999790978,
+      "state": 2.3670706000120845
+    }
+  },
+  "native_shard_worker_seconds": 1016.2136161000526,
+  "native_wall_seconds": 559.8524947999977,
+  "new_MPNet_unique_texts": 2358,
+  "new_Qwen_generation_calls": 0,
+  "new_environment_executions": 0,
+  "new_native_segments": 3175,
+  "new_online_games": 0,
+  "new_pre_action_ridge_heads": 3,
+  "new_state_maps": 3,
+  "new_state_ridge_heads": 3,
+  "numpy": "2.4.2",
+  "predict_seconds": {
+    "UV_N": {
+      "progress": 0.8466016000020318,
+      "state": 0.8323896000219975
+    },
+    "U_V": {
+      "progress": 1.1967223999963608,
+      "state": 1.0484642999945208
+    },
+    "V_U": {
+      "progress": 1.224744000006467,
+      "state": 1.0986221999919508
+    }
+  },
+  "python": "3.13.12",
+  "reused_E7_texts": 20051,
+  "scipy": "1.17.1",
+  "scope": "Scientific workers' elapsed times. Native verification, numerical replay, Git and network are separate.",
+  "sklearn": "1.9.0",
+  "state_ridge_coefficients_per_split": 513,
+  "timings": {
+    "graph": {
+      "seconds": 3.5852617000055034
+    },
+    "labels": {
+      "seconds": 1.3649543000210542
+    },
+    "native": {
+      "backend": "pinned local CPU MPNet, four Torch threads per worker",
+      "wall_seconds": 559.8524947999977,
+      "workers": 2
+    },
+    "native_qa": {
+      "seconds": 80.71692900001653
+    },
+    "phase_c": {
+      "seconds": 1.0887770999979693
+    },
+    "splits": {
+      "seconds": 0.29259100000490434
+    },
+    "state_texts": {
+      "seconds": 0.9669683999964036
+    }
+  },
+  "total_fit_seconds": 8.989230100007262,
+  "total_predict_seconds": 6.247544100013329
+}

@@ -1,0 +1,9 @@
+{
+  "dispatched_positions": 39333,
+  "distinct_complete_paths": 2419,
+  "distinct_success_paths": 992,
+  "finite_states": 9060,
+  "raw_files": 1169,
+  "unique_original_episodes": 3845,
+  "verified_visible_states": 20892
+}

@@ -1,0 +1,77 @@
+{
+  "label_access_probes": 12,
+  "native_token_and_vector_receipt": {
+    "all_content_tokens_checked": true,
+    "bitwise_vectors": 256,
+    "native_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "no_new_environment_or_Qwen": true,
+    "shards": [
+      9,
+      14
+    ],
+    "token_sequences": 2358
+  },
+  "new_online_tasks": 0,
+  "numeric": {
+    "UV_N": {
+      "antisymmetric_action_equations": true,
+      "pair_training_rows": 446,
+      "state_equations": true,
+      "state_training_rows": 4498
+    },
+    "U_V": {
+      "antisymmetric_action_equations": true,
+      "pair_training_rows": 320,
+      "state_equations": true,
+      "state_training_rows": 3794
+    },
+    "V_U": {
+      "antisymmetric_action_equations": true,
+      "pair_training_rows": 362,
+      "state_equations": true,
+      "state_training_rows": 3334
+    }
+  },
+  "originals": {
+    "dispatched_positions": 39333,
+    "distinct_complete_paths": 2419,
+    "distinct_success_paths": 992,
+    "finite_states": 9060,
+    "raw_files": 1169,
+    "unique_original_episodes": 3845,
+    "verified_visible_states": 20892
+  },
+  "paired_bootstrap_replications": 10000,
+  "ranking_directions": 3,
+  "replayed_byte_identical": [
+    "progress_graph.jsonl.gz",
+    "witness_paths.jsonl.gz",
+    "state_distance_labels.jsonl.gz",
+    "transition_progress_labels.jsonl.gz",
+    "progress_candidate_pairs.jsonl.gz",
+    "progress_dataset_summary.json",
+    "progress_label_stability.json",
+    "witness_sensitivity.jsonl.gz",
+    "metrics_summary.json",
+    "candidate_progress_comparison.csv",
+    "state_depth_comparisons.jsonl.gz",
+    "terminal_association.jsonl.gz",
+    "failure_evidence.json",
+    "progress_split_manifest.json",
+    "algorithm_freeze.json",
+    "state_distance_predictions.jsonl.gz",
+    "action_progress_predictions.jsonl.gz",
+    "models/UV_N/state.npz",
+    "models/UV_N/progress.npz",
+    "models/U_V/state.npz",
+    "models/U_V/progress.npz",
+    "models/V_U/state.npz",
+    "models/V_U/progress.npz",
+    "training/UV_N/state.jsonl.gz",
+    "training/UV_N/progress.jsonl.gz",
+    "training/U_V/state.jsonl.gz",
+    "training/U_V/progress.jsonl.gz",
+    "training/V_U/state.jsonl.gz",
+    "training/V_U/progress.jsonl.gz"
+  ]
+}

@@ -1,0 +1,43 @@
+experiment: ExpeL-9
+source_commit: 0885b99b4aa573957b8d6a3f7157526936c859f2
+preserved_effect_tag: expel-7-action-effect-v1
+preserved_effect_commit: 55c97fa57e674375f5d7d40b513af867ed719dfe
+splits: [UV_N, U_V, V_U]
+registered_training_games: [157, 134, 128]
+registered_evaluation_games: [128, 128, 134]
+main_excluded_training_games: 105
+success_anchor: actual_environment_won_at_end_of_an_archived_path
+distance: minimum_remaining_executed_environment_actions_in_observed_successful_continuations
+unwitnessed: null
+edge_target: D_parent_minus_D_child
+pair_target: D_child_B_minus_D_child_A
+state_fields: [task_goal, initial_observation, latest_visible_observation, full_ordered_visible_history, executed_depth]
+state_encoder: all-mpnet-base-v2
+encoder_revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
+embedding_dimension: 768
+native_capacity_including_special_tokens: 384
+content_window: 382
+new_text_shard_size: 128
+native_forward_batch_size: 16
+state_input_width: 3073
+frozen_kernel_width: "0.5 / median of strictly positive squared distances from 20,000 training pair draws"
+state_landmarks: "min(512, number of finite training states)"
+state_head: {ridge_alpha: 1, fit_intercept: true, solver: cholesky}
+action_map: archived_split_specific_ExpeL7_M2
+action_head: {ridge_alpha: 1, fit_intercept: false, solver: cholesky}
+state_weights: equal_games_then_equal_finite_states
+action_weights: equal_games_then_equal_comparable_parents_then_equal_observed_pairs
+weight_scale: average_row_weight_one
+methods: [E, J, P]
+random_agreement: 0.5
+tie_credit: 0.5
+seed: 42
+bootstrap: {paired: true, unit: game, replications: 10000, interval: percentile_95}
+phase_C_minimum_games: {unequal_all: 25, unequal_both_other: 15}
+unseen_depth_reference: weighted_train_mean
+nonterminal: current_environment_not_done_and_not_won
+state_order_gate: unequal_finite_nonterminal_same_game_same_depth
+qwen_calls: 0
+environment_executions: 0
+online_games: 0
+extra_token_budget: null

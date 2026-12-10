@@ -1,0 +1,2552 @@
+{
+  "UV_N": {
+    "games": 25,
+    "intersection": 28,
+    "joins": [
+      {
+        "game_id": "2e55afbdbc066d6b3726627290c03a6afd56be79f45594dc11abbbf3b9071f77",
+        "observed_gap": 2,
+        "pair_id": "7aa418f8bd480a32dc099a17f51a8c7953dc6a2c6bd49067fbb591a358a1e395",
+        "same": true,
+        "t": "N002",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "3f0466c4c042af4bde5ef6595b74f409e529f13ab4b476a9a96371b99efc0c75",
+        "observed_gap": -2,
+        "pair_id": "3ad40dd696d6055d260097ed64588264bb0fcb572eaae9a6f8979b1f98435a1e",
+        "same": true,
+        "t": "N015",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "7196d277cb67c8285c9356cbdf625cdf458a88400cca24c948d0bf5b16e63d6c",
+        "observed_gap": -4,
+        "pair_id": "6a131af8269673e7bb3d65cbd832c795321a02e897561151258f282ffddd51e6",
+        "same": false,
+        "t": "N016",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "6861418efaa9a1efe3dcaea7f1fb0b1b61291e2b9deba0edf24a30131f5d4eaf",
+        "observed_gap": -2,
+        "pair_id": "0ad0d3b70244e975181c86787734684c4020c63d6287b3600370a1bed7c273e0",
+        "same": true,
+        "t": "N019",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "6861418efaa9a1efe3dcaea7f1fb0b1b61291e2b9deba0edf24a30131f5d4eaf",
+        "observed_gap": 3,
+        "pair_id": "169ccf4c31741eaffe53875712dafc87d747b624f0dcaadf80255f60b097c32d",
+        "same": false,
+        "t": "N019",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "67687a4123030d273fc3df5cf2c348dff74acd98dee3510d8f183b8f658c2923",
+        "observed_gap": 4,
+        "pair_id": "5d83e6f0409f9389967b981b5a35a1a4ea29689314f4ba0c854faa8243260a40",
+        "same": true,
+        "t": "N031",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "6c45315eea8ec086911272327429f6384c67ccb10c9e6207486e5861821b86a8",
+        "observed_gap": 3,
+        "pair_id": "30686721fdbbc6ae26d22dbf32d691919495f5cb4d1557b3f558030d5bed828b",
+        "same": false,
+        "t": "N039",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "6c45315eea8ec086911272327429f6384c67ccb10c9e6207486e5861821b86a8",
+        "observed_gap": -4,
+        "pair_id": "c64b6b3c70327bd00b9d05e5e6097341c1e7ec5c58662ce53177c97d1d39fc57",
+        "same": true,
+        "t": "N039",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "f9993cefd4abfe509bcad3f7c3fb9dd71601f7b81a7a610b68de9148c8895c74",
+        "observed_gap": -13,
+        "pair_id": "be694f0132386a75400df669de704c0c2db8a9f9211d79e7d3cc2499cde6dfd2",
+        "same": true,
+        "t": "N042",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "7c95312c39f1b2c7ad805695d3cb39149ec3e7c5c76878184be890aa8fa12c80",
+        "observed_gap": -3,
+        "pair_id": "07ea47afe89633863c42ea04c4ad2a57cbb37e7784eb6e9d943193154cd62c4a",
+        "same": true,
+        "t": "N046",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "abc3a1e92af37d64bc895e6eeabe2101b178f45ce3080f5d244b6f2150bcbec0",
+        "observed_gap": 4,
+        "pair_id": "e2c0a6d176ee55425fa3100583a9cb1eb2015fe13d38a9f63c651ab55cb095f2",
+        "same": true,
+        "t": "N051",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "377255d365b03b287465d1e14aac656d2bbe1c5453acb88f638da9d30f7dd33e",
+        "observed_gap": 12,
+        "pair_id": "1c3b2c1962f7134d597b0398b369925d3e4db1fa314f58ae528b067430c2cb83",
+        "same": true,
+        "t": "N052",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "87f885e78880182e213a2d9d1357e12b3dddacfe79de9df185e219fe18c94dc9",
+        "observed_gap": 1,
+        "pair_id": "bd02d3c63dce41b983576349c27cea9057831ca1ae299c9a687a0ac0d5edee92",
+        "same": true,
+        "t": "N061",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "0fd56f6902d6dbcdb575a5e6ab36309189cfd67c179ea64ccb1a156fed89cf6b",
+        "observed_gap": -4,
+        "pair_id": "5280fbe230bc0c3e6c86f74ce7cb427a9f9b5321be315cfa8e9c240a221f4633",
+        "same": false,
+        "t": "N064",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "2ba42b6f30e1104e2f44bcca59ac0b8d72d586dead23ea0060ee10958ddfb182",
+        "observed_gap": 1,
+        "pair_id": "8b77f192e91cb9858e0144b51eac49a5c29b58a5d89716b0cfbb76a632cf1d9d",
+        "same": true,
+        "t": "N065",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "2a71c9e560fc9e6eef8dcefe4f7d78c51ebdff063b8064ad89b0c90b09d333bc",
+        "observed_gap": 1,
+        "pair_id": "effaa570a928923fd6478627d0774960415c10306c367441b1f4704c1c938644",
+        "same": false,
+        "t": "N074",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "5d89dcdaf54ea9b41997f6227b45afd77b6147f8eaf39c92192af821008a81f7",
+        "observed_gap": -11,
+        "pair_id": "7013ec6dab4e928f827ce627db767cef91498d9e005bac8dc5f25984388141f1",
+        "same": true,
+        "t": "N082",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "5d89dcdaf54ea9b41997f6227b45afd77b6147f8eaf39c92192af821008a81f7",
+        "observed_gap": -1,
+        "pair_id": "9211f72c8e2a88d98e05a12a3741b4bd5bdbd5058b42731dc6ea36c030304f88",
+        "same": true,
+        "t": "N082",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "3df891e1485fe21aa81d9f076c0f01443798110b333564e6bb37bbf597e9ea0e",
+        "observed_gap": 8,
+        "pair_id": "70a8105599a44083e1d28ca118b73f36d97e924d8406f943e145ac733563dff7",
+        "same": true,
+        "t": "N083",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "cb11c643638b233cb926f07ea6d2158f85350cc624b134ee52c0174b92f418a5",
+        "observed_gap": 1,
+        "pair_id": "6615a6734f3327dd9f878487221278ae4e0358c954f5fb0c684da854503f028a",
+        "same": true,
+        "t": "N087",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "b360f16a9b981aec03d3d37f85e156db73e01971a47c3376b69651442b0cceab",
+        "observed_gap": -2,
+        "pair_id": "ee311cebbdee73d4e696987c6b8cdd5dbc72c084aaffb3e025ff5444b92e2543",
+        "same": true,
+        "t": "N088",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "82f5266b6b772628cc4b9be50308c56be5cdd108cd1963650cf9a4cf28350d47",
+        "observed_gap": -1,
+        "pair_id": "5788ea53eaf5525f591c97103a9b0c4b1212634cf09c7dcad396326f91d3bd51",
+        "same": true,
+        "t": "N092",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "5d59b8d8130b9373fb98d0adcdac0b0b03e78296625a42bb6f6574a7fc3388ab",
+        "observed_gap": -11,
+        "pair_id": "3337d1c89d5b44a2b134d1dc8622d428c45609e175a7f4bbd35f3369b0638fdf",
+        "same": true,
+        "t": "N097",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "937c0420522370b0b4dc6393e5d57bf1df2edd9c9646d6c87f24a95deda37477",
+        "observed_gap": -2,
+        "pair_id": "eb986322b26da3db247dfb6936302229c5ea320e0a78435a0c8a65c0114e1973",
+        "same": true,
+        "t": "N103",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "c1572584edb1f8ee5cabc8bc2aa51c9604e3f31e114d7b44f99be234204dda09",
+        "observed_gap": -9,
+        "pair_id": "2c082574117d2d2f6f1143c5135df32aa357fb958717f73332a015409ab173bc",
+        "same": true,
+        "t": "N107",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "b7143464197658c6a7e01e22053242b4f3e4af15fd71d1c7e38caf620b2325c5",
+        "observed_gap": 1,
+        "pair_id": "f636f5958285678ce8e2d627ad83791d4cd4aed9332a1b6aadaba920e26f0b48",
+        "same": true,
+        "t": "N117",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "6feef3f72836535cf1d360e8efa9b5ca9a70425b05f3c8b03b6fd102f4e0d404",
+        "observed_gap": 4,
+        "pair_id": "8c837c1634d6405a595465b7df9ce124992086205b85a667a81d9a12d22d50bb",
+        "same": true,
+        "t": "N118",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "db6a37777821f3e800282b0858150df40a8aa0a180490c1262c2a02e89721bc8",
+        "observed_gap": -11,
+        "pair_id": "ed68c87866b0e88a62ae89e6704d4b920c1b6973fefcbdc78794494db1566766",
+        "same": true,
+        "t": "N120",
+        "terminal_fraction_order": -1
+      }
+    ],
+    "opposite_order": 5,
+    "progress_unequal": 86,
+    "same_order": 23,
+    "terminal_fraction_unequal": 172
+  },
+  "U_V": {
+    "games": 56,
+    "intersection": 132,
+    "joins": [
+      {
+        "game_id": "39816721c9796d675f166d5772d9e1f26474d5dc1b1193c621e7c84c743929ac",
+        "observed_gap": -1,
+        "pair_id": "1e58a17d6ed6f51ad3a084163b0770d6f73b5c632c10627c6fec4ea9c88b2881",
+        "same": true,
+        "t": "V003",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "39816721c9796d675f166d5772d9e1f26474d5dc1b1193c621e7c84c743929ac",
+        "observed_gap": -2,
+        "pair_id": "f759cdec8d8154421c62f332ea126b5c62aa356444f779a4dd0e2c445e78e1df",
+        "same": true,
+        "t": "V003",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "ff7149c6ef94c509ecaa0f41758c51eef895ba2fd25f3a4f40edaf8d998439e0",
+        "observed_gap": 2,
+        "pair_id": "49cb1ae48ca1886e9fc8fcd3176e4f57ff783dd203ab47ce9e3904fbbcb0c419",
+        "same": true,
+        "t": "V004",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "ff7149c6ef94c509ecaa0f41758c51eef895ba2fd25f3a4f40edaf8d998439e0",
+        "observed_gap": 1,
+        "pair_id": "70f313bd62d1e3774810a676865cde3c86166d90a16434f1d56db64526631a37",
+        "same": false,
+        "t": "V004",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "ff7149c6ef94c509ecaa0f41758c51eef895ba2fd25f3a4f40edaf8d998439e0",
+        "observed_gap": 1,
+        "pair_id": "f08226a645cfe34fc1bd4b7168af6581ed8781d49691cf12b4cc30253a5873d6",
+        "same": false,
+        "t": "V004",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "aca9cd5844f13642d5a4d278723dda1806769f39795121cd3b950cca84adbe24",
+        "observed_gap": -1,
+        "pair_id": "20c8669a5a581ae62452d7fe16a405139430df834ab5f1936e846b58ef494629",
+        "same": true,
+        "t": "V007",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "750896be8c364cc06cfb04a0583941270ccc4d7a18a64e8e0dd7738ad2c1d506",
+        "observed_gap": 1,
+        "pair_id": "6b3dfa11e1f72ccb4d08852e7b104a87a60080b1dc3bb7ddb68ee968e8d021a9",
+        "same": true,
+        "t": "V009",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "a65953968792170c54e0904de645dc47118052135611f6f1cdf71d03ff2d3bf6",
+        "observed_gap": 4,
+        "pair_id": "3a071df1a25ef405e50980972124c338513943a71243f1b69f41d489faa390e4",
+        "same": true,
+        "t": "V010",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "a65953968792170c54e0904de645dc47118052135611f6f1cdf71d03ff2d3bf6",
+        "observed_gap": -3,
+        "pair_id": "df77c4e005d103021b318afa6d513e9a3d5bbe5c1cf2a8f1331168158b4d8331",
+        "same": true,
+        "t": "V010",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "b046bc3d3f1f90c26184de519dbb67594848eff10663ac37d65e20025f7b5e23",
+        "observed_gap": -3,
+        "pair_id": "7fe42e967e9731cd30ac2a90c2d1e7f63ae1f6d724bcdbf78eff1a3819cd5117",
+        "same": false,
+        "t": "V011",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "b046bc3d3f1f90c26184de519dbb67594848eff10663ac37d65e20025f7b5e23",
+        "observed_gap": 2,
+        "pair_id": "af28ec953f19af3793934c6441cce32be86d5cb6dfd209085a6748c62b0f64f8",
+        "same": true,
+        "t": "V011",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "b046bc3d3f1f90c26184de519dbb67594848eff10663ac37d65e20025f7b5e23",
+        "observed_gap": 3,
+        "pair_id": "ba445c877003967ecf1ad73b7a3eb455088c35fceb5e9c84d99c569cfd62f8ff",
+        "same": true,
+        "t": "V011",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "0b6dac2edd5ff9a0f517260abee6c4967f3abdf5a1f438e3d5c3a477bf57a6ff",
+        "observed_gap": 3,
+        "pair_id": "13085d1398fa6e7f66a1e0b5e1a8320d6b03b5b7f1d4cadcbb30afa69dc99be4",
+        "same": false,
+        "t": "V012",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "0b6dac2edd5ff9a0f517260abee6c4967f3abdf5a1f438e3d5c3a477bf57a6ff",
+        "observed_gap": 6,
+        "pair_id": "14ec168a729aebd681f348c56366c8e11fd50cc55c64602371ef77015066c639",
+        "same": true,
+        "t": "V012",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "0b6dac2edd5ff9a0f517260abee6c4967f3abdf5a1f438e3d5c3a477bf57a6ff",
+        "observed_gap": 9,
+        "pair_id": "9632ba7cf55ca5980a40cdb01cd487b6b3b834a0f76ca9269f2a71d0ea1c40d7",
+        "same": false,
+        "t": "V012",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "0b6dac2edd5ff9a0f517260abee6c4967f3abdf5a1f438e3d5c3a477bf57a6ff",
+        "observed_gap": -2,
+        "pair_id": "c04b80fccfda767ff90012e2a449636b09fbe07a4f4888e29d794616dd679dc8",
+        "same": true,
+        "t": "V012",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "ed061b7a5223452282e299403350e290090f9b4138ed2b038f723a2e76ba76f5",
+        "observed_gap": 3,
+        "pair_id": "169c0fa1700a8979f3d32f0ed485b1821a6caa9d204bcd37dba2068fb84ffa3e",
+        "same": true,
+        "t": "V014",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "ed061b7a5223452282e299403350e290090f9b4138ed2b038f723a2e76ba76f5",
+        "observed_gap": 4,
+        "pair_id": "5415ea48a32f5103350d8140bb727ec4c7307cbf8820c240ee25bd56255ab11f",
+        "same": true,
+        "t": "V014",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "ed061b7a5223452282e299403350e290090f9b4138ed2b038f723a2e76ba76f5",
+        "observed_gap": -3,
+        "pair_id": "a8fb721ca54413e259b1adc7f2ddaa8e925dd61d2b7cfa7e503abb978c513a5a",
+        "same": true,
+        "t": "V014",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "2ba9622c19f23024dd4354f91424e0d72881b948dbf93daa635d0e74a8cb1442",
+        "observed_gap": -12,
+        "pair_id": "0fd38d6be56f7492863c01b60c374f7b0e97fa0832e90c7daf5b92fcff96a5cc",
+        "same": true,
+        "t": "V015",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "2ba9622c19f23024dd4354f91424e0d72881b948dbf93daa635d0e74a8cb1442",
+        "observed_gap": 11,
+        "pair_id": "eaa34ce1c8e084188aff02dd613998ab6e3001f9982c754b02efa7e59fe996c6",
+        "same": true,
+        "t": "V015",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "d828953f1ea1b79d1a506834180000b390d426af2dd0a7f584bc70bfb20bdc85",
+        "observed_gap": -7,
+        "pair_id": "6036ce000ce1c76d69635c8c67ed295260dd252023f6a525c1560fd84526df56",
+        "same": true,
+        "t": "V018",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "93fedd9aaedf6404ab5aad39bd4992341c413567016203710824e03041d47160",
+        "observed_gap": -2,
+        "pair_id": "8f230cce3e187e220a788ba4628efd2ebde3996fd4c86c7c9ff786feac1e8590",
+        "same": false,
+        "t": "V019",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "93fedd9aaedf6404ab5aad39bd4992341c413567016203710824e03041d47160",
+        "observed_gap": -8,
+        "pair_id": "cf929b67db456509ed7de5a959c2611402dc4b5be2d2692f3482052e344a8688",
+        "same": true,
+        "t": "V019",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "b1c8ecda6b6a43f7ba8c67dce17657451a46e68f1c3cabc10df36458b1007bfa",
+        "observed_gap": -3,
+        "pair_id": "65ee23a1997d8020494ed2b768fe88b6d3614855c22e17cd951cc9435ad0ba85",
+        "same": true,
+        "t": "V025",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "b1c8ecda6b6a43f7ba8c67dce17657451a46e68f1c3cabc10df36458b1007bfa",
+        "observed_gap": 6,
+        "pair_id": "b8bebbfa5e9b48b1b2dfa544e43a773c6edc5a1d5b01846fdbe5dd0f996350a3",
+        "same": true,
+        "t": "V025",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "b1c8ecda6b6a43f7ba8c67dce17657451a46e68f1c3cabc10df36458b1007bfa",
+        "observed_gap": 4,
+        "pair_id": "be079aab791fc49eed5eda878202d3b6836a16edad096ad163be3f123b29d81b",
+        "same": true,
+        "t": "V025",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "b1c8ecda6b6a43f7ba8c67dce17657451a46e68f1c3cabc10df36458b1007bfa",
+        "observed_gap": 1,
+        "pair_id": "c21d8ce1dfdacd8d6a2b4e490e96dafce7fbcba2d0358157fa700c6e528f3619",
+        "same": true,
+        "t": "V025",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "576a28458062fc9db0491ae8ad74b84feaba5b091e8a81e41f3bf1a115425ea3",
+        "observed_gap": -1,
+        "pair_id": "4dca6edc0fcc3a173010ce4212321850713bd83643729d25b4225b0aafb0da29",
+        "same": false,
+        "t": "V028",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "576a28458062fc9db0491ae8ad74b84feaba5b091e8a81e41f3bf1a115425ea3",
+        "observed_gap": -5,
+        "pair_id": "594689e929a4450ec9989d5dd98c415a22e9302d4fa39845946b946fd982735d",
+        "same": true,
+        "t": "V028",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "576a28458062fc9db0491ae8ad74b84feaba5b091e8a81e41f3bf1a115425ea3",
+        "observed_gap": -9,
+        "pair_id": "bbab3c95335ec4056388e4cc8c3df6a881444786db756c89d4854570d21f8bc4",
+        "same": true,
+        "t": "V028",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "576a28458062fc9db0491ae8ad74b84feaba5b091e8a81e41f3bf1a115425ea3",
+        "observed_gap": 7,
+        "pair_id": "ee5380ff12c861f676c8f6210aa55aac4cdf4a68f93c7751533003dbf0029484",
+        "same": true,
+        "t": "V028",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "62837fb7c50fd2274c79fc4a0f4e78efd745c36d8de582da0c90bb9109d516e7",
+        "observed_gap": -8,
+        "pair_id": "0c9eb426a7ceed18ea7869fa7ec2a047659c123d638e9ad2d5c106fc94537bc1",
+        "same": true,
+        "t": "V029",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "62837fb7c50fd2274c79fc4a0f4e78efd745c36d8de582da0c90bb9109d516e7",
+        "observed_gap": 4,
+        "pair_id": "49b5cafcd23a49712608385a45f03e1333305a5d876916e80eb13ed83ec09589",
+        "same": true,
+        "t": "V029",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "62837fb7c50fd2274c79fc4a0f4e78efd745c36d8de582da0c90bb9109d516e7",
+        "observed_gap": 5,
+        "pair_id": "9589271da7cb8d5e57f5e789cf5a23633d012cf6aae29f4d2f7b0f572642d933",
+        "same": true,
+        "t": "V029",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "62837fb7c50fd2274c79fc4a0f4e78efd745c36d8de582da0c90bb9109d516e7",
+        "observed_gap": 4,
+        "pair_id": "b9d01c82ccc785f05327718ee1b3049c31715e36d08ea0e8f42838d197673226",
+        "same": true,
+        "t": "V029",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "62837fb7c50fd2274c79fc4a0f4e78efd745c36d8de582da0c90bb9109d516e7",
+        "observed_gap": -2,
+        "pair_id": "bb9c4643ce668c9059d44238bed51a2c40c70b97453b3cfff8ff4316034a94cb",
+        "same": true,
+        "t": "V029",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "62837fb7c50fd2274c79fc4a0f4e78efd745c36d8de582da0c90bb9109d516e7",
+        "observed_gap": -6,
+        "pair_id": "e49642248e6164dcf11606012bf7f543aaf532581d8ae28dc29025bc1835721d",
+        "same": false,
+        "t": "V029",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "7272d4130a35c1c6bd744317d15a20104bf53cdb1d1c96d93fa1178b6037eef8",
+        "observed_gap": 8,
+        "pair_id": "f1a818cb3d645dbac32dc25d4a24f9ed01bb0f6bcdd6cd846abe7f1c7d2b6f2d",
+        "same": true,
+        "t": "V032",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "812f8bf52fb87f7d832147006c37139a96eed04025fada8a07d9ed28cbaf6713",
+        "observed_gap": -5,
+        "pair_id": "a4467e343c3ab3d2f3dcd1548c5831fad3fd5699d805ba34f08660eda27f8cd6",
+        "same": false,
+        "t": "V038",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "4fa952b0eaff449c25cb3f4ec413ff2b355185dec5f23dc61f8176f57aaf5f82",
+        "observed_gap": 11,
+        "pair_id": "235f4cca9ccfd52095a265d51362c7868a4a97b1dcf74145a881e8ff0938d254",
+        "same": true,
+        "t": "V039",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "4fa952b0eaff449c25cb3f4ec413ff2b355185dec5f23dc61f8176f57aaf5f82",
+        "observed_gap": -1,
+        "pair_id": "4ecbcc5ce46358b50140f9ad7a174500644418c459d576abb56f18bbe46b6d74",
+        "same": true,
+        "t": "V039",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "4fa952b0eaff449c25cb3f4ec413ff2b355185dec5f23dc61f8176f57aaf5f82",
+        "observed_gap": -2,
+        "pair_id": "5c6d91032316e1c8a66b5037d6c7d1759126fa368d342863ff1c832034bfb750",
+        "same": true,
+        "t": "V039",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "4fa952b0eaff449c25cb3f4ec413ff2b355185dec5f23dc61f8176f57aaf5f82",
+        "observed_gap": 1,
+        "pair_id": "6ade8fa7040108b74ba55d6d16d8d88fb9a956282508d6cafc5302e48423c8fe",
+        "same": true,
+        "t": "V039",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "4fa952b0eaff449c25cb3f4ec413ff2b355185dec5f23dc61f8176f57aaf5f82",
+        "observed_gap": 9,
+        "pair_id": "7c49126a4ec3e281bc7afa6eaf82ddc42a0257b051376d92ffc805d402fab8ef",
+        "same": true,
+        "t": "V039",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "4fa952b0eaff449c25cb3f4ec413ff2b355185dec5f23dc61f8176f57aaf5f82",
+        "observed_gap": 10,
+        "pair_id": "c4bf27739c4e378284c7a035e16a6e90f9d58ea859120b6b1f6c5e8f828fbeb1",
+        "same": true,
+        "t": "V039",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "80bb564544284b03a79d20e8b84ae1e47a131517b1f234c79e4bed690748478d",
+        "observed_gap": -8,
+        "pair_id": "1f5be4a60da853d1c6c82ff3be8faaac1d5c031a17390c12e648c227c8310b42",
+        "same": true,
+        "t": "V040",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "80bb564544284b03a79d20e8b84ae1e47a131517b1f234c79e4bed690748478d",
+        "observed_gap": -6,
+        "pair_id": "2e3c5917f45c44f98cc279f0d0f313b95b797e4a2c6ec7a613e6736385827fed",
+        "same": true,
+        "t": "V040",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "80bb564544284b03a79d20e8b84ae1e47a131517b1f234c79e4bed690748478d",
+        "observed_gap": 8,
+        "pair_id": "673657fa4e1729b62def9dc421a9b3c0cabe5758e6fdd8314a4ad2e5f5687388",
+        "same": true,
+        "t": "V040",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "80bb564544284b03a79d20e8b84ae1e47a131517b1f234c79e4bed690748478d",
+        "observed_gap": 7,
+        "pair_id": "e2a3f0a556c6bfad1a4555d08545bef4c259412667fbe6737898faa45ec7e584",
+        "same": true,
+        "t": "V040",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "80bb564544284b03a79d20e8b84ae1e47a131517b1f234c79e4bed690748478d",
+        "observed_gap": -3,
+        "pair_id": "f675d8c10364f40a7dbc2762d2ed0ddc89e296b5c8e83b4585d9350935452589",
+        "same": false,
+        "t": "V040",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "87843761152431b23f49c918931128440d7fde81e95dd59229fee14d990e02a2",
+        "observed_gap": 3,
+        "pair_id": "69639ee02f079862b2b69eee118cd2a58a317dca285b19728d5aabe566d04c04",
+        "same": true,
+        "t": "V041",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "87843761152431b23f49c918931128440d7fde81e95dd59229fee14d990e02a2",
+        "observed_gap": -1,
+        "pair_id": "735fe5f1de7bf8b97b4340dd754dc53f0037ab487a5ca351b98fd85576935f4b",
+        "same": true,
+        "t": "V041",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "761c5e5c05d403d7fb03397211e1b6030f43f23820fd8f479b017b1442dcc5b3",
+        "observed_gap": -1,
+        "pair_id": "053075c1fe7b55e2ff28a5029a7ab5040d78a4401267921330cb677203d961fc",
+        "same": false,
+        "t": "V043",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "761c5e5c05d403d7fb03397211e1b6030f43f23820fd8f479b017b1442dcc5b3",
+        "observed_gap": -1,
+        "pair_id": "12bc165c2709bfe30b333f9ec2ed3543115a95fd234c4298798b038a291a1ff4",
+        "same": false,
+        "t": "V043",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "761c5e5c05d403d7fb03397211e1b6030f43f23820fd8f479b017b1442dcc5b3",
+        "observed_gap": 2,
+        "pair_id": "b471ba2678ccc7e75ba892c171ef3e87027be62d78b86e17956a63fcd89c4f00",
+        "same": false,
+        "t": "V043",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "761c5e5c05d403d7fb03397211e1b6030f43f23820fd8f479b017b1442dcc5b3",
+        "observed_gap": -1,
+        "pair_id": "c69823b46531c18881e4ab97c20e089775d3267b16de4b98793d0120f7b3d75a",
+        "same": true,
+        "t": "V043",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "761c5e5c05d403d7fb03397211e1b6030f43f23820fd8f479b017b1442dcc5b3",
+        "observed_gap": -1,
+        "pair_id": "ec4ce30bab061692d64727b70f5d443f6e86b333b6673b56d7f10e4ee6b1aed7",
+        "same": true,
+        "t": "V043",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a4d522147ff747474048fb86e20d506a8dd69af4960159eb758287ea6d124d25",
+        "observed_gap": -1,
+        "pair_id": "12cada7847a5e5860b11430e0d07c84377ded299df2fde4ad140b3c1a8714b61",
+        "same": true,
+        "t": "V044",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a4d522147ff747474048fb86e20d506a8dd69af4960159eb758287ea6d124d25",
+        "observed_gap": 4,
+        "pair_id": "3d0f3f9ee147b8fb6094354dcdbbd793c485d181ceb410d4474937ba3fac2e6d",
+        "same": false,
+        "t": "V044",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a4d522147ff747474048fb86e20d506a8dd69af4960159eb758287ea6d124d25",
+        "observed_gap": 1,
+        "pair_id": "a5a98ee1af0c5c37760ef9741f6f3e2d8ae6ab71b600273954fe7f046ecf34da",
+        "same": false,
+        "t": "V044",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a4d522147ff747474048fb86e20d506a8dd69af4960159eb758287ea6d124d25",
+        "observed_gap": -1,
+        "pair_id": "cb4e218f9dfffdd924df5bafcec6887d124f26a3cd544ad6a702f3ca4e82fdfa",
+        "same": true,
+        "t": "V044",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "cb586dcf05d11053f9cb83b776ff18f61a5083bbfbb7e92113589064bfddfc6c",
+        "observed_gap": -6,
+        "pair_id": "12b9b68d3650324a266df8b76ff3f648f721452d57d162d00d9fe88f093eceaa",
+        "same": true,
+        "t": "V046",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "cb586dcf05d11053f9cb83b776ff18f61a5083bbfbb7e92113589064bfddfc6c",
+        "observed_gap": 7,
+        "pair_id": "ddddb801163d42abcc0aa6727ae2a8f0f1e5b76116cadca5d02fcfadd89336d7",
+        "same": true,
+        "t": "V046",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "cb586dcf05d11053f9cb83b776ff18f61a5083bbfbb7e92113589064bfddfc6c",
+        "observed_gap": 1,
+        "pair_id": "df830ee37b175638a36222902177c14fd99ebd925881dfaf0ac11d1e57cefa4c",
+        "same": false,
+        "t": "V046",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "707610bb43acbb3833ff3c5548ed0da83bba5f21bca8625ce4d4371ccd870cf3",
+        "observed_gap": 5,
+        "pair_id": "9072ef22a5b8811afa58a9040c2580227e2008140e66424e3245006e0f0113c3",
+        "same": false,
+        "t": "V047",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "73fbdc431f25ff3b4f0bdeb9f2dce4240c36a2c0636865c01f6b5c0b35b37cf8",
+        "observed_gap": -1,
+        "pair_id": "07281d96c847a4db110f65280fc1a8d82b128fffcc57534483a8e1cb1c7a75eb",
+        "same": true,
+        "t": "V051",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "73fbdc431f25ff3b4f0bdeb9f2dce4240c36a2c0636865c01f6b5c0b35b37cf8",
+        "observed_gap": 3,
+        "pair_id": "2e6eb477dc4eb70a0c67eb295d86efc1351768060fa5eec8e444430faae8e1df",
+        "same": false,
+        "t": "V051",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "73fbdc431f25ff3b4f0bdeb9f2dce4240c36a2c0636865c01f6b5c0b35b37cf8",
+        "observed_gap": 1,
+        "pair_id": "b0b738464f4993eef68e7d70e2444cf4f74e173f545001fc67e54461c79287fa",
+        "same": false,
+        "t": "V051",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "56303d4baa52cf3b120f6f20ef1a3db4fde39c9feba5eb25d732883077edd4fc",
+        "observed_gap": -2,
+        "pair_id": "1b1a08ba4945802affff5c311994a6a926f8ec5688eb4f5dcce3d183315a792c",
+        "same": false,
+        "t": "V052",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "a5dc28af1c7e55e8583bc6d180061e74170a3275dc2458d6c2ec20236509c44e",
+        "observed_gap": 2,
+        "pair_id": "6adf240e98011a3aa4a97e524f751cefc105e7c75f8c87e71967d029971bc8ab",
+        "same": false,
+        "t": "V053",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a5dc28af1c7e55e8583bc6d180061e74170a3275dc2458d6c2ec20236509c44e",
+        "observed_gap": -1,
+        "pair_id": "e358fba18b9a5e6e7d92fbec6045ca278beb0c5c4d1edb516f6a228c33a38ebd",
+        "same": false,
+        "t": "V053",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "a5dc28af1c7e55e8583bc6d180061e74170a3275dc2458d6c2ec20236509c44e",
+        "observed_gap": 1,
+        "pair_id": "f3b846e4b1b7c2ce55a1d2a256f194c1c9671fc6fbfdad51be439d5ed0106543",
+        "same": false,
+        "t": "V053",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "3558d27f2ce068f80a0f475d0d58e61f554f9ba9914aa03278d1b8beeddb1925",
+        "observed_gap": -6,
+        "pair_id": "60c9b4dab4d72fb404c6214fe2131e3a593f4d6bca4fe6fc28dcaeb30ac4ee58",
+        "same": false,
+        "t": "V059",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "3558d27f2ce068f80a0f475d0d58e61f554f9ba9914aa03278d1b8beeddb1925",
+        "observed_gap": -5,
+        "pair_id": "ccb976082dddd61d0efa7e9dbbd545e11b7309c5e1801b0191c814b683802ff2",
+        "same": false,
+        "t": "V059",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "3558d27f2ce068f80a0f475d0d58e61f554f9ba9914aa03278d1b8beeddb1925",
+        "observed_gap": 5,
+        "pair_id": "eaf7fb1980e12efa18080453c21a3227fcc321d29e922cb2facd31ac90d53620",
+        "same": false,
+        "t": "V059",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "65cca5118db7462bc5978802ac464e8504052d075d9c2e15f4db3a13925e8ab9",
+        "observed_gap": 2,
+        "pair_id": "ba319c0a90248dfb0a26746770c2d34c864de2e231f75008563513bcde2d1de6",
+        "same": true,
+        "t": "V060",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "65cca5118db7462bc5978802ac464e8504052d075d9c2e15f4db3a13925e8ab9",
+        "observed_gap": -5,
+        "pair_id": "e1df5efd3b4cfb967e941659acc68d82d2f92371c45639f3816bab31cf115557",
+        "same": false,
+        "t": "V060",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "65cca5118db7462bc5978802ac464e8504052d075d9c2e15f4db3a13925e8ab9",
+        "observed_gap": -4,
+        "pair_id": "e5ae827b375c23dec1eb67dab4be5b97597daa184641a55c1df5fcfda341aa86",
+        "same": true,
+        "t": "V060",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "6eaf0d79dad0842bc23a2f0a5825a02169f44804b00953ee9a3a0eb3e2944bd6",
+        "observed_gap": 1,
+        "pair_id": "fcad5035c0faa45c6e8ecf7ae6eb76e4193430fdc3a0487774873c26bbde287f",
+        "same": true,
+        "t": "V066",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "24458e5907a697d30515efd2cad43a5816dd35f26fb91b0c4421e4a7c46d66a8",
+        "observed_gap": 1,
+        "pair_id": "04bf4863b9e8aecc4fd4c3c8cc69ed80d104ba68ddd42e35d5e85e3f9947f72b",
+        "same": false,
+        "t": "V069",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "24458e5907a697d30515efd2cad43a5816dd35f26fb91b0c4421e4a7c46d66a8",
+        "observed_gap": 3,
+        "pair_id": "b5c47ce95508cae16dd97038d55593e2759cc6cfa2a634b09bafeb235b337f3d",
+        "same": false,
+        "t": "V069",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "24458e5907a697d30515efd2cad43a5816dd35f26fb91b0c4421e4a7c46d66a8",
+        "observed_gap": 2,
+        "pair_id": "d0004ac466c800e9abb6df413ed75e811ef99779ac555c3648ba248dc3d91323",
+        "same": false,
+        "t": "V069",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "146f1c22c3a83bde32b0940b4e5e2cf90fbaab713814deca1ec9094b15b95906",
+        "observed_gap": 3,
+        "pair_id": "07dc7ac64f75ab39a6e33a3349218ce80a19dafb8f8bf4ade44beef255e67200",
+        "same": true,
+        "t": "V071",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "8d590ae04a1e9020adbcc11752e774be43a8266602fa56b88a852afa75ddb06c",
+        "observed_gap": 6,
+        "pair_id": "347bb4253e32ee67d829772b751a6db1c439b40509097859f46f6076fda85888",
+        "same": true,
+        "t": "V073",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "8d590ae04a1e9020adbcc11752e774be43a8266602fa56b88a852afa75ddb06c",
+        "observed_gap": 2,
+        "pair_id": "b77dbb84ae34d51d62a7f407c9f895b134875f1eaf1ba59b9b6bb39c934d771e",
+        "same": true,
+        "t": "V073",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "d4c40efc077b08f742a073ba087c44a39eb740d293d7dedb18e6fefea04e8f0a",
+        "observed_gap": -10,
+        "pair_id": "3b688f2cb56f4f50576d41eabb723f3ace3981cadf27e67b141f7a981c9e0d0f",
+        "same": true,
+        "t": "V074",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "d4c40efc077b08f742a073ba087c44a39eb740d293d7dedb18e6fefea04e8f0a",
+        "observed_gap": -9,
+        "pair_id": "d2d857323e908726c8339f97b22aad89e0fb8e2503736af7060a78d40291f59e",
+        "same": true,
+        "t": "V074",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "86a6235f657224a5c104e141d2155817e877db34c6d99f45179cd094d5c72834",
+        "observed_gap": 4,
+        "pair_id": "6698e1c96942e491276eee7c91d01ebd60a2a22d4f2f9ac37569c50ca6eb0dc2",
+        "same": false,
+        "t": "V081",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "d651d3713ed5e280336153a054c91a85f066228b7d82a3a2de9faf46fa750a3d",
+        "observed_gap": -3,
+        "pair_id": "685fa91a0d1b13b29e5e5e1e31018ccf2d7ef57fddde3ed38a66ff3df2d3189c",
+        "same": true,
+        "t": "V084",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "d651d3713ed5e280336153a054c91a85f066228b7d82a3a2de9faf46fa750a3d",
+        "observed_gap": -1,
+        "pair_id": "7ed2aec8be014498802ca0439dd2ee642e735ede239f26a13b979c6e86bed5d8",
+        "same": true,
+        "t": "V084",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "29d592691fe331a988b4fd43751105045d5c9b463f6ff3f3760c67e8824e3b35",
+        "observed_gap": 3,
+        "pair_id": "42fa80de9d63ef8872f537dfc8ceadbca1efc8f0db0bf34d4821d6e099761268",
+        "same": false,
+        "t": "V086",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "21f27218f078e96d537d3faf838c2ed7a1d8f25d44f5640b94dc474fdf082e3d",
+        "observed_gap": 1,
+        "pair_id": "45b2e1a009ffd8b749467ffa9c047bf58028ebd9c87cb16abf10ba8e6786943c",
+        "same": false,
+        "t": "V088",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "8b3e0a0beb704b6a54d42f11cbfa1045436169a2ad810a11d92ddc271b2b13f9",
+        "observed_gap": 1,
+        "pair_id": "ea3c242940e5630498a529b97b749edcc860f75d855eca3f9db37b7a6ec5f992",
+        "same": false,
+        "t": "V091",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "95734dc8d975cffaf92e8b8a4b7d91307ecee3265465b9c8621ea49a8537ad18",
+        "observed_gap": 3,
+        "pair_id": "8d75b2a91b5b7456bb68550e2f120d35f08fc65e01d0d84deb0541bcc7b3cec3",
+        "same": true,
+        "t": "V096",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "2ee88143a3e3c54e4208ae8184ce634d45d3c8ec69c5399ba3821ac27a24bae2",
+        "observed_gap": 3,
+        "pair_id": "3ee65f2f4fb9ebfc92d9687464b456a1a60759a458cf62602b7ba5ef5c4566d5",
+        "same": true,
+        "t": "V098",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "2ee88143a3e3c54e4208ae8184ce634d45d3c8ec69c5399ba3821ac27a24bae2",
+        "observed_gap": 2,
+        "pair_id": "76c660eb4443b2357cfd8a64c3812cdac454443f707f382067c1d6d8fe51bc93",
+        "same": false,
+        "t": "V098",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a2d7a5f835287117144e196a7e73c13f9df15c2f8df6163abe81e577d6fac7fe",
+        "observed_gap": -6,
+        "pair_id": "383b4f1694b2c99af8a873154af7a09af57128aec17b6182284cae7ec569a338",
+        "same": false,
+        "t": "V099",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "35f1206f6584a4dde8ec4c9034bb2fb93be1af326153a67a9675d4e398b7ea00",
+        "observed_gap": 2,
+        "pair_id": "657f8e60c2f3252e0f1abaf414cd27389a4cbbd54d5fb96006d92407fbaa09e9",
+        "same": true,
+        "t": "V106",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "35f1206f6584a4dde8ec4c9034bb2fb93be1af326153a67a9675d4e398b7ea00",
+        "observed_gap": -1,
+        "pair_id": "fc6d3f0d0783fe0ad0cbd71d86437e521d5e3b3089da4970a18c76f8b53a8cac",
+        "same": false,
+        "t": "V106",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "260681d8227ce300a3be43ec73b80de934d898198fa0f4ffd089224f43af528f",
+        "observed_gap": 1,
+        "pair_id": "3fab61ec8bd0ef3b9a4fc6686cc2159acfae855bdf811f9b54e1a34f6dbd9041",
+        "same": true,
+        "t": "V107",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "6de9dac44dd492cc448ce1bacab990c9c64a6cff1f2b332a988db4197b26671f",
+        "observed_gap": -1,
+        "pair_id": "c21e0e86f1c049610da6f6aedc39bf35fc54e80a4c167ae862b710d59ab14c92",
+        "same": false,
+        "t": "V112",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "a20e78eb03a4aaf7426f3895c78628be81a07c6693c4ce1f1211f3aa40c7d3e1",
+        "observed_gap": 1,
+        "pair_id": "9c2abdd923007f20e71328b512e58c3f492339242a3a02f8c23e5dbdf62afae9",
+        "same": false,
+        "t": "V115",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "c6150afeb9b3820d9907ae66124a5c8b2f0e5e9681d67e036dc8573a62f43cd6",
+        "observed_gap": -3,
+        "pair_id": "1767777f46990dbe42098c1349d99af102c0ea165f5e931cac49b515847863ab",
+        "same": true,
+        "t": "V116",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "dd291172bb96af2c94997c7340cb3574ab664a8a96b2d87ee6873aedd4ed8f0d",
+        "observed_gap": -1,
+        "pair_id": "366cf4fe9d3430d178b2ac9b18c935d14cfd4168a3aaea8b1adcfd1a6ca6e669",
+        "same": false,
+        "t": "V117",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "dd291172bb96af2c94997c7340cb3574ab664a8a96b2d87ee6873aedd4ed8f0d",
+        "observed_gap": -8,
+        "pair_id": "6f73d30820bdde25492960ed9b06a1bcd94daeb47a37a1f6aca341f60bfc7e65",
+        "same": false,
+        "t": "V117",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "dd291172bb96af2c94997c7340cb3574ab664a8a96b2d87ee6873aedd4ed8f0d",
+        "observed_gap": -7,
+        "pair_id": "83268982045f133c687fe5f099843aa05d826795c30221dffa622323d3b55e50",
+        "same": true,
+        "t": "V117",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "7e4f7b0f0c17552f8e04a9f63886b94f09b8220fc1b1c4ed8d4f3213f9f94261",
+        "observed_gap": -3,
+        "pair_id": "5f8a4168ceb451ad7877c15e6783253b0cadaad67f3e28954d00a4d1be08b234",
+        "same": false,
+        "t": "V121",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "7e4f7b0f0c17552f8e04a9f63886b94f09b8220fc1b1c4ed8d4f3213f9f94261",
+        "observed_gap": -1,
+        "pair_id": "7bc93760f6aa50eaf760a835877fab42c321e7112843d2cac00293ea0b449103",
+        "same": false,
+        "t": "V121",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "7e4f7b0f0c17552f8e04a9f63886b94f09b8220fc1b1c4ed8d4f3213f9f94261",
+        "observed_gap": 4,
+        "pair_id": "7d587e446fb11635d7a449bccc1ddfccbd92a47c8dbda9bb03783fb98b7db6be",
+        "same": false,
+        "t": "V121",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "e66e867cc7dc6f47e0342c2fc3673339c697648741485ab4a63364ee3c6aa50b",
+        "observed_gap": -2,
+        "pair_id": "63139229320f719b2c2ece43b350e516c0ee1b14ba111d8dd096c662cb312cdc",
+        "same": true,
+        "t": "V129",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "0c2915ad93e3c0ec2f7aa01be0a41477f88870d20a05a1236bb98b1d8e781cd9",
+        "observed_gap": 6,
+        "pair_id": "012ffafff368abc1482b37d16deed7d404c05dd7ce7c7f7db830dbdbfb8a6aa8",
+        "same": true,
+        "t": "V130",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "0c2915ad93e3c0ec2f7aa01be0a41477f88870d20a05a1236bb98b1d8e781cd9",
+        "observed_gap": -2,
+        "pair_id": "0e5ed3145453f90fc0d2f5f4242f0d1c538c408ed82d87b8602fd6aa12e2c2e2",
+        "same": false,
+        "t": "V130",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "0c2915ad93e3c0ec2f7aa01be0a41477f88870d20a05a1236bb98b1d8e781cd9",
+        "observed_gap": 4,
+        "pair_id": "5bb0c786f2af4e35465b2c2b9d5401da3cf33d1fdab71f9bce7ad6f026c817a3",
+        "same": true,
+        "t": "V130",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "0c2915ad93e3c0ec2f7aa01be0a41477f88870d20a05a1236bb98b1d8e781cd9",
+        "observed_gap": -6,
+        "pair_id": "8bed42d0de815a3333ce1e2a25286b6aa23ca1ac55028a7feb1f55f354e7e0cd",
+        "same": true,
+        "t": "V130",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "80d2aff2e4eb2159fb926c33d3f08d660cc8793fb4b0f7e77211b5bd27d263b7",
+        "observed_gap": 1,
+        "pair_id": "4797ad7b0ddd14c6ae9630ca451983d5a7436be219ae2f6193ea43e5b6d08bf1",
+        "same": true,
+        "t": "V133",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "80d2aff2e4eb2159fb926c33d3f08d660cc8793fb4b0f7e77211b5bd27d263b7",
+        "observed_gap": -4,
+        "pair_id": "76785fc102262890ccba77223426aecf0f7799670519a2502f7aee904f5d626a",
+        "same": false,
+        "t": "V133",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "80d2aff2e4eb2159fb926c33d3f08d660cc8793fb4b0f7e77211b5bd27d263b7",
+        "observed_gap": -4,
+        "pair_id": "d9e19081a3711a4a38238f5749b497d7d01c60baed0a9a45d528435ad2de8b78",
+        "same": false,
+        "t": "V133",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "751a97b2135af1dd586e6ff9be20e4187e33ef068fb7300b0a7847405734f636",
+        "observed_gap": 8,
+        "pair_id": "34402d02b5ec41faeed236afabf327f90d45a35564452bf7de57148680cb7ef4",
+        "same": true,
+        "t": "V136",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "57ec085f4e9f9547dedf1e9bd6ac2a7f1d5c8d18b581fe490381709b0227c5a0",
+        "observed_gap": -5,
+        "pair_id": "1a71387164b1df8b4b8a5f2b2caf7d1efe66ffd3a534dffbb07fcf299fa31b63",
+        "same": true,
+        "t": "V137",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "57ec085f4e9f9547dedf1e9bd6ac2a7f1d5c8d18b581fe490381709b0227c5a0",
+        "observed_gap": -8,
+        "pair_id": "3b73c8855a145f6a125da6444de7957ecb4e9654ac0c1a7a6092fa1e4bb4dc25",
+        "same": true,
+        "t": "V137",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "57ec085f4e9f9547dedf1e9bd6ac2a7f1d5c8d18b581fe490381709b0227c5a0",
+        "observed_gap": 2,
+        "pair_id": "3e1cc5d7be2bf4fd971f7e8aae2427941f76bdad30c39376fa623f60b506c8c6",
+        "same": false,
+        "t": "V137",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "57ec085f4e9f9547dedf1e9bd6ac2a7f1d5c8d18b581fe490381709b0227c5a0",
+        "observed_gap": -7,
+        "pair_id": "4d15aa04885358907aab6927dfc6b84ea4577f73cea6f2305f489c08febfe597",
+        "same": true,
+        "t": "V137",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "57ec085f4e9f9547dedf1e9bd6ac2a7f1d5c8d18b581fe490381709b0227c5a0",
+        "observed_gap": -6,
+        "pair_id": "a9a65d9b27677840803de2344dcf46106eda1104431f08d5610b972894c6589f",
+        "same": true,
+        "t": "V137",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "57ec085f4e9f9547dedf1e9bd6ac2a7f1d5c8d18b581fe490381709b0227c5a0",
+        "observed_gap": -6,
+        "pair_id": "e193f96b7a2c68ee2a457cb84839304ffe55e70c59e65096d01c8fed5bef76a5",
+        "same": true,
+        "t": "V137",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "07cb98a841e835d80d62ea3eb88fc01b61c0163806264db9be71cc38437569a1",
+        "observed_gap": -6,
+        "pair_id": "01cd874d35dace557f5e8a602c8c59c6ac11ef3ff51d262e556d0a0d7d8f3e39",
+        "same": true,
+        "t": "V138",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "07cb98a841e835d80d62ea3eb88fc01b61c0163806264db9be71cc38437569a1",
+        "observed_gap": 1,
+        "pair_id": "1743b1aab5bfdf4484bf3967ef3be7c555ecb1a3f273e608ee6b1568a60bd4d5",
+        "same": false,
+        "t": "V138",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "07cb98a841e835d80d62ea3eb88fc01b61c0163806264db9be71cc38437569a1",
+        "observed_gap": -7,
+        "pair_id": "4254e604536be1f9a450b1c8b2bdca99a6993e0652cbacec363a79ba9fd2ee5c",
+        "same": true,
+        "t": "V138",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "07cb98a841e835d80d62ea3eb88fc01b61c0163806264db9be71cc38437569a1",
+        "observed_gap": -8,
+        "pair_id": "b9715dbe33cd02d1a613e0304df8b70d446bae77f95899f1ce11e9183eef1ad7",
+        "same": false,
+        "t": "V138",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "cbed1619c752a793e2f05fc0740e635f8afd494ef1adcc6968781bcadb5437a4",
+        "observed_gap": -2,
+        "pair_id": "d1d093bac0f713790826a07a865c7c0a378e747c067047b090fd30e1c1858e1a",
+        "same": true,
+        "t": "V139",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "cbed1619c752a793e2f05fc0740e635f8afd494ef1adcc6968781bcadb5437a4",
+        "observed_gap": 2,
+        "pair_id": "ef29d7379cabcccec42843a7cf3438307e432699162ec43aa204bb03dd530092",
+        "same": true,
+        "t": "V139",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "5a39cc57c82a1460cd1ed81aa2a88e37bc4ec4218ea000f0819d63916e3c2ee8",
+        "observed_gap": -8,
+        "pair_id": "040f38f2c9035db5f4e101b5bfe26c159290a623d5643084748897619c809134",
+        "same": false,
+        "t": "V140",
+        "terminal_fraction_order": 1
+      }
+    ],
+    "opposite_order": 51,
+    "progress_unequal": 327,
+    "same_order": 81,
+    "terminal_fraction_unequal": 496
+  },
+  "V_U": {
+    "games": 72,
+    "intersection": 155,
+    "joins": [
+      {
+        "game_id": "9f91d5330dde7e0194d151700cd063a52eec56edd6a1295111330ff5a844f9ec",
+        "observed_gap": -2,
+        "pair_id": "b1d309875d9cf0a7b6268617f89579213db58fbf533621680f09c10145a67357",
+        "same": false,
+        "t": "U001",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "9f91d5330dde7e0194d151700cd063a52eec56edd6a1295111330ff5a844f9ec",
+        "observed_gap": -10,
+        "pair_id": "ca93625b58b4f4532b7acdf0fabcdd1089d823801857db7923493ce3f4e7cf06",
+        "same": false,
+        "t": "U001",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "362028b9cdaa7a819712051f88334ee8bf95f14003d41b4654ea01ba8a77992e",
+        "observed_gap": 3,
+        "pair_id": "7bf389ad887c93c4e9d99d990a490c45c83c886b124ee5d6e5f62181781a23b6",
+        "same": false,
+        "t": "U002",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "362028b9cdaa7a819712051f88334ee8bf95f14003d41b4654ea01ba8a77992e",
+        "observed_gap": 5,
+        "pair_id": "a372671158e77cb5c3453807e8406a662986e770670ea6c40be7a912f508e4d8",
+        "same": false,
+        "t": "U002",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "362028b9cdaa7a819712051f88334ee8bf95f14003d41b4654ea01ba8a77992e",
+        "observed_gap": 2,
+        "pair_id": "cbc2f439bd4e751147d65cfae42ab39d4c4fb7c46c0959253c7ac4445c5272a4",
+        "same": true,
+        "t": "U002",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "ef4ff124646d2d390268fbc1cf174b654eb5077312f20c65f9995c67ccd99eaf",
+        "observed_gap": 2,
+        "pair_id": "0f289c170f7c9ebba7cc2e5b29dac84939bb4ae3efeb20359d8fc1a36f0ce595",
+        "same": true,
+        "t": "U004",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "ef4ff124646d2d390268fbc1cf174b654eb5077312f20c65f9995c67ccd99eaf",
+        "observed_gap": 5,
+        "pair_id": "537a8a0ff3458dfbd79599335332de3afbd1c746d3ed95913e671b60382d158a",
+        "same": true,
+        "t": "U004",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "834f10f2271df6940a5b527a23602ad345b672c93867c4231b50c5f62f90315b",
+        "observed_gap": 9,
+        "pair_id": "9ef05e80ae2581ce0db48b749fabf2fc08a04c4eb7deae64aa8ab70817b294aa",
+        "same": false,
+        "t": "U006",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "834f10f2271df6940a5b527a23602ad345b672c93867c4231b50c5f62f90315b",
+        "observed_gap": -2,
+        "pair_id": "bf98a903bbc2c3385ee7110f5729972368da20864323db13544b593d5a328b29",
+        "same": false,
+        "t": "U006",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "834f10f2271df6940a5b527a23602ad345b672c93867c4231b50c5f62f90315b",
+        "observed_gap": 1,
+        "pair_id": "dd57b31221070520f410e722f514e151dbca507114b31ce936c27df3dcd8f843",
+        "same": false,
+        "t": "U006",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a8ef175d842683ff80ed685490feed0f3c095bba37bb08c448cd1b9138b0b6b2",
+        "observed_gap": -7,
+        "pair_id": "4443d3289276f022c7160d870e0f36473efd3d67087e33c16d2499a328502065",
+        "same": true,
+        "t": "U010",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a8ef175d842683ff80ed685490feed0f3c095bba37bb08c448cd1b9138b0b6b2",
+        "observed_gap": -1,
+        "pair_id": "99fe53306bac95205fbe564ecdf56ace74658c2e691ca433dc149bb48f916cf7",
+        "same": true,
+        "t": "U010",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a8ef175d842683ff80ed685490feed0f3c095bba37bb08c448cd1b9138b0b6b2",
+        "observed_gap": -6,
+        "pair_id": "c08f9e6bdd84be23cbc4cb70af35856d8a109aba6009e54e929cc81751eaf09f",
+        "same": false,
+        "t": "U010",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "5553fdbdb4acd2a47d1c20651ac551d8452c79340509b34f536b50c8a078ca94",
+        "observed_gap": 2,
+        "pair_id": "9033b74341af3c43ec639aa092a1454e3ad811d1a5f958756cb52c651cc65fbe",
+        "same": false,
+        "t": "U012",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "0ff32210b209d568139c83eda077a7f0bd7750c2c286b22695e8f5fbc49942f3",
+        "observed_gap": 6,
+        "pair_id": "6bb13a70bafba4aa75a80bdf94d237fef965a6160af86c4e00baa326df1fb36c",
+        "same": true,
+        "t": "U014",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "2edfd6b03593a550ed297019937f82108912d876d7f7c30f46b34d280630b31f",
+        "observed_gap": -1,
+        "pair_id": "08c3022a3490f4d78e75ebb2bb02ed2828c1563ce6f6fc1e580e98bcbd1a9850",
+        "same": true,
+        "t": "U017",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "c32b594a6eedf650ecbf0f8451777c3a1d3299c0d7b00ec702b2c490ce8d8bcd",
+        "observed_gap": -3,
+        "pair_id": "06581a57a073f433206b8c824e4a1c5206ba39d7a339c9c97d8909ceec36ffc8",
+        "same": false,
+        "t": "U019",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "453dde2213782398d4e1f9944f1c97467a0c58c6e0ca01e73687522c8b254a20",
+        "observed_gap": 4,
+        "pair_id": "7e4ed4caced922ac637c937791e2c35da14c502c89ccf4409281c17a331f94d9",
+        "same": true,
+        "t": "U021",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "453dde2213782398d4e1f9944f1c97467a0c58c6e0ca01e73687522c8b254a20",
+        "observed_gap": 2,
+        "pair_id": "d24a6d97646683ef815a19e20dfec9ff0e550b3c620f959a5d6662cc8f320a0a",
+        "same": true,
+        "t": "U021",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "6ee7e734884d13f508dcff3ea4bdd45b9c877d4eef432e5d0347aeca2c1eea68",
+        "observed_gap": 4,
+        "pair_id": "6858f4d65da12b5e695f3ba3a98ffd64dd5288915f8b9a52106ae0cccc810def",
+        "same": true,
+        "t": "U022",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "6ee7e734884d13f508dcff3ea4bdd45b9c877d4eef432e5d0347aeca2c1eea68",
+        "observed_gap": -1,
+        "pair_id": "f0428780591d986fb86bd164e8f40cc4abd44e78638177328b2b9a3c0d17c459",
+        "same": false,
+        "t": "U022",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "6586f1916495d185e3b67e5303d55e910b4ebf9c8442e86593ffe23b389889aa",
+        "observed_gap": -10,
+        "pair_id": "797d3b34936c0a26f666af0328465e42a0faf6d708c04ae3500dbbcaeff0a18d",
+        "same": true,
+        "t": "U023",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "6586f1916495d185e3b67e5303d55e910b4ebf9c8442e86593ffe23b389889aa",
+        "observed_gap": -1,
+        "pair_id": "cf90d74cf4ae8011b3139ed4c44490e3ac4c4b1b49242ab10b806515103aedc6",
+        "same": false,
+        "t": "U023",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "d1a23648fa209dec4a8a9284ca660208e9b3fb8bd4bdd461d72091b0f421e030",
+        "observed_gap": 10,
+        "pair_id": "1b22d6dd8b2888b7c024c71522b4cde36f74a88ec4e0545e97be2bfc372022ee",
+        "same": true,
+        "t": "U025",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "d1a23648fa209dec4a8a9284ca660208e9b3fb8bd4bdd461d72091b0f421e030",
+        "observed_gap": 9,
+        "pair_id": "9f8ef7f35ff84a62327fbf2f6b9df1dc69379386cd9fa0eee4363809438084aa",
+        "same": true,
+        "t": "U025",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "d1a23648fa209dec4a8a9284ca660208e9b3fb8bd4bdd461d72091b0f421e030",
+        "observed_gap": 1,
+        "pair_id": "f2f1a1105374d422cff1aa10c3fb5557e1a4f8ab9d9b60b252228bcd6f68c9c0",
+        "same": true,
+        "t": "U025",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "faf2c4ebd5732fcbb7a9f0c6c50b987083396fdf22e9a0370c5a6f346a805caa",
+        "observed_gap": -8,
+        "pair_id": "3e04126ca89bed8251ddc455a5f8886d43339effb8d1fee72d563ab6d2b1bc1a",
+        "same": true,
+        "t": "U027",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "faf2c4ebd5732fcbb7a9f0c6c50b987083396fdf22e9a0370c5a6f346a805caa",
+        "observed_gap": -1,
+        "pair_id": "699fd19c474c4dde867ed8c00d8dd221172e40125d6e18cf73bba7949290e0e7",
+        "same": true,
+        "t": "U027",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "faf2c4ebd5732fcbb7a9f0c6c50b987083396fdf22e9a0370c5a6f346a805caa",
+        "observed_gap": -1,
+        "pair_id": "c59e74e9c554c6e959c85dca3c9fa94bf89db451024d908e2bbbf854e85a3a76",
+        "same": true,
+        "t": "U027",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a56f62211e0681d5dd5ee6ef8123dd51462ef0bcc4028c3f3fe230f1a4556e4d",
+        "observed_gap": -2,
+        "pair_id": "1586955079cad965ef9e32937cd4adaa846aa60853c26efe2fbf066c7a7a85ee",
+        "same": true,
+        "t": "U028",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a56f62211e0681d5dd5ee6ef8123dd51462ef0bcc4028c3f3fe230f1a4556e4d",
+        "observed_gap": 9,
+        "pair_id": "3edc76edddeb42f2e8c9b1e94df0fed2bce1803f8596262e31f87db9a8f2980f",
+        "same": true,
+        "t": "U028",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "a56f62211e0681d5dd5ee6ef8123dd51462ef0bcc4028c3f3fe230f1a4556e4d",
+        "observed_gap": -3,
+        "pair_id": "5fd7d2b305283c81a10b86af7ffcb38bef6b1a21845e3acbe1080288704b30c0",
+        "same": true,
+        "t": "U028",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "a56f62211e0681d5dd5ee6ef8123dd51462ef0bcc4028c3f3fe230f1a4556e4d",
+        "observed_gap": -12,
+        "pair_id": "ab975062a50bd6631013f9bbddfb8e06b5aeb003f7fb7faa133a610191a655cc",
+        "same": true,
+        "t": "U028",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "81b47d4fc5e803d52bdcb4dff6e6ce25ed35c8c24bdb490700d0ab1cfb74abf1",
+        "observed_gap": -1,
+        "pair_id": "1a4f81119e5df16f42435cd686e56ea36c4ee1e0d19ffac661137d16c0995048",
+        "same": true,
+        "t": "U030",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "81b47d4fc5e803d52bdcb4dff6e6ce25ed35c8c24bdb490700d0ab1cfb74abf1",
+        "observed_gap": -1,
+        "pair_id": "1f3fb81ad874d4fb56ecfda35002b02d94d50328ebcdfd0e814bf215c70e4104",
+        "same": true,
+        "t": "U030",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "372c702bd6534db5e4e5223ee62342beddacfcc29dcf798c6babb2bb25d6f54d",
+        "observed_gap": -2,
+        "pair_id": "67f2642794a9dff89a89a2ce9c11868f508f3525d5ff0fb76aa37c907b4dc90a",
+        "same": true,
+        "t": "U031",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "372c702bd6534db5e4e5223ee62342beddacfcc29dcf798c6babb2bb25d6f54d",
+        "observed_gap": -3,
+        "pair_id": "6f92154b6dc3a0c7bd0f6fad7528d12e32f937667862a9b9b1c74e1f7efc6151",
+        "same": true,
+        "t": "U031",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "372c702bd6534db5e4e5223ee62342beddacfcc29dcf798c6babb2bb25d6f54d",
+        "observed_gap": 4,
+        "pair_id": "d497ded36c27045225f65b3b7e3261a3b8a548089b2f1b1d8d0c957fb858af8e",
+        "same": true,
+        "t": "U031",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "6a1c88491de97405688f70ab58d9b7ad4a774a38847ab5aa8ff471fbd9cd79e4",
+        "observed_gap": -2,
+        "pair_id": "f2cac3c9dcdf340409eb69a5480698660f1de083e989171c4662925a0f9d64e5",
+        "same": false,
+        "t": "U032",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "6d9cb4f17878d02a82318af32157861a1414286458a68c1fd69eb8c0a558b091",
+        "observed_gap": 12,
+        "pair_id": "7404bc608da547b9d4d242b9071948f3e7dc2ccfac2eb4203c57cd8b045b058d",
+        "same": false,
+        "t": "U034",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "fa8d35f56f8dc269b8bf2aed05923539a26c1b1b20aae56838a9f8683318d33f",
+        "observed_gap": -2,
+        "pair_id": "422460d3d4672de8b767260b9eecab443664cd8967bda3a3b784fd259b744d14",
+        "same": true,
+        "t": "U036",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "fa8d35f56f8dc269b8bf2aed05923539a26c1b1b20aae56838a9f8683318d33f",
+        "observed_gap": -1,
+        "pair_id": "adea73b1ff2c0e710ad387eda49888eaec7dcb20331fd0890f62b8ee0c1965b4",
+        "same": true,
+        "t": "U036",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "fa8d35f56f8dc269b8bf2aed05923539a26c1b1b20aae56838a9f8683318d33f",
+        "observed_gap": 2,
+        "pair_id": "b25a02c41b19ce5fb916ad01b3acd6ab6ec470cc7735c3f0a1a72d19fd53c51e",
+        "same": false,
+        "t": "U036",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "02f08b87268e48d34e3c13bcebb31e3790a47c42f962a8a62f4dcfe258a30609",
+        "observed_gap": -7,
+        "pair_id": "f933c6595608cb4b3c4e6eb2f292fb2224afae287793412cf12f6c15cbf3c0db",
+        "same": true,
+        "t": "U037",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "7369f41299e48fd64a9533026639d0c1c4a2de523d17ccf97dd1c95a777c33f2",
+        "observed_gap": 3,
+        "pair_id": "14055c26c5b3d1d424d3ac216018105c17b278d50c22a063c120e4e34a80b909",
+        "same": false,
+        "t": "U039",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "7369f41299e48fd64a9533026639d0c1c4a2de523d17ccf97dd1c95a777c33f2",
+        "observed_gap": -1,
+        "pair_id": "384cd64bfae5cf651f2bf89ac73e4c0cfe3afd37a450b6f2f3db67f5f3407f82",
+        "same": false,
+        "t": "U039",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "7369f41299e48fd64a9533026639d0c1c4a2de523d17ccf97dd1c95a777c33f2",
+        "observed_gap": -15,
+        "pair_id": "45153c9441eb1e1c80a40c216476879b8d71546cd78f49e5a253d40218778f58",
+        "same": true,
+        "t": "U039",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "7369f41299e48fd64a9533026639d0c1c4a2de523d17ccf97dd1c95a777c33f2",
+        "observed_gap": -3,
+        "pair_id": "604327750691bf67c16e98634f2ed15ed1d51fe325d390be3ef5e6ef836af135",
+        "same": true,
+        "t": "U039",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "5f747374783472fab65d11b4b3e7a3eb104f7f224c2e1322603551ea54b3700e",
+        "observed_gap": -3,
+        "pair_id": "734b2f59bcc51e5345cc5b8d54c4528740dbfa6ba2397e7cb17f1d7d678db98a",
+        "same": false,
+        "t": "U041",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "b137832c00a5b386cc1cd4feba8e06dc837d5e8ee050d504aac7ee93a639ddbf",
+        "observed_gap": -5,
+        "pair_id": "6a27eab92ed7afcb965c5e3ef210edc1092a209abbf611b6f0d7544c20f61ab8",
+        "same": true,
+        "t": "U042",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "b137832c00a5b386cc1cd4feba8e06dc837d5e8ee050d504aac7ee93a639ddbf",
+        "observed_gap": 11,
+        "pair_id": "d4b91719656b3ea6075ad2fe88b8b5d27005788228e65a96a35a594008277a4d",
+        "same": true,
+        "t": "U042",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "4d68aa37a9b850533abcd87482fa49f6d82ac49f54e262926b2abf6d18079c8c",
+        "observed_gap": 1,
+        "pair_id": "24b2906ed5c439a299afbe6c1e37032a00b5d94fae4b174247757b0d338ba1e2",
+        "same": true,
+        "t": "U044",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "00b4d8ba04ad96822eddc064e2c4cc10456a2fdcb96ef87d856fcb570413fdfd",
+        "observed_gap": 5,
+        "pair_id": "c6d8a1a187282d5744898f7d1af33009d16395ce09c4b4eac5d4c942314b6da7",
+        "same": false,
+        "t": "U048",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "00b4d8ba04ad96822eddc064e2c4cc10456a2fdcb96ef87d856fcb570413fdfd",
+        "observed_gap": 9,
+        "pair_id": "e7b79170f246f0ff082d8ad90135eea380037ad686c4600243de97c6431cbe24",
+        "same": true,
+        "t": "U048",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "00b4d8ba04ad96822eddc064e2c4cc10456a2fdcb96ef87d856fcb570413fdfd",
+        "observed_gap": -4,
+        "pair_id": "fa592f787be7281000f5404ca9bcadd3c0c503736b768dc10c0f7ba3c4cf5aef",
+        "same": true,
+        "t": "U048",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "b14b9b1b8282bafd2bb842bb57712e241291a53ec1f3e7dbf43055c4e37b0508",
+        "observed_gap": -1,
+        "pair_id": "4d5a0ed625779fc981fdfe0d4e9660fdc327073b54e93123be281148aaaddbd3",
+        "same": true,
+        "t": "U049",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "b14b9b1b8282bafd2bb842bb57712e241291a53ec1f3e7dbf43055c4e37b0508",
+        "observed_gap": -4,
+        "pair_id": "940790564fe798929f8da9d3ac3245bb907644c75d25daed640d53a60c0aeecc",
+        "same": true,
+        "t": "U049",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "390d1885bf059fc6173aac8ec75de410fcc4ae1b5f1206902dfafd772017e15e",
+        "observed_gap": 1,
+        "pair_id": "5f7cf0883f61e523056c70264fdb181d95e60fc2ed7d619858677f2ffc3f716b",
+        "same": true,
+        "t": "U050",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "58ab13120689fb78719dd076846b17c619879dc6aac09618ecd9859e38e4118b",
+        "observed_gap": -5,
+        "pair_id": "184704e179865fff609069ba4eb7e808346009b3d9aacb382ba2d728bd95148b",
+        "same": false,
+        "t": "U052",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "58ab13120689fb78719dd076846b17c619879dc6aac09618ecd9859e38e4118b",
+        "observed_gap": 12,
+        "pair_id": "3f49028daed781838566bf3eb12660ddd66c329ee45dab6c639dd31d9d6d8031",
+        "same": true,
+        "t": "U052",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "58ab13120689fb78719dd076846b17c619879dc6aac09618ecd9859e38e4118b",
+        "observed_gap": 5,
+        "pair_id": "40e91a4fa0508b12002305b094dd276b21a8d1850d59eb254de2bd7eb616becc",
+        "same": true,
+        "t": "U052",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "58ab13120689fb78719dd076846b17c619879dc6aac09618ecd9859e38e4118b",
+        "observed_gap": -3,
+        "pair_id": "5ae99666cc8a1be2ecf7f9b5a074676d6d47fa2cff7a9e741fc43ddf155e3bc5",
+        "same": false,
+        "t": "U052",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "58ab13120689fb78719dd076846b17c619879dc6aac09618ecd9859e38e4118b",
+        "observed_gap": 5,
+        "pair_id": "8a04223c30b7acf48208db77e90d8f1d44b963a4d28c1634a67b07b2692c325e",
+        "same": true,
+        "t": "U052",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "58ab13120689fb78719dd076846b17c619879dc6aac09618ecd9859e38e4118b",
+        "observed_gap": 12,
+        "pair_id": "b4fb0222d5f7e1db5e57b0e6fb58a3a81dcc7752aa1ede982feeca79d5b1a1f9",
+        "same": true,
+        "t": "U052",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "58ab13120689fb78719dd076846b17c619879dc6aac09618ecd9859e38e4118b",
+        "observed_gap": 7,
+        "pair_id": "f7de9d3966972c68b80adfd34feb0b4b8a88818e275e2dae4fe04859cfc08cc9",
+        "same": true,
+        "t": "U052",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "8e51d643ac8f07696f7aa055689a901cacfba32bba8539aa96e5acebd969a5ce",
+        "observed_gap": -1,
+        "pair_id": "84cc6fb1c3a9486df6486519dad6c43c02a3febfffb105e4de62a8840fc41c80",
+        "same": true,
+        "t": "U054",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "59d40617e9dae3c46ebcd7cfc74311b8248539970ad62d390a7159c32874edff",
+        "observed_gap": -9,
+        "pair_id": "4d91440980259638fcf326ebc00c03d911fa5011510152647f8d6b84fa268c3d",
+        "same": true,
+        "t": "U056",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "59d40617e9dae3c46ebcd7cfc74311b8248539970ad62d390a7159c32874edff",
+        "observed_gap": 3,
+        "pair_id": "711fa67af4bda0af59b2fa808ea728651e175b6d56d0d40dafc4d3ec681da6f3",
+        "same": false,
+        "t": "U056",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "59d40617e9dae3c46ebcd7cfc74311b8248539970ad62d390a7159c32874edff",
+        "observed_gap": -1,
+        "pair_id": "813f1db7506bde60d3fbb4532769895ba9f8fbdbdb8848fd445f5fe49a064a97",
+        "same": true,
+        "t": "U056",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "59d40617e9dae3c46ebcd7cfc74311b8248539970ad62d390a7159c32874edff",
+        "observed_gap": -2,
+        "pair_id": "a3c7ac05e67ab075d042c379f51c65b0c575304c21e9204eff93f92647558905",
+        "same": false,
+        "t": "U056",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "59d40617e9dae3c46ebcd7cfc74311b8248539970ad62d390a7159c32874edff",
+        "observed_gap": 10,
+        "pair_id": "c4455775e970830cb5c6e9301065f65d502b38e7acec0bb26c4ff95aa8af375a",
+        "same": true,
+        "t": "U056",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "59d40617e9dae3c46ebcd7cfc74311b8248539970ad62d390a7159c32874edff",
+        "observed_gap": 1,
+        "pair_id": "cbc5eeaa4555017d73708c973dc2f1b47136a4b96945f1af3fa1ec7481ba2e2f",
+        "same": true,
+        "t": "U056",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "59d40617e9dae3c46ebcd7cfc74311b8248539970ad62d390a7159c32874edff",
+        "observed_gap": 9,
+        "pair_id": "f73b8cfb712686fc31125cdb46254fa186494d07fa177ceb307520eccbd799f1",
+        "same": false,
+        "t": "U056",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "92dbd14ed1083a3465bfb2a311da6f2592d26ac8a11296aa50c61b169a946d60",
+        "observed_gap": 13,
+        "pair_id": "31d20e40018064af11f49f27a983d3f5492651686b20e0c99b140afaa6353be3",
+        "same": true,
+        "t": "U058",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "92dbd14ed1083a3465bfb2a311da6f2592d26ac8a11296aa50c61b169a946d60",
+        "observed_gap": 12,
+        "pair_id": "63cdc9da01702ed15efbef42106f4101a084cda30ab4aa411eb1eec835637302",
+        "same": true,
+        "t": "U058",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "b830b5fe085771c1f3cd33a25382c543ecfacdd416c92ea986439860d01d2526",
+        "observed_gap": 3,
+        "pair_id": "82808a5e8372dd7344f2ea56e4ef3204939b75719e324906f957b4b061c684c5",
+        "same": true,
+        "t": "U063",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "b830b5fe085771c1f3cd33a25382c543ecfacdd416c92ea986439860d01d2526",
+        "observed_gap": 10,
+        "pair_id": "b3bec9a9b7e57099c2767683c9a2947cc090b840eef7cf8b507e73a0ccc2e32a",
+        "same": true,
+        "t": "U063",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "b830b5fe085771c1f3cd33a25382c543ecfacdd416c92ea986439860d01d2526",
+        "observed_gap": -8,
+        "pair_id": "ce4750e80d9d7e568f180d07569b75244bee609d24148efbff8ccc04eaede1ab",
+        "same": true,
+        "t": "U063",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "18956eba25ea70bf897857b4cb2ef01bdcc2bb7622379ff935a747f3bbfb5f7f",
+        "observed_gap": -2,
+        "pair_id": "1fb345193535d5ca361fd382bc040acb8d4896f87bb77e54506f7ba1747cd3eb",
+        "same": true,
+        "t": "U065",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "11bf454a3bca1986d16c347cf2a09c81e87887f07db1d71083f002b062bab695",
+        "observed_gap": 3,
+        "pair_id": "141fd1d38113afb71ac0bca149ca67770fb115f6eef4b5f766dca41a0259f417",
+        "same": false,
+        "t": "U067",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "fac148c0f0d543996c65c81765d5bab4e587cecd8a30c04d01c80eb7b007b8f6",
+        "observed_gap": -9,
+        "pair_id": "ad7d77487d837b176f286bc03bbee24592a81dac3e69e281930f999f85b89cf9",
+        "same": true,
+        "t": "U070",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "2d7f6b1f998b2a466ab9b95cd65dab9a659b9f2f7f3dfae21f5171a94826661e",
+        "observed_gap": -7,
+        "pair_id": "9c4380c47b8add642b91a41479c86af3bab1a1e0dacd8f865a5a89ce3e4430a1",
+        "same": true,
+        "t": "U071",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "2d7f6b1f998b2a466ab9b95cd65dab9a659b9f2f7f3dfae21f5171a94826661e",
+        "observed_gap": 2,
+        "pair_id": "e6508746084a4eedbc33a243e61813f097794d01c3794b7cdd64fffc85b65c15",
+        "same": true,
+        "t": "U071",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "1352ede78595c254b7dc8de229c9f50e66c05ec29a2f468ab5abd09f3f67b039",
+        "observed_gap": 14,
+        "pair_id": "044f0fa1b1ab9451f4ab28b4fd4a0e03d5b8d01efa2b8365251db411d4319542",
+        "same": true,
+        "t": "U074",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "1352ede78595c254b7dc8de229c9f50e66c05ec29a2f468ab5abd09f3f67b039",
+        "observed_gap": -15,
+        "pair_id": "2202a98e0edb641df34bfde6fd16aa584644cb30c019996d747707e3b22770e9",
+        "same": true,
+        "t": "U074",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "1352ede78595c254b7dc8de229c9f50e66c05ec29a2f468ab5abd09f3f67b039",
+        "observed_gap": -1,
+        "pair_id": "e53a0d49b5da089aa775d193db529f0649201b585e75c58bd2ce47775fbef7f6",
+        "same": false,
+        "t": "U074",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "9b415a68cc28cb15b5cde0c1b3548b76478003014e25f2fddf2c06470aac17de",
+        "observed_gap": 4,
+        "pair_id": "2fb45d7ed28f5d4da99d5ba28a1bff5378f140146b07d1fc7322a748626c3bd8",
+        "same": true,
+        "t": "U077",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "f364f9870a891b68358edacb15afed950a61cef142dc011a2d1d518e65ccff8d",
+        "observed_gap": 5,
+        "pair_id": "2f4eca327cab75405596a6a2f390ac90a6d711fe1446d7fd6893bf58b255f231",
+        "same": true,
+        "t": "U078",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "05b67d66fab52218a3adc9dd205078d748f9433f66b80e8e9483716b998d1a65",
+        "observed_gap": 2,
+        "pair_id": "30f24157fd2bb2de6213e74e72fefd614df5a76a2608b76a2f2682cbbc761a5b",
+        "same": true,
+        "t": "U080",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "05b67d66fab52218a3adc9dd205078d748f9433f66b80e8e9483716b998d1a65",
+        "observed_gap": 1,
+        "pair_id": "e522db8b1d2992a4fc886543b843603399f4741dd013239f6e058ca46e6aa858",
+        "same": true,
+        "t": "U080",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "ddb5d58e3abda59bcf5a8cf7667ef80bd05f2184c8a62105a9b36c94f923f525",
+        "observed_gap": 5,
+        "pair_id": "2651765bb2e29a730d14169181a35e71d40c3e2af221365fab17341c02dc3e1a",
+        "same": true,
+        "t": "U081",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "ddb5d58e3abda59bcf5a8cf7667ef80bd05f2184c8a62105a9b36c94f923f525",
+        "observed_gap": -1,
+        "pair_id": "e3c347bfdfcead2c4a018f8869d62850ec000ff217b5164da59c30ddbc2b9d94",
+        "same": true,
+        "t": "U081",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "3cba22eda7e797b42bb5524575bff747bf25744a8a6ec8f1da7cb080f3b4d4d7",
+        "observed_gap": 3,
+        "pair_id": "9010496ec67d81ccda36cd7b08e97bab402d97e35065bd7c88ad0d748ca9dfe2",
+        "same": true,
+        "t": "U085",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "3cba22eda7e797b42bb5524575bff747bf25744a8a6ec8f1da7cb080f3b4d4d7",
+        "observed_gap": 10,
+        "pair_id": "a7df94174aec9108358d47af5ea24acb07d0115e622803d1be91c6525a72970a",
+        "same": true,
+        "t": "U085",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "3cba22eda7e797b42bb5524575bff747bf25744a8a6ec8f1da7cb080f3b4d4d7",
+        "observed_gap": 1,
+        "pair_id": "e27ec4ac201fce753b34e850810aa30d88d96e3fd8a393c43d728fd686eefadc",
+        "same": false,
+        "t": "U085",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "b9d6a23e13b5b32e46dceb75d2d47971ecbda789978e7b2372694c98c8ff636b",
+        "observed_gap": -1,
+        "pair_id": "1bf32d022b4ce606720b2e35f6a13abf2a764d1e4ae599ea83e2e8dc5caa7ffb",
+        "same": false,
+        "t": "U086",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "b9d6a23e13b5b32e46dceb75d2d47971ecbda789978e7b2372694c98c8ff636b",
+        "observed_gap": -4,
+        "pair_id": "b27d22f0c09e0255f0db073e4ba1276dd5d497e8c188ee85c74af7bcd2215b46",
+        "same": true,
+        "t": "U086",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "808a0208a925103c33ce8fea92eb6ab47812f68d1835a11d19116bea1175a084",
+        "observed_gap": -1,
+        "pair_id": "a1875d7f10d241edebaf7ea496ae0587b10c1a471f7ee5f0811be762203bdd56",
+        "same": true,
+        "t": "U087",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "c825d45c94001033b17d2d6c44804779a3cc7e2fb2c8a5975923ec7a1723a1c3",
+        "observed_gap": 4,
+        "pair_id": "1eb5c076de59a82ff4141ebe5b7275e3281efef8e116114bb412bbd0a461fda2",
+        "same": true,
+        "t": "U088",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "c825d45c94001033b17d2d6c44804779a3cc7e2fb2c8a5975923ec7a1723a1c3",
+        "observed_gap": 12,
+        "pair_id": "27057ed35d7681ad0e72c40ed10fc7389172b18e57bbf704f2dc33162d65fb0b",
+        "same": true,
+        "t": "U088",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "c1953f7dd11b1876fa7331c25e3f534037ae773fc13feeff840fde82888f6f06",
+        "observed_gap": 2,
+        "pair_id": "1d93d627daf12a117f8fd681e15b3dfdb6c246be4e63db80c93b85abb417c761",
+        "same": true,
+        "t": "U090",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "1111835c76f596d0998461b6da2608c5600042a7d3c5d0cad7acc1a9df318e7f",
+        "observed_gap": -12,
+        "pair_id": "126a962bb1481cf858498b4b410718134f8c41449635e5ef3b6bd8ec2a7d0007",
+        "same": true,
+        "t": "U091",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "1111835c76f596d0998461b6da2608c5600042a7d3c5d0cad7acc1a9df318e7f",
+        "observed_gap": -3,
+        "pair_id": "b10bce093dde964f24127d4e6295ea8ec8132854edfef5354caf3c70d0e82b2f",
+        "same": true,
+        "t": "U091",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "1111835c76f596d0998461b6da2608c5600042a7d3c5d0cad7acc1a9df318e7f",
+        "observed_gap": -15,
+        "pair_id": "c87f8fba2d2658ab045dae691ccf7eb4f15fa02cbf1b56d730c8c272bcea9eaa",
+        "same": true,
+        "t": "U091",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "8a46e9e2548ed9b6e5dc6a5a9fb530f052fd39497ddf1ac6d51ae90795b093cb",
+        "observed_gap": -5,
+        "pair_id": "8efeea4b535091be89d232a37524f143de6934d4f5233b68a3f20a418730ded0",
+        "same": true,
+        "t": "U094",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "e9782828c3779018e6c8fbdb121ba3bbb304ce6475845a1b07098df9af918cde",
+        "observed_gap": 10,
+        "pair_id": "567d1e6ffc267e5e300670e537ee8c2840245716adec5ecf2f1d433c752a1155",
+        "same": false,
+        "t": "U095",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "e9782828c3779018e6c8fbdb121ba3bbb304ce6475845a1b07098df9af918cde",
+        "observed_gap": 2,
+        "pair_id": "f99f7994e5db8fad863e37d86b73404a5752dc4d5a02581afdf60f042d33ad83",
+        "same": true,
+        "t": "U095",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "cc04a5bd400fe4e120cd8762754481ee56b7694fcc9f1ec28a7ba84c98c59c67",
+        "observed_gap": 1,
+        "pair_id": "813b14a1611b91b7e86b91c9892619c7696d0b2aff7f71dd7de2fe0f36e3e3ad",
+        "same": true,
+        "t": "U096",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "cc04a5bd400fe4e120cd8762754481ee56b7694fcc9f1ec28a7ba84c98c59c67",
+        "observed_gap": -1,
+        "pair_id": "c07d06b0368a74948178d159d37e753b7ef5eba9471e2f3bd6dc02ccfbd87bc4",
+        "same": false,
+        "t": "U096",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "788829bc4a4df918e2fc610c64401544902b7852f0f35607ac92a90a71cbfd59",
+        "observed_gap": 2,
+        "pair_id": "38452aaf2e55f282cd8e40a406621e7078aeb09abf39b2c45e91ed2dbd2ca0c9",
+        "same": true,
+        "t": "U097",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "788829bc4a4df918e2fc610c64401544902b7852f0f35607ac92a90a71cbfd59",
+        "observed_gap": -7,
+        "pair_id": "f5769ddfb94c1c9e2c99ede638c01cf15a457cc55973878059f6a5d597d5034f",
+        "same": false,
+        "t": "U097",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "1d977476065f3b721ec5f3dda99be6159eee5bba5a1ea8bb362c6e85724cde97",
+        "observed_gap": -3,
+        "pair_id": "4defb6c842342c643ea6f5b24d22ecdb77d32b53b29ebad97a65aabe53a6051a",
+        "same": false,
+        "t": "U098",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "f687b0ea38dc6b082d0033cdcd0fa8640a13f7fbfc85d493e81db28b6c8975b9",
+        "observed_gap": -1,
+        "pair_id": "1063fb070941354240a95317822c3a3b4b097c66e1674aded45a5a4c82dbceae",
+        "same": false,
+        "t": "U099",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "f687b0ea38dc6b082d0033cdcd0fa8640a13f7fbfc85d493e81db28b6c8975b9",
+        "observed_gap": -6,
+        "pair_id": "902442a28d199f123afe0c331b2bf9654cd6f085d5b7c2fe30b26d3acc0feac0",
+        "same": true,
+        "t": "U099",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "325ce2e01436259fb1ec5736dfbf37bfe5b3737895545d41b1d466456e2464c6",
+        "observed_gap": -4,
+        "pair_id": "39520671068d2b14b8d76ef266aef5cbf09000b15df9c926e84da1eeb97c95d5",
+        "same": true,
+        "t": "U100",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "325ce2e01436259fb1ec5736dfbf37bfe5b3737895545d41b1d466456e2464c6",
+        "observed_gap": -1,
+        "pair_id": "4bebe8257448f31702346b7c6b9d333352459955157133c0e96882101cde121d",
+        "same": false,
+        "t": "U100",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "325ce2e01436259fb1ec5736dfbf37bfe5b3737895545d41b1d466456e2464c6",
+        "observed_gap": 3,
+        "pair_id": "80afcd4acdbcab152eeb82ed05cb1529969d37640ac733aaecaddb10ad7d1307",
+        "same": true,
+        "t": "U100",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "f9532dba2c45adad390d91f83b06044a5c7660f615e2e466679cb2313afddd90",
+        "observed_gap": -4,
+        "pair_id": "9ca1756aeb67947e887173e013a1d0971912d8624e7261e7f00f65224eb0424c",
+        "same": true,
+        "t": "U102",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "77d633c286b931dc5c0e55c0452da21900fa258281fb7c187488cb5b2f6ade63",
+        "observed_gap": 4,
+        "pair_id": "2f1217dd62a4f1b044fa05b03d71b3f183c35dd72e0cff42e3d93a02ebc8e9ab",
+        "same": false,
+        "t": "U103",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "77d633c286b931dc5c0e55c0452da21900fa258281fb7c187488cb5b2f6ade63",
+        "observed_gap": 4,
+        "pair_id": "4715a6590bec6beab67ad4ed722efd8b8e7def30ae1e015425942c6a10c24b0b",
+        "same": true,
+        "t": "U103",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "77d633c286b931dc5c0e55c0452da21900fa258281fb7c187488cb5b2f6ade63",
+        "observed_gap": 10,
+        "pair_id": "a4b106e7ba825298e0238b0ff7449901034eef76984f75a5da4959faabe83846",
+        "same": true,
+        "t": "U103",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "77d633c286b931dc5c0e55c0452da21900fa258281fb7c187488cb5b2f6ade63",
+        "observed_gap": 8,
+        "pair_id": "d7309611737eb64e43ca1c134e08b096d0f3d8286217342bc152ce52fdfc5c5b",
+        "same": false,
+        "t": "U103",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "9c64c780c8a3352df56182a3cd9702a816d236bf085efab59215fa70ae35357a",
+        "observed_gap": -2,
+        "pair_id": "5a98abc3f7c6a31db75d1d4b7aacc8afa0a5be69a42cda20d5b9b42929eae49d",
+        "same": false,
+        "t": "U104",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "9c64c780c8a3352df56182a3cd9702a816d236bf085efab59215fa70ae35357a",
+        "observed_gap": 1,
+        "pair_id": "8debc9ab164890a3efc681330f0e43cb5f62fa092aae95b4a4d7cdadd9b2e6ce",
+        "same": false,
+        "t": "U104",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "4e1f0f2598dc414c5df49033ba9e165d397eac1a1ba9c8ef24fbbab2ccadbd7f",
+        "observed_gap": -1,
+        "pair_id": "ff57fee213a1e59607f1f528753d6912475c7d9274ff1d1758490e9818a6cefe",
+        "same": false,
+        "t": "U105",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "538ea6cdf22aa4fa8e78d2cc19945439714f4b9124b7b836d4828e8fda4bf082",
+        "observed_gap": 2,
+        "pair_id": "05319da445c6ab6c404df8b2f6ff2bf46e73aa8d1dc16ab5c980c5ad413cc9a9",
+        "same": false,
+        "t": "U106",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "538ea6cdf22aa4fa8e78d2cc19945439714f4b9124b7b836d4828e8fda4bf082",
+        "observed_gap": 7,
+        "pair_id": "2270bf9644fb3ae0e38d1cdb9b559c1f36bc26409c8980bac693ff9f9507f1c4",
+        "same": false,
+        "t": "U106",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "538ea6cdf22aa4fa8e78d2cc19945439714f4b9124b7b836d4828e8fda4bf082",
+        "observed_gap": -5,
+        "pair_id": "3beb6b14703e2ff96a14295ead8f82df138b994b228fcc1e8af13e844b0b5e83",
+        "same": true,
+        "t": "U106",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "538ea6cdf22aa4fa8e78d2cc19945439714f4b9124b7b836d4828e8fda4bf082",
+        "observed_gap": 1,
+        "pair_id": "411f6c19b39039547708c9b8894ea663666908186212f01144e2e36b0e9c82dd",
+        "same": true,
+        "t": "U106",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "5d88256a2fe52980c1dcf42c18fdbfdf17344ed69714302e95d4c83c04c5d5e4",
+        "observed_gap": -6,
+        "pair_id": "5db1b06e5a77042970608485b317726eeabb0cdd7fc092be1c0dc8e23caf61c5",
+        "same": false,
+        "t": "U108",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "5d88256a2fe52980c1dcf42c18fdbfdf17344ed69714302e95d4c83c04c5d5e4",
+        "observed_gap": 8,
+        "pair_id": "c981e77a0b13f131f410eb275a8979a337df4d0114b005205d8ac55243974f2b",
+        "same": true,
+        "t": "U108",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "5d88256a2fe52980c1dcf42c18fdbfdf17344ed69714302e95d4c83c04c5d5e4",
+        "observed_gap": -8,
+        "pair_id": "db88817515e3530e2cf51d236e06d4d6644f35824168e02872c6c7b91a6dda7e",
+        "same": false,
+        "t": "U108",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "c102ffcd7593355edda9ff6d25907bef1a64dbc3a07f2e3cf2571a576a4f363f",
+        "observed_gap": 3,
+        "pair_id": "7b5c647a2c45a37cb01c664e6fe9539f238f5c15b0bcd79aa2c20d45b1689005",
+        "same": true,
+        "t": "U110",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "c102ffcd7593355edda9ff6d25907bef1a64dbc3a07f2e3cf2571a576a4f363f",
+        "observed_gap": -7,
+        "pair_id": "981acef5a565e6756b603bf1a20a1e0cb450bf9f3a4a56a137cbad43c8841aca",
+        "same": true,
+        "t": "U110",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "3f3c41dcf3f7d9ce843a272dd5173850cfdd1bff9606ab9b3421a557a6b6fba7",
+        "observed_gap": -10,
+        "pair_id": "6008ead3638095d28fe48c21204f20e6294721c8c65c3a2b989ebf0f35491b52",
+        "same": true,
+        "t": "U112",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "3f3c41dcf3f7d9ce843a272dd5173850cfdd1bff9606ab9b3421a557a6b6fba7",
+        "observed_gap": -2,
+        "pair_id": "9bef26c95f855fa67ccaaabd5c4f5f7e754344870a7cbe9aea3e6b5f566b6ea6",
+        "same": true,
+        "t": "U112",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "85e94ce0b566cb59d6b435f5d465b1dc48e5d8d5cce5203570babd057b78177c",
+        "observed_gap": 1,
+        "pair_id": "3a76e7ef37fc9ae10fbbf10965b9227e0687f789bff8bef3156dff86a65f0d18",
+        "same": true,
+        "t": "U115",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "2f1c830dd4b43c964e015bf0116519c3535ce4218b8e9d165a7e51088bcc118a",
+        "observed_gap": 1,
+        "pair_id": "8dd29cbf960deacf23cd6d7c86149555c64b69c0d8b8503667bceb048da741a9",
+        "same": true,
+        "t": "U116",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "360f5964bc4b92005284e3fe294555ec9b4fe4b4810ae43a9fab07d666579ea1",
+        "observed_gap": -1,
+        "pair_id": "39ea7e2dc53339b187270e88bd2cf6bb8c5376a1a3a3dd6f757755a166d4050a",
+        "same": false,
+        "t": "U117",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "360f5964bc4b92005284e3fe294555ec9b4fe4b4810ae43a9fab07d666579ea1",
+        "observed_gap": -1,
+        "pair_id": "3dc75b9e550214806d36e8e284b1aa5314af81d9f5a5578a7eb852510f94dcc5",
+        "same": true,
+        "t": "U117",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "d4338fe476aa57f3a88b33d51b728897280ca0fa10d82e128720b2994209ee3f",
+        "observed_gap": 1,
+        "pair_id": "4731850c03a594b237dae3b7fa98f0809b580a4c80a204eb6b8f09205a6ffb8e",
+        "same": true,
+        "t": "U125",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "d4338fe476aa57f3a88b33d51b728897280ca0fa10d82e128720b2994209ee3f",
+        "observed_gap": 1,
+        "pair_id": "5f96d08f01e7f822bdfe7a183cd7db24856aa1a75c866ed5eb01f81a12b73337",
+        "same": false,
+        "t": "U125",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "d4338fe476aa57f3a88b33d51b728897280ca0fa10d82e128720b2994209ee3f",
+        "observed_gap": 5,
+        "pair_id": "d78394ae96acb745c7240a519b58d5750ec87a4a07466532246049834159430c",
+        "same": true,
+        "t": "U125",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "d4338fe476aa57f3a88b33d51b728897280ca0fa10d82e128720b2994209ee3f",
+        "observed_gap": 4,
+        "pair_id": "f296347ffa1357d182852a97d98fdfb054f0d41a6f1ce3b5ea61a826c688d6aa",
+        "same": false,
+        "t": "U125",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "9eef0d118da24c84e54fa5ccc0da3620699170111c7f5c7bbb1b114abc197a31",
+        "observed_gap": 3,
+        "pair_id": "c1a712e4f14e0520bc6bfd97ef39a98fdf4a013deda5d436af4b5aa8433d7afc",
+        "same": true,
+        "t": "U126",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "7486da72c82f20b32f97bcf0b31fe5f78ee7ad49781a4ab66eda70453f993e65",
+        "observed_gap": -1,
+        "pair_id": "11da4680f13f7841ad2c60a62a198434eb5501ac90ab8978012eba9dddba3221",
+        "same": false,
+        "t": "U128",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "7486da72c82f20b32f97bcf0b31fe5f78ee7ad49781a4ab66eda70453f993e65",
+        "observed_gap": 1,
+        "pair_id": "5467f119d53dc768d062e62b7a10c596251239656428cf5d7a673ee5e012330f",
+        "same": true,
+        "t": "U128",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "7486da72c82f20b32f97bcf0b31fe5f78ee7ad49781a4ab66eda70453f993e65",
+        "observed_gap": 3,
+        "pair_id": "bd45f354cba8f8cd0f609ad5a8ade49d3b491babe2c0f24d0eafea61093a1fc9",
+        "same": false,
+        "t": "U128",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "7486da72c82f20b32f97bcf0b31fe5f78ee7ad49781a4ab66eda70453f993e65",
+        "observed_gap": 2,
+        "pair_id": "eee185387e264f55e06d670eaa3dedd6bb67b3b7db674ca503aa2bfa2b1fd80f",
+        "same": true,
+        "t": "U128",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "348e33d5adcfd33aeee24d75f284625798c7b5894b8b99eb655b494d805e869d",
+        "observed_gap": -7,
+        "pair_id": "41963429a46e8f3270c1710d2dc4ed25281fad36acf04b4f64e148f2310869a0",
+        "same": true,
+        "t": "U129",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "348e33d5adcfd33aeee24d75f284625798c7b5894b8b99eb655b494d805e869d",
+        "observed_gap": -4,
+        "pair_id": "99b7a440bb51bc5a0858d8a3dbcebf6e90409af95cd6773428e84d2039689596",
+        "same": true,
+        "t": "U129",
+        "terminal_fraction_order": -1
+      },
+      {
+        "game_id": "f69b7fcd8fd217e991315221cee0899e4a58ab110df7dea2a1d25af7ed9b5fac",
+        "observed_gap": -6,
+        "pair_id": "35e2f19245d8fbd00798ccb84a1e3dea092e5177a1b69b838edc0c8cef8ab142",
+        "same": false,
+        "t": "U133",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "f69b7fcd8fd217e991315221cee0899e4a58ab110df7dea2a1d25af7ed9b5fac",
+        "observed_gap": -4,
+        "pair_id": "56f7dec2cf0d122436888a11d5f4b591f4a7f78d90795748c849b2e91b3fd153",
+        "same": false,
+        "t": "U133",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "f69b7fcd8fd217e991315221cee0899e4a58ab110df7dea2a1d25af7ed9b5fac",
+        "observed_gap": -4,
+        "pair_id": "b1c21df20fbfdd2373435d8dc3337fcd68b27d5615c5ab900a12e47981adc400",
+        "same": false,
+        "t": "U133",
+        "terminal_fraction_order": 1
+      },
+      {
+        "game_id": "247f2b2412ff7cf7c9c7609ca7c65809fcca57872a59ac7f8b8a21c92f5faa19",
+        "observed_gap": 1,
+        "pair_id": "90d439e9dd2147a6e8666808da2e5488874236c6c460aa5e0083b9ffdf0b3e7e",
+        "same": true,
+        "t": "U134",
+        "terminal_fraction_order": 1
+      }
+    ],
+    "opposite_order": 51,
+    "progress_unequal": 288,
+    "same_order": 104,
+    "terminal_fraction_unequal": 636
+  }
+}

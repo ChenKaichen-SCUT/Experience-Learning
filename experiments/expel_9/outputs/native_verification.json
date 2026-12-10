@@ -1,0 +1,11 @@
+{
+  "all_content_tokens_checked": true,
+  "bitwise_vectors": 256,
+  "native_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "no_new_environment_or_Qwen": true,
+  "shards": [
+    9,
+    14
+  ],
+  "token_sequences": 2358
+}

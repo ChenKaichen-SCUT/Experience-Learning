@@ -1,5 +1,9 @@
 # FINDER 公开失败调查
 
+## ExpeL-9 · 从真实成功续程学习任务进展
+
+从 20,892 个历史可见状态中，为 9,060 个重建出最短已见成功距离。在 N 组同游戏、同深度的非终止状态上，观察后的距离模型排序一致率为 79.51%。在 58 个游戏的 86 对候选中，执行前进展排序为 64.80%。两侧均收到其他反馈时，进展模型比即时风险排序高 26.07 个百分点。N 组没有一对候选在两侧各有两条成功见证，不能据此认定进展标签已稳定或在线成功率已提高。本轮未调用 Qwen，未执行环境。[研究报告](experiments/expel_9/outputs/EXPEL_9_REPORT.md) · [失败调查](experiments/expel_9/outputs/EXPEL_9_FAILURE_INVESTIGATION.md) · [分组统计](experiments/expel_9/outputs/STATISTICAL_TABLES.zh.md) · [数据、模型与复现](experiments/expel_9/README.md)
+
 ## ExpeL-8 · 真实后续执行与候选动作的任务价值
 
 从 2,419 条不同历史路径重建 28,008 个条件内续程。在 N 组 65 个提供有效对照的游戏、172 对同状态候选中，仅按行动风险、直接任务价值、联合价值的游戏等权排序一致率分别为 63.56%、60.57%、63.26%。联合方法在即时反馈类别相同的 100 对中达到 71.67%，但主验证相对风险排序没有可靠改善。未启动在线任务验证，新增 Qwen 调用和环境执行均为零。[研究报告](experiments/expel_8/outputs/EXPEL_8_REPORT.md) · [失败调查](experiments/expel_8/outputs/EXPEL_8_FAILURE_INVESTIGATION.md) · [逐对数据](experiments/expel_8/outputs/candidate_value_comparison.csv) · [模型与复现](experiments/expel_8/README.md)
