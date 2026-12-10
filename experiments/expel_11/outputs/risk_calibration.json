@@ -1,0 +1,1350 @@
+{
+  "A": {
+    "all": {
+      "by_game": {
+        "X001": {
+          "Brier": 0.0581339710085023,
+          "actions": 20,
+          "actual_no_effect": 1,
+          "frequency": 0.05,
+          "mean_risk": 0.14614188559353353,
+          "scored": 20
+        },
+        "X002": {
+          "Brier": 0.0371722313994949,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.17797187250107527,
+          "scored": 8
+        },
+        "X003": {
+          "Brier": 0.02267094801236544,
+          "actions": 10,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.12235415354371071,
+          "scored": 10
+        },
+        "X004": {
+          "Brier": 0.04015155378535401,
+          "actions": 6,
+          "actual_no_effect": 2,
+          "frequency": 0.3333333333333333,
+          "mean_risk": 0.3014407803614934,
+          "scored": 6
+        },
+        "X005": {
+          "Brier": 0.013186908068754935,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.10216604005545378,
+          "scored": 20
+        },
+        "X006": {
+          "Brier": 0.06151024464934036,
+          "actions": 17,
+          "actual_no_effect": 1,
+          "frequency": 0.058823529411764705,
+          "mean_risk": 0.07076798751950264,
+          "scored": 17
+        },
+        "X007": {
+          "Brier": 0.03786569184277764,
+          "actions": 5,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.16961512267589568,
+          "scored": 5
+        },
+        "X008": {
+          "Brier": 0.020889156767675787,
+          "actions": 6,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.12917380345364413,
+          "scored": 6
+        },
+        "X009": {
+          "Brier": 0.027887952738816085,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.4509981609880924,
+          "scored": 4
+        },
+        "X010": {
+          "Brier": 0.07333380772826517,
+          "actions": 11,
+          "actual_no_effect": 3,
+          "frequency": 0.2727272727272727,
+          "mean_risk": 0.2803697728297927,
+          "scored": 11
+        },
+        "X011": {
+          "Brier": 0.05275530260280928,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.18935002200305462,
+          "scored": 8
+        },
+        "X012": {
+          "Brier": 0.06549335652315483,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.3945806995034218,
+          "scored": 4
+        },
+        "X013": {
+          "Brier": 0.07024112084181074,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.39233936555683613,
+          "scored": 4
+        },
+        "X014": {
+          "Brier": 0.07961911356060694,
+          "actions": 11,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.2285302084955302,
+          "scored": 11
+        },
+        "X015": {
+          "Brier": 0.01727891608025437,
+          "actions": 5,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11818693801760674,
+          "scored": 5
+        },
+        "X016": {
+          "Brier": 0.008306516127189651,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.08176865372806788,
+          "scored": 20
+        },
+        "X017": {
+          "Brier": 0.017461303422603013,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11539948228746652,
+          "scored": 20
+        },
+        "X018": {
+          "Brier": 0.00853659361625724,
+          "actions": 18,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.0821473246647252,
+          "scored": 18
+        },
+        "X019": {
+          "Brier": 0.010193779384254798,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.0857997478917241,
+          "scored": 20
+        },
+        "X020": {
+          "Brier": 0.027890180883948075,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.15322319325059652,
+          "scored": 8
+        },
+        "X021": {
+          "Brier": 0.07885981124456627,
+          "actions": 5,
+          "actual_no_effect": 3,
+          "frequency": 0.6,
+          "mean_risk": 0.4486743964254856,
+          "scored": 5
+        },
+        "X022": {
+          "Brier": 0.06341965184394895,
+          "actions": 13,
+          "actual_no_effect": 1,
+          "frequency": 0.07692307692307693,
+          "mean_risk": 0.1132207575898904,
+          "scored": 13
+        },
+        "X023": {
+          "Brier": 0.10506665526710543,
+          "actions": 10,
+          "actual_no_effect": 1,
+          "frequency": 0.1,
+          "mean_risk": 0.09705808851867914,
+          "scored": 10
+        },
+        "X024": {
+          "Brier": 0.06559311283322751,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.39291458390653133,
+          "scored": 4
+        },
+        "X025": {
+          "Brier": 0.03546033537493988,
+          "actions": 20,
+          "actual_no_effect": 1,
+          "frequency": 0.05,
+          "mean_risk": 0.13242523651570082,
+          "scored": 20
+        },
+        "X026": {
+          "Brier": 0.09348930908004643,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.3623305857181549,
+          "scored": 4
+        },
+        "X027": {
+          "Brier": 0.06927403389851987,
+          "actions": 16,
+          "actual_no_effect": 1,
+          "frequency": 0.0625,
+          "mean_risk": 0.08787118329200894,
+          "scored": 16
+        },
+        "X028": {
+          "Brier": 0.04579476445984378,
+          "actions": 10,
+          "actual_no_effect": 2,
+          "frequency": 0.2,
+          "mean_risk": 0.2186332367360592,
+          "scored": 10
+        },
+        "X029": {
+          "Brier": 0.04493537303312535,
+          "actions": 20,
+          "actual_no_effect": 1,
+          "frequency": 0.05,
+          "mean_risk": 0.1049758167937398,
+          "scored": 20
+        },
+        "X030": {
+          "Brier": 0.016137285373535523,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11299524242058397,
+          "scored": 20
+        },
+        "X031": {
+          "Brier": 0.04290925376145528,
+          "actions": 15,
+          "actual_no_effect": 2,
+          "frequency": 0.13333333333333333,
+          "mean_risk": 0.24569190529485543,
+          "scored": 15
+        },
+        "X032": {
+          "Brier": 0.06053593642139114,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.39591566752642393,
+          "scored": 4
+        }
+      },
+      "equal_game": {
+        "Brier": 0.046001692863623156,
+        "contributing_games": 32,
+        "frequency": 0.1558637670540244,
+        "mean_actions": 11.4375,
+        "mean_no_effect_count": 0.96875,
+        "mean_risk": 0.2032822473643543
+      },
+      "pooled": {
+        "Brier": 0.04038715340527247,
+        "actions": 366,
+        "actual_no_effect": 31,
+        "frequency": 0.08469945355191257,
+        "mean_risk": 0.15530994104964485,
+        "scored": 366
+      }
+    },
+    "high": {
+      "by_game": {
+        "X001": {
+          "Brier": 0.405724609450445,
+          "actions": 1,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.6369651556015015,
+          "scored": 1
+        },
+        "X004": {
+          "Brier": 0.1083165835052089,
+          "actions": 2,
+          "actual_no_effect": 2,
+          "frequency": 1.0,
+          "mean_risk": 0.7521038353443146,
+          "scored": 2
+        },
+        "X009": {
+          "Brier": 0.04981322867162774,
+          "actions": 2,
+          "actual_no_effect": 2,
+          "frequency": 1.0,
+          "mean_risk": 0.8296738862991333,
+          "scored": 2
+        },
+        "X010": {
+          "Brier": 0.0010473443194882748,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.967637300491333,
+          "scored": 1
+        },
+        "X012": {
+          "Brier": 0.0012962627582204789,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.9639963507652283,
+          "scored": 1
+        },
+        "X013": {
+          "Brier": 0.0012524281615355903,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.9646103382110596,
+          "scored": 1
+        },
+        "X014": {
+          "Brier": 0.3178959547933715,
+          "actions": 1,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.5638226270675659,
+          "scored": 1
+        },
+        "X021": {
+          "Brier": 0.12655478781358198,
+          "actions": 3,
+          "actual_no_effect": 3,
+          "frequency": 1.0,
+          "mean_risk": 0.6955644289652506,
+          "scored": 3
+        },
+        "X024": {
+          "Brier": 0.002000864233210109,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.9552689790725708,
+          "scored": 1
+        },
+        "X026": {
+          "Brier": 0.002335616929972417,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.9516717791557312,
+          "scored": 1
+        },
+        "X028": {
+          "Brier": 0.0009513470033972737,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.9691560864448547,
+          "scored": 1
+        },
+        "X031": {
+          "Brier": 0.06775298386041939,
+          "actions": 2,
+          "actual_no_effect": 2,
+          "frequency": 1.0,
+          "mean_risk": 0.7607678174972534,
+          "scored": 2
+        },
+        "X032": {
+          "Brier": 0.11836107056561573,
+          "actions": 2,
+          "actual_no_effect": 2,
+          "frequency": 1.0,
+          "mean_risk": 0.7399411201477051,
+          "scored": 2
+        }
+      },
+      "equal_game": {
+        "Brier": 0.09256177554354572,
+        "contributing_games": 13,
+        "frequency": 0.8461538461538461,
+        "mean_actions": 1.4615384615384615,
+        "mean_no_effect_count": 1.3076923076923077,
+        "mean_risk": 0.8270138234664232
+      },
+      "pooled": {
+        "Brier": 0.09477139601558579,
+        "actions": 19,
+        "actual_no_effect": 17,
+        "frequency": 0.8947368421052632,
+        "mean_risk": 0.8013050116990742,
+        "scored": 19
+      }
+    },
+    "low": {
+      "by_game": {
+        "X001": {
+          "Brier": 0.03983972687997901,
+          "actions": 19,
+          "actual_no_effect": 1,
+          "frequency": 0.05263157894736842,
+          "mean_risk": 0.12030908190890362,
+          "scored": 19
+        },
+        "X002": {
+          "Brier": 0.0371722313994949,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.17797187250107527,
+          "scored": 8
+        },
+        "X003": {
+          "Brier": 0.02267094801236544,
+          "actions": 10,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.12235415354371071,
+          "scored": 10
+        },
+        "X004": {
+          "Brier": 0.0060690389254265675,
+          "actions": 4,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.07610925287008286,
+          "scored": 4
+        },
+        "X005": {
+          "Brier": 0.013186908068754935,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.10216604005545378,
+          "scored": 20
+        },
+        "X006": {
+          "Brier": 0.06151024464934036,
+          "actions": 17,
+          "actual_no_effect": 1,
+          "frequency": 0.058823529411764705,
+          "mean_risk": 0.07076798751950264,
+          "scored": 17
+        },
+        "X007": {
+          "Brier": 0.03786569184277764,
+          "actions": 5,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.16961512267589568,
+          "scored": 5
+        },
+        "X008": {
+          "Brier": 0.020889156767675787,
+          "actions": 6,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.12917380345364413,
+          "scored": 6
+        },
+        "X009": {
+          "Brier": 0.00596267680600443,
+          "actions": 2,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.07232243567705154,
+          "scored": 2
+        },
+        "X010": {
+          "Brier": 0.08056245406914286,
+          "actions": 10,
+          "actual_no_effect": 2,
+          "frequency": 0.2,
+          "mean_risk": 0.2116430200636387,
+          "scored": 10
+        },
+        "X011": {
+          "Brier": 0.05275530260280928,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.18935002200305462,
+          "scored": 8
+        },
+        "X012": {
+          "Brier": 0.08689238777813295,
+          "actions": 3,
+          "actual_no_effect": 1,
+          "frequency": 0.3333333333333333,
+          "mean_risk": 0.20477548241615295,
+          "scored": 3
+        },
+        "X013": {
+          "Brier": 0.09323735173523579,
+          "actions": 3,
+          "actual_no_effect": 1,
+          "frequency": 0.3333333333333333,
+          "mean_risk": 0.20158237467209497,
+          "scored": 3
+        },
+        "X014": {
+          "Brier": 0.05579142943733049,
+          "actions": 10,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.19500096663832664,
+          "scored": 10
+        },
+        "X015": {
+          "Brier": 0.01727891608025437,
+          "actions": 5,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11818693801760674,
+          "scored": 5
+        },
+        "X016": {
+          "Brier": 0.008306516127189651,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.08176865372806788,
+          "scored": 20
+        },
+        "X017": {
+          "Brier": 0.017461303422603013,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11539948228746652,
+          "scored": 20
+        },
+        "X018": {
+          "Brier": 0.00853659361625724,
+          "actions": 18,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.0821473246647252,
+          "scored": 18
+        },
+        "X019": {
+          "Brier": 0.010193779384254798,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.0857997478917241,
+          "scored": 20
+        },
+        "X020": {
+          "Brier": 0.027890180883948075,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.15322319325059652,
+          "scored": 8
+        },
+        "X021": {
+          "Brier": 0.0073173463910427075,
+          "actions": 2,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.07833934761583805,
+          "scored": 2
+        },
+        "X022": {
+          "Brier": 0.06341965184394895,
+          "actions": 13,
+          "actual_no_effect": 1,
+          "frequency": 0.07692307692307693,
+          "mean_risk": 0.1132207575898904,
+          "scored": 13
+        },
+        "X023": {
+          "Brier": 0.10506665526710543,
+          "actions": 10,
+          "actual_no_effect": 1,
+          "frequency": 0.1,
+          "mean_risk": 0.09705808851867914,
+          "scored": 10
+        },
+        "X024": {
+          "Brier": 0.08679052903323331,
+          "actions": 3,
+          "actual_no_effect": 1,
+          "frequency": 0.3333333333333333,
+          "mean_risk": 0.20546311885118484,
+          "scored": 3
+        },
+        "X025": {
+          "Brier": 0.03546033537493988,
+          "actions": 20,
+          "actual_no_effect": 1,
+          "frequency": 0.05,
+          "mean_risk": 0.13242523651570082,
+          "scored": 20
+        },
+        "X026": {
+          "Brier": 0.1238738731300711,
+          "actions": 3,
+          "actual_no_effect": 1,
+          "frequency": 0.3333333333333333,
+          "mean_risk": 0.1658835212389628,
+          "scored": 3
+        },
+        "X027": {
+          "Brier": 0.06927403389851987,
+          "actions": 16,
+          "actual_no_effect": 1,
+          "frequency": 0.0625,
+          "mean_risk": 0.08787118329200894,
+          "scored": 16
+        },
+        "X028": {
+          "Brier": 0.05077736639944895,
+          "actions": 9,
+          "actual_no_effect": 1,
+          "frequency": 0.1111111111111111,
+          "mean_risk": 0.13524180899063745,
+          "scored": 9
+        },
+        "X029": {
+          "Brier": 0.04493537303312535,
+          "actions": 20,
+          "actual_no_effect": 1,
+          "frequency": 0.05,
+          "mean_risk": 0.1049758167937398,
+          "scored": 20
+        },
+        "X030": {
+          "Brier": 0.016137285373535523,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11299524242058397,
+          "scored": 20
+        },
+        "X031": {
+          "Brier": 0.039087141438537726,
+          "actions": 13,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.1664494572637173,
+          "scored": 13
+        },
+        "X032": {
+          "Brier": 0.002710802277166559,
+          "actions": 2,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.051890214905142784,
+          "scored": 2
+        }
+      },
+      "equal_game": {
+        "Brier": 0.042153850998426654,
+        "contributing_games": 32,
+        "frequency": 0.06547883217895795,
+        "mean_actions": 10.84375,
+        "mean_no_effect_count": 0.4375,
+        "mean_risk": 0.12910877343233942
+      },
+      "pooled": {
+        "Brier": 0.037409341850240904,
+        "actions": 347,
+        "actual_no_effect": 14,
+        "frequency": 0.040345821325648415,
+        "mean_risk": 0.11993845303137639,
+        "scored": 347
+      }
+    }
+  },
+  "B": {
+    "all": {
+      "by_game": {
+        "X001": {
+          "Brier": 0.056092729868495055,
+          "actions": 19,
+          "actual_no_effect": 2,
+          "frequency": 0.10526315789473684,
+          "mean_risk": 0.13498646687520177,
+          "scored": 19
+        },
+        "X002": {
+          "Brier": 0.0371722313994949,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.17797187250107527,
+          "scored": 8
+        },
+        "X003": {
+          "Brier": 0.02267094801236544,
+          "actions": 10,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.12235415354371071,
+          "scored": 10
+        },
+        "X004": {
+          "Brier": 0.04015155378535401,
+          "actions": 6,
+          "actual_no_effect": 2,
+          "frequency": 0.3333333333333333,
+          "mean_risk": 0.3014407803614934,
+          "scored": 6
+        },
+        "X005": {
+          "Brier": 0.013186908068754935,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.10216604005545378,
+          "scored": 20
+        },
+        "X006": {
+          "Brier": 0.06151024464934036,
+          "actions": 17,
+          "actual_no_effect": 1,
+          "frequency": 0.058823529411764705,
+          "mean_risk": 0.07076798751950264,
+          "scored": 17
+        },
+        "X007": {
+          "Brier": 0.03786569184277764,
+          "actions": 5,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.16961512267589568,
+          "scored": 5
+        },
+        "X008": {
+          "Brier": 0.020889156767675787,
+          "actions": 6,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.12917380345364413,
+          "scored": 6
+        },
+        "X009": {
+          "Brier": 0.027887952738816085,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.4509981609880924,
+          "scored": 4
+        },
+        "X010": {
+          "Brier": 0.07333380772826517,
+          "actions": 11,
+          "actual_no_effect": 3,
+          "frequency": 0.2727272727272727,
+          "mean_risk": 0.2803697728297927,
+          "scored": 11
+        },
+        "X011": {
+          "Brier": 0.05275530260280928,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.18935002200305462,
+          "scored": 8
+        },
+        "X012": {
+          "Brier": 0.06549335652315483,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.3945806995034218,
+          "scored": 4
+        },
+        "X013": {
+          "Brier": 0.07024112084181074,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.39233936555683613,
+          "scored": 4
+        },
+        "X014": {
+          "Brier": 0.06987857241585294,
+          "actions": 12,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.21700643810133138,
+          "scored": 12
+        },
+        "X015": {
+          "Brier": 0.01727891608025437,
+          "actions": 5,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11818693801760674,
+          "scored": 5
+        },
+        "X016": {
+          "Brier": 0.008306516127189651,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.08176865372806788,
+          "scored": 20
+        },
+        "X017": {
+          "Brier": 0.017461303422603013,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11539948228746652,
+          "scored": 20
+        },
+        "X018": {
+          "Brier": 0.00853659361625724,
+          "actions": 18,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.0821473246647252,
+          "scored": 18
+        },
+        "X019": {
+          "Brier": 0.010193779384254798,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.0857997478917241,
+          "scored": 20
+        },
+        "X020": {
+          "Brier": 0.027890180883948075,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.15322319325059652,
+          "scored": 8
+        },
+        "X021": {
+          "Brier": 0.05182843379466452,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.41643269546329975,
+          "scored": 4
+        },
+        "X022": {
+          "Brier": 0.06341965184394895,
+          "actions": 13,
+          "actual_no_effect": 1,
+          "frequency": 0.07692307692307693,
+          "mean_risk": 0.1132207575898904,
+          "scored": 13
+        },
+        "X023": {
+          "Brier": 0.10506665526710543,
+          "actions": 10,
+          "actual_no_effect": 1,
+          "frequency": 0.1,
+          "mean_risk": 0.09705808851867914,
+          "scored": 10
+        },
+        "X024": {
+          "Brier": 0.06559311283322751,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.39291458390653133,
+          "scored": 4
+        },
+        "X025": {
+          "Brier": 0.03546033537493988,
+          "actions": 20,
+          "actual_no_effect": 1,
+          "frequency": 0.05,
+          "mean_risk": 0.13242523651570082,
+          "scored": 20
+        },
+        "X026": {
+          "Brier": 0.09348930908004643,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.3623305857181549,
+          "scored": 4
+        },
+        "X027": {
+          "Brier": 0.06927403389851987,
+          "actions": 16,
+          "actual_no_effect": 1,
+          "frequency": 0.0625,
+          "mean_risk": 0.08787118329200894,
+          "scored": 16
+        },
+        "X028": {
+          "Brier": 0.055202929752885266,
+          "actions": 19,
+          "actual_no_effect": 3,
+          "frequency": 0.15789473684210525,
+          "mean_risk": 0.1704349974660497,
+          "scored": 19
+        },
+        "X029": {
+          "Brier": 0.04493537303312535,
+          "actions": 20,
+          "actual_no_effect": 1,
+          "frequency": 0.05,
+          "mean_risk": 0.1049758167937398,
+          "scored": 20
+        },
+        "X030": {
+          "Brier": 0.016137285373535523,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11299524242058397,
+          "scored": 20
+        },
+        "X031": {
+          "Brier": 0.05396047603176199,
+          "actions": 16,
+          "actual_no_effect": 2,
+          "frequency": 0.125,
+          "mean_risk": 0.2204817895544693,
+          "scored": 16
+        },
+        "X032": {
+          "Brier": 0.06053593642139114,
+          "actions": 4,
+          "actual_no_effect": 2,
+          "frequency": 0.5,
+          "mean_risk": 0.39591566752642393,
+          "scored": 4
+        }
+      },
+      "equal_game": {
+        "Brier": 0.04542813748326957,
+        "contributing_games": 32,
+        "frequency": 0.15288953459788404,
+        "mean_actions": 11.71875,
+        "mean_no_effect_count": 1.0,
+        "mean_risk": 0.19927195845544454
+      },
+      "pooled": {
+        "Brier": 0.040723105928621904,
+        "actions": 375,
+        "actual_no_effect": 32,
+        "frequency": 0.08533333333333333,
+        "mean_risk": 0.151712559958299,
+        "scored": 375
+      }
+    },
+    "high": {
+      "by_game": {
+        "X004": {
+          "Brier": 0.1083165835052089,
+          "actions": 2,
+          "actual_no_effect": 2,
+          "frequency": 1.0,
+          "mean_risk": 0.7521038353443146,
+          "scored": 2
+        },
+        "X009": {
+          "Brier": 0.04981322867162774,
+          "actions": 2,
+          "actual_no_effect": 2,
+          "frequency": 1.0,
+          "mean_risk": 0.8296738862991333,
+          "scored": 2
+        },
+        "X010": {
+          "Brier": 0.0010473443194882748,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.967637300491333,
+          "scored": 1
+        },
+        "X012": {
+          "Brier": 0.0012962627582204789,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.9639963507652283,
+          "scored": 1
+        },
+        "X013": {
+          "Brier": 0.0012524281615355903,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.9646103382110596,
+          "scored": 1
+        },
+        "X014": {
+          "Brier": 0.25580928984732054,
+          "actions": 1,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.5057759284973145,
+          "scored": 1
+        },
+        "X021": {
+          "Brier": 0.09680915456419825,
+          "actions": 2,
+          "actual_no_effect": 2,
+          "frequency": 1.0,
+          "mean_risk": 0.7554745674133301,
+          "scored": 2
+        },
+        "X024": {
+          "Brier": 0.002000864233210109,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.9552689790725708,
+          "scored": 1
+        },
+        "X026": {
+          "Brier": 0.002335616929972417,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.9516717791557312,
+          "scored": 1
+        },
+        "X028": {
+          "Brier": 0.0673820942211023,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.7404193878173828,
+          "scored": 1
+        },
+        "X031": {
+          "Brier": 0.020188507403929634,
+          "actions": 1,
+          "actual_no_effect": 1,
+          "frequency": 1.0,
+          "mean_risk": 0.8579137325286865,
+          "scored": 1
+        },
+        "X032": {
+          "Brier": 0.11836107056561573,
+          "actions": 2,
+          "actual_no_effect": 2,
+          "frequency": 1.0,
+          "mean_risk": 0.7399411201477051,
+          "scored": 2
+        }
+      },
+      "equal_game": {
+        "Brier": 0.06038437043178583,
+        "contributing_games": 12,
+        "frequency": 0.9166666666666666,
+        "mean_actions": 1.3333333333333333,
+        "mean_no_effect_count": 1.25,
+        "mean_risk": 0.8320406004786491
+      },
+      "pooled": {
+        "Brier": 0.06861953015550504,
+        "actions": 16,
+        "actual_no_effect": 15,
+        "frequency": 0.9375,
+        "mean_risk": 0.816355038434267,
+        "scored": 16
+      }
+    },
+    "low": {
+      "by_game": {
+        "X001": {
+          "Brier": 0.056092729868495055,
+          "actions": 19,
+          "actual_no_effect": 2,
+          "frequency": 0.10526315789473684,
+          "mean_risk": 0.13498646687520177,
+          "scored": 19
+        },
+        "X002": {
+          "Brier": 0.0371722313994949,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.17797187250107527,
+          "scored": 8
+        },
+        "X003": {
+          "Brier": 0.02267094801236544,
+          "actions": 10,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.12235415354371071,
+          "scored": 10
+        },
+        "X004": {
+          "Brier": 0.0060690389254265675,
+          "actions": 4,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.07610925287008286,
+          "scored": 4
+        },
+        "X005": {
+          "Brier": 0.013186908068754935,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.10216604005545378,
+          "scored": 20
+        },
+        "X006": {
+          "Brier": 0.06151024464934036,
+          "actions": 17,
+          "actual_no_effect": 1,
+          "frequency": 0.058823529411764705,
+          "mean_risk": 0.07076798751950264,
+          "scored": 17
+        },
+        "X007": {
+          "Brier": 0.03786569184277764,
+          "actions": 5,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.16961512267589568,
+          "scored": 5
+        },
+        "X008": {
+          "Brier": 0.020889156767675787,
+          "actions": 6,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.12917380345364413,
+          "scored": 6
+        },
+        "X009": {
+          "Brier": 0.00596267680600443,
+          "actions": 2,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.07232243567705154,
+          "scored": 2
+        },
+        "X010": {
+          "Brier": 0.08056245406914286,
+          "actions": 10,
+          "actual_no_effect": 2,
+          "frequency": 0.2,
+          "mean_risk": 0.2116430200636387,
+          "scored": 10
+        },
+        "X011": {
+          "Brier": 0.05275530260280928,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.18935002200305462,
+          "scored": 8
+        },
+        "X012": {
+          "Brier": 0.08689238777813295,
+          "actions": 3,
+          "actual_no_effect": 1,
+          "frequency": 0.3333333333333333,
+          "mean_risk": 0.20477548241615295,
+          "scored": 3
+        },
+        "X013": {
+          "Brier": 0.09323735173523579,
+          "actions": 3,
+          "actual_no_effect": 1,
+          "frequency": 0.3333333333333333,
+          "mean_risk": 0.20158237467209497,
+          "scored": 3
+        },
+        "X014": {
+          "Brier": 0.052975779922083154,
+          "actions": 11,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.19075466624715112,
+          "scored": 11
+        },
+        "X015": {
+          "Brier": 0.01727891608025437,
+          "actions": 5,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11818693801760674,
+          "scored": 5
+        },
+        "X016": {
+          "Brier": 0.008306516127189651,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.08176865372806788,
+          "scored": 20
+        },
+        "X017": {
+          "Brier": 0.017461303422603013,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11539948228746652,
+          "scored": 20
+        },
+        "X018": {
+          "Brier": 0.00853659361625724,
+          "actions": 18,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.0821473246647252,
+          "scored": 18
+        },
+        "X019": {
+          "Brier": 0.010193779384254798,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.0857997478917241,
+          "scored": 20
+        },
+        "X020": {
+          "Brier": 0.027890180883948075,
+          "actions": 8,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.15322319325059652,
+          "scored": 8
+        },
+        "X021": {
+          "Brier": 0.006847713025130792,
+          "actions": 2,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.07739082351326942,
+          "scored": 2
+        },
+        "X022": {
+          "Brier": 0.06341965184394895,
+          "actions": 13,
+          "actual_no_effect": 1,
+          "frequency": 0.07692307692307693,
+          "mean_risk": 0.1132207575898904,
+          "scored": 13
+        },
+        "X023": {
+          "Brier": 0.10506665526710543,
+          "actions": 10,
+          "actual_no_effect": 1,
+          "frequency": 0.1,
+          "mean_risk": 0.09705808851867914,
+          "scored": 10
+        },
+        "X024": {
+          "Brier": 0.08679052903323331,
+          "actions": 3,
+          "actual_no_effect": 1,
+          "frequency": 0.3333333333333333,
+          "mean_risk": 0.20546311885118484,
+          "scored": 3
+        },
+        "X025": {
+          "Brier": 0.03546033537493988,
+          "actions": 20,
+          "actual_no_effect": 1,
+          "frequency": 0.05,
+          "mean_risk": 0.13242523651570082,
+          "scored": 20
+        },
+        "X026": {
+          "Brier": 0.1238738731300711,
+          "actions": 3,
+          "actual_no_effect": 1,
+          "frequency": 0.3333333333333333,
+          "mean_risk": 0.1658835212389628,
+          "scored": 3
+        },
+        "X027": {
+          "Brier": 0.06927403389851987,
+          "actions": 16,
+          "actual_no_effect": 1,
+          "frequency": 0.0625,
+          "mean_risk": 0.08787118329200894,
+          "scored": 16
+        },
+        "X028": {
+          "Brier": 0.05452630950465099,
+          "actions": 18,
+          "actual_no_effect": 2,
+          "frequency": 0.1111111111111111,
+          "mean_risk": 0.13876919800208676,
+          "scored": 18
+        },
+        "X029": {
+          "Brier": 0.04493537303312535,
+          "actions": 20,
+          "actual_no_effect": 1,
+          "frequency": 0.05,
+          "mean_risk": 0.1049758167937398,
+          "scored": 20
+        },
+        "X030": {
+          "Brier": 0.016137285373535523,
+          "actions": 20,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.11299524242058397,
+          "scored": 20
+        },
+        "X031": {
+          "Brier": 0.05621194060695081,
+          "actions": 15,
+          "actual_no_effect": 1,
+          "frequency": 0.06666666666666667,
+          "mean_risk": 0.17798632668952147,
+          "scored": 15
+        },
+        "X032": {
+          "Brier": 0.002710802277166559,
+          "actions": 2,
+          "actual_no_effect": 0,
+          "frequency": 0.0,
+          "mean_risk": 0.051890214905142784,
+          "scored": 2
+        }
+      },
+      "equal_game": {
+        "Brier": 0.04321139669783203,
+        "contributing_games": 32,
+        "frequency": 0.06920690235439655,
+        "mean_actions": 11.21875,
+        "mean_no_effect_count": 0.53125,
+        "mean_risk": 0.1298758615232709
+      },
+      "pooled": {
+        "Brier": 0.039479811255557475,
+        "actions": 359,
+        "actual_no_effect": 17,
+        "frequency": 0.04735376044568245,
+        "mean_risk": 0.1220906110568631,
+        "scored": 359
+      }
+    }
+  }
+}

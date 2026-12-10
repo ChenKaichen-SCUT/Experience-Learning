@@ -1,0 +1,20 @@
+{
+  "actual_changed": 6,
+  "actual_no_effect_after_replacement": 2,
+  "decisions": 375,
+  "effective_distinct_alternatives": 9,
+  "games_changed": 5,
+  "games_no_trigger": 19,
+  "games_trigger_no_change": 8,
+  "met_replacement_criteria": 6,
+  "not_triggered_fraction": 0.9413333333333334,
+  "reasons": {
+    "alternative_risk_too_high": 3,
+    "below_trigger": 353,
+    "candidate_parse_failure": 3,
+    "replace": 6,
+    "same_dispatched_command": 10
+  },
+  "retained_original_fraction": 0.984,
+  "triggered": 22
+}

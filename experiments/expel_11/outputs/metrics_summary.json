@@ -1,0 +1,204 @@
+{
+  "by_source": {
+    "train": {
+      "A_success": 13,
+      "B_success": 14,
+      "games": 31,
+      "net": 1
+    },
+    "valid_train": {
+      "A_success": 0,
+      "B_success": 0,
+      "games": 1,
+      "net": 0
+    }
+  },
+  "forks": {
+    "A_no_effect": 3,
+    "B_no_effect": 2,
+    "count": 5,
+    "immediate_feedback": {
+      "effect_to_effect": 1,
+      "effect_to_no_effect": 1,
+      "no_effect_to_effect": 2,
+      "no_effect_to_no_effect": 1
+    },
+    "never_diverged": 27
+  },
+  "historical_task_family_counts": {
+    "pick_and_place": 12,
+    "pick_two_obj": 20
+  },
+  "independent_openings": 8,
+  "meets_net_four": false,
+  "original_successful_games": {
+    "changed_and_now_failed": 0,
+    "changed_but_still_successful": 1,
+    "no_action_change": 12
+  },
+  "paired": {
+    "A_rate": 0.40625,
+    "A_success": 13,
+    "B_rate": 0.4375,
+    "B_success": 14,
+    "bootstrap_draws": 10000,
+    "both_fail": 18,
+    "both_success": 13,
+    "delta": 0.03125,
+    "exact_two_sided_McNemar": 1.0,
+    "harm": 0,
+    "net": 1,
+    "paired_95_interval": [
+      0.0,
+      0.09375
+    ],
+    "rescue": 1,
+    "seed": 42
+  },
+  "rooms": {
+    "174350824457abb7ed5a045f677dfebd5e2fcc6bcac3c13ab71f5fb209b87a0d": {
+      "A_success": 1,
+      "B_success": 1,
+      "games": 1,
+      "harms": 0,
+      "leave_out_delta": 0.03225806451612903,
+      "leave_out_net": 1,
+      "net": 0,
+      "rescues": 0,
+      "tasks": [
+        "X027"
+      ]
+    },
+    "6b59fb493c24e1b231c8a150ab1aeb9c672df442fbe46104b04adb787284e2cc": {
+      "A_success": 0,
+      "B_success": 0,
+      "games": 1,
+      "harms": 0,
+      "leave_out_delta": 0.03225806451612903,
+      "leave_out_net": 1,
+      "net": 0,
+      "rescues": 0,
+      "tasks": [
+        "X026"
+      ]
+    },
+    "6b5fc3cb06992652cadf13b507cc74e90120ec4603e133a5737a0bd669dc34bb": {
+      "A_success": 1,
+      "B_success": 1,
+      "games": 3,
+      "harms": 0,
+      "leave_out_delta": 0.034482758620689655,
+      "leave_out_net": 1,
+      "net": 0,
+      "rescues": 0,
+      "tasks": [
+        "X001",
+        "X020",
+        "X029"
+      ]
+    },
+    "80f59d26c640527a34d2cc3c4676b73d6e2eddc0b8a7ee4f1faeeee162150ab1": {
+      "A_success": 2,
+      "B_success": 2,
+      "games": 2,
+      "harms": 0,
+      "leave_out_delta": 0.03333333333333333,
+      "leave_out_net": 1,
+      "net": 0,
+      "rescues": 0,
+      "tasks": [
+        "X003",
+        "X008"
+      ]
+    },
+    "8484cf74a23bfcf4a217f94cb418ec415e8590976161e1440a2b3620aed76d17": {
+      "A_success": 3,
+      "B_success": 3,
+      "games": 3,
+      "harms": 0,
+      "leave_out_delta": 0.034482758620689655,
+      "leave_out_net": 1,
+      "net": 0,
+      "rescues": 0,
+      "tasks": [
+        "X006",
+        "X018",
+        "X023"
+      ]
+    },
+    "bafc12469e923711f25bb13b95431edf771c908de24c73cebf74bac00b1a0839": {
+      "A_success": 3,
+      "B_success": 3,
+      "games": 8,
+      "harms": 0,
+      "leave_out_delta": 0.041666666666666664,
+      "leave_out_net": 1,
+      "net": 0,
+      "rescues": 0,
+      "tasks": [
+        "X005",
+        "X007",
+        "X010",
+        "X011",
+        "X014",
+        "X017",
+        "X025",
+        "X031"
+      ]
+    },
+    "ddbea20577908e49acd3181ddd6ea78e1977fa90f660e35344bdd9eaf08f5065": {
+      "A_success": 0,
+      "B_success": 1,
+      "games": 11,
+      "harms": 0,
+      "leave_out_delta": 0.0,
+      "leave_out_net": 0,
+      "net": 1,
+      "rescues": 1,
+      "tasks": [
+        "X004",
+        "X009",
+        "X012",
+        "X013",
+        "X016",
+        "X019",
+        "X021",
+        "X024",
+        "X028",
+        "X030",
+        "X032"
+      ]
+    },
+    "f7739fc958fb5a15e928b67524dc501e3ca21041d3d1fd70ede60ae5d2b85ee8": {
+      "A_success": 3,
+      "B_success": 3,
+      "games": 3,
+      "harms": 0,
+      "leave_out_delta": 0.034482758620689655,
+      "leave_out_net": 1,
+      "net": 0,
+      "rescues": 0,
+      "tasks": [
+        "X002",
+        "X015",
+        "X022"
+      ]
+    }
+  },
+  "source_counts": {
+    "train": 31,
+    "valid_train": 1
+  },
+  "termination": {
+    "A": {
+      "environment_won": 13,
+      "max_steps": 8,
+      "repeated_action": 11
+    },
+    "B": {
+      "environment_won": 14,
+      "max_steps": 7,
+      "repeated_action": 11
+    }
+  }
+}

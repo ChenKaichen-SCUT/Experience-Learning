@@ -1,0 +1,135 @@
+{
+  "MPNet_new_texts": 505,
+  "arms": {
+    "A": {
+      "identical_base_reply_reuses": 0,
+      "logical_base": {
+        "input_tokens": 1838040,
+        "output_tokens": 14371,
+        "refused_input_tokens": 0,
+        "requests": 696,
+        "responses": 696,
+        "seconds": 342.9090695003979
+      },
+      "measured_action_seconds": 11.988243899890222,
+      "new_candidate": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "refused_input_tokens": 0,
+        "requests": 0,
+        "responses": 0,
+        "seconds": 0.0
+      },
+      "new_physical_base": {
+        "input_tokens": 1838040,
+        "output_tokens": 14371,
+        "refused_input_tokens": 0,
+        "requests": 696,
+        "responses": 696,
+        "seconds": 342.9090695003979
+      },
+      "paths": 32,
+      "physical_environment": {
+        "actual_action": 366,
+        "reset_start": 32
+      },
+      "risk_score_attempts": 366,
+      "risk_scoring_seconds_including_new_encoding": 10.488329399842769,
+      "summed_episode_wall_seconds": 449.7506025998737
+    },
+    "B": {
+      "identical_base_reply_reuses": 679,
+      "logical_base": {
+        "input_tokens": 1899507,
+        "output_tokens": 14870,
+        "refused_input_tokens": 0,
+        "requests": 716,
+        "responses": 716,
+        "seconds": 355.43391890032217
+      },
+      "measured_action_seconds": 11.259865699801594,
+      "new_candidate": {
+        "input_tokens": 59493,
+        "output_tokens": 259,
+        "refused_input_tokens": 0,
+        "requests": 22,
+        "responses": 22,
+        "seconds": 28.395214699965436
+      },
+      "new_physical_base": {
+        "input_tokens": 107353,
+        "output_tokens": 785,
+        "refused_input_tokens": 0,
+        "requests": 37,
+        "responses": 37,
+        "seconds": 18.982816499948967
+      },
+      "paths": 32,
+      "physical_environment": {
+        "actual_action": 375,
+        "reset_start": 32
+      },
+      "risk_score_attempts": 384,
+      "risk_scoring_seconds_including_new_encoding": 104.79695580073167,
+      "summed_episode_wall_seconds": 181.93937780009583
+    }
+  },
+  "collection_wall_seconds": 644.3609509000089,
+  "elapsed_scope": "Collection includes serving, split setup and both groups. Per-score timings include encoding. Post-outcome A scoring is separate.",
+  "environment": {
+    "actual_action": 741,
+    "reset_start": 64
+  },
+  "historical_rescreen_resets": 0,
+  "logical_base_calls": {
+    "input_tokens": 3737547,
+    "output_tokens": 29241,
+    "refused_input_tokens": 0,
+    "requests": 1412,
+    "responses": 1412,
+    "seconds": 698.3429884007201
+  },
+  "new_MPNet_by_phase": {
+    "A_after_outcome_freeze": {
+      "batches": 7,
+      "seconds": 6.5212522999499924,
+      "texts": 10
+    },
+    "B_online": {
+      "batches": 304,
+      "seconds": 103.80488449975383,
+      "texts": 495
+    }
+  },
+  "new_base_calls": {
+    "input_tokens": 1945393,
+    "output_tokens": 15156,
+    "refused_input_tokens": 0,
+    "requests": 733,
+    "responses": 733,
+    "seconds": 361.89188600034686
+  },
+  "new_candidate_calls": {
+    "input_tokens": 59493,
+    "output_tokens": 259,
+    "refused_input_tokens": 0,
+    "requests": 22,
+    "responses": 22,
+    "seconds": 28.395214699965436
+  },
+  "separate_native_encoding_QA": {
+    "bitwise_identical_vectors": 505,
+    "embedding_archive": "2a027c1267c9535e01f39b391ec6fb3f64c96dd8a4d4da9ae9a9e1fd887dfb51",
+    "max_abs_vector_error": 0.0,
+    "new_Qwen_calls": 0,
+    "new_environment_actions": 0,
+    "seconds": 91.2876817000215,
+    "unique_texts": 505,
+    "verified_native_chunks": 569
+  },
+  "technical_replay_actions": 0,
+  "technical_restore_resets": 0,
+  "total_physical_Qwen_requests": 755,
+  "total_physical_input_tokens": 2004886,
+  "total_physical_output_tokens": 15415
+}

@@ -1,0 +1,28 @@
+seed: 42
+world_seed: 1729
+paths: 64
+games: 32
+groups: [A_native_P1, B_adaptive_risk]
+model: Qwen3-8B-Q4_K_M
+context: 40960
+temperature: 0
+top_k: 1
+top_p: 1
+min_p: 0
+repeat_penalty: 1
+max_tokens: -1
+enable_thinking: false
+native_stop: ["\n", "\n\n"]
+max_environment_actions: 20
+static_P1_rules: 17
+risk_model: ExpeL-7 UV_N/M2
+parameters_sha256: e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323
+encoder: frozen all-mpnet-base-v2
+native_content_tokens_per_segment: 382
+trigger_at_or_above: 0.50
+alternative_strictly_below: 0.50
+minimum_risk_reduction: 0.20
+max_alternatives_per_trigger: 1
+paired_bootstrap_replicates: 10000
+primary_progression_net_games: 4
+sensitivity: leave one entire opening group out

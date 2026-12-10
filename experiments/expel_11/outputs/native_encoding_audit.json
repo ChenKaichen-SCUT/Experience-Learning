@@ -1,0 +1,10 @@
+{
+  "bitwise_identical_vectors": 505,
+  "embedding_archive": "2a027c1267c9535e01f39b391ec6fb3f64c96dd8a4d4da9ae9a9e1fd887dfb51",
+  "max_abs_vector_error": 0.0,
+  "new_Qwen_calls": 0,
+  "new_environment_actions": 0,
+  "seconds": 91.2876817000215,
+  "unique_texts": 505,
+  "verified_native_chunks": 569
+}

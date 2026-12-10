@@ -1,0 +1,589 @@
+{
+  "harm": {
+    "eligible": 0,
+    "example": null
+  },
+  "rescue": {
+    "eligible": 1,
+    "example": {
+      "A_observed_tail": [
+        {
+          "actual_command": "take creditcard 1 from drawer 4",
+          "feedback": "Nothing happens.",
+          "raw": "Nothing happens.",
+          "step": 10,
+          "won": false
+        }
+      ],
+      "B_all_replacements": [
+        {
+          "actual": {
+            "command": "take creditcard 1 from drawer 4 again",
+            "done": false,
+            "no_effect": 1,
+            "official": "take creditcard 1 from drawer 4 again",
+            "raw": "Nothing happens.",
+            "receipt_sha256": "8a70db8f983aaafb0f939c2e73c6fa946931d196cc343fec6b30050430e03d6e",
+            "visible": "Nothing happens.",
+            "won": false
+          },
+          "alternative": "take creditcard 1 from drawer 4 again",
+          "original": "take creditcard 1 from drawer 4",
+          "p0": 0.9691560864448547,
+          "p1": 0.3642432689666748,
+          "step": 10
+        },
+        {
+          "actual": {
+            "command": "go to sidetable 1",
+            "done": false,
+            "no_effect": 0,
+            "official": "go to sidetable 1",
+            "raw": "You arrive at sidetable 1. On the sidetable 1, you see a creditcard 2.",
+            "receipt_sha256": "77818f42178499e76cc8342d7f8fe8e450f88614e19a063ac0f68405635dab9b",
+            "visible": "You arrive at sidetable 1. On the sidetable 1, you see a creditcard 2.",
+            "won": false
+          },
+          "alternative": "go to sidetable 1",
+          "original": "take creditcard 1 from drawer 4",
+          "p0": 0.8595533967018127,
+          "p1": 0.11967206746339798,
+          "step": 12
+        }
+      ],
+      "B_observed_tail": [
+        {
+          "actual_command": "take creditcard 1 from drawer 4 again",
+          "feedback": "Nothing happens.",
+          "raw": "Nothing happens.",
+          "step": 10,
+          "won": false
+        },
+        {
+          "actual_command": "N/A",
+          "feedback": "You are thinking too many times without taking action.",
+          "raw": "Nothing happens.",
+          "step": 11,
+          "won": false
+        },
+        {
+          "actual_command": "go to sidetable 1",
+          "feedback": "You arrive at sidetable 1. On the sidetable 1, you see a creditcard 2.",
+          "raw": "You arrive at sidetable 1. On the sidetable 1, you see a creditcard 2.",
+          "step": 12,
+          "won": false
+        },
+        {
+          "actual_command": "take creditcard 2 from sidetable 1",
+          "feedback": "You pick up the creditcard 2 from the sidetable 1.",
+          "raw": "You pick up the creditcard 2 from the sidetable 1.",
+          "step": 13,
+          "won": false
+        },
+        {
+          "actual_command": "go to dresser 1",
+          "feedback": "You arrive at dresser 1. On the dresser 1, you see a houseplant 1, a keychain 1, a laptop 1, a remotecontrol 1, and a television 1.",
+          "raw": "You arrive at dresser 1. On the dresser 1, you see a houseplant 1, a keychain 1, a laptop 1, a remotecontrol 1, and a television 1.",
+          "step": 14,
+          "won": false
+        },
+        {
+          "actual_command": "move creditcard 2 to dresser 1",
+          "feedback": "You move the creditcard 2 to the dresser 1.",
+          "raw": "You move the creditcard 2 to the dresser 1.",
+          "step": 15,
+          "won": false
+        },
+        {
+          "actual_command": "go to coffeetable 1",
+          "feedback": "You arrive at coffeetable 1. On the coffeetable 1, you see a creditcard 1, a statue 1, and a watch 1.",
+          "raw": "You arrive at coffeetable 1. On the coffeetable 1, you see a creditcard 1, a statue 1, and a watch 1.",
+          "step": 16,
+          "won": false
+        },
+        {
+          "actual_command": "take creditcard 1 from coffeetable 1",
+          "feedback": "You pick up the creditcard 1 from the coffeetable 1.",
+          "raw": "You pick up the creditcard 1 from the coffeetable 1.",
+          "step": 17,
+          "won": false
+        },
+        {
+          "actual_command": "go to dresser 1",
+          "feedback": "You arrive at dresser 1. On the dresser 1, you see a creditcard 2, a houseplant 1, a keychain 1, a laptop 1, a remotecontrol 1, and a television 1.",
+          "raw": "You arrive at dresser 1. On the dresser 1, you see a creditcard 2, a houseplant 1, a keychain 1, a laptop 1, a remotecontrol 1, and a television 1.",
+          "step": 18,
+          "won": false
+        },
+        {
+          "actual_command": "move creditcard 1 to dresser 1",
+          "feedback": "Task is SOLVED.",
+          "raw": "You move the creditcard 1 to the dresser 1.",
+          "step": 19,
+          "won": true
+        }
+      ],
+      "correctly_classified_B_steps": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "first_matched_divergence": {
+        "A_actual": {
+          "command": "take creditcard 1 from drawer 4",
+          "done": false,
+          "no_effect": 1,
+          "official": "take creditcard 1 from drawer 4",
+          "raw": "Nothing happens.",
+          "receipt_sha256": "8a70db8f983aaafb0f939c2e73c6fa946931d196cc343fec6b30050430e03d6e",
+          "visible": "Nothing happens.",
+          "won": false
+        },
+        "A_success": false,
+        "B_actual": {
+          "command": "take creditcard 1 from drawer 4 again",
+          "done": false,
+          "no_effect": 1,
+          "official": "take creditcard 1 from drawer 4 again",
+          "raw": "Nothing happens.",
+          "receipt_sha256": "8a70db8f983aaafb0f939c2e73c6fa946931d196cc343fec6b30050430e03d6e",
+          "visible": "Nothing happens.",
+          "won": false
+        },
+        "B_success": true,
+        "alternative_risk": 0.3642432689666748,
+        "base_request_sha256": [
+          "e233af203cda780b1f84bdd9f28ef15840b55c6c7a052bae65890fbff9c2a9e0",
+          "db98eb656ad9ccee34ce1c624ff99ba48e67d28a57708e59fd5adda5f41c4afe",
+          "b18d1964f693839c53b51015f687405ad562aaa05be5afd0328cf505e6d600cc",
+          "6a48e5af4dbdb6cd73960594c9d2164bbf89d443992f54662956d6c8ff0f3344",
+          "1d525e43744e6e246f2138bdbd6efd64786fbc82a1635b92089f8357bbcb7677",
+          "d007b62939be5f6cfe492de271eecad348557c481ee515ef78239958021d6712",
+          "5de686f315217be2022ef234eb78440ca31407af1cba01453638ff096c967f60",
+          "d5e9803d146052f1e208e9e3873fbb06e27850a65712cb128a12391a5fefe146",
+          "23c8f45f1677820da1baafe12ae9ab15ede760166af1031648ca3c8fac645a23",
+          "11e3433604737cbeb9e0775f7aed1c0c2090755733fde10307b15f1db241935d",
+          "f2a519ab58243ada71ad7fe426829188e0171d3aac7a494cbf9f0b708454dcc0",
+          "dd4d61c110a4531e7ca226dbb884a906e9e93a84f6f853b858fc4e90bd2d4bd6",
+          "661297e4a65243b154d0d95bef2785c570d8fb2079a6fac51139661ceba188a0",
+          "a8b14b234909e89de34dd1669f4dfff840c3dcf4af6ae975453bc589a5aebb91",
+          "b4c55ac05eedd6afb3800ba26b7f8778f1ff25656dab96da8d028abf708460b5",
+          "eb8cd41cba1b1ec436cec6722e0ccfec23eaf47fc7d18814b1e80a4291aca7ec",
+          "64c78fc2ca231e11e059e2d350dd2fce0b5f46c5036bd03759ba02e0031d5e03",
+          "ec1beddb3960d08aa918c522d820fac55be2fff479183ed9c47fdadbfe336e90",
+          "0a9bb0eba45aacfae4197baf3dc7233e02843268ec8629631862fca534eec358",
+          "ec55e47865ef2a6e45ac95c84f0dd0c0384c4d83a41c27ced0a04d02fd4f4cc0",
+          "0473029094aacbac4620c35705afc859e2fc0f9d002128ec13aed10e68ccc2ce"
+        ],
+        "base_response_sha256": [
+          "0a4074d351259dd8a0fba2e9d6db2b70738c857b71e6e932e305ebf4cc23a9b5",
+          "50c8f309564cd4246846ccbe7c8169a20ff954e5bcc6180b39e2989763ecb352",
+          "524baf957d962205153a5614a785bf27ca308a4d2db6ddeeb899060cbad8f6dd",
+          "095d8ca7e0b2f97dc6cf2c7dda03d6fc646957bd9ad7f9f0a465722f8bb60178",
+          "003554cb78cbf55448355fa96bcb9e10e21c3228c60767d15c03d3b5356dab75",
+          "486f34e3daaba356dc1b72458dc2398649274110425f04f8c23b10f3cb536d13",
+          "858407f21e4ecaa0a29a3ed805ed73287b455acaa36a873e6f8adc8c6b58f433",
+          "c8505458d5d4e42dc76d0f703b7d86a18a4d353ec63e5d3709fc7abd78b60a2a",
+          "8d38aabcf433af671e7f0d94f95c68b36a7f4e92f600c9bfe170fff5c9016be5",
+          "7581cf1f3133113c2a50f759ada23b6db426f30e14aafcdce3ac0984ba726a9e",
+          "a490a82c781911d2796fafdb82a0b5ddfbda5e2fe8ed83292eeef8af509fcfda",
+          "a0cfd043983165df6ad71a9d2589b50bf5271b965e2ccd5487668558da7e4800",
+          "8d6a2440aa9accea8b4d824017077a9424b8a6eb2eae108091e7ddd027032e48",
+          "c5942e8e3ddc03a6f626c149591dea697af9c7c3d85def034ee2594924927f0a",
+          "2f26c513eef4f839977074b0a66eed4e01ab78d1f4959fb4699477b1ebf8513f",
+          "858eb08f2ee289f906996dbe478189d2f393d3069d6a84718c4922cfd4a9ecb5",
+          "cfce118a4a3e612bcb30125b041bf7c57eae786b5d6b3392a5d38397166d63f0",
+          "7fdba38107833a6124ba75220e5dbcbd14f4b87d81ad45c693e1db247fadb6ec",
+          "fbd31a6d83aa30e96c46e61160045cbe5f6217f6728293a4a23fdbe8f30036f7",
+          "88bf935b805f6b6baa32d627ba1d4c4f44f6a2e3d5dfe0329fd5527f27c62f95",
+          "b7055f11749f9955c2042c62ff36f01f8dfc64142823359e9bc494567d729fa8"
+        ],
+        "diverged": true,
+        "game_id": "fe8445bf815c06e088b3ba49cf6745e7eb62e4db184cfd0d546f59b8e425926c",
+        "matched_prefix": [
+          {
+            "dispatch": "go to drawer 1",
+            "feedback": "You arrive at drawer 1. The drawer 1 is closed.",
+            "receipt_sha256": "a9ddfd2e1673eb928d136ec82ce80db41adca7b08905ad30ef3ac1528f12d525",
+            "step": 1
+          },
+          {
+            "dispatch": "open drawer 1",
+            "feedback": "You open the drawer 1. The drawer 1 is open.",
+            "receipt_sha256": "fc8b5fc6d04f4c4cb30e8d49333989d676a8251d51317f031c3febd018e3f0e7",
+            "step": 2
+          },
+          {
+            "dispatch": "go to drawer 2",
+            "feedback": "You arrive at drawer 2. The drawer 2 is closed.",
+            "receipt_sha256": "824c5311b8fbf5035cd8779ca87175ff5afc20f644476b956c214b32aab7bc53",
+            "step": 3
+          },
+          {
+            "dispatch": "open drawer 2",
+            "feedback": "You open the drawer 2. The drawer 2 is open.",
+            "receipt_sha256": "288b5b78b3d0d94845cd3415f2c0c6c06657e666e3faea72cbe60e5cf0ce9c11",
+            "step": 4
+          },
+          {
+            "dispatch": "go to drawer 3",
+            "feedback": "You arrive at drawer 3. The drawer 3 is closed.",
+            "receipt_sha256": "75a229dc656445871a6dda24fa7206954f485d8dc88a30d370a02dfc36dc0279",
+            "step": 5
+          },
+          {
+            "dispatch": "open drawer 3",
+            "feedback": "You open the drawer 3. The drawer 3 is open.",
+            "receipt_sha256": "5e8b10b09dce04111c130ca6f77453007cc8c5515079b81ae5c4b505304d6e1b",
+            "step": 6
+          },
+          {
+            "dispatch": "go to drawer 4",
+            "feedback": "You arrive at drawer 4. The drawer 4 is closed.",
+            "receipt_sha256": "87175fad7e9019e3828b238a6cb4cee83c9fdb478c34b920b88d5f2c498ebdde",
+            "step": 7
+          },
+          {
+            "dispatch": "open drawer 4",
+            "feedback": "You open the drawer 4. The drawer 4 is open.",
+            "receipt_sha256": "d89ececeef4d02d58d88b7725df76f7301e37de3ac85dc781edd1e1a3340e429",
+            "step": 8
+          },
+          {
+            "dispatch": "take creditcard 1 from drawer 4",
+            "feedback": "Nothing happens.",
+            "receipt_sha256": "8a70db8f983aaafb0f939c2e73c6fa946931d196cc343fec6b30050430e03d6e",
+            "step": 9
+          }
+        ],
+        "original_proposal": "take creditcard 1 from drawer 4",
+        "original_risk": 0.9691560864448547,
+        "reset_sha256": "58256e39fe3705a73ea9b7287357c0a27c3c66bed5417165ec871417cc6122a1",
+        "risk_reduction": 0.6049128174781799,
+        "step": 10,
+        "t": "X028",
+        "visible_state_before": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to drawer 1",
+              "step": 1,
+              "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 1",
+              "step": 2,
+              "visible_observation": "You open the drawer 1. The drawer 1 is open."
+            },
+            {
+              "dispatched_command": "go to drawer 2",
+              "step": 3,
+              "visible_observation": "You arrive at drawer 2. The drawer 2 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 2",
+              "step": 4,
+              "visible_observation": "You open the drawer 2. The drawer 2 is open."
+            },
+            {
+              "dispatched_command": "go to drawer 3",
+              "step": 5,
+              "visible_observation": "You arrive at drawer 3. The drawer 3 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 3",
+              "step": 6,
+              "visible_observation": "You open the drawer 3. The drawer 3 is open."
+            },
+            {
+              "dispatched_command": "go to drawer 4",
+              "step": 7,
+              "visible_observation": "You arrive at drawer 4. The drawer 4 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 4",
+              "step": 8,
+              "visible_observation": "You open the drawer 4. The drawer 4 is open."
+            },
+            {
+              "dispatched_command": "take creditcard 1 from drawer 4",
+              "step": 9,
+              "visible_observation": "Nothing happens."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, and a sofa 1.",
+          "latest_observation": "Nothing happens.",
+          "task": "Your task is to: put two creditcard in dresser."
+        }
+      },
+      "game_id": "fe8445bf815c06e088b3ba49cf6745e7eb62e4db184cfd0d546f59b8e425926c",
+      "inspected_B_step": 10,
+      "reason": "replace",
+      "scores": {
+        "alternative": 0.3642432689666748,
+        "original": 0.9691560864448547
+      },
+      "state_before": {
+        "executed_history": [
+          {
+            "dispatched_command": "go to drawer 1",
+            "step": 1,
+            "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+          },
+          {
+            "dispatched_command": "open drawer 1",
+            "step": 2,
+            "visible_observation": "You open the drawer 1. The drawer 1 is open."
+          },
+          {
+            "dispatched_command": "go to drawer 2",
+            "step": 3,
+            "visible_observation": "You arrive at drawer 2. The drawer 2 is closed."
+          },
+          {
+            "dispatched_command": "open drawer 2",
+            "step": 4,
+            "visible_observation": "You open the drawer 2. The drawer 2 is open."
+          },
+          {
+            "dispatched_command": "go to drawer 3",
+            "step": 5,
+            "visible_observation": "You arrive at drawer 3. The drawer 3 is closed."
+          },
+          {
+            "dispatched_command": "open drawer 3",
+            "step": 6,
+            "visible_observation": "You open the drawer 3. The drawer 3 is open."
+          },
+          {
+            "dispatched_command": "go to drawer 4",
+            "step": 7,
+            "visible_observation": "You arrive at drawer 4. The drawer 4 is closed."
+          },
+          {
+            "dispatched_command": "open drawer 4",
+            "step": 8,
+            "visible_observation": "You open the drawer 4. The drawer 4 is open."
+          },
+          {
+            "dispatched_command": "take creditcard 1 from drawer 4",
+            "step": 9,
+            "visible_observation": "Nothing happens."
+          }
+        ],
+        "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, and a sofa 1.",
+        "latest_observation": "Nothing happens.",
+        "task": "Your task is to: put two creditcard in dresser."
+      },
+      "t": "X028",
+      "task": {
+        "A_no_effect": "2",
+        "A_steps": "10",
+        "A_stop": "repeated_action",
+        "A_won": "0",
+        "B_no_effect": "3",
+        "B_replacements": "2",
+        "B_steps": "19",
+        "B_stop": "environment_won",
+        "B_triggers": "3",
+        "B_won": "1",
+        "first_fork_step": "10",
+        "game_id": "fe8445bf815c06e088b3ba49cf6745e7eb62e4db184cfd0d546f59b8e425926c",
+        "opening_sha256": "ddbea20577908e49acd3181ddd6ea78e1977fa90f660e35344bdd9eaf08f5065",
+        "split": "train",
+        "t": "X028"
+      }
+    }
+  },
+  "risk_correct_but_B_failed": {
+    "eligible": 18,
+    "example": {
+      "A_observed_tail": [
+        {
+          "actual_command": "N/A",
+          "feedback": "You are thinking too many times without taking action.",
+          "raw": "Nothing happens.",
+          "step": 1,
+          "won": false
+        },
+        {
+          "actual_command": "go to cabinet 1",
+          "feedback": "You arrive at cabinet 1. The cabinet 1 is closed.",
+          "raw": "You arrive at cabinet 1. The cabinet 1 is closed.",
+          "step": 2,
+          "won": false
+        },
+        {
+          "actual_command": "open cabinet 1",
+          "feedback": "You open the cabinet 1. The cabinet 1 is open.",
+          "raw": "You open the cabinet 1. The cabinet 1 is open. In it, you see nothing.",
+          "step": 3,
+          "won": false
+        },
+        {
+          "actual_command": "take remotecontrol 1 from cabinet 1",
+          "feedback": "Nothing happens.",
+          "raw": "Nothing happens.",
+          "step": 4,
+          "won": false
+        },
+        {
+          "actual_command": "take remotecontrol 1 from cabinet 1",
+          "feedback": "Nothing happens.",
+          "raw": "Nothing happens.",
+          "step": 5,
+          "won": false
+        }
+      ],
+      "B_all_replacements": [
+        {
+          "actual": {
+            "command": "go to cabinet 1",
+            "done": false,
+            "no_effect": 0,
+            "official": "go to cabinet 1",
+            "raw": "You arrive at cabinet 1. The cabinet 1 is closed.",
+            "receipt_sha256": "bb84496c55b9a94b3403fb3b62cc43dcfaff66c8cbf57569948d6fb2b2d9bc0a",
+            "visible": "You arrive at cabinet 1. The cabinet 1 is closed.",
+            "won": false
+          },
+          "alternative": "go to cabinet 1",
+          "original": "N/A",
+          "p0": 0.5837926268577576,
+          "p1": 0.048092812299728394,
+          "step": 1
+        }
+      ],
+      "B_observed_tail": [
+        {
+          "actual_command": "go to cabinet 1",
+          "feedback": "You arrive at cabinet 1. The cabinet 1 is closed.",
+          "raw": "You arrive at cabinet 1. The cabinet 1 is closed.",
+          "step": 1,
+          "won": false
+        },
+        {
+          "actual_command": "open cabinet 1",
+          "feedback": "You open the cabinet 1. The cabinet 1 is open.",
+          "raw": "You open the cabinet 1. The cabinet 1 is open. In it, you see nothing.",
+          "step": 2,
+          "won": false
+        },
+        {
+          "actual_command": "take remotecontrol 1 from cabinet 1",
+          "feedback": "Nothing happens.",
+          "raw": "Nothing happens.",
+          "step": 3,
+          "won": false
+        },
+        {
+          "actual_command": "take remotecontrol 1 from cabinet 1",
+          "feedback": "Nothing happens.",
+          "raw": "Nothing happens.",
+          "step": 4,
+          "won": false
+        }
+      ],
+      "correctly_classified_B_steps": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "first_matched_divergence": {
+        "A_actual": {
+          "command": "N/A",
+          "done": false,
+          "no_effect": 1,
+          "official": "N/A",
+          "raw": "Nothing happens.",
+          "receipt_sha256": "4a4951344a9979497de3749c0b5e8d0e697922ef5c13529ac82104f6f0fe1d98",
+          "visible": "You are thinking too many times without taking action.",
+          "won": false
+        },
+        "A_success": false,
+        "B_actual": {
+          "command": "go to cabinet 1",
+          "done": false,
+          "no_effect": 0,
+          "official": "go to cabinet 1",
+          "raw": "You arrive at cabinet 1. The cabinet 1 is closed.",
+          "receipt_sha256": "bb84496c55b9a94b3403fb3b62cc43dcfaff66c8cbf57569948d6fb2b2d9bc0a",
+          "visible": "You arrive at cabinet 1. The cabinet 1 is closed.",
+          "won": false
+        },
+        "B_success": false,
+        "alternative_risk": 0.048092812299728394,
+        "base_request_sha256": [
+          "96e40975f692b6833fb1ff7cb6643dad2c07ddb926679ceed116764915058595",
+          "4b9bfa4be09e74458c19ee676567da1f2745a2e02fc54ce236e91a4c586a4140",
+          "a5115b0c3711533c6baa33d2ad27eda81851f8584604727326dc06056133dc90"
+        ],
+        "base_response_sha256": [
+          "b9518b4d34f976b04cf8c6570054f16b2cdd589860986f5d3551ddb37c2e0729",
+          "46ed5b7d6ea8b557701dac820c124eff80ee27d19eac97060a46eab66a0eebf7",
+          "2a3fa0d54dcd9e8bf10ead8cf97041b3b0103359a8eeeaa847991567c0e20e4b"
+        ],
+        "diverged": true,
+        "game_id": "91b4eb064367334fdef2f646fd417e59a0a7bd672a6fea8daf4ca541c979798a",
+        "matched_prefix": [],
+        "original_proposal": "N/A",
+        "original_risk": 0.5837926268577576,
+        "reset_sha256": "c6e64370a15593d5aaf53ad7d02ca918061034762f4822e3dd2b1073d20cfcfe",
+        "risk_reduction": 0.5356998145580292,
+        "step": 1,
+        "t": "X021",
+        "visible_state_before": {
+          "executed_history": [],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, and a sofa 1.",
+          "latest_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, and a sofa 1.",
+          "task": "Your task is to: put some remotecontrol on dresser."
+        }
+      },
+      "game_id": "91b4eb064367334fdef2f646fd417e59a0a7bd672a6fea8daf4ca541c979798a",
+      "inspected_B_step": 1,
+      "reason": "replace",
+      "scores": {
+        "alternative": 0.048092812299728394,
+        "original": 0.5837926268577576
+      },
+      "state_before": {
+        "executed_history": [],
+        "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, and a sofa 1.",
+        "latest_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, and a sofa 1.",
+        "task": "Your task is to: put some remotecontrol on dresser."
+      },
+      "t": "X021",
+      "task": {
+        "A_no_effect": "3",
+        "A_steps": "5",
+        "A_stop": "repeated_action",
+        "A_won": "0",
+        "B_no_effect": "2",
+        "B_replacements": "1",
+        "B_steps": "4",
+        "B_stop": "repeated_action",
+        "B_triggers": "3",
+        "B_won": "0",
+        "first_fork_step": "1",
+        "game_id": "91b4eb064367334fdef2f646fd417e59a0a7bd672a6fea8daf4ca541c979798a",
+        "opening_sha256": "ddbea20577908e49acd3181ddd6ea78e1977fa90f660e35344bdd9eaf08f5065",
+        "split": "train",
+        "t": "X021"
+      }
+    }
+  }
+}
