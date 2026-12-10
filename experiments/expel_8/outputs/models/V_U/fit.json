@@ -1,0 +1,67 @@
+{
+  "archived_M2": "5e5b55f68985ab94f12b27b41160053d28cab27a732759524ee9bd965c271369",
+  "frozen_map_and_support_seconds": 1.026424900017446,
+  "head_order": [
+    "V",
+    "V_no_effect",
+    "V_other"
+  ],
+  "heads": {
+    "V": {
+      "active_binary_terms": 8475,
+      "conditions": 8024,
+      "failed_tails": 7125,
+      "games": 128,
+      "gradient_inf": 4.4535447571479806e-07,
+      "iterations": 41,
+      "mean_condition_weight": 1.0,
+      "mixed_conditions": 451,
+      "objective": 0.39285899641271554,
+      "optimization_seconds": 0.07245890001649968,
+      "regularization": "0.5 * ||coef||^2 in summed weighted likelihood; intercept unpenalized",
+      "states": 7199,
+      "successful_tails": 3909,
+      "train_frequency": 0.5411111303627558,
+      "weight_mass": 8024.0
+    },
+    "V_no_effect": {
+      "active_binary_terms": 1848,
+      "conditions": 1796,
+      "failed_tails": 1756,
+      "games": 114,
+      "gradient_inf": 6.028998951606208e-07,
+      "iterations": 45,
+      "mean_condition_weight": 0.9999999999999999,
+      "mixed_conditions": 52,
+      "objective": 0.3974440462986075,
+      "optimization_seconds": 0.018002400000113994,
+      "regularization": "0.5 * ||coef||^2 in summed weighted likelihood; intercept unpenalized",
+      "states": 1696,
+      "successful_tails": 338,
+      "train_frequency": 0.2736665322529872,
+      "weight_mass": 1795.9999999999998
+    },
+    "V_other": {
+      "active_binary_terms": 6627,
+      "conditions": 6228,
+      "failed_tails": 5369,
+      "games": 128,
+      "gradient_inf": 7.368831175824197e-07,
+      "iterations": 39,
+      "mean_condition_weight": 1.0,
+      "mixed_conditions": 399,
+      "objective": 0.40193998312833557,
+      "optimization_seconds": 0.0493080000160262,
+      "regularization": "0.5 * ||coef||^2 in summed weighted likelihood; intercept unpenalized",
+      "states": 5809,
+      "successful_tails": 3571,
+      "train_frequency": 0.5871936095223627,
+      "weight_mass": 6228.0
+    }
+  },
+  "new_parameters": 1539,
+  "parameter_sha256": "0c56ad0b594d8bba0f3b16c54f7bd8dd9c9c80c393c7c1c1dd523898841d153f",
+  "split": "V_U",
+  "total_seconds": 1.178171800012933,
+  "training_packet": "3afaf5abb9a8e7577101903d5f8becd1d692feefe26e178bc475962b2b5bf1e9"
+}

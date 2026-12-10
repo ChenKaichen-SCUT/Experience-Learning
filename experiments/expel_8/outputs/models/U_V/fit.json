@@ -1,0 +1,67 @@
+{
+  "archived_M2": "fb49498dc8392696cfdb5a179f173b293296812b98c704b168b166cab4185bc4",
+  "frozen_map_and_support_seconds": 1.0590570000058506,
+  "head_order": [
+    "V",
+    "V_no_effect",
+    "V_other"
+  ],
+  "heads": {
+    "V": {
+      "active_binary_terms": 9447,
+      "conditions": 8683,
+      "failed_tails": 7564,
+      "games": 134,
+      "gradient_inf": 9.987300260500886e-07,
+      "iterations": 63,
+      "mean_condition_weight": 1.0,
+      "mixed_conditions": 764,
+      "objective": 0.4682929430495248,
+      "optimization_seconds": 0.11202050000429153,
+      "regularization": "0.5 * ||coef||^2 in summed weighted likelihood; intercept unpenalized",
+      "states": 7801,
+      "successful_tails": 4368,
+      "train_frequency": 0.5014917503660608,
+      "weight_mass": 8683.0
+    },
+    "V_no_effect": {
+      "active_binary_terms": 1944,
+      "conditions": 1849,
+      "failed_tails": 1791,
+      "games": 126,
+      "gradient_inf": 7.275352691791577e-07,
+      "iterations": 32,
+      "mean_condition_weight": 1.0,
+      "mixed_conditions": 95,
+      "objective": 0.38480858202481694,
+      "optimization_seconds": 0.014693800010718405,
+      "regularization": "0.5 * ||coef||^2 in summed weighted likelihood; intercept unpenalized",
+      "states": 1731,
+      "successful_tails": 444,
+      "train_frequency": 0.24456361650911626,
+      "weight_mass": 1849.0
+    },
+    "V_other": {
+      "active_binary_terms": 7503,
+      "conditions": 6834,
+      "failed_tails": 5773,
+      "games": 134,
+      "gradient_inf": 3.1451580774908706e-07,
+      "iterations": 46,
+      "mean_condition_weight": 1.0,
+      "mixed_conditions": 669,
+      "objective": 0.4720932371173738,
+      "optimization_seconds": 0.059172899986151606,
+      "regularization": "0.5 * ||coef||^2 in summed weighted likelihood; intercept unpenalized",
+      "states": 6410,
+      "successful_tails": 3924,
+      "train_frequency": 0.556393505872407,
+      "weight_mass": 6834.0
+    }
+  },
+  "new_parameters": 1539,
+  "parameter_sha256": "95c0f07e5aaffeb8eb9fd956e3e9cad2f58e108e37ad8146001b2cc6bb5e061a",
+  "split": "U_V",
+  "total_seconds": 1.2577167999988887,
+  "training_packet": "fbc483961ddcaf8df888de05d6b271da056a6ff8185b3e4f4d2f7f050815b5cf"
+}

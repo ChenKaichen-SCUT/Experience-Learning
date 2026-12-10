@@ -1,0 +1,47 @@
+{
+  "archived_M2": {
+    "UV_N": {
+      "M0": "d3fd9100e72067e3745752ef8e1548664218b9a367f31ff94f175569ce9d240d",
+      "M1": "638eaf4a7fb74d7756fc9c75cd76edc189a0a6a8d144aac563925303e3d1c51f",
+      "M2": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323"
+    },
+    "U_V": {
+      "M0": "a1ba981a4f33e34273aa953b3faee132384aabc862137eb0525acaba3897f00b",
+      "M1": "2e0d16e2d30e33113f895630bd5aec2e9a00e8ced74579e372d854f8ebfee5dd",
+      "M2": "fb49498dc8392696cfdb5a179f173b293296812b98c704b168b166cab4185bc4"
+    },
+    "V_U": {
+      "M0": "cf02e2ca3c7ad837ac318981963bc2ac09975b0084dfdefce91915846fb5855f",
+      "M1": "19f8e49fa8969dc7dfd38b87ed87f46d7a50889838bb76215b18f757b086d409",
+      "M2": "5e5b55f68985ab94f12b27b41160053d28cab27a732759524ee9bd965c271369"
+    }
+  },
+  "head_order": [
+    "V",
+    "V_no_effect",
+    "V_other"
+  ],
+  "models": {
+    "UV_N": {
+      "fit.json": "6820eb9f640752bd67c33b785b35f272a12695b343555189f9ffb7cdfaa07db2",
+      "parameters.npz": "fb6b9c2525f993c6de9553bdcf49b49a205d1da12f91bb67e4ff655428e320ca",
+      "read_audit.json": "e39f5d6936b741b773a4eaa357be023d46c7a41ba1f9e5d4c5673a242313da09",
+      "support.json": "e3e96ac15424918e32a3f1e88fc6c5969e7909624457bfa0cbf55afbc17daf55"
+    },
+    "U_V": {
+      "fit.json": "cd2b84dbc1fe45bfdd94f819d7c770b26953455ad967734eb8c822f56bca1647",
+      "parameters.npz": "95c0f07e5aaffeb8eb9fd956e3e9cad2f58e108e37ad8146001b2cc6bb5e061a",
+      "read_audit.json": "d1fe1d443bdccdc7e91f4cb80e837793c47cd9cb19011be6a12523379acb7f4b",
+      "support.json": "96bf826b2796f3a06620ebeb0cf7da082af8ff033c6d7199dfe0d3cf6806c8b9"
+    },
+    "V_U": {
+      "fit.json": "f209958964d67ba5ac2913712cde163822de8d757764a377ca24d1a35d4345e6",
+      "parameters.npz": "0c56ad0b594d8bba0f3b16c54f7bd8dd9c9c80c393c7c1c1dd523898841d153f",
+      "read_audit.json": "6232888b876e4637370b2565e90da88c6f01859bba9b440fb2972e2655bb1ab1",
+      "support.json": "ba90affd7720c0297b6bc94b37f9dbf9b69cffe22a02a3a6e4caff3e2e5af11d"
+    }
+  },
+  "stage": "before held-out prediction",
+  "total_new_parameters": 4617,
+  "training_freeze": "8e62553554b5d30b9123b6279cdba02852175f626304ac740af43367bedcc828"
+}
