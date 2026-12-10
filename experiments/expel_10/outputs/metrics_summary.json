@@ -1,0 +1,373 @@
+{
+  "controlled": {
+    "conditions": 64,
+    "cross_policy_patterns": {
+      "E_shorter/E_shorter": 1,
+      "E_shorter/P_harm": 1,
+      "P_harm/E_shorter": 1,
+      "P_harm/P_harm": 3,
+      "P_harm/both_fail": 1,
+      "P_rescue/both_fail": 1,
+      "P_shorter/P_rescue": 1,
+      "both_equal/P_shorter": 1,
+      "both_fail/both_fail": 6
+    },
+    "gate": {
+      "adequate_historical_training": true,
+      "eligible_to_run_formal": false,
+      "pi1_joint_pass": false,
+      "pi2_no_large_loss": true,
+      "progress_criterion": "fallback_rescues",
+      "progress_pass": false
+    },
+    "policies": {
+      "pi1": {
+        "D_on_double_success": {
+          "D_correct": 3,
+          "D_tied": 0,
+          "MAE": 1.9687800895250631,
+          "P_and_D_wrong": 0,
+          "P_wrong_D_correct": 2,
+          "P_wrong_D_tied": 0,
+          "n_children": 8,
+          "strict_pairs": 3
+        },
+        "combined_risk": {
+          "actual_no_effect": 17,
+          "brier": 0.12489482635705892,
+          "mean_risk": 0.3918261983199045,
+          "n": 32,
+          "threshold_correct": 27
+        },
+        "counts": {
+          "E_shorter": 2,
+          "E_wins_on_static_fail": 3,
+          "E_won": 9,
+          "J_harms": 1,
+          "J_improvements": 1,
+          "J_net_vs_E": 0,
+          "J_rescues": 1,
+          "J_shorter": 0,
+          "J_wins_on_static_fail": 2,
+          "J_won": 9,
+          "P_harms": 5,
+          "P_net_vs_E": -4,
+          "P_rescues": 1,
+          "P_shorter": 1,
+          "P_wins_on_static_fail": 0,
+          "P_won": 5,
+          "any_win_on_static_fail": 3,
+          "arbiter_P_choices": 6,
+          "both_failed": 6,
+          "both_won": 4,
+          "equal_length": 1
+        },
+        "games": 16,
+        "old_minimum_order": {
+          "became_equal": 1,
+          "controlled_success_missing": 1,
+          "maintained": 2,
+          "old_pair_unlabelled": 12
+        },
+        "risk": {
+          "E": {
+            "actual_no_effect": 5,
+            "brier": 0.07042027585078585,
+            "mean_risk": 0.2584961012471467,
+            "n": 16,
+            "threshold_correct": 16
+          },
+          "P": {
+            "actual_no_effect": 12,
+            "brier": 0.179369376863332,
+            "mean_risk": 0.5251562953926623,
+            "n": 16,
+            "threshold_correct": 11
+          }
+        },
+        "successful_length_differences_E_minus_P": [
+          3,
+          -2,
+          0,
+          -1
+        ]
+      },
+      "pi2": {
+        "D_on_double_success": {
+          "D_correct": 2,
+          "D_tied": 0,
+          "MAE": 6.372011742751924,
+          "P_and_D_wrong": 1,
+          "P_wrong_D_correct": 1,
+          "P_wrong_D_tied": 0,
+          "n_children": 6,
+          "strict_pairs": 3
+        },
+        "combined_risk": {
+          "actual_no_effect": 17,
+          "brier": 0.12489482635705892,
+          "mean_risk": 0.3918261983199045,
+          "n": 32,
+          "threshold_correct": 27
+        },
+        "counts": {
+          "E_shorter": 2,
+          "E_wins_on_static_fail": 2,
+          "E_won": 7,
+          "J_harms": 0,
+          "J_improvements": 1,
+          "J_net_vs_E": 0,
+          "J_rescues": 0,
+          "J_shorter": 1,
+          "J_wins_on_static_fail": 2,
+          "J_won": 7,
+          "P_harms": 4,
+          "P_net_vs_E": -3,
+          "P_rescues": 1,
+          "P_shorter": 1,
+          "P_wins_on_static_fail": 1,
+          "P_won": 4,
+          "any_win_on_static_fail": 2,
+          "arbiter_P_choices": 6,
+          "both_failed": 8,
+          "both_won": 3,
+          "equal_length": 0
+        },
+        "games": 16,
+        "old_minimum_order": {
+          "controlled_success_missing": 2,
+          "maintained": 1,
+          "old_pair_unlabelled": 12,
+          "reversed": 1
+        },
+        "risk": {
+          "E": {
+            "actual_no_effect": 5,
+            "brier": 0.07042027585078585,
+            "mean_risk": 0.2584961012471467,
+            "n": 16,
+            "threshold_correct": 16
+          },
+          "P": {
+            "actual_no_effect": 12,
+            "brier": 0.179369376863332,
+            "mean_risk": 0.5251562953926623,
+            "n": 16,
+            "threshold_correct": 11
+          }
+        },
+        "successful_length_differences_E_minus_P": [
+          -2,
+          5,
+          -1
+        ]
+      }
+    },
+    "unique_fork_transitions": 32,
+    "unique_games": 16,
+    "witnesses": {
+      "distinct_controlled_success_suffixes": 20,
+      "first_success_candidates": 3,
+      "novel_success_suffixes": 14,
+      "static_fail_games_with_first_witness": [
+        "N064",
+        "N107"
+      ],
+      "static_fail_games_with_novel_witness": [
+        "N042",
+        "N064",
+        "N107"
+      ]
+    }
+  },
+  "diagnostics": {
+    "historical_candidate_census": {
+      "both_children_missing_success_distance": 88,
+      "games": 79,
+      "strict_disagreements": 206
+    },
+    "opposite_win_direction": [],
+    "replicated_P_harms": [
+      "N012",
+      "N092",
+      "N107"
+    ],
+    "replicated_P_rescues": [],
+    "static_strata": {
+      "pi1": {
+        "old_static_failed": {
+          "E_wins": [
+            "N107",
+            "N042",
+            "N064"
+          ],
+          "J_wins": [
+            "N107",
+            "N042"
+          ],
+          "P_wins": [],
+          "games": [
+            "N011",
+            "N107",
+            "N114",
+            "N122",
+            "N034",
+            "N042",
+            "N064",
+            "N112"
+          ]
+        },
+        "old_static_solved": {
+          "E_wins": [
+            "N012",
+            "N005",
+            "N088",
+            "N092",
+            "N007",
+            "N111"
+          ],
+          "J_wins": [
+            "N012",
+            "N061",
+            "N005",
+            "N088",
+            "N092",
+            "N007",
+            "N111"
+          ],
+          "P_wins": [
+            "N061",
+            "N005",
+            "N088",
+            "N007",
+            "N111"
+          ],
+          "games": [
+            "N012",
+            "N061",
+            "N005",
+            "N088",
+            "N092",
+            "N007",
+            "N111",
+            "N015"
+          ]
+        }
+      },
+      "pi2": {
+        "old_static_failed": {
+          "E_wins": [
+            "N107",
+            "N064"
+          ],
+          "J_wins": [
+            "N107",
+            "N064"
+          ],
+          "P_wins": [
+            "N064"
+          ],
+          "games": [
+            "N011",
+            "N107",
+            "N114",
+            "N122",
+            "N034",
+            "N042",
+            "N064",
+            "N112"
+          ]
+        },
+        "old_static_solved": {
+          "E_wins": [
+            "N012",
+            "N088",
+            "N092",
+            "N007",
+            "N111"
+          ],
+          "J_wins": [
+            "N012",
+            "N088",
+            "N092",
+            "N007",
+            "N111"
+          ],
+          "P_wins": [
+            "N005",
+            "N007",
+            "N111"
+          ],
+          "games": [
+            "N012",
+            "N061",
+            "N005",
+            "N088",
+            "N092",
+            "N007",
+            "N111",
+            "N015"
+          ]
+        }
+      }
+    },
+    "strict_distance_comparisons": {
+      "pi1": [
+        {
+          "D_shorter": "P",
+          "E_remaining": 9,
+          "P_remaining": 6,
+          "shorter": "P",
+          "t": "N005"
+        },
+        {
+          "D_shorter": "E",
+          "E_remaining": 1,
+          "P_remaining": 3,
+          "shorter": "E",
+          "t": "N088"
+        },
+        {
+          "D_shorter": "E",
+          "E_remaining": 1,
+          "P_remaining": 2,
+          "shorter": "E",
+          "t": "N111"
+        }
+      ],
+      "pi2": [
+        {
+          "D_shorter": "P",
+          "E_remaining": 16,
+          "P_remaining": 18,
+          "shorter": "E",
+          "t": "N064"
+        },
+        {
+          "D_shorter": "P",
+          "E_remaining": 15,
+          "P_remaining": 10,
+          "shorter": "P",
+          "t": "N007"
+        },
+        {
+          "D_shorter": "E",
+          "E_remaining": 1,
+          "P_remaining": 2,
+          "shorter": "E",
+          "t": "N111"
+        }
+      ]
+    }
+  },
+  "formal": {
+    "cases": null,
+    "formal_use_metrics": null,
+    "paired_results": null,
+    "paths": 0,
+    "reason": "controlled_gate_not_met",
+    "registered_games": 32,
+    "status": "not_run",
+    "success_rates": null
+  }
+}

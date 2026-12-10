@@ -1,0 +1,103 @@
+{
+  "MPNet_new_encoding_seconds": 0,
+  "MPNet_new_texts": 0,
+  "arbitration_data_and_fit_seconds": 0.5713796999771148,
+  "base_Qwen": {
+    "input_tokens": 1679676,
+    "output_tokens": 15562,
+    "refused_input_tokens": 0,
+    "requests": 727,
+    "responses": 727,
+    "seconds": 388.69319030002225
+  },
+  "candidate_Qwen": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "refused_input_tokens": 0,
+    "requests": 0,
+    "responses": 0,
+    "seconds": 0.0
+  },
+  "controlled": {
+    "pi1": {
+      "base_Qwen": {
+        "input_tokens": 845933,
+        "output_tokens": 6648,
+        "refused_input_tokens": 0,
+        "requests": 310,
+        "responses": 310,
+        "seconds": 177.06730040034745
+      },
+      "conditions": 32,
+      "physical": {
+        "continuation_actions": 187,
+        "forced_actions": 32,
+        "prefix_replay_actions": 146,
+        "start_resets": 32
+      }
+    },
+    "pi2": {
+      "base_Qwen": {
+        "input_tokens": 833743,
+        "output_tokens": 8914,
+        "refused_input_tokens": 0,
+        "requests": 417,
+        "responses": 417,
+        "seconds": 211.6258898996748
+      },
+      "conditions": 32,
+      "physical": {
+        "continuation_actions": 244,
+        "forced_actions": 32,
+        "prefix_replay_actions": 146,
+        "start_resets": 32
+      }
+    }
+  },
+  "controlled_conditions": 64,
+  "controlled_predecision_scoring_seconds": 0.6671118999947794,
+  "controlled_preflight": {
+    "Qwen_calls": 0,
+    "prefix_replay_actions": 73,
+    "resets": 16
+  },
+  "cost_scope": "Reset-only screening, preflight and all physical branch operations counted separately. Timing components overlap; do not sum them as wall time.",
+  "formal": {},
+  "formal_paths": 0,
+  "historical_regression_seconds": 3.207636699953582,
+  "identity_screen": {
+    "Qwen_calls": 0,
+    "actions": 0,
+    "receipted_resets": 1441,
+    "unreceipted_reset_upper_bound": 1
+  },
+  "measured_episode_wall_seconds_sum": 480.5523766998667,
+  "measured_trajectory_environment_seconds": 33.22435609874083,
+  "online_diagnostics_and_formal_decision_scoring_seconds": 1.1079415997955948,
+  "separate_MPNet_cache_miss_QA": {
+    "Qwen": 0,
+    "physical_actions": 0,
+    "seconds": 9.01962060004007,
+    "texts": 2
+  },
+  "stage_wall_seconds": {
+    "controlled_environment_and_serving_seconds": 493.51434779999545,
+    "controlled_timing_source": "time.perf_counter in collect(), includes model server initialization and shutdown",
+    "preflight": {
+      "end_evidence": "controlled_state_manifest.json",
+      "end_unix_seconds": 1796913215.2916746,
+      "measurement": "OS creation of first worker log to modification of final stage file",
+      "seconds": 18.860376119613647,
+      "start_evidence": "alf0-expel0-e4-expel10-preflight-34772.log",
+      "start_unix_seconds": 1796913196.4312985
+    },
+    "reset_only_screen": {
+      "end_evidence": "new_game_manifest.json",
+      "end_unix_seconds": 1796914336.4315135,
+      "measurement": "OS creation of first worker log to modification of final stage file",
+      "seconds": 1225.3681495189667,
+      "start_evidence": "alf0-expel0-e4-expel10-identities-43976.log",
+      "start_unix_seconds": 1796913111.063364
+    }
+  }
+}

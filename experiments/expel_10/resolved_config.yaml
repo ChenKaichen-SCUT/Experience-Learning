@@ -1,0 +1,32 @@
+seed: 42
+environment_seed: 1729
+environment: ALFWorld AlfredTWEnv official TextWorld receipt
+max_real_actions_per_game: 20
+qwen: Qwen3-8B-Q4_K_M
+engine_context: 40960
+temperature: 0
+top_k: 1
+top_p: 1
+min_p: 0
+repeat_penalty: 1
+thinking: false
+max_tokens: -1
+native_actor_stops: ["\n", "\n\n"]
+encoder: all-mpnet-base-v2
+encoder_revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
+native_encoder_segments: 382
+predictor_split: UV_N
+risk: frozen ExpeL-7 M2
+progress: frozen ExpeL-9 P
+observed_distance: frozen ExpeL-9 D_hat
+shared_action_kernel: true
+arbiter: soft-label logistic regression
+regularization_C: 1
+regularized_intercept: false
+threshold_prefer_P: 0.5
+fallback: original proposal
+controlled_policies: [pi1_static_P1, pi2_static_E0]
+formal_arms_if_admitted: [A_native_P1, B_risk, C_joint]
+extra_candidate_calls_per_decision_B_C: 1
+paired_bootstrap_games: 10000
+

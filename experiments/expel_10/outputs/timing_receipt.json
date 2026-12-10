@@ -1,0 +1,20 @@
+{
+  "controlled_environment_and_serving_seconds": 493.51434779999545,
+  "controlled_timing_source": "time.perf_counter in collect(), includes model server initialization and shutdown",
+  "preflight": {
+    "end_evidence": "controlled_state_manifest.json",
+    "end_unix_seconds": 1796913215.2916746,
+    "measurement": "OS creation of first worker log to modification of final stage file",
+    "seconds": 18.860376119613647,
+    "start_evidence": "alf0-expel0-e4-expel10-preflight-34772.log",
+    "start_unix_seconds": 1796913196.4312985
+  },
+  "reset_only_screen": {
+    "end_evidence": "new_game_manifest.json",
+    "end_unix_seconds": 1796914336.4315135,
+    "measurement": "OS creation of first worker log to modification of final stage file",
+    "seconds": 1225.3681495189667,
+    "start_evidence": "alf0-expel0-e4-expel10-identities-43976.log",
+    "start_unix_seconds": 1796913111.063364
+  }
+}

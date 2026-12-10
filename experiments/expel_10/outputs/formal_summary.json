@@ -1,0 +1,10 @@
+{
+  "cases": null,
+  "formal_use_metrics": null,
+  "paired_results": null,
+  "paths": 0,
+  "reason": "controlled_gate_not_met",
+  "registered_games": 32,
+  "status": "not_run",
+  "success_rates": null
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "commit": "9929df5e80cd8560e5cc79cdc4dee1ea0c30be55",
+    "stage": "base",
+    "unchanged_files": []
+  },
+  {
+    "commit": "744bcc290b430f14cc12ed7fd08d8e1e7aaff0d6",
+    "stage": "milestones_and_design",
+    "unchanged_files": [
+      "experiments/expel_10/design.json",
+      "experiments/expel_10/outputs/checkpoint_manifest.json"
+    ]
+  },
+  {
+    "commit": "f1d381ddfe41b1b3387aaff80fd23ab382026e94",
+    "stage": "selection_and_algorithms",
+    "unchanged_files": [
+      "experiments/expel_10/online_predictor.py",
+      "experiments/expel_10/joint_policy.py",
+      "experiments/expel_10/train_arbiter.py",
+      "experiments/expel_10/outputs/controlled_state_manifest.json",
+      "experiments/expel_10/outputs/prospective_pool.json",
+      "experiments/expel_10/outputs/predictor_regression.json"
+    ]
+  },
+  {
+    "commit": "fb5bc428026521b2883d4870fff9480d18d483c7",
+    "stage": "arbiter_before_outcomes",
+    "unchanged_files": [
+      "experiments/expel_10/outputs/arbitration_parameters.npz",
+      "experiments/expel_10/outputs/controlled_predictions.jsonl",
+      "experiments/expel_10/outputs/controlled_execution_freeze.json",
+      "experiments/expel_10/evaluate_controlled.py"
+    ]
+  },
+  {
+    "commit": "a2a8a46d56b4ea63f06dbdc4aaa92d1d0a1c4e20",
+    "stage": "preregistered_formal_methods",
+    "unchanged_files": [
+      "experiments/expel_10/candidate_generator.py",
+      "experiments/expel_10/evaluate_agent.py",
+      "experiments/expel_10/analyze_formal.py"
+    ]
+  },
+  {
+    "commit": "4c6a4a850ab103c29b30c69a105e01ac08a1e3a1",
+    "stage": "closed_controlled_execution",
+    "unchanged_files": [
+      "experiments/expel_10/outputs/controlled_raw_seal.json"
+    ]
+  },
+  {
+    "commit": "09b3dfad79d677547ee1c3de6025fba6526ae905",
+    "stage": "final_new_identities_before_unblinding",
+    "unchanged_files": [
+      "experiments/expel_10/outputs/new_game_manifest.json",
+      "experiments/expel_10/outputs/new_resets.json.gz"
+    ]
+  },
+  {
+    "commit": "fdb101a10dc6bb179765a5b0798d258279bdfeaf",
+    "stage": "controlled_evaluation",
+    "unchanged_files": [
+      "experiments/expel_10/outputs/controlled_comparison.csv",
+      "experiments/expel_10/outputs/controlled_summary.json"
+    ]
+  },
+  {
+    "commit": "120e4d9ca82146f71cc4a23f28875a5651bf9d34",
+    "stage": "formal_freeze",
+    "unchanged_files": [
+      "experiments/expel_10/outputs/formal_evaluation_freeze.json"
+    ]
+  }
+]

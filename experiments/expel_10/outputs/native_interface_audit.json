@@ -1,0 +1,38 @@
+{
+  "base_Qwen": 0,
+  "environment_actions": 0,
+  "max_absolute_vector_error": {
+    "1358f0926b2d7c6836a7154369f37f001a1f0722f1ed417bc71a8c4233028a0d": 0.0,
+    "9328e14618dfbf01695ba30082b0b060e1a752b64cfb008e48761d725a5607e1": 0.0
+  },
+  "method": "Evict one genuine candidate string and its genuine multi-segment history from the input cache; re-encode via the actual online miss path.",
+  "native_event": {
+    "metadata": {
+      "1358f0926b2d7c6836a7154369f37f001a1f0722f1ed417bc71a8c4233028a0d": {
+        "chunk_sizes": [
+          3
+        ],
+        "content_tokens": 3,
+        "token_ids_sha256": "b6f54c9a0dde110340421981e78e77e4238936a40fa5dde906535e4aaa842dfc"
+      },
+      "9328e14618dfbf01695ba30082b0b060e1a752b64cfb008e48761d725a5607e1": {
+        "chunk_sizes": [
+          382,
+          42
+        ],
+        "content_tokens": 424,
+        "token_ids_sha256": "6d35afa3fe8dc5b65fb54def3b459f6718dcfe90d2f1869f854350bf18d73667"
+      }
+    },
+    "seconds": 9.01962060004007,
+    "vector_sha256": {
+      "1358f0926b2d7c6836a7154369f37f001a1f0722f1ed417bc71a8c4233028a0d": "859c8808bcd5e403281d7c6ec82e5569d63bf92edf586ab0040ccfbe158b362f",
+      "9328e14618dfbf01695ba30082b0b060e1a752b64cfb008e48761d725a5607e1": "85e675014934e2d4fa67b8896d49bad35794e6bf9c67ead068f2eae9bd334158"
+    }
+  },
+  "real_dispatch": "open drawer 10",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "scope": "Engineering validation only; never supplied to an agent, predictor or arbiter as training data.",
+  "source_cohort": "N",
+  "source_input_id": "12267d2ea5b431e6d8e52810c4e2e70fec5a33f9ff12404886c8c25a99d0d713"
+}
