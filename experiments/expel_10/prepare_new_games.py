@@ -49,8 +49,10 @@ def prepare():
                 games.append(dict(**g,task_id=t,reset_sha256=tag(reply),opening_sha256=th(room),official_task=task))
                 stored[t]=reply
                 for k in IDENTITIES:known_new.add((k,g[k]))
-                rooms.add(room);full.add(task);semantic.add(semantic_room(g,task))
-    locked(OUT/"new_game_manifest.json",dict(games=games,count=len(games),counts_by_source=dict(Counter(r["split"] for r in games)),prior_exposure=prior,inventory=inventory,screened=screened,config_sha256=fh(HERE/"design.json"),screening_policy="identity/reset only; no candidate actions or Qwen",discovery_events=lines(WORK/"new_screen_events.jsonl")))
+                # A shared opening between two unseen tests is documented. It is not a
+                # duplicate training observation, and distinct semantic goals remain eligible.
+                full.add(task);semantic.add(semantic_room(g,task))
+    locked(OUT/"new_game_manifest.json",dict(games=games,count=len(games),counts_by_source=dict(Counter(r["split"] for r in games)),prior_exposure=prior,inventory=inventory,screened=screened,config_sha256=fh(HERE/"design.json"),screening_policy="identity/reset only; no candidate actions or Qwen; exclude every historical room match; disclose shared rooms within new games",new_opening_multiplicities=dict(Counter(g["opening_sha256"] for g in games)),discovery_events=lines(WORK/"new_screen_events.jsonl")))
     zipped(OUT/"new_resets.json.gz",stored)
     print("Registered new games",len(games),Counter(r["split"] for r in games),flush=True)
 if __name__=="__main__":prepare()

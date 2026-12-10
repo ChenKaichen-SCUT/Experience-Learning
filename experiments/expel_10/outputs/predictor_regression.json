@@ -1,0 +1,24 @@
+{
+  "actual_archived_dispatches": 3795,
+  "archived_action_inputs": 3795,
+  "code": "d558f67e6e5940457a29b48ee1e315f95f2b6c377c55d19adb71922fddde7320",
+  "extraneous_fields_rejected": [
+    "after",
+    "terminal",
+    "admissible"
+  ],
+  "max_absolute_error": {
+    "D": 6.176232858479125e-10,
+    "P": 8.881784197001252e-16,
+    "risk": 0.0
+  },
+  "max_swap_error": 0.0,
+  "models": [
+    "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323",
+    "d134484d889be28d6cc75973f107d22264f23b51a3bda443728667db9d92ab78",
+    "dfb4c9d0667cc5501b456baf3878b3bbf6021e9aa48c11e1bd4697ba389172e9"
+  ],
+  "state_inputs": 3923,
+  "swapped_pairs": 379,
+  "tolerance": 1e-07
+}
