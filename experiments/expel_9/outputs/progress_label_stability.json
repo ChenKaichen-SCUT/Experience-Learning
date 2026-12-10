@@ -1,0 +1,266 @@
+{
+  "all": {
+    "all_double_witness": {
+      "both_repeated": 46,
+      "both_single": 459,
+      "games": 269,
+      "pairs": 784,
+      "removal": {
+        "remove_A": {
+          "became_tie": 17,
+          "reversed": 20,
+          "same": 146,
+          "tie_resolved": 14,
+          "unknown": 587
+        },
+        "remove_B": {
+          "became_tie": 14,
+          "reversed": 11,
+          "same": 134,
+          "tie_resolved": 15,
+          "unknown": 610
+        },
+        "remove_both": {
+          "became_tie": 2,
+          "reversed": 6,
+          "same": 34,
+          "tie_resolved": 4,
+          "unknown": 738
+        }
+      },
+      "split_halves": {
+        "one_tie": 2,
+        "reversed": 4,
+        "strict_agreement": 4,
+        "unknown": 774
+      },
+      "strictly_disjoint_ranges": 614
+    },
+    "original_unequal": {
+      "both_repeated": 41,
+      "both_single": 408,
+      "games": 254,
+      "pairs": 701,
+      "removal": {
+        "remove_A": {
+          "became_tie": 17,
+          "reversed": 20,
+          "same": 144,
+          "unknown": 520
+        },
+        "remove_B": {
+          "became_tie": 14,
+          "reversed": 11,
+          "same": 128,
+          "unknown": 548
+        },
+        "remove_both": {
+          "became_tie": 2,
+          "reversed": 6,
+          "same": 33,
+          "unknown": 660
+        }
+      },
+      "split_halves": {
+        "one_tie": 2,
+        "reversed": 3,
+        "strict_agreement": 4,
+        "unknown": 692
+      },
+      "strictly_disjoint_ranges": 614
+    }
+  },
+  "cohorts": {
+    "N": {
+      "all_double_witness": {
+        "both_repeated": 0,
+        "both_single": 75,
+        "games": 63,
+        "pairs": 102,
+        "removal": {
+          "remove_A": {
+            "became_tie": 1,
+            "same": 16,
+            "tie_resolved": 1,
+            "unknown": 84
+          },
+          "remove_B": {
+            "became_tie": 1,
+            "same": 8,
+            "unknown": 93
+          },
+          "remove_both": {
+            "unknown": 102
+          }
+        },
+        "split_halves": {
+          "unknown": 102
+        },
+        "strictly_disjoint_ranges": 83
+      },
+      "original_unequal": {
+        "both_repeated": 0,
+        "both_single": 61,
+        "games": 58,
+        "pairs": 86,
+        "removal": {
+          "remove_A": {
+            "became_tie": 1,
+            "same": 15,
+            "unknown": 70
+          },
+          "remove_B": {
+            "became_tie": 1,
+            "same": 8,
+            "unknown": 77
+          },
+          "remove_both": {
+            "unknown": 86
+          }
+        },
+        "split_halves": {
+          "unknown": 86
+        },
+        "strictly_disjoint_ranges": 83
+      }
+    },
+    "U": {
+      "all_double_witness": {
+        "both_repeated": 25,
+        "both_single": 181,
+        "games": 105,
+        "pairs": 320,
+        "removal": {
+          "remove_A": {
+            "became_tie": 6,
+            "reversed": 11,
+            "same": 61,
+            "tie_resolved": 6,
+            "unknown": 236
+          },
+          "remove_B": {
+            "became_tie": 6,
+            "reversed": 5,
+            "same": 62,
+            "tie_resolved": 7,
+            "unknown": 240
+          },
+          "remove_both": {
+            "reversed": 3,
+            "same": 20,
+            "tie_resolved": 2,
+            "unknown": 295
+          }
+        },
+        "split_halves": {
+          "reversed": 1,
+          "strict_agreement": 3,
+          "unknown": 316
+        },
+        "strictly_disjoint_ranges": 247
+      },
+      "original_unequal": {
+        "both_repeated": 23,
+        "both_single": 162,
+        "games": 100,
+        "pairs": 288,
+        "removal": {
+          "remove_A": {
+            "became_tie": 6,
+            "reversed": 11,
+            "same": 60,
+            "unknown": 211
+          },
+          "remove_B": {
+            "became_tie": 6,
+            "reversed": 5,
+            "same": 61,
+            "unknown": 216
+          },
+          "remove_both": {
+            "reversed": 3,
+            "same": 20,
+            "unknown": 265
+          }
+        },
+        "split_halves": {
+          "reversed": 1,
+          "strict_agreement": 3,
+          "unknown": 284
+        },
+        "strictly_disjoint_ranges": 247
+      }
+    },
+    "V": {
+      "all_double_witness": {
+        "both_repeated": 21,
+        "both_single": 203,
+        "games": 101,
+        "pairs": 362,
+        "removal": {
+          "remove_A": {
+            "became_tie": 10,
+            "reversed": 9,
+            "same": 69,
+            "tie_resolved": 7,
+            "unknown": 267
+          },
+          "remove_B": {
+            "became_tie": 7,
+            "reversed": 6,
+            "same": 64,
+            "tie_resolved": 8,
+            "unknown": 277
+          },
+          "remove_both": {
+            "became_tie": 2,
+            "reversed": 3,
+            "same": 14,
+            "tie_resolved": 2,
+            "unknown": 341
+          }
+        },
+        "split_halves": {
+          "one_tie": 2,
+          "reversed": 3,
+          "strict_agreement": 1,
+          "unknown": 356
+        },
+        "strictly_disjoint_ranges": 284
+      },
+      "original_unequal": {
+        "both_repeated": 18,
+        "both_single": 185,
+        "games": 96,
+        "pairs": 327,
+        "removal": {
+          "remove_A": {
+            "became_tie": 10,
+            "reversed": 9,
+            "same": 69,
+            "unknown": 239
+          },
+          "remove_B": {
+            "became_tie": 7,
+            "reversed": 6,
+            "same": 59,
+            "unknown": 255
+          },
+          "remove_both": {
+            "became_tie": 2,
+            "reversed": 3,
+            "same": 13,
+            "unknown": 309
+          }
+        },
+        "split_halves": {
+          "one_tie": 2,
+          "reversed": 2,
+          "strict_agreement": 1,
+          "unknown": 322
+        },
+        "strictly_disjoint_ranges": 284
+      }
+    }
+  }
+}
