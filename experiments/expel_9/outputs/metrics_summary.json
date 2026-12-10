@@ -1,0 +1,2216 @@
+{
+  "difficulty": {
+    "N": {
+      "static_failure": {
+        "finite_states": 472,
+        "games": 50,
+        "games_both_other_unequal": 6,
+        "games_unequal": 10,
+        "states": 1991,
+        "unequal_pairs": 11,
+        "unknown_states": 1519,
+        "with_any_success": 28
+      },
+      "static_success": {
+        "finite_states": 1460,
+        "games": 78,
+        "games_both_other_unequal": 33,
+        "games_unequal": 48,
+        "states": 1932,
+        "unequal_pairs": 75,
+        "unknown_states": 472,
+        "with_any_success": 78
+      }
+    },
+    "U": {
+      "static_failure": {
+        "finite_states": 1257,
+        "games": 51,
+        "games_both_other_unequal": 26,
+        "games_unequal": 29,
+        "states": 4366,
+        "unequal_pairs": 86,
+        "unknown_states": 3109,
+        "with_any_success": 40
+      },
+      "static_success": {
+        "finite_states": 2537,
+        "games": 83,
+        "games_both_other_unequal": 55,
+        "games_unequal": 71,
+        "states": 4451,
+        "unequal_pairs": 202,
+        "unknown_states": 1914,
+        "with_any_success": 83
+      }
+    },
+    "V": {
+      "static_failure": {
+        "finite_states": 1065,
+        "games": 49,
+        "games_both_other_unequal": 21,
+        "games_unequal": 24,
+        "states": 4426,
+        "unequal_pairs": 74,
+        "unknown_states": 3361,
+        "with_any_success": 38
+      },
+      "static_success": {
+        "finite_states": 2269,
+        "games": 79,
+        "games_both_other_unequal": 61,
+        "games_unequal": 72,
+        "states": 3726,
+        "unequal_pairs": 253,
+        "unknown_states": 1457,
+        "with_any_success": 79
+      }
+    }
+  },
+  "directions": {
+    "UV_N": {
+      "progress": {
+        "all_executed_pairs": 379,
+        "equal": 16,
+        "finite": 102,
+        "gap_error": {
+          "all_both_witnessed_including_ties": {
+            "mae": {
+              "ci95": [
+                2.018629068349358,
+                3.3654617229530284
+              ],
+              "games": 63,
+              "mean": 2.6676532776265804
+            },
+            "mean_signed_error": {
+              "ci95": [
+                -0.47175291530750907,
+                1.2166072274187398
+              ],
+              "games": 63,
+              "mean": 0.3576829297707173
+            },
+            "pairs": 102,
+            "zero_gap_reference_mae": {
+              "ci95": [
+                2.1044642857142852,
+                3.5172288359788357
+              ],
+              "games": 63,
+              "mean": 2.7764550264550265
+            }
+          },
+          "unequal": {
+            "mae": {
+              "ci95": [
+                2.416218770165185,
+                4.078382128357944
+              ],
+              "games": 58,
+              "mean": 3.218327032012011
+            },
+            "mean_signed_error": {
+              "ci95": [
+                -0.7404202998615447,
+                1.4872535339586046
+              ],
+              "games": 58,
+              "mean": 0.36022678076637793
+            },
+            "pairs": 86,
+            "zero_gap_reference_mae": {
+              "ci95": [
+                2.609123563218391,
+                4.239942528735632
+              ],
+              "games": 58,
+              "mean": 3.3836206896551726
+            }
+          }
+        },
+        "ranking": {
+          "all": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  -0.08333333333333334,
+                  0.235632183908046
+                ],
+                "games": 58,
+                "mean": 0.07758620689655173
+              },
+              "P-J": {
+                "ci95": [
+                  -0.09198994252873562,
+                  0.15373563218390807
+                ],
+                "games": 58,
+                "mean": 0.03017241379310345
+              }
+            },
+            "games": 58,
+            "methods": {
+              "E": {
+                "correct": 46,
+                "game_equal": {
+                  "ci95": [
+                    0.4540229885057472,
+                    0.6867816091954022
+                  ],
+                  "games": 58,
+                  "mean": 0.5704022988505748
+                },
+                "raw": 0.5348837209302325,
+                "ties": 0,
+                "wrong": 40
+              },
+              "J": {
+                "correct": 53,
+                "game_equal": {
+                  "ci95": [
+                    0.5043103448275862,
+                    0.7255747126436781
+                  ],
+                  "games": 58,
+                  "mean": 0.6178160919540229
+                },
+                "raw": 0.6162790697674418,
+                "ties": 0,
+                "wrong": 33
+              },
+              "P": {
+                "correct": 56,
+                "game_equal": {
+                  "ci95": [
+                    0.5344827586206896,
+                    0.757183908045977
+                  ],
+                  "games": 58,
+                  "mean": 0.6479885057471265
+                },
+                "raw": 0.6511627906976745,
+                "ties": 0,
+                "wrong": 30
+              }
+            },
+            "pairs": 86,
+            "parents": 76
+          },
+          "both_no_effect": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "games": 1,
+                "mean": 1.0
+              },
+              "P-J": {
+                "ci95": [
+                  1.0,
+                  1.0
+                ],
+                "games": 1,
+                "mean": 1.0
+              }
+            },
+            "games": 1,
+            "methods": {
+              "E": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "games": 1,
+                  "mean": 0.0
+                },
+                "raw": 0.0,
+                "ties": 0,
+                "wrong": 1
+              },
+              "J": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "games": 1,
+                  "mean": 0.0
+                },
+                "raw": 0.0,
+                "ties": 0,
+                "wrong": 1
+              },
+              "P": {
+                "correct": 1,
+                "game_equal": {
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ],
+                  "games": 1,
+                  "mean": 1.0
+                },
+                "raw": 1.0,
+                "ties": 0,
+                "wrong": 0
+              }
+            },
+            "pairs": 1,
+            "parents": 1
+          },
+          "both_other": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  0.08547008547008549,
+                  0.4316239316239317
+                ],
+                "games": 39,
+                "mean": 0.26068376068376065
+              },
+              "P-J": {
+                "ci95": [
+                  -0.0897970085470085,
+                  0.13888888888888887
+                ],
+                "games": 39,
+                "mean": 0.019230769230769232
+              }
+            },
+            "games": 39,
+            "methods": {
+              "E": {
+                "correct": 25,
+                "game_equal": {
+                  "ci95": [
+                    0.3162393162393162,
+                    0.6196581196581196
+                  ],
+                  "games": 39,
+                  "mean": 0.4658119658119658
+                },
+                "raw": 0.43103448275862066,
+                "ties": 0,
+                "wrong": 33
+              },
+              "J": {
+                "correct": 40,
+                "game_equal": {
+                  "ci95": [
+                    0.5726495726495726,
+                    0.8311965811965811
+                  ],
+                  "games": 39,
+                  "mean": 0.7072649572649572
+                },
+                "raw": 0.6896551724137931,
+                "ties": 0,
+                "wrong": 18
+              },
+              "P": {
+                "correct": 40,
+                "game_equal": {
+                  "ci95": [
+                    0.5940170940170939,
+                    0.8461538461538461
+                  ],
+                  "games": 39,
+                  "mean": 0.7264957264957265
+                },
+                "raw": 0.6896551724137931,
+                "ties": 0,
+                "wrong": 18
+              }
+            },
+            "pairs": 58,
+            "parents": 49
+          },
+          "different": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  -0.48,
+                  0.04
+                ],
+                "games": 25,
+                "mean": -0.22
+              },
+              "P-J": {
+                "ci95": [
+                  -0.16,
+                  0.32
+                ],
+                "games": 25,
+                "mean": 0.08
+              }
+            },
+            "games": 25,
+            "methods": {
+              "E": {
+                "correct": 21,
+                "game_equal": {
+                  "ci95": [
+                    0.62,
+                    0.92
+                  ],
+                  "games": 25,
+                  "mean": 0.78
+                },
+                "raw": 0.7777777777777778,
+                "ties": 0,
+                "wrong": 6
+              },
+              "J": {
+                "correct": 13,
+                "game_equal": {
+                  "ci95": [
+                    0.3,
+                    0.66
+                  ],
+                  "games": 25,
+                  "mean": 0.48
+                },
+                "raw": 0.48148148148148145,
+                "ties": 0,
+                "wrong": 14
+              },
+              "P": {
+                "correct": 15,
+                "game_equal": {
+                  "ci95": [
+                    0.38,
+                    0.74
+                  ],
+                  "games": 25,
+                  "mean": 0.56
+                },
+                "raw": 0.5555555555555556,
+                "ties": 0,
+                "wrong": 12
+              }
+            },
+            "pairs": 27,
+            "parents": 27
+          }
+        },
+        "unknown": 277
+      },
+      "state": {
+        "forecast_states": 3923,
+        "mae": {
+          "all": {
+            "games": 106,
+            "improvement_vs_depth": {
+              "ci95": [
+                0.5345539282486079,
+                0.883602705582155
+              ],
+              "games": 106,
+              "mean": 0.703308545284453
+            },
+            "methods": {
+              "D_hat": {
+                "ci95": [
+                  1.4849507094439567,
+                  1.8407190183935669
+                ],
+                "games": 106,
+                "mean": 1.6589805564538753
+              },
+              "depth_reference": {
+                "ci95": [
+                  2.1384712770721017,
+                  2.597687267815107
+                ],
+                "games": 106,
+                "mean": 2.362289101738328
+              }
+            },
+            "states": 1932
+          },
+          "nonterminal": {
+            "games": 106,
+            "improvement_vs_depth": {
+              "ci95": [
+                0.2730871761271592,
+                0.6522219617133026
+              ],
+              "games": 106,
+              "mean": 0.4569916358783819
+            },
+            "methods": {
+              "D_hat": {
+                "ci95": [
+                  1.5988963609502065,
+                  1.9911247543887292
+                ],
+                "games": 106,
+                "mean": 1.7914113932408817
+              },
+              "depth_reference": {
+                "ci95": [
+                  2.0004306377734435,
+                  2.5085777296701752
+                ],
+                "games": 106,
+                "mean": 2.2484030291192636
+              }
+            },
+            "states": 1731
+          },
+          "terminal": {
+            "games": 106,
+            "improvement_vs_depth": {
+              "ci95": [
+                2.3002422570370062,
+                2.5966531156150046
+              ],
+              "games": 106,
+              "mean": 2.449773879352454
+            },
+            "methods": {
+              "D_hat": {
+                "ci95": [
+                  0.47193560823776864,
+                  0.6307553748263158
+                ],
+                "games": 106,
+                "mean": 0.549701134738124
+              },
+              "depth_reference": {
+                "ci95": [
+                  2.838242601015718,
+                  3.151284073138865
+                ],
+                "games": 106,
+                "mean": 2.999475014090579
+              }
+            },
+            "states": 201
+          }
+        },
+        "ranking": {
+          "same_depth_all": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.28366678311968624,
+                  0.37489622913710136
+                ],
+                "games": 58,
+                "mean": 0.3304609938179918
+              }
+            },
+            "distinct_states": 1037,
+            "equal_distance_pairs": 146,
+            "games": 58,
+            "methods": {
+              "D_hat": {
+                "correct": 547,
+                "game_equal": {
+                  "ci95": [
+                    0.7836667831196863,
+                    0.8748962291371013
+                  ],
+                  "games": 58,
+                  "mean": 0.8304609938179918
+                },
+                "raw": 0.7814285714285715,
+                "ties": 0,
+                "wrong": 153
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 58,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 700,
+                "wrong": 0
+              }
+            },
+            "pairs": 700
+          },
+          "same_depth_nonterminal": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.23982413261475888,
+                  0.3480906507182756
+                ],
+                "games": 57,
+                "mean": 0.29508946446791384
+              }
+            },
+            "distinct_states": 890,
+            "equal_distance_pairs": 126,
+            "games": 57,
+            "methods": {
+              "D_hat": {
+                "correct": 436,
+                "game_equal": {
+                  "ci95": [
+                    0.7398241326147589,
+                    0.8480906507182756
+                  ],
+                  "games": 57,
+                  "mean": 0.7950894644679137
+                },
+                "raw": 0.7402376910016978,
+                "ties": 0,
+                "wrong": 153
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 57,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 589,
+                "wrong": 0
+              }
+            },
+            "pairs": 589
+          },
+          "siblings_all": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.13793103448275862,
+                  0.34482758620689646
+                ],
+                "games": 58,
+                "mean": 0.24425287356321837
+              }
+            },
+            "distinct_states": 159,
+            "equal_distance_pairs": 16,
+            "games": 58,
+            "methods": {
+              "D_hat": {
+                "correct": 61,
+                "game_equal": {
+                  "ci95": [
+                    0.6379310344827587,
+                    0.8448275862068966
+                  ],
+                  "games": 58,
+                  "mean": 0.7442528735632183
+                },
+                "raw": 0.7093023255813954,
+                "ties": 0,
+                "wrong": 25
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 58,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 86,
+                "wrong": 0
+              }
+            },
+            "pairs": 86
+          },
+          "siblings_nonterminal": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.13157894736842105,
+                  0.3391812865497076
+                ],
+                "games": 57,
+                "mean": 0.23976608187134502
+              }
+            },
+            "distinct_states": 157,
+            "equal_distance_pairs": 16,
+            "games": 57,
+            "methods": {
+              "D_hat": {
+                "correct": 60,
+                "game_equal": {
+                  "ci95": [
+                    0.631578947368421,
+                    0.8391812865497077
+                  ],
+                  "games": 57,
+                  "mean": 0.739766081871345
+                },
+                "raw": 0.7058823529411765,
+                "ties": 0,
+                "wrong": 25
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 57,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 85,
+                "wrong": 0
+              }
+            },
+            "pairs": 85
+          }
+        },
+        "unknown": 1991
+      }
+    },
+    "U_V": {
+      "progress": {
+        "all_executed_pairs": 1155,
+        "equal": 35,
+        "finite": 362,
+        "gap_error": {
+          "all_both_witnessed_including_ties": {
+            "mae": {
+              "ci95": [
+                2.148333019039401,
+                2.844964157030051
+              ],
+              "games": 101,
+              "mean": 2.4873972197424545
+            },
+            "mean_signed_error": {
+              "ci95": [
+                -0.3514594851294509,
+                0.5232765154824398
+              ],
+              "games": 101,
+              "mean": 0.07600017608795048
+            },
+            "pairs": 362,
+            "zero_gap_reference_mae": {
+              "ci95": [
+                2.197805855690611,
+                2.9496252529664733
+              ],
+              "games": 101,
+              "mean": 2.5557714384883865
+            }
+          },
+          "unequal": {
+            "mae": {
+              "ci95": [
+                2.250912254528591,
+                2.9583024332790164
+              ],
+              "games": 96,
+              "mean": 2.592014513914167
+            },
+            "mean_signed_error": {
+              "ci95": [
+                -0.38967100426567713,
+                0.559236628986979
+              ],
+              "games": 96,
+              "mean": 0.07422077235601106
+            },
+            "pairs": 327,
+            "zero_gap_reference_mae": {
+              "ci95": [
+                2.508848722891692,
+                3.260688324262542
+              ],
+              "games": 96,
+              "mean": 2.866765323796574
+            }
+          }
+        },
+        "ranking": {
+          "all": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  0.04116270592833095,
+                  0.17783327132936505
+                ],
+                "games": 96,
+                "mean": 0.10987702979890479
+              },
+              "P-J": {
+                "ci95": [
+                  -0.030440801241582487,
+                  0.09625752502705624
+                ],
+                "games": 96,
+                "mean": 0.03156377765752765
+              }
+            },
+            "games": 96,
+            "methods": {
+              "E": {
+                "correct": 184,
+                "game_equal": {
+                  "ci95": [
+                    0.4892075665220197,
+                    0.6418697014790765
+                  ],
+                  "games": 96,
+                  "mean": 0.5656564066720317
+                },
+                "raw": 0.5626911314984709,
+                "ties": 0,
+                "wrong": 143
+              },
+              "J": {
+                "correct": 225,
+                "game_equal": {
+                  "ci95": [
+                    0.5676059942661505,
+                    0.7172785330988456
+                  ],
+                  "games": 96,
+                  "mean": 0.6439696588134088
+                },
+                "raw": 0.6880733944954128,
+                "ties": 0,
+                "wrong": 102
+              },
+              "P": {
+                "correct": 225,
+                "game_equal": {
+                  "ci95": [
+                    0.6020695847844285,
+                    0.7455333663732102
+                  ],
+                  "games": 96,
+                  "mean": 0.6755334364709364
+                },
+                "raw": 0.6880733944954128,
+                "ties": 0,
+                "wrong": 102
+              }
+            },
+            "pairs": 327,
+            "parents": 196
+          },
+          "both_no_effect": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  -0.375,
+                  0.375
+                ],
+                "games": 8,
+                "mean": 0.0
+              },
+              "P-J": {
+                "ci95": [
+                  -0.1875,
+                  0.375
+                ],
+                "games": 8,
+                "mean": 0.0625
+              }
+            },
+            "games": 8,
+            "methods": {
+              "E": {
+                "correct": 5,
+                "game_equal": {
+                  "ci95": [
+                    0.125,
+                    0.75
+                  ],
+                  "games": 8,
+                  "mean": 0.4375
+                },
+                "raw": 0.5,
+                "ties": 0,
+                "wrong": 5
+              },
+              "J": {
+                "correct": 4,
+                "game_equal": {
+                  "ci95": [
+                    0.125,
+                    0.75
+                  ],
+                  "games": 8,
+                  "mean": 0.375
+                },
+                "raw": 0.4,
+                "ties": 0,
+                "wrong": 6
+              },
+              "P": {
+                "correct": 4,
+                "game_equal": {
+                  "ci95": [
+                    0.125,
+                    0.75
+                  ],
+                  "games": 8,
+                  "mean": 0.4375
+                },
+                "raw": 0.4,
+                "ties": 0,
+                "wrong": 6
+              }
+            },
+            "pairs": 10,
+            "parents": 9
+          },
+          "both_other": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  0.09883266885553471,
+                  0.27263211382113817
+                ],
+                "games": 82,
+                "mean": 0.18585834896810505
+              },
+              "P-J": {
+                "ci95": [
+                  -0.07134146341463415,
+                  0.0625
+                ],
+                "games": 82,
+                "mean": -0.005182926829268293
+              }
+            },
+            "games": 82,
+            "methods": {
+              "E": {
+                "correct": 99,
+                "game_equal": {
+                  "ci95": [
+                    0.4022662601626016,
+                    0.581920731707317
+                  ],
+                  "games": 82,
+                  "mean": 0.49149468417761105
+                },
+                "raw": 0.4876847290640394,
+                "ties": 0,
+                "wrong": 104
+              },
+              "J": {
+                "correct": 145,
+                "game_equal": {
+                  "ci95": [
+                    0.5931050656660413,
+                    0.766869918699187
+                  ],
+                  "games": 82,
+                  "mean": 0.6825359599749843
+                },
+                "raw": 0.7142857142857143,
+                "ties": 0,
+                "wrong": 58
+              },
+              "P": {
+                "correct": 143,
+                "game_equal": {
+                  "ci95": [
+                    0.5879217479674796,
+                    0.7645485459662288
+                  ],
+                  "games": 82,
+                  "mean": 0.677353033145716
+                },
+                "raw": 0.7044334975369458,
+                "ties": 0,
+                "wrong": 60
+              }
+            },
+            "pairs": 203,
+            "parents": 121
+          },
+          "different": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  -0.13241512345679013,
+                  0.13765432098765432
+                ],
+                "games": 54,
+                "mean": 0.0018518518518518452
+              },
+              "P-J": {
+                "ci95": [
+                  -0.0771604938271605,
+                  0.1388888888888889
+                ],
+                "games": 54,
+                "mean": 0.03024691358024691
+              }
+            },
+            "games": 54,
+            "methods": {
+              "E": {
+                "correct": 80,
+                "game_equal": {
+                  "ci95": [
+                    0.562962962962963,
+                    0.7787037037037037
+                  ],
+                  "games": 54,
+                  "mean": 0.6722222222222222
+                },
+                "raw": 0.7017543859649122,
+                "ties": 0,
+                "wrong": 34
+              },
+              "J": {
+                "correct": 76,
+                "game_equal": {
+                  "ci95": [
+                    0.5265432098765431,
+                    0.7561728395061728
+                  ],
+                  "games": 54,
+                  "mean": 0.6438271604938272
+                },
+                "raw": 0.6666666666666666,
+                "ties": 0,
+                "wrong": 38
+              },
+              "P": {
+                "correct": 78,
+                "game_equal": {
+                  "ci95": [
+                    0.5611111111111111,
+                    0.7817901234567901
+                  ],
+                  "games": 54,
+                  "mean": 0.674074074074074
+                },
+                "raw": 0.6842105263157895,
+                "ties": 0,
+                "wrong": 36
+              }
+            },
+            "pairs": 114,
+            "parents": 86
+          }
+        },
+        "unknown": 793
+      },
+      "state": {
+        "forecast_states": 8152,
+        "mae": {
+          "all": {
+            "games": 117,
+            "improvement_vs_depth": {
+              "ci95": [
+                0.6691830607843383,
+                0.9986155956713997
+              ],
+              "games": 117,
+              "mean": 0.8320134254839782
+            },
+            "methods": {
+              "D_hat": {
+                "ci95": [
+                  1.6407398665147233,
+                  1.9866256654378265
+                ],
+                "games": 117,
+                "mean": 1.8113017682866102
+              },
+              "depth_reference": {
+                "ci95": [
+                  2.441065864373044,
+                  2.8494414475949212
+                ],
+                "games": 117,
+                "mean": 2.6433151937705888
+              }
+            },
+            "states": 3334
+          },
+          "nonterminal": {
+            "games": 117,
+            "improvement_vs_depth": {
+              "ci95": [
+                0.3708504088353727,
+                0.7219965765221303
+              ],
+              "games": 117,
+              "mean": 0.5442952154231144
+            },
+            "methods": {
+              "D_hat": {
+                "ci95": [
+                  1.7861623373562197,
+                  2.163277333019359
+                ],
+                "games": 117,
+                "mean": 1.9728200416050932
+              },
+              "depth_reference": {
+                "ci95": [
+                  2.2984016456340917,
+                  2.7421181052530246
+                ],
+                "games": 117,
+                "mean": 2.517115257028207
+              }
+            },
+            "states": 2938
+          },
+          "terminal": {
+            "games": 117,
+            "improvement_vs_depth": {
+              "ci95": [
+                2.4108622107053854,
+                2.7833684200473603
+              ],
+              "games": 117,
+              "mean": 2.5954269522974385
+            },
+            "methods": {
+              "D_hat": {
+                "ci95": [
+                  0.6275657676472167,
+                  0.8552809541297441
+                ],
+                "games": 117,
+                "mean": 0.7382496612072433
+              },
+              "depth_reference": {
+                "ci95": [
+                  3.142101640691858,
+                  3.520363442738204
+                ],
+                "games": 117,
+                "mean": 3.3336766135046823
+              }
+            },
+            "states": 396
+          }
+        },
+        "ranking": {
+          "same_depth_all": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.28141772760013856,
+                  0.3529257471956707
+                ],
+                "games": 96,
+                "mean": 0.3174474013868911
+              }
+            },
+            "distinct_states": 2629,
+            "equal_distance_pairs": 414,
+            "games": 96,
+            "methods": {
+              "D_hat": {
+                "correct": 2396,
+                "game_equal": {
+                  "ci95": [
+                    0.7814177276001386,
+                    0.8529257471956707
+                  ],
+                  "games": 96,
+                  "mean": 0.8174474013868912
+                },
+                "raw": 0.7729032258064517,
+                "ties": 0,
+                "wrong": 704
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 96,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 3100,
+                "wrong": 0
+              }
+            },
+            "pairs": 3100
+          },
+          "same_depth_nonterminal": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.22576347244896242,
+                  0.3136673129790013
+                ],
+                "games": 93,
+                "mean": 0.2707116305966789
+              }
+            },
+            "distinct_states": 2254,
+            "equal_distance_pairs": 343,
+            "games": 93,
+            "methods": {
+              "D_hat": {
+                "correct": 1806,
+                "game_equal": {
+                  "ci95": [
+                    0.7257634724489624,
+                    0.8136673129790012
+                  ],
+                  "games": 93,
+                  "mean": 0.7707116305966788
+                },
+                "raw": 0.7195219123505976,
+                "ties": 0,
+                "wrong": 704
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 93,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 2510,
+                "wrong": 0
+              }
+            },
+            "pairs": 2510
+          },
+          "siblings_all": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.2027310269302457,
+                  0.3234737217354404
+                ],
+                "games": 96,
+                "mean": 0.26424648846523846
+              }
+            },
+            "distinct_states": 454,
+            "equal_distance_pairs": 35,
+            "games": 96,
+            "methods": {
+              "D_hat": {
+                "correct": 236,
+                "game_equal": {
+                  "ci95": [
+                    0.7027310269302457,
+                    0.8234737217354403
+                  ],
+                  "games": 96,
+                  "mean": 0.7642464884652385
+                },
+                "raw": 0.7217125382262997,
+                "ties": 0,
+                "wrong": 91
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 96,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 327,
+                "wrong": 0
+              }
+            },
+            "pairs": 327
+          },
+          "siblings_nonterminal": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.17920223817401237,
+                  0.308289471132213
+                ],
+                "games": 93,
+                "mean": 0.24648621987331662
+              }
+            },
+            "distinct_states": 424,
+            "equal_distance_pairs": 35,
+            "games": 93,
+            "methods": {
+              "D_hat": {
+                "correct": 221,
+                "game_equal": {
+                  "ci95": [
+                    0.6792022381740124,
+                    0.8082894711322129
+                  ],
+                  "games": 93,
+                  "mean": 0.7464862198733165
+                },
+                "raw": 0.7083333333333334,
+                "ties": 0,
+                "wrong": 91
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 93,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 312,
+                "wrong": 0
+              }
+            },
+            "pairs": 312
+          }
+        },
+        "unknown": 4818
+      }
+    },
+    "V_U": {
+      "progress": {
+        "all_executed_pairs": 1142,
+        "equal": 32,
+        "finite": 320,
+        "gap_error": {
+          "all_both_witnessed_including_ties": {
+            "mae": {
+              "ci95": [
+                2.3812520622346103,
+                3.1835084616886435
+              ],
+              "games": 105,
+              "mean": 2.7677748015882044
+            },
+            "mean_signed_error": {
+              "ci95": [
+                -0.5105714335106034,
+                0.5261297153491634
+              ],
+              "games": 105,
+              "mean": 0.006012964937619276
+            },
+            "pairs": 320,
+            "zero_gap_reference_mae": {
+              "ci95": [
+                2.684733465608466,
+                3.572455026455026
+              ],
+              "games": 105,
+              "mean": 3.1137830687830683
+            }
+          },
+          "unequal": {
+            "mae": {
+              "ci95": [
+                2.55118351300593,
+                3.391831853511671
+              ],
+              "games": 100,
+              "mean": 2.9627650752099814
+            },
+            "mean_signed_error": {
+              "ci95": [
+                -0.56196247817662,
+                0.5646553993114948
+              ],
+              "games": 100,
+              "mean": 0.006011485748523602
+            },
+            "pairs": 288,
+            "zero_gap_reference_mae": {
+              "ci95": [
+                3.0012332341269845,
+                3.9155396825396824
+              ],
+              "games": 100,
+              "mean": 3.455757936507936
+            }
+          }
+        },
+        "ranking": {
+          "all": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  -0.07043174603174603,
+                  0.1152819444444444
+                ],
+                "games": 100,
+                "mean": 0.022682539682539683
+              },
+              "P-J": {
+                "ci95": [
+                  -0.06417003968253968,
+                  0.03491716269841269
+                ],
+                "games": 100,
+                "mean": -0.012813492063492065
+              }
+            },
+            "games": 100,
+            "methods": {
+              "E": {
+                "correct": 182,
+                "game_equal": {
+                  "ci95": [
+                    0.5703690476190476,
+                    0.71039375
+                  ],
+                  "games": 100,
+                  "mean": 0.6402023809523808
+                },
+                "raw": 0.6319444444444444,
+                "ties": 0,
+                "wrong": 106
+              },
+              "J": {
+                "correct": 182,
+                "game_equal": {
+                  "ci95": [
+                    0.6064514880952381,
+                    0.7424019841269841
+                  ],
+                  "games": 100,
+                  "mean": 0.6756984126984128
+                },
+                "raw": 0.6319444444444444,
+                "ties": 0,
+                "wrong": 106
+              },
+              "P": {
+                "correct": 190,
+                "game_equal": {
+                  "ci95": [
+                    0.5943557539682539,
+                    0.7303396825396824
+                  ],
+                  "games": 100,
+                  "mean": 0.6628849206349205
+                },
+                "raw": 0.6597222222222222,
+                "ties": 0,
+                "wrong": 98
+              }
+            },
+            "pairs": 288,
+            "parents": 203
+          },
+          "both_no_effect": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  -0.3333333333333333,
+                  0.0
+                ],
+                "games": 3,
+                "mean": -0.1111111111111111
+              },
+              "P-J": {
+                "ci95": [
+                  0.0,
+                  1.0
+                ],
+                "games": 3,
+                "mean": 0.6666666666666666
+              }
+            },
+            "games": 3,
+            "methods": {
+              "E": {
+                "correct": 3,
+                "game_equal": {
+                  "ci95": [
+                    0.3333333333333333,
+                    1.0
+                  ],
+                  "games": 3,
+                  "mean": 0.7777777777777777
+                },
+                "raw": 0.6,
+                "ties": 0,
+                "wrong": 2
+              },
+              "J": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ],
+                  "games": 3,
+                  "mean": 0.0
+                },
+                "raw": 0.0,
+                "ties": 0,
+                "wrong": 5
+              },
+              "P": {
+                "correct": 2,
+                "game_equal": {
+                  "ci95": [
+                    0.0,
+                    1.0
+                  ],
+                  "games": 3,
+                  "mean": 0.6666666666666666
+                },
+                "raw": 0.4,
+                "ties": 0,
+                "wrong": 3
+              }
+            },
+            "pairs": 5,
+            "parents": 3
+          },
+          "both_other": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  0.04670267489711935,
+                  0.24794238683127576
+                ],
+                "games": 81,
+                "mean": 0.14814814814814814
+              },
+              "P-J": {
+                "ci95": [
+                  -0.00205761316872428,
+                  0.08004115226337448
+                ],
+                "games": 81,
+                "mean": 0.03683127572016461
+              }
+            },
+            "games": 81,
+            "methods": {
+              "E": {
+                "correct": 99,
+                "game_equal": {
+                  "ci95": [
+                    0.5590534979423868,
+                    0.7290123456790123
+                  ],
+                  "games": 81,
+                  "mean": 0.644753086419753
+                },
+                "raw": 0.5892857142857143,
+                "ties": 0,
+                "wrong": 69
+              },
+              "J": {
+                "correct": 116,
+                "game_equal": {
+                  "ci95": [
+                    0.6803497942386831,
+                    0.8301466049382716
+                  ],
+                  "games": 81,
+                  "mean": 0.7560699588477366
+                },
+                "raw": 0.6904761904761905,
+                "ties": 0,
+                "wrong": 52
+              },
+              "P": {
+                "correct": 122,
+                "game_equal": {
+                  "ci95": [
+                    0.718312757201646,
+                    0.8647145061728396
+                  ],
+                  "games": 81,
+                  "mean": 0.7929012345679013
+                },
+                "raw": 0.7261904761904762,
+                "ties": 0,
+                "wrong": 46
+              }
+            },
+            "pairs": 168,
+            "parents": 125
+          },
+          "different": {
+            "differences": {
+              "P-E": {
+                "ci95": [
+                  -0.2663201847903341,
+                  -0.032826936744847324
+                ],
+                "games": 67,
+                "mean": -0.14939587775408672
+              },
+              "P-J": {
+                "ci95": [
+                  -0.15125,
+                  0.06417910447761194
+                ],
+                "games": 67,
+                "mean": -0.043034825870646776
+              }
+            },
+            "games": 67,
+            "methods": {
+              "E": {
+                "correct": 80,
+                "game_equal": {
+                  "ci95": [
+                    0.5748383084577114,
+                    0.7758386638237385
+                  ],
+                  "games": 67,
+                  "mean": 0.678322672352523
+                },
+                "raw": 0.6956521739130435,
+                "ties": 0,
+                "wrong": 35
+              },
+              "J": {
+                "correct": 66,
+                "game_equal": {
+                  "ci95": [
+                    0.4660607675906183,
+                    0.6708955223880597
+                  ],
+                  "games": 67,
+                  "mean": 0.571961620469083
+                },
+                "raw": 0.5739130434782609,
+                "ties": 0,
+                "wrong": 49
+              },
+              "P": {
+                "correct": 66,
+                "game_equal": {
+                  "ci95": [
+                    0.42693496801705755,
+                    0.6299218194740582
+                  ],
+                  "games": 67,
+                  "mean": 0.5289267945984364
+                },
+                "raw": 0.5739130434782609,
+                "ties": 0,
+                "wrong": 49
+              }
+            },
+            "pairs": 115,
+            "parents": 93
+          }
+        },
+        "unknown": 822
+      },
+      "state": {
+        "forecast_states": 8817,
+        "mae": {
+          "all": {
+            "games": 123,
+            "improvement_vs_depth": {
+              "ci95": [
+                0.7467750988119348,
+                0.9739595276587695
+              ],
+              "games": 123,
+              "mean": 0.860800043859215
+            },
+            "methods": {
+              "D_hat": {
+                "ci95": [
+                  1.5234752359551453,
+                  1.8396206452203838
+                ],
+                "games": 123,
+                "mean": 1.6777308705547718
+              },
+              "depth_reference": {
+                "ci95": [
+                  2.3439261429382903,
+                  2.7422909904299755
+                ],
+                "games": 123,
+                "mean": 2.5385309144139865
+              }
+            },
+            "states": 3794
+          },
+          "nonterminal": {
+            "games": 123,
+            "improvement_vs_depth": {
+              "ci95": [
+                0.5604874579754395,
+                0.8175615309629435
+              ],
+              "games": 123,
+              "mean": 0.6883648734854112
+            },
+            "methods": {
+              "D_hat": {
+                "ci95": [
+                  1.636499658967654,
+                  1.9770648574057466
+                ],
+                "games": 123,
+                "mean": 1.8026268020226655
+              },
+              "depth_reference": {
+                "ci95": [
+                  2.272171118748032,
+                  2.721228951163826
+                ],
+                "games": 123,
+                "mean": 2.490991675508077
+              }
+            },
+            "states": 3399
+          },
+          "terminal": {
+            "games": 123,
+            "improvement_vs_depth": {
+              "ci95": [
+                1.9939131557960168,
+                2.199186902053272
+              ],
+              "games": 123,
+              "mean": 2.0977683183543485
+            },
+            "methods": {
+              "D_hat": {
+                "ci95": [
+                  0.509908457676603,
+                  0.655054113650905
+                ],
+                "games": 123,
+                "mean": 0.5800924714985134
+              },
+              "depth_reference": {
+                "ci95": [
+                  2.5818707138983554,
+                  2.7725879556350614
+                ],
+                "games": 123,
+                "mean": 2.677860789852863
+              }
+            },
+            "states": 395
+          }
+        },
+        "ranking": {
+          "same_depth_all": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.26612571356847675,
+                  0.3415591652191224
+                ],
+                "games": 100,
+                "mean": 0.3042833715513854
+              }
+            },
+            "distinct_states": 2946,
+            "equal_distance_pairs": 433,
+            "games": 100,
+            "methods": {
+              "D_hat": {
+                "correct": 2453,
+                "game_equal": {
+                  "ci95": [
+                    0.7661257135684767,
+                    0.8415591652191224
+                  ],
+                  "games": 100,
+                  "mean": 0.8042833715513854
+                },
+                "raw": 0.7725984251968504,
+                "ties": 0,
+                "wrong": 722
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 100,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 3175,
+                "wrong": 0
+              }
+            },
+            "pairs": 3175
+          },
+          "same_depth_nonterminal": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.2075455877799813,
+                  0.2984113611804059
+                ],
+                "games": 98,
+                "mean": 0.25354233102151164
+              }
+            },
+            "distinct_states": 2574,
+            "equal_distance_pairs": 373,
+            "games": 98,
+            "methods": {
+              "D_hat": {
+                "correct": 1935,
+                "game_equal": {
+                  "ci95": [
+                    0.7075455877799811,
+                    0.7984113611804059
+                  ],
+                  "games": 98,
+                  "mean": 0.7535423310215117
+                },
+                "raw": 0.7282649604817464,
+                "ties": 0,
+                "wrong": 722
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 98,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 2657,
+                "wrong": 0
+              }
+            },
+            "pairs": 2657
+          },
+          "siblings_all": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.16590386904761903,
+                  0.2917791666666666
+                ],
+                "games": 100,
+                "mean": 0.22956746031746028
+              }
+            },
+            "distinct_states": 450,
+            "equal_distance_pairs": 32,
+            "games": 100,
+            "methods": {
+              "D_hat": {
+                "correct": 202,
+                "game_equal": {
+                  "ci95": [
+                    0.6659038690476191,
+                    0.7917791666666667
+                  ],
+                  "games": 100,
+                  "mean": 0.7295674603174603
+                },
+                "raw": 0.7013888888888888,
+                "ties": 0,
+                "wrong": 86
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 100,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 288,
+                "wrong": 0
+              }
+            },
+            "pairs": 288
+          },
+          "siblings_nonterminal": {
+            "differences": {
+              "D_hat-depth": {
+                "ci95": [
+                  0.1417741739552964,
+                  0.2695821185617104
+                ],
+                "games": 98,
+                "mean": 0.20645043731778423
+              }
+            },
+            "distinct_states": 406,
+            "equal_distance_pairs": 32,
+            "games": 98,
+            "methods": {
+              "D_hat": {
+                "correct": 175,
+                "game_equal": {
+                  "ci95": [
+                    0.6417741739552965,
+                    0.7695821185617104
+                  ],
+                  "games": 98,
+                  "mean": 0.7064504373177843
+                },
+                "raw": 0.6704980842911877,
+                "ties": 0,
+                "wrong": 86
+              },
+              "depth": {
+                "correct": 0,
+                "game_equal": {
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ],
+                  "games": 98,
+                  "mean": 0.5
+                },
+                "raw": 0.5,
+                "ties": 261,
+                "wrong": 0
+              }
+            },
+            "pairs": 261
+          }
+        },
+        "unknown": 5023
+      }
+    }
+  },
+  "gates": {
+    "N_both_repeated": 0,
+    "N_disjoint_half_outcomes": {
+      "unknown": 86
+    },
+    "all_numerical_gates": true,
+    "both_other_point_condition": true,
+    "criteria": {
+      "coverage": true,
+      "incremental_both_other": true,
+      "no_development_reverse": true,
+      "pre_action": true,
+      "state_nonterminal": true
+    },
+    "development": {
+      "U_V": {
+        "D_nonterminal_reversed": false,
+        "P_all_reversed": false,
+        "P_both_other_reversed": false
+      },
+      "V_U": {
+        "D_nonterminal_reversed": false,
+        "P_all_reversed": false,
+        "P_both_other_reversed": false
+      }
+    },
+    "online_runs": 0
+  },
+  "terminal_association": {
+    "old_424": {
+      "differences": {
+        "P-E": {
+          "ci95": [
+            0.030824152236652233,
+            0.1944898268398268
+          ],
+          "games": 150,
+          "mean": 0.11287590187590188
+        },
+        "P-J": {
+          "ci95": [
+            -0.07038796296296296,
+            0.03963558201058201
+          ],
+          "games": 150,
+          "mean": -0.01406878306878307
+        }
+      },
+      "games": 150,
+      "methods": {
+        "E": {
+          "correct": 224,
+          "game_equal": {
+            "ci95": [
+              0.46925126262626266,
+              0.6082950396825396
+            ],
+            "games": 150,
+            "mean": 0.5388648388648388
+          },
+          "raw": 0.5283018867924528,
+          "ties": 0,
+          "wrong": 200
+        },
+        "J": {
+          "correct": 247,
+          "game_equal": {
+            "ci95": [
+              0.6009270021645022,
+              0.7290576118326118
+            ],
+            "games": 150,
+            "mean": 0.6658095238095237
+          },
+          "raw": 0.5825471698113207,
+          "ties": 0,
+          "wrong": 177
+        },
+        "P": {
+          "correct": 250,
+          "game_equal": {
+            "ci95": [
+              0.5853563131313131,
+              0.7165600168350167
+            ],
+            "games": 150,
+            "mean": 0.6517407407407408
+          },
+          "raw": 0.589622641509434,
+          "ties": 0,
+          "wrong": 174
+        }
+      },
+      "pairs": 424
+    },
+    "unequal_fraction": {
+      "UV_N": {
+        "differences": {
+          "P-E": {
+            "ci95": [
+              -0.1310631868131868,
+              0.09666666666666666
+            ],
+            "games": 65,
+            "mean": -0.01849816849816851
+          },
+          "P-J": {
+            "ci95": [
+              -0.12011446886446886,
+              0.09176251526251522
+            ],
+            "games": 65,
+            "mean": -0.015506715506715507
+          }
+        },
+        "games": 65,
+        "methods": {
+          "E": {
+            "correct": 106,
+            "game_equal": {
+              "ci95": [
+                0.5464102564102564,
+                0.7215412087912088
+              ],
+              "games": 65,
+              "mean": 0.6356043956043956
+            },
+            "raw": 0.6162790697674418,
+            "ties": 0,
+            "wrong": 66
+          },
+          "J": {
+            "correct": 108,
+            "game_equal": {
+              "ci95": [
+                0.5377896825396825,
+                0.7244087301587303
+              ],
+              "games": 65,
+              "mean": 0.6326129426129427
+            },
+            "raw": 0.627906976744186,
+            "ties": 0,
+            "wrong": 64
+          },
+          "P": {
+            "correct": 94,
+            "game_equal": {
+              "ci95": [
+                0.528569597069597,
+                0.7033333333333333
+              ],
+              "games": 65,
+              "mean": 0.6171062271062272
+            },
+            "raw": 0.5465116279069767,
+            "ties": 0,
+            "wrong": 78
+          }
+        },
+        "pairs": 172
+      },
+      "U_V": {
+        "differences": {
+          "P-E": {
+            "ci95": [
+              -0.02937327467218772,
+              0.10371545423175856
+            ],
+            "games": 92,
+            "mean": 0.035593512767425804
+          },
+          "P-J": {
+            "ci95": [
+              -0.16490366291317382,
+              -0.041690011377511396
+            ],
+            "games": 92,
+            "mean": -0.10453513877426919
+          }
+        },
+        "games": 92,
+        "methods": {
+          "E": {
+            "correct": 281,
+            "game_equal": {
+              "ci95": [
+                0.46671768901388466,
+                0.6022230313466728
+              ],
+              "games": 92,
+              "mean": 0.5341378729965688
+            },
+            "raw": 0.5665322580645161,
+            "ties": 0,
+            "wrong": 215
+          },
+          "J": {
+            "correct": 319,
+            "game_equal": {
+              "ci95": [
+                0.62018706987457,
+                0.726760402942468
+              ],
+              "games": 92,
+              "mean": 0.6742665245382637
+            },
+            "raw": 0.6431451612903226,
+            "ties": 0,
+            "wrong": 177
+          },
+          "P": {
+            "correct": 268,
+            "game_equal": {
+              "ci95": [
+                0.5053366938013677,
+                0.6339976410968258
+              ],
+              "games": 92,
+              "mean": 0.5697313857639944
+            },
+            "raw": 0.5403225806451613,
+            "ties": 0,
+            "wrong": 228
+          }
+        },
+        "pairs": 496
+      },
+      "V_U": {
+        "differences": {
+          "P-E": {
+            "ci95": [
+              0.03885716059359927,
+              0.17574079320836392
+            ],
+            "games": 106,
+            "mean": 0.1062601706469631
+          },
+          "P-J": {
+            "ci95": [
+              -0.012827924172263793,
+              0.08679601255662574
+            ],
+            "games": 106,
+            "mean": 0.03542442882065523
+          }
+        },
+        "games": 106,
+        "methods": {
+          "E": {
+            "correct": 374,
+            "game_equal": {
+              "ci95": [
+                0.497258684711515,
+                0.608713225977377
+              ],
+              "games": 106,
+              "mean": 0.5534286860937804
+            },
+            "raw": 0.5880503144654088,
+            "ties": 0,
+            "wrong": 262
+          },
+          "J": {
+            "correct": 395,
+            "game_equal": {
+              "ci95": [
+                0.5724880815594259,
+                0.6743740474017597
+              ],
+              "games": 106,
+              "mean": 0.6242644279200884
+            },
+            "raw": 0.6210691823899371,
+            "ties": 0,
+            "wrong": 241
+          },
+          "P": {
+            "correct": 420,
+            "game_equal": {
+              "ci95": [
+                0.6134365110780204,
+                0.7066289645888703
+              ],
+              "games": 106,
+              "mean": 0.6596888567407434
+            },
+            "raw": 0.660377358490566,
+            "ties": 0,
+            "wrong": 216
+          }
+        },
+        "pairs": 636
+      }
+    }
+  }
+}

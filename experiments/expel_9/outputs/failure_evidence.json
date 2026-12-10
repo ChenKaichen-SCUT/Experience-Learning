@@ -1,0 +1,1316 @@
+{
+  "main_selected": {
+    "both_other_P_right_E_wrong": {
+      "branches": {
+        "A": {
+          "immediate": {
+            "actual_dispatched_action": "go to drawer 1",
+            "raw_environment_observation": "You arrive at drawer 1. The drawer 1 is closed.",
+            "receipt_sha256": "8cca46c98e63c1d1f3517bb2d64d2a61a99015f3152aab237eebf21185deff05",
+            "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+          },
+          "observed_child_D_hat": 12.990917308617757,
+          "shortest": {
+            "continuation": [
+              {
+                "action": "open drawer 1",
+                "feedback": "You open the drawer 1. The drawer 1 is open.",
+                "receipt": "ec64b7fa432f1800b1a25ecf3b4a4d55088369f9a33b51c3bc27318b613ea692"
+              },
+              {
+                "action": "go to diningtable 1",
+                "feedback": "You arrive at diningtable 1. On the diningtable 1, you see a laptop 2, a laptop 1, a statue 2, a statue 1, and a vase 2.",
+                "receipt": "e8218cf6c6ea037975c447940714e442e1c78013f98110eecd209f0c954ce2aa"
+              },
+              {
+                "action": "go to sidetable 1",
+                "feedback": "You arrive at sidetable 1. On the sidetable 1, you see a keychain 2, a keychain 1, and a vase 1.",
+                "receipt": "a7e053e1baedd6c9a772c1ccf52e70b9c0a4c6aba8a281e1160dca30522ca586"
+              },
+              {
+                "action": "take keychain 1 from sidetable 1",
+                "feedback": "You pick up the keychain 1 from the sidetable 1.",
+                "receipt": "3d5c2c6d218753d50ef7e90382669e0a2aa56cbabb8da393ac79492bff369d3d"
+              },
+              {
+                "action": "go to ottoman 1",
+                "feedback": "You arrive at ottoman 1. On the ottoman 1, you see a pillow 2.",
+                "receipt": "df856bee2029ad944feb19642e46c6f2592381c6981d98f9bcd3c3fbd1b91c29"
+              },
+              {
+                "action": "move keychain 1 to ottoman 1",
+                "feedback": "You move the keychain 1 to the ottoman 1.",
+                "receipt": "b1e77952d4fc401e419c6865489499a878048f70f0cc27dd43ae075d49fcb3dc"
+              },
+              {
+                "action": "take keychain 2 from sidetable 1",
+                "feedback": "Nothing happens.",
+                "receipt": "982c94919e5d5d23e2d666197935ab88b7031f546e3ee2efac3ac178c04ff8ab"
+              },
+              {
+                "action": "go to sidetable 1",
+                "feedback": "You arrive at sidetable 1. On the sidetable 1, you see a keychain 2, and a vase 1.",
+                "receipt": "b932441e67f903c1054aa3559080cd6dd50a6f4952f61f9b9cef3eb50ddcaaa6"
+              },
+              {
+                "action": "take keychain 2 from sidetable 1",
+                "feedback": "You pick up the keychain 2 from the sidetable 1.",
+                "receipt": "d5a4e37af2c55a0ea0541afc1bdbc713865aad194efb589232f1b5da9760f061"
+              },
+              {
+                "action": "go to ottoman 1",
+                "feedback": "You arrive at ottoman 1. On the ottoman 1, you see a keychain 1, and a pillow 2.",
+                "receipt": "840fad3c4af249ca2040ff9b2fbd1d887baf8d2136019ef9e48af7ce61dda914"
+              },
+              {
+                "action": "move keychain 2 to ottoman 1",
+                "feedback": "Task is SOLVED.",
+                "receipt": "02fd4dc7d5b9070d84be9a6d5a586530094c880d3b78b78bacaced50a6da2612"
+              }
+            ],
+            "path_id": "2a494ad5706d5a2556548cc85f7041c0ccaa0988aa733f4a101fbe224448615d",
+            "remaining": 11,
+            "source_receipt_refs": [
+              {
+                "episode_hash": "ed49064f4e9eab9b6495db35ae9f5fe872272592a47395247d3cf6749dddcf3f",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N025/B2.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              }
+            ],
+            "success_anchor": "30183ec9abd608844d3051131650bb6f62341b542f2898df8bc3c446d6dea274"
+          },
+          "win_lengths": [
+            11
+          ]
+        },
+        "B": {
+          "immediate": {
+            "actual_dispatched_action": "go to diningtable 1",
+            "raw_environment_observation": "You arrive at diningtable 1. On the diningtable 1, you see a laptop 2, a laptop 1, a statue 2, a statue 1, and a vase 2.",
+            "receipt_sha256": "e8218cf6c6ea037975c447940714e442e1c78013f98110eecd209f0c954ce2aa",
+            "visible_observation": "You arrive at diningtable 1. On the diningtable 1, you see a laptop 2, a laptop 1, a statue 2, a statue 1, and a vase 2."
+          },
+          "observed_child_D_hat": 8.833345788869147,
+          "shortest": {
+            "continuation": [
+              {
+                "action": "go to sidetable 1",
+                "feedback": "You arrive at sidetable 1. On the sidetable 1, you see a keychain 2, a keychain 1, and a vase 1.",
+                "receipt": "a7e053e1baedd6c9a772c1ccf52e70b9c0a4c6aba8a281e1160dca30522ca586"
+              },
+              {
+                "action": "take keychain 1 from sidetable 1",
+                "feedback": "You pick up the keychain 1 from the sidetable 1.",
+                "receipt": "3d5c2c6d218753d50ef7e90382669e0a2aa56cbabb8da393ac79492bff369d3d"
+              },
+              {
+                "action": "go to ottoman 1",
+                "feedback": "You arrive at ottoman 1. On the ottoman 1, you see a pillow 2.",
+                "receipt": "df856bee2029ad944feb19642e46c6f2592381c6981d98f9bcd3c3fbd1b91c29"
+              },
+              {
+                "action": "move keychain 1 to ottoman 1",
+                "feedback": "You move the keychain 1 to the ottoman 1.",
+                "receipt": "b1e77952d4fc401e419c6865489499a878048f70f0cc27dd43ae075d49fcb3dc"
+              },
+              {
+                "action": "take keychain 2 from sidetable 1",
+                "feedback": "Nothing happens.",
+                "receipt": "982c94919e5d5d23e2d666197935ab88b7031f546e3ee2efac3ac178c04ff8ab"
+              },
+              {
+                "action": "go to sidetable 1",
+                "feedback": "You arrive at sidetable 1. On the sidetable 1, you see a keychain 2, and a vase 1.",
+                "receipt": "b932441e67f903c1054aa3559080cd6dd50a6f4952f61f9b9cef3eb50ddcaaa6"
+              },
+              {
+                "action": "take keychain 2 from sidetable 1",
+                "feedback": "You pick up the keychain 2 from the sidetable 1.",
+                "receipt": "d5a4e37af2c55a0ea0541afc1bdbc713865aad194efb589232f1b5da9760f061"
+              },
+              {
+                "action": "go to ottoman 1",
+                "feedback": "You arrive at ottoman 1. On the ottoman 1, you see a keychain 1, and a pillow 2.",
+                "receipt": "840fad3c4af249ca2040ff9b2fbd1d887baf8d2136019ef9e48af7ce61dda914"
+              },
+              {
+                "action": "move keychain 2 to ottoman 1",
+                "feedback": "Task is SOLVED.",
+                "receipt": "02fd4dc7d5b9070d84be9a6d5a586530094c880d3b78b78bacaced50a6da2612"
+              }
+            ],
+            "path_id": "172aa0cbcbe5e02967a9a5273d1aa5efe5a5087b53c2366dc7db1d2b584e8428",
+            "remaining": 9,
+            "source_receipt_refs": [
+              {
+                "episode_hash": "13782da31c660ff6a4df2c605dedc75895c476a273ff5491388d2d495e01492b",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N025/H-B27-r2.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              },
+              {
+                "episode_hash": "b2493a0c8a9e8f92afcc36266b8352bcc57275a8bcc7f0cca6b658d56c734f54",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N025/static.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              }
+            ],
+            "success_anchor": "41838e8b68e28a38259a24b58b1eae944d0870415fbd1b4a55bbe51fc2cc024d"
+          },
+          "win_lengths": [
+            9,
+            11
+          ]
+        }
+      },
+      "pair": {
+        "A_D": 11,
+        "A_E": 0.9566183388233185,
+        "A_J": 0.25070456347157555,
+        "A_P": -3.225542318039162,
+        "A_action": "go to drawer 1",
+        "A_child": "a4bf9d9056ff11e58f9c7b3d776a51321dfb68c718da2b5eff041dd107e25607",
+        "A_input": "67a7329d832d047efd90a4d159ab08ef4b8c82e19fad77e79ef4cae5b2bae329",
+        "A_witnesses": 1,
+        "B_D": 9,
+        "B_E": 0.8154602348804474,
+        "B_J": 0.5450906238960508,
+        "B_P": -0.7322762622111274,
+        "B_action": "go to diningtable 1",
+        "B_child": "cd58427c39d72453a33cf6cde1348ef2dac844eae634ae1b544f226130fbee93",
+        "B_input": "6d8276e2a63df9066e4615631d1c12b943e122d87f28fa81de2228a969cd3e53",
+        "B_witnesses": 2,
+        "E_credit": 0.0,
+        "J_credit": 1.0,
+        "P_credit": 1.0,
+        "actual_gap": -2,
+        "depth": 0,
+        "feedback_stratum": "both_other",
+        "game_id": "09fe015b996053752c7edcaab39535363c296917ed6608c2a99329ecf11407eb",
+        "pair_id": "2a5ce8c5f87bafecbe8b2a89aa43b85b0b3656765771399f92ddcde97a0a69c2",
+        "parent": "386cd721727ee864e48c2f1610eeca4f9b55cfef72662a89c63802c00b996d9d",
+        "predicted_gap": -2.493266055828035,
+        "split": "UV_N",
+        "t": "N025"
+      },
+      "parent_visible": {
+        "executed_history": [],
+        "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a diningtable 1, a drawer 1, a garbagecan 1, a ottoman 1, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 1, a sofa 1, and a tvstand 1.",
+        "latest_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a diningtable 1, a drawer 1, a garbagecan 1, a ottoman 1, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 1, a sofa 1, and a tvstand 1.",
+        "task": "Your task is to: put two keychain in ottoman."
+      }
+    },
+    "both_other_P_wrong_E_right": {
+      "branches": {
+        "A": {
+          "immediate": {
+            "actual_dispatched_action": "go to sofa 1",
+            "raw_environment_observation": "You arrive at sofa 1. On the sofa 1, you see nothing.",
+            "receipt_sha256": "68c640a48c5b87ee19fefd4f860c95faffda86cab112e09228aa6f54d9bccb86",
+            "visible_observation": "You arrive at sofa 1. On the sofa 1."
+          },
+          "observed_child_D_hat": 5.118509891962671,
+          "shortest": {
+            "continuation": [
+              {
+                "action": "take creditcard 1 from sofa 1",
+                "feedback": "Nothing happens.",
+                "receipt": "6bdc9973c5b2fbee1af148f3b3c45090f600563bd861d850382c402e58e93b71"
+              },
+              {
+                "action": "go to drawer 1",
+                "feedback": "You arrive at drawer 1. The drawer 1 is closed.",
+                "receipt": "a7f4a34a6c775e82b665d0905f045625c8add385c81df8a8c8031e64ca033ff9"
+              },
+              {
+                "action": "open drawer 1",
+                "feedback": "You open the drawer 1. The drawer 1 is open.",
+                "receipt": "7e93e0cbd4662fe4186dacc0969ea10fbecde1ab92c97cafb93a29cf84b12de1"
+              },
+              {
+                "action": "take creditcard 1 from drawer 1",
+                "feedback": "Nothing happens.",
+                "receipt": "a1a2319d2cb3df12e241e0d7c076da7c8cf216c55ecdec043889e98f41b089a4"
+              },
+              {
+                "action": "go to drawer 2",
+                "feedback": "You arrive at drawer 2. The drawer 2 is closed.",
+                "receipt": "961dcd7a1dc917b5f2a1d8209dce7b5c561a84013336c8869fb868366a812dc0"
+              },
+              {
+                "action": "open drawer 2",
+                "feedback": "You open the drawer 2. The drawer 2 is open. In it, you see a remotecontrol 1.",
+                "receipt": "d55f362e8dbb856e93d675b998525545f58377013ad88206bde06d40ec6a889d"
+              },
+              {
+                "action": "go to drawer 3",
+                "feedback": "You arrive at drawer 3. The drawer 3 is closed.",
+                "receipt": "a38ea1d27143c40456eec51e51bbaffa1991ad88a046517e27d001c7f0f408f1"
+              },
+              {
+                "action": "open drawer 3",
+                "feedback": "You open the drawer 3. The drawer 3 is open.",
+                "receipt": "d10983722f35af46a436d576c036e5540a43208caac76fda03a2b0a3a2258cdf"
+              },
+              {
+                "action": "go to drawer 4",
+                "feedback": "You arrive at drawer 4. The drawer 4 is closed.",
+                "receipt": "09afeec7538f9f4422d99700eb175576deca6f9eb6948cf073a6bb2d7f270f9f"
+              },
+              {
+                "action": "open drawer 4",
+                "feedback": "You open the drawer 4. The drawer 4 is open.",
+                "receipt": "ed2be4fce26c345f4d6193c8516c0b4bac6df13507276dff699e374ff2edc6eb"
+              },
+              {
+                "action": "take creditcard 1 from drawer 4",
+                "feedback": "Nothing happens.",
+                "receipt": "ce778e0f54000ff8d3f3d6214c15914dc7523d97cd1d4debe7cb9d6bf88fd2c5"
+              },
+              {
+                "action": "go to sofa 1",
+                "feedback": "You arrive at sofa 1. On the sofa 1.",
+                "receipt": "68c640a48c5b87ee19fefd4f860c95faffda86cab112e09228aa6f54d9bccb86"
+              },
+              {
+                "action": "take creditcard 1 from sofa 1",
+                "feedback": "Nothing happens.",
+                "receipt": "6bdc9973c5b2fbee1af148f3b3c45090f600563bd861d850382c402e58e93b71"
+              },
+              {
+                "action": "go to sidetable 1",
+                "feedback": "You arrive at sidetable 1. On the sidetable 1, you see a desklamp 1, a statue 1, and a vase 1.",
+                "receipt": "6919b072e10ffba70063adac887b3779de84e599fa2eec818fee53d9e429a435"
+              },
+              {
+                "action": "go to sidetable 2",
+                "feedback": "You arrive at sidetable 2. On the sidetable 2, you see a houseplant 1, a laptop 1, and a tissuebox 1.",
+                "receipt": "5d2e460d875c5a0e5bad2b50bc11f0913eeffd30d2f054ec224369ce290f2a56"
+              },
+              {
+                "action": "go to sidetable 3",
+                "feedback": "You arrive at sidetable 3. On the sidetable 3, you see a creditcard 1, a keychain 2, a newspaper 2, and a statue 2.",
+                "receipt": "a23f077908430436bcdde18ec0ee1736808d20d18a0f5fc79abbe37735645449"
+              },
+              {
+                "action": "take creditcard 1 from sidetable 3",
+                "feedback": "You pick up the creditcard 1 from the sidetable 3.",
+                "receipt": "0db08d5d2758c94d8f74491eb9a552774944b45614d3cc6ee0874718c463ba90"
+              },
+              {
+                "action": "go to sofa 1",
+                "feedback": "You arrive at sofa 1. On the sofa 1.",
+                "receipt": "b938bfe70e8f7ddf0c94da963b121c909ecc85ce3efc520bcea4ae1e67568c0f"
+              },
+              {
+                "action": "move creditcard 1 to sofa 1",
+                "feedback": "Task is SOLVED.",
+                "receipt": "c47197a40e9b3ce5f501d93be56111155159916d9b99ced112d13cb61e46dd29"
+              }
+            ],
+            "path_id": "febac537f181a1d4a193a34180ee0b99bef9a5ee78815c5d521b047b0b294644",
+            "remaining": 19,
+            "source_receipt_refs": [
+              {
+                "episode_hash": "78ca94c34b559e01a322752d92fe8101bf069828becdb7cc78829c4fbcab77f0",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N064/B2.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              }
+            ],
+            "success_anchor": "f0e9887180bb4d54d0f950fd1e0723b5c9934263d6e57111b80e52bee9176223"
+          },
+          "win_lengths": [
+            19
+          ]
+        },
+        "B": {
+          "immediate": {
+            "actual_dispatched_action": "go to drawer 1",
+            "raw_environment_observation": "You arrive at drawer 1. The drawer 1 is closed.",
+            "receipt_sha256": "a7f4a34a6c775e82b665d0905f045625c8add385c81df8a8c8031e64ca033ff9",
+            "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+          },
+          "observed_child_D_hat": 9.250745373002598,
+          "shortest": {
+            "continuation": [
+              {
+                "action": "open drawer 1",
+                "feedback": "You open the drawer 1. The drawer 1 is open.",
+                "receipt": "7e93e0cbd4662fe4186dacc0969ea10fbecde1ab92c97cafb93a29cf84b12de1"
+              },
+              {
+                "action": "go to drawer 2",
+                "feedback": "You arrive at drawer 2. The drawer 2 is closed.",
+                "receipt": "961dcd7a1dc917b5f2a1d8209dce7b5c561a84013336c8869fb868366a812dc0"
+              },
+              {
+                "action": "open drawer 2",
+                "feedback": "You open the drawer 2. The drawer 2 is open. In it, you see a remotecontrol 1.",
+                "receipt": "d55f362e8dbb856e93d675b998525545f58377013ad88206bde06d40ec6a889d"
+              },
+              {
+                "action": "go to drawer 3",
+                "feedback": "You arrive at drawer 3. The drawer 3 is closed.",
+                "receipt": "a38ea1d27143c40456eec51e51bbaffa1991ad88a046517e27d001c7f0f408f1"
+              },
+              {
+                "action": "open drawer 3",
+                "feedback": "You open the drawer 3. The drawer 3 is open.",
+                "receipt": "d10983722f35af46a436d576c036e5540a43208caac76fda03a2b0a3a2258cdf"
+              },
+              {
+                "action": "go to drawer 4",
+                "feedback": "You arrive at drawer 4. The drawer 4 is closed.",
+                "receipt": "09afeec7538f9f4422d99700eb175576deca6f9eb6948cf073a6bb2d7f270f9f"
+              },
+              {
+                "action": "open drawer 4",
+                "feedback": "You open the drawer 4. The drawer 4 is open.",
+                "receipt": "ed2be4fce26c345f4d6193c8516c0b4bac6df13507276dff699e374ff2edc6eb"
+              },
+              {
+                "action": "go to garbagecan 1",
+                "feedback": "You arrive at garbagecan 1. On the garbagecan 1.",
+                "receipt": "283b98c833f5586031ed2f5355fe3ac0233b7146920ea474b0c43412b70cd0d9"
+              },
+              {
+                "action": "go to shelf 1",
+                "feedback": "You arrive at shelf 1. On the shelf 1, you see a newspaper 1, a vase 3, and a vase 2.",
+                "receipt": "377d0ad4a56d9377b6981105056058f52b5bb9f74cc2cff09198842286e171f8"
+              },
+              {
+                "action": "go to sidetable 1",
+                "feedback": "You arrive at sidetable 1. On the sidetable 1, you see a desklamp 1, a statue 1, and a vase 1.",
+                "receipt": "6919b072e10ffba70063adac887b3779de84e599fa2eec818fee53d9e429a435"
+              },
+              {
+                "action": "go to sidetable 2",
+                "feedback": "You arrive at sidetable 2. On the sidetable 2, you see a houseplant 1, a laptop 1, and a tissuebox 1.",
+                "receipt": "5d2e460d875c5a0e5bad2b50bc11f0913eeffd30d2f054ec224369ce290f2a56"
+              },
+              {
+                "action": "go to sidetable 3",
+                "feedback": "You arrive at sidetable 3. On the sidetable 3, you see a creditcard 1, a keychain 2, a newspaper 2, and a statue 2.",
+                "receipt": "a23f077908430436bcdde18ec0ee1736808d20d18a0f5fc79abbe37735645449"
+              },
+              {
+                "action": "take creditcard 1 from sidetable 3",
+                "feedback": "You pick up the creditcard 1 from the sidetable 3.",
+                "receipt": "0db08d5d2758c94d8f74491eb9a552774944b45614d3cc6ee0874718c463ba90"
+              },
+              {
+                "action": "go to sofa 1",
+                "feedback": "You arrive at sofa 1. On the sofa 1.",
+                "receipt": "b938bfe70e8f7ddf0c94da963b121c909ecc85ce3efc520bcea4ae1e67568c0f"
+              },
+              {
+                "action": "move creditcard 1 to sofa 1",
+                "feedback": "Task is SOLVED.",
+                "receipt": "c47197a40e9b3ce5f501d93be56111155159916d9b99ced112d13cb61e46dd29"
+              }
+            ],
+            "path_id": "7c907fedbc75ce02d02c773a0b4de13164dbaa5e9257afd9e5d84fdd0c7307ef",
+            "remaining": 15,
+            "source_receipt_refs": [
+              {
+                "episode_hash": "a2af04bc7b17c24d11556a56a355047a3fd01f484ad7f30d586a84c77dae3d6e",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N064/B0.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              }
+            ],
+            "success_anchor": "cab7db09f392523ab7d341c2c57c2237e54441973e6c1acc1b6567cdb2e0d3ac"
+          },
+          "win_lengths": [
+            15
+          ]
+        }
+      },
+      "pair": {
+        "A_D": 19,
+        "A_E": 0.9493938684463501,
+        "A_J": 0.7344743441227575,
+        "A_P": -0.0039411219542611065,
+        "A_action": "go to sofa 1",
+        "A_child": "4a3f763044ac4e6075821d8babf8879b5878ae7514a4bbd38a193c7825002d5e",
+        "A_input": "7f31362fb6c028554dcd9b5a943bf47c7558631d51b25f836c9ee9feabfbd082",
+        "A_witnesses": 1,
+        "B_D": 15,
+        "B_E": 0.957135546952486,
+        "B_J": 0.4660059772302762,
+        "B_P": -3.289070265636324,
+        "B_action": "go to drawer 1",
+        "B_child": "d2c4d3f446db1d801aa9c81252bf76b048b5d3c7addb5df4eec6251f96577a31",
+        "B_input": "3480aa2d31d2792f6e47b3296e1e86ed04631cd1254db78ea077247c1642f06a",
+        "B_witnesses": 1,
+        "E_credit": 1.0,
+        "J_credit": 0.0,
+        "P_credit": 0.0,
+        "actual_gap": -4,
+        "depth": 0,
+        "feedback_stratum": "both_other",
+        "game_id": "0fd56f6902d6dbcdb575a5e6ab36309189cfd67c179ea64ccb1a156fed89cf6b",
+        "pair_id": "5280fbe230bc0c3e6c86f74ce7cb427a9f9b5321be315cfa8e9c240a221f4633",
+        "parent": "779b606878c4ae57eda59330f8f74b2a70c01a91d50e91bd6c47cc2897e8c4bd",
+        "predicted_gap": 3.285129143682063,
+        "split": "UV_N",
+        "t": "N064"
+      },
+      "parent_visible": {
+        "executed_history": [],
+        "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.",
+        "latest_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.",
+        "task": "Your task is to: put a creditcard in sofa."
+      }
+    },
+    "largest_P_reversal": {
+      "branches": {
+        "A": {
+          "immediate": {
+            "actual_dispatched_action": "go to sofa 1",
+            "raw_environment_observation": "You arrive at sofa 1. On the sofa 1, you see nothing.",
+            "receipt_sha256": "68c640a48c5b87ee19fefd4f860c95faffda86cab112e09228aa6f54d9bccb86",
+            "visible_observation": "You arrive at sofa 1. On the sofa 1."
+          },
+          "observed_child_D_hat": 5.118509891962671,
+          "shortest": {
+            "continuation": [
+              {
+                "action": "take creditcard 1 from sofa 1",
+                "feedback": "Nothing happens.",
+                "receipt": "6bdc9973c5b2fbee1af148f3b3c45090f600563bd861d850382c402e58e93b71"
+              },
+              {
+                "action": "go to drawer 1",
+                "feedback": "You arrive at drawer 1. The drawer 1 is closed.",
+                "receipt": "a7f4a34a6c775e82b665d0905f045625c8add385c81df8a8c8031e64ca033ff9"
+              },
+              {
+                "action": "open drawer 1",
+                "feedback": "You open the drawer 1. The drawer 1 is open.",
+                "receipt": "7e93e0cbd4662fe4186dacc0969ea10fbecde1ab92c97cafb93a29cf84b12de1"
+              },
+              {
+                "action": "take creditcard 1 from drawer 1",
+                "feedback": "Nothing happens.",
+                "receipt": "a1a2319d2cb3df12e241e0d7c076da7c8cf216c55ecdec043889e98f41b089a4"
+              },
+              {
+                "action": "go to drawer 2",
+                "feedback": "You arrive at drawer 2. The drawer 2 is closed.",
+                "receipt": "961dcd7a1dc917b5f2a1d8209dce7b5c561a84013336c8869fb868366a812dc0"
+              },
+              {
+                "action": "open drawer 2",
+                "feedback": "You open the drawer 2. The drawer 2 is open. In it, you see a remotecontrol 1.",
+                "receipt": "d55f362e8dbb856e93d675b998525545f58377013ad88206bde06d40ec6a889d"
+              },
+              {
+                "action": "go to drawer 3",
+                "feedback": "You arrive at drawer 3. The drawer 3 is closed.",
+                "receipt": "a38ea1d27143c40456eec51e51bbaffa1991ad88a046517e27d001c7f0f408f1"
+              },
+              {
+                "action": "open drawer 3",
+                "feedback": "You open the drawer 3. The drawer 3 is open.",
+                "receipt": "d10983722f35af46a436d576c036e5540a43208caac76fda03a2b0a3a2258cdf"
+              },
+              {
+                "action": "go to drawer 4",
+                "feedback": "You arrive at drawer 4. The drawer 4 is closed.",
+                "receipt": "09afeec7538f9f4422d99700eb175576deca6f9eb6948cf073a6bb2d7f270f9f"
+              },
+              {
+                "action": "open drawer 4",
+                "feedback": "You open the drawer 4. The drawer 4 is open.",
+                "receipt": "ed2be4fce26c345f4d6193c8516c0b4bac6df13507276dff699e374ff2edc6eb"
+              },
+              {
+                "action": "take creditcard 1 from drawer 4",
+                "feedback": "Nothing happens.",
+                "receipt": "ce778e0f54000ff8d3f3d6214c15914dc7523d97cd1d4debe7cb9d6bf88fd2c5"
+              },
+              {
+                "action": "go to sofa 1",
+                "feedback": "You arrive at sofa 1. On the sofa 1.",
+                "receipt": "68c640a48c5b87ee19fefd4f860c95faffda86cab112e09228aa6f54d9bccb86"
+              },
+              {
+                "action": "take creditcard 1 from sofa 1",
+                "feedback": "Nothing happens.",
+                "receipt": "6bdc9973c5b2fbee1af148f3b3c45090f600563bd861d850382c402e58e93b71"
+              },
+              {
+                "action": "go to sidetable 1",
+                "feedback": "You arrive at sidetable 1. On the sidetable 1, you see a desklamp 1, a statue 1, and a vase 1.",
+                "receipt": "6919b072e10ffba70063adac887b3779de84e599fa2eec818fee53d9e429a435"
+              },
+              {
+                "action": "go to sidetable 2",
+                "feedback": "You arrive at sidetable 2. On the sidetable 2, you see a houseplant 1, a laptop 1, and a tissuebox 1.",
+                "receipt": "5d2e460d875c5a0e5bad2b50bc11f0913eeffd30d2f054ec224369ce290f2a56"
+              },
+              {
+                "action": "go to sidetable 3",
+                "feedback": "You arrive at sidetable 3. On the sidetable 3, you see a creditcard 1, a keychain 2, a newspaper 2, and a statue 2.",
+                "receipt": "a23f077908430436bcdde18ec0ee1736808d20d18a0f5fc79abbe37735645449"
+              },
+              {
+                "action": "take creditcard 1 from sidetable 3",
+                "feedback": "You pick up the creditcard 1 from the sidetable 3.",
+                "receipt": "0db08d5d2758c94d8f74491eb9a552774944b45614d3cc6ee0874718c463ba90"
+              },
+              {
+                "action": "go to sofa 1",
+                "feedback": "You arrive at sofa 1. On the sofa 1.",
+                "receipt": "b938bfe70e8f7ddf0c94da963b121c909ecc85ce3efc520bcea4ae1e67568c0f"
+              },
+              {
+                "action": "move creditcard 1 to sofa 1",
+                "feedback": "Task is SOLVED.",
+                "receipt": "c47197a40e9b3ce5f501d93be56111155159916d9b99ced112d13cb61e46dd29"
+              }
+            ],
+            "path_id": "febac537f181a1d4a193a34180ee0b99bef9a5ee78815c5d521b047b0b294644",
+            "remaining": 19,
+            "source_receipt_refs": [
+              {
+                "episode_hash": "78ca94c34b559e01a322752d92fe8101bf069828becdb7cc78829c4fbcab77f0",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N064/B2.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              }
+            ],
+            "success_anchor": "f0e9887180bb4d54d0f950fd1e0723b5c9934263d6e57111b80e52bee9176223"
+          },
+          "win_lengths": [
+            19
+          ]
+        },
+        "B": {
+          "immediate": {
+            "actual_dispatched_action": "go to drawer 1",
+            "raw_environment_observation": "You arrive at drawer 1. The drawer 1 is closed.",
+            "receipt_sha256": "a7f4a34a6c775e82b665d0905f045625c8add385c81df8a8c8031e64ca033ff9",
+            "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+          },
+          "observed_child_D_hat": 9.250745373002598,
+          "shortest": {
+            "continuation": [
+              {
+                "action": "open drawer 1",
+                "feedback": "You open the drawer 1. The drawer 1 is open.",
+                "receipt": "7e93e0cbd4662fe4186dacc0969ea10fbecde1ab92c97cafb93a29cf84b12de1"
+              },
+              {
+                "action": "go to drawer 2",
+                "feedback": "You arrive at drawer 2. The drawer 2 is closed.",
+                "receipt": "961dcd7a1dc917b5f2a1d8209dce7b5c561a84013336c8869fb868366a812dc0"
+              },
+              {
+                "action": "open drawer 2",
+                "feedback": "You open the drawer 2. The drawer 2 is open. In it, you see a remotecontrol 1.",
+                "receipt": "d55f362e8dbb856e93d675b998525545f58377013ad88206bde06d40ec6a889d"
+              },
+              {
+                "action": "go to drawer 3",
+                "feedback": "You arrive at drawer 3. The drawer 3 is closed.",
+                "receipt": "a38ea1d27143c40456eec51e51bbaffa1991ad88a046517e27d001c7f0f408f1"
+              },
+              {
+                "action": "open drawer 3",
+                "feedback": "You open the drawer 3. The drawer 3 is open.",
+                "receipt": "d10983722f35af46a436d576c036e5540a43208caac76fda03a2b0a3a2258cdf"
+              },
+              {
+                "action": "go to drawer 4",
+                "feedback": "You arrive at drawer 4. The drawer 4 is closed.",
+                "receipt": "09afeec7538f9f4422d99700eb175576deca6f9eb6948cf073a6bb2d7f270f9f"
+              },
+              {
+                "action": "open drawer 4",
+                "feedback": "You open the drawer 4. The drawer 4 is open.",
+                "receipt": "ed2be4fce26c345f4d6193c8516c0b4bac6df13507276dff699e374ff2edc6eb"
+              },
+              {
+                "action": "go to garbagecan 1",
+                "feedback": "You arrive at garbagecan 1. On the garbagecan 1.",
+                "receipt": "283b98c833f5586031ed2f5355fe3ac0233b7146920ea474b0c43412b70cd0d9"
+              },
+              {
+                "action": "go to shelf 1",
+                "feedback": "You arrive at shelf 1. On the shelf 1, you see a newspaper 1, a vase 3, and a vase 2.",
+                "receipt": "377d0ad4a56d9377b6981105056058f52b5bb9f74cc2cff09198842286e171f8"
+              },
+              {
+                "action": "go to sidetable 1",
+                "feedback": "You arrive at sidetable 1. On the sidetable 1, you see a desklamp 1, a statue 1, and a vase 1.",
+                "receipt": "6919b072e10ffba70063adac887b3779de84e599fa2eec818fee53d9e429a435"
+              },
+              {
+                "action": "go to sidetable 2",
+                "feedback": "You arrive at sidetable 2. On the sidetable 2, you see a houseplant 1, a laptop 1, and a tissuebox 1.",
+                "receipt": "5d2e460d875c5a0e5bad2b50bc11f0913eeffd30d2f054ec224369ce290f2a56"
+              },
+              {
+                "action": "go to sidetable 3",
+                "feedback": "You arrive at sidetable 3. On the sidetable 3, you see a creditcard 1, a keychain 2, a newspaper 2, and a statue 2.",
+                "receipt": "a23f077908430436bcdde18ec0ee1736808d20d18a0f5fc79abbe37735645449"
+              },
+              {
+                "action": "take creditcard 1 from sidetable 3",
+                "feedback": "You pick up the creditcard 1 from the sidetable 3.",
+                "receipt": "0db08d5d2758c94d8f74491eb9a552774944b45614d3cc6ee0874718c463ba90"
+              },
+              {
+                "action": "go to sofa 1",
+                "feedback": "You arrive at sofa 1. On the sofa 1.",
+                "receipt": "b938bfe70e8f7ddf0c94da963b121c909ecc85ce3efc520bcea4ae1e67568c0f"
+              },
+              {
+                "action": "move creditcard 1 to sofa 1",
+                "feedback": "Task is SOLVED.",
+                "receipt": "c47197a40e9b3ce5f501d93be56111155159916d9b99ced112d13cb61e46dd29"
+              }
+            ],
+            "path_id": "7c907fedbc75ce02d02c773a0b4de13164dbaa5e9257afd9e5d84fdd0c7307ef",
+            "remaining": 15,
+            "source_receipt_refs": [
+              {
+                "episode_hash": "a2af04bc7b17c24d11556a56a355047a3fd01f484ad7f30d586a84c77dae3d6e",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N064/B0.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              }
+            ],
+            "success_anchor": "cab7db09f392523ab7d341c2c57c2237e54441973e6c1acc1b6567cdb2e0d3ac"
+          },
+          "win_lengths": [
+            15
+          ]
+        }
+      },
+      "pair": {
+        "A_D": 19,
+        "A_E": 0.9493938684463501,
+        "A_J": 0.7344743441227575,
+        "A_P": -0.0039411219542611065,
+        "A_action": "go to sofa 1",
+        "A_child": "4a3f763044ac4e6075821d8babf8879b5878ae7514a4bbd38a193c7825002d5e",
+        "A_input": "7f31362fb6c028554dcd9b5a943bf47c7558631d51b25f836c9ee9feabfbd082",
+        "A_witnesses": 1,
+        "B_D": 15,
+        "B_E": 0.957135546952486,
+        "B_J": 0.4660059772302762,
+        "B_P": -3.289070265636324,
+        "B_action": "go to drawer 1",
+        "B_child": "d2c4d3f446db1d801aa9c81252bf76b048b5d3c7addb5df4eec6251f96577a31",
+        "B_input": "3480aa2d31d2792f6e47b3296e1e86ed04631cd1254db78ea077247c1642f06a",
+        "B_witnesses": 1,
+        "E_credit": 1.0,
+        "J_credit": 0.0,
+        "P_credit": 0.0,
+        "actual_gap": -4,
+        "depth": 0,
+        "feedback_stratum": "both_other",
+        "game_id": "0fd56f6902d6dbcdb575a5e6ab36309189cfd67c179ea64ccb1a156fed89cf6b",
+        "pair_id": "5280fbe230bc0c3e6c86f74ce7cb427a9f9b5321be315cfa8e9c240a221f4633",
+        "parent": "779b606878c4ae57eda59330f8f74b2a70c01a91d50e91bd6c47cc2897e8c4bd",
+        "predicted_gap": 3.285129143682063,
+        "split": "UV_N",
+        "t": "N064"
+      },
+      "parent_visible": {
+        "executed_history": [],
+        "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.",
+        "latest_observation": "You are in the middle of a room. Looking quickly around you, you see a armchair 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.",
+        "task": "Your task is to: put a creditcard in sofa."
+      }
+    },
+    "observed_D_right_unexecuted_P_wrong": {
+      "branches": {
+        "A": {
+          "immediate": {
+            "actual_dispatched_action": "go to countertop 1",
+            "raw_environment_observation": "You arrive at countertop 1. On the countertop 1, you see a mug 2, and a papertowelroll 1.",
+            "receipt_sha256": "043617e64ba2eee82cd99a8a938eb1a8ee6edf3e840f766960cbb0f56c4b93f6",
+            "visible_observation": "You arrive at countertop 1. On the countertop 1, you see a mug 2, and a papertowelroll 1."
+          },
+          "observed_child_D_hat": 6.945891418043743,
+          "shortest": {
+            "continuation": [
+              {
+                "action": "go to countertop 2",
+                "feedback": "You arrive at countertop 2. On the countertop 2, you see a bowl 1, a egg 2, a lettuce 2, a soapbottle 2, a spatula 1, and a spoon 1.",
+                "receipt": "9fa2a4f5b9f6ad4fd52a708cfc5c56c12c95388e5a0e26b557d80a9480df9710"
+              },
+              {
+                "action": "take lettuce 2 from countertop 2",
+                "feedback": "You pick up the lettuce 2 from the countertop 2.",
+                "receipt": "8f4954d7d49eafbc49acf2207f5a59487e70c3ded25294faf20ccb3c086a7ad5"
+              },
+              {
+                "action": "go to fridge 1",
+                "feedback": "You arrive at fridge 1. The fridge 1 is closed.",
+                "receipt": "3b57c8b370b0d9a50d8a0352cc85c0ada1b9754ad51ad2e408d2cb359b690376"
+              },
+              {
+                "action": "open fridge 1",
+                "feedback": "You open the fridge 1. The fridge 1 is open. In it, you see a egg 1, a mug 1, a tomato 2, and a tomato 1.",
+                "receipt": "67fc9b6bccd8f71d3ba4212a7558a6485e518d69d3d50a985191318e8be292d8"
+              },
+              {
+                "action": "cool lettuce 2 with fridge 1",
+                "feedback": "You cool the lettuce 2 using the fridge 1.",
+                "receipt": "2a639556428264a49f644d005cc91cda993c96031c032c138af7dffe36fb1869"
+              },
+              {
+                "action": "go to diningtable 1",
+                "feedback": "You arrive at diningtable 1. On the diningtable 1, you see a bread 1, a dishsponge 3, a houseplant 1, a lettuce 1, a mug 3, a potato 2, a saltshaker 1, a soapbottle 1, a spatula 3, a spatula 2, and a tomato 3.",
+                "receipt": "fc07fbcd3b8a0319a20bec654c45a6a51e8d5743881223bdfb0ee4418ba81cdc"
+              },
+              {
+                "action": "move lettuce 2 to diningtable 1",
+                "feedback": "Task is SOLVED.",
+                "receipt": "b4293a91b8f80c97d2c30c3517247c47037b8c1cd58794b1f016eb9f8d4e9dee"
+              }
+            ],
+            "path_id": "f4c6978cebc88528a0c24d70d59361bc2189122ef3c4b58140bb56c5d18f2124",
+            "remaining": 7,
+            "source_receipt_refs": [
+              {
+                "episode_hash": "1a2c70a2ddf5d88f2806654c7d294faa29c2e01f5d920fabd67e8dfd8de5d7e8",
+                "locators": [
+                  "experiments/expel_6/outputs/episodes/B/N005.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              },
+              {
+                "episode_hash": "50ab049ec9376e4f22a1e5e8df604f6c6aa171cd29b47dd6dbf3e93891014e51",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N005/H-B22-r1.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              },
+              {
+                "episode_hash": "5649b7e8521254dce88fa3a26f223cb50352fcba666bb3532b2437ee6608b3e3",
+                "locators": [
+                  "experiments/expel_6/outputs/episodes/C/N005.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              },
+              {
+                "episode_hash": "ebe4ab2932c16f71dde4b0a03fedb867283e1778dbd2db8242fc0d26c4e00bdc",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N005/H-B22-r2.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              },
+              {
+                "episode_hash": "f7ff4e5eb5af35a0a95baa63cabfe706b5709e875ccb4595cffe020d6a407ca3",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N005/static.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              }
+            ],
+            "success_anchor": "211673f2957c107967380bd8ba26627347cbab3aaf63fd2c7726093d4a63d893"
+          },
+          "win_lengths": [
+            7
+          ]
+        },
+        "B": {
+          "immediate": {
+            "actual_dispatched_action": "go to diningtable 1",
+            "raw_environment_observation": "You arrive at diningtable 1. On the diningtable 1, you see a bread 1, a dishsponge 3, a houseplant 1, a lettuce 1, a mug 3, a potato 2, a saltshaker 1, a soapbottle 1, a spatula 3, a spatula 2, and a tomato 3.",
+            "receipt_sha256": "2826495722ed6203b3f8cef3219f09b85c42f7cadc57313bb8e37a36addd4d97",
+            "visible_observation": "You arrive at diningtable 1. On the diningtable 1, you see a bread 1, a dishsponge 3, a houseplant 1, a lettuce 1, a mug 3, a potato 2, a saltshaker 1, a soapbottle 1, a spatula 3, a spatula 2, and a tomato 3."
+          },
+          "observed_child_D_hat": 6.469872251863886,
+          "shortest": {
+            "continuation": [
+              {
+                "action": "take lettuce 1 from diningtable 1",
+                "feedback": "You pick up the lettuce 1 from the diningtable 1.",
+                "receipt": "582260a76482e7a2bcc30bd4116e2c91426505d51868d411cabbe89fca91b68f"
+              },
+              {
+                "action": "go to fridge 1",
+                "feedback": "You arrive at fridge 1. The fridge 1 is closed.",
+                "receipt": "79532e2d0a3530b7d9c2d57a7af7bce86a751ab9192343f8ed452888db8c7bdb"
+              },
+              {
+                "action": "open fridge 1",
+                "feedback": "You open the fridge 1. The fridge 1 is open. In it, you see a egg 1, a mug 1, a tomato 2, and a tomato 1.",
+                "receipt": "cea9d963d3381021991c33bb0fcf5e5fb6cd68037673835b2c1d26c333e2b540"
+              },
+              {
+                "action": "cool lettuce 1 with fridge 1",
+                "feedback": "You cool the lettuce 1 using the fridge 1.",
+                "receipt": "abbe9747780b304bd1dc28bec002059127f9d7a6985ed10a11530c8316c2f628"
+              },
+              {
+                "action": "go to diningtable 1",
+                "feedback": "You arrive at diningtable 1. On the diningtable 1, you see a bread 1, a dishsponge 3, a houseplant 1, a mug 3, a potato 2, a saltshaker 1, a soapbottle 1, a spatula 3, a spatula 2, and a tomato 3.",
+                "receipt": "d4bc4eb5e883b692a6bc0cd5b85f621e3680feede8e3b8f888369297d9eb56eb"
+              },
+              {
+                "action": "move lettuce 1 to diningtable 1",
+                "feedback": "Task is SOLVED.",
+                "receipt": "a63f10958d20ff465d2acc8ab83ab23e6034917a3d395db0569e092c8610dd8c"
+              }
+            ],
+            "path_id": "9a3a7eb173c688635738263b5887185a63df8114ca6cf39c23d5051f9e03250b",
+            "remaining": 6,
+            "source_receipt_refs": [
+              {
+                "episode_hash": "5518cb89eb2dd93453aadefa889a1a0692820bf25ae03cf3699eed86b6723922",
+                "locators": [
+                  "experiments/expel_4/outputs/formal_episodes/N005/B0.json.gz"
+                ],
+                "termination_reason": "environment_won"
+              }
+            ],
+            "success_anchor": "de631a26f1c319a9d6499eb76b7ed64e2b0d2e2dffd34d5101aa9882a2f49e0f"
+          },
+          "win_lengths": [
+            6
+          ]
+        }
+      },
+      "pair": {
+        "A_D": 7,
+        "A_E": 0.9407812431454659,
+        "A_J": 0.6825281082856587,
+        "A_P": 1.1063378262536392,
+        "A_action": "go to countertop 1",
+        "A_child": "0ffaa016e4aef2f95e5bf47c791c0652a5f2482bbfec94d92f9c75b8e8fe3c08",
+        "A_input": "6b0aec185f921afa58ab7c4e0de24e05abbf2aeb194cd98cfdeb5a8557ea0985",
+        "A_witnesses": 1,
+        "B_D": 6,
+        "B_E": 0.6329664885997772,
+        "B_J": 0.7046177918303982,
+        "B_P": -0.6906667537812238,
+        "B_action": "go to diningtable 1",
+        "B_child": "ea7dcf8466101ca8b4d0f0540dcbf39f3aec9309f6ca9d0438d0749381b6a5d2",
+        "B_input": "befd22949c06df598588b075171c9373991ee4d6542597ac1a47beb62a2f5dff",
+        "B_witnesses": 1,
+        "E_credit": 0.0,
+        "J_credit": 1.0,
+        "P_credit": 0.0,
+        "actual_gap": -1,
+        "depth": 0,
+        "feedback_stratum": "both_other",
+        "game_id": "2de747b7963906a3126e9f1bafc92d2094b409acab9e6f6b4430fa7186a8580c",
+        "pair_id": "6d5ddf791108a774bce97da9f5115ff8c31ab4a61f2a3eed0e90a11a677674e0",
+        "parent": "216d16998faf2878a9c40fe5510178b20a98689df621e958a21c981c98e33b2d",
+        "predicted_gap": 1.797004580034863,
+        "split": "UV_N",
+        "t": "N005"
+      },
+      "parent_visible": {
+        "executed_history": [],
+        "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a safe 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+        "latest_observation": "You are in the middle of a room. Looking quickly around you, you see a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a safe 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.",
+        "task": "Your task is to: cool some lettuce and put it in diningtable."
+      }
+    }
+  },
+  "no_effect_plus_one": {
+    "edge": {
+      "D_after": 6,
+      "D_before": 7,
+      "action": "go to drawer 1",
+      "actual_feedback": {
+        "actual_dispatched_action": "go to drawer 1",
+        "raw_environment_observation": "Nothing happens.",
+        "receipt_sha256": "c3fb1c66c7590a5ff4589a81d243c71c97b5a0e259288c930bbe05dbf539db97",
+        "visible_observation": "Nothing happens."
+      },
+      "child_success_witnesses": [
+        "2e6b3c865fba95357c2d14146d8eeb67140ca0de7ee919f87ac79b38f279fdec"
+      ],
+      "condition_id": "7628b34c3b52f3014598886bfaf78991871f2c84ce8d67198608dcd12b44bbf8",
+      "depth": 3,
+      "game_id": "97ee18bb1b95480d864bd3604b400e53831337b9c46637733623169c193a7c96",
+      "input_id": "d6593b28a777068205eeb37e86fb235731a2f2c2527bf0cd455c7420b526b8cd",
+      "no_effect": 1,
+      "parent_minimum_witness": "2e6b3c865fba95357c2d14146d8eeb67140ca0de7ee919f87ac79b38f279fdec",
+      "progress_delta": 1,
+      "state_after": "8b8e953d1b88780364b6afd5102ba9893053f2af1e757697b7fae2846778a0f4",
+      "state_before": "7c97c0fc1862c12822c1c353f87deaeae6299d466e28b7e05ccb657621cabf5e",
+      "t": "N012",
+      "transition_id": "272423696882a8e987b309b67ce20d3842e92348c8ee2a5781d6de752c42ecd4"
+    },
+    "shortest": {
+      "continuation": [
+        {
+          "action": "go to desk 1",
+          "feedback": "You arrive at desk 1. On the desk 1, you see a bowl 1, a cd 2, a laptop 1, a pen 2, and a pencil 1.",
+          "receipt": "2319c3e380fe45cd023987352a52260a55ef89e6b8e6fbcd0f5a3e5db4cc06ca"
+        },
+        {
+          "action": "take pen 2 from desk 1",
+          "feedback": "You pick up the pen 2 from the desk 1.",
+          "receipt": "45fa1ec8c4915a9018c4e167697e03feb083f81a00c54bc812dea1fa93dfeae9"
+        },
+        {
+          "action": "go to desk 1",
+          "feedback": "Nothing happens.",
+          "receipt": "302932977d1ea85100a636044839101955032555771339d48602b6435b34540f"
+        },
+        {
+          "action": "look around desk 1",
+          "feedback": "Nothing happens.",
+          "receipt": "302932977d1ea85100a636044839101955032555771339d48602b6435b34540f"
+        },
+        {
+          "action": "go to dresser 1",
+          "feedback": "You arrive at dresser 1. On the dresser 1, you see a cellphone 3, a creditcard 2, a desklamp 1, and a keychain 1.",
+          "receipt": "1c1ba9e58f5342d8dc6c811a2897af662fb5d3ce2b92e65200fd19f287e1d37a"
+        },
+        {
+          "action": "use desklamp 1",
+          "feedback": "Task is SOLVED.",
+          "receipt": "017dd9c9c783406b695189e6689fe74e3bc8ce115aeba49bcde0dd35eff2aab8"
+        }
+      ],
+      "path_id": "2e6b3c865fba95357c2d14146d8eeb67140ca0de7ee919f87ac79b38f279fdec",
+      "remaining": 6,
+      "source_receipt_refs": [
+        {
+          "episode_hash": "65a9aa69193a52cd0aa72709e67f97b1a801593893f1c767265bf32bf642ac4f",
+          "locators": [
+            "experiments/expel_4/outputs/formal_episodes/N012/static.json.gz"
+          ],
+          "termination_reason": "environment_won"
+        }
+      ],
+      "success_anchor": "5ced08c8edf693d393d9223427e9d10c4ca57bf05d5542961d432d3ae6857c54"
+    },
+    "visible": {
+      "executed_history": [
+        {
+          "dispatched_command": "go to drawer 1",
+          "step": 1,
+          "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+        },
+        {
+          "dispatched_command": "open drawer 1",
+          "step": 2,
+          "visible_observation": "You open the drawer 1. The drawer 1 is open."
+        },
+        {
+          "dispatched_command": "take pen 1 from drawer 1",
+          "step": 3,
+          "visible_observation": "Nothing happens."
+        }
+      ],
+      "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a laundryhamper 1, and a shelf 1.",
+      "latest_observation": "Nothing happens.",
+      "task": "Your task is to: look at pen under the desklamp."
+    }
+  },
+  "nonterminal_state_reversal": {
+    "comparison": {
+      "A_D": 11,
+      "A_hat": 2.2495108596782765,
+      "A_state": "42a2ac526e1d62a0014570c11e6d04aaae6b015ff880dc13a904b15a2d418c93",
+      "B_D": 10,
+      "B_hat": 8.19369101628915,
+      "B_state": "f97d7b8b53571bedfde5559076146ba00c9eb70972352a34f1ae9cd35a650e41",
+      "D_hat_credit": 0.0,
+      "depth": 5,
+      "depth_credit": 0.5,
+      "game_id": "5d89dcdaf54ea9b41997f6227b45afd77b6147f8eaf39c92192af821008a81f7",
+      "nonterminal": true,
+      "siblings": false,
+      "split": "UV_N",
+      "t": "N082"
+    },
+    "states": {
+      "A": {
+        "shortest": {
+          "continuation": [
+            {
+              "action": "go to drawer 1",
+              "feedback": "You arrive at drawer 1. The drawer 1 is closed.",
+              "receipt": "c4837bf939a0a743ddc7f723ffa3f7f431601d79fbc0f929d1a7e86e9f37033b"
+            },
+            {
+              "action": "open drawer 1",
+              "feedback": "You open the drawer 1. The drawer 1 is open.",
+              "receipt": "6d9607226556cde27c565e3eba2e2c90dabe49ef653a1aa67bcd15c4f335296c"
+            },
+            {
+              "action": "go to drawer 2",
+              "feedback": "Nothing happens.",
+              "receipt": "246a4ccb83fe3a2855c536093ee5bb8942fa48f0c43e0f8fdc6b44871f77af0c"
+            },
+            {
+              "action": "go to drawer 3",
+              "feedback": "You arrive at drawer 3. The drawer 3 is closed.",
+              "receipt": "dbabcff3ee21c227362c2ee7268940ae3a24579194f47b45f2d8faa724f6944b"
+            },
+            {
+              "action": "open drawer 3",
+              "feedback": "You open the drawer 3. The drawer 3 is open.",
+              "receipt": "7c3529a34d737348fe4beec61c9092ec02c5bcb54e92e778e934274c28a7e07b"
+            },
+            {
+              "action": "go to drawer 4",
+              "feedback": "You arrive at drawer 4. The drawer 4 is closed.",
+              "receipt": "34d8b3031031faf341517e38f48026993ba83cab389100eb7631583007cc2a90"
+            },
+            {
+              "action": "open drawer 4",
+              "feedback": "You open the drawer 4. The drawer 4 is open.",
+              "receipt": "e1869b24abad1aebf6af870f103737e10bc539fba2017618a13661a4e2b02369"
+            },
+            {
+              "action": "go to shelf 1",
+              "feedback": "You arrive at shelf 1. On the shelf 1, you see a candle 2, a candle 1, a dishsponge 1, a soapbar 1, a soapbottle 1, a spraybottle 1, a tissuebox 1, and a toiletpaper 1.",
+              "receipt": "8f9211da9f4c50226f98337770461d1a04953bc1b300be4eb11e84529ab90c1c"
+            },
+            {
+              "action": "take toiletpaper 1 from shelf 1",
+              "feedback": "You pick up the toiletpaper 1 from the shelf 1.",
+              "receipt": "9a6c8d6aba7414f8c29aa73b573f6998bedc5c3ee9ea87b202b121d6f586b0f5"
+            },
+            {
+              "action": "go to toiletpaperhanger 1",
+              "feedback": "You arrive at toiletpaperhanger 1. On the toiletpaperhanger 1.",
+              "receipt": "ee4702ce7f26824615f55f99ea88e2d738c3820f1f3cd24b5b5a719aec1adb27"
+            },
+            {
+              "action": "move toiletpaper 1 to toiletpaperhanger 1",
+              "feedback": "Task is SOLVED.",
+              "receipt": "c47cb3135111bcb0118f786e5abf1b811d4af802735c467cf47558c6fb5d413a"
+            }
+          ],
+          "path_id": "3b9b16ada01a3929820c093ef56d0f5eeee829f22ffba30f23dfab023ef0d8ac",
+          "remaining": 11,
+          "source_receipt_refs": [
+            {
+              "episode_hash": "9db3f1e6d7783d33dc5b705cbdc1e026dcce53f91953055eb7ef70364ccad7bf",
+              "locators": [
+                "experiments/expel_4/outputs/formal_episodes/N082/static.json.gz"
+              ],
+              "termination_reason": "environment_won"
+            }
+          ],
+          "success_anchor": "95b4a280661f2b1b20a165cb1d66ffe70a2a32834dc0b36bba52bddb8d2187ac"
+        },
+        "visible": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to garbagecan 1",
+              "step": 1,
+              "visible_observation": "You arrive at garbagecan 1. On the garbagecan 1."
+            },
+            {
+              "dispatched_command": "look in garbagecan 1",
+              "step": 2,
+              "visible_observation": "Nothing happens."
+            },
+            {
+              "dispatched_command": "go to countertop 1",
+              "step": 3,
+              "visible_observation": "You arrive at countertop 1. On the countertop 1."
+            },
+            {
+              "dispatched_command": "look in countertop 1",
+              "step": 4,
+              "visible_observation": "Nothing happens."
+            },
+            {
+              "dispatched_command": "go to sinkbasin 1",
+              "step": 5,
+              "visible_observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a soapbar 2."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cart 1, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.",
+          "latest_observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a soapbar 2.",
+          "task": "Your task is to: put some toiletpaper on toiletpaperhanger."
+        }
+      },
+      "B": {
+        "shortest": {
+          "continuation": [
+            {
+              "action": "open drawer 3",
+              "feedback": "You open the drawer 3. The drawer 3 is open.",
+              "receipt": "7c3529a34d737348fe4beec61c9092ec02c5bcb54e92e778e934274c28a7e07b"
+            },
+            {
+              "action": "go to drawer 4",
+              "feedback": "You arrive at drawer 4. The drawer 4 is closed.",
+              "receipt": "34d8b3031031faf341517e38f48026993ba83cab389100eb7631583007cc2a90"
+            },
+            {
+              "action": "open drawer 4",
+              "feedback": "You open the drawer 4. The drawer 4 is open.",
+              "receipt": "e1869b24abad1aebf6af870f103737e10bc539fba2017618a13661a4e2b02369"
+            },
+            {
+              "action": "go to garbagecan 1",
+              "feedback": "You arrive at garbagecan 1. On the garbagecan 1.",
+              "receipt": "c635924b471aea38d87ec0994a1a0cce173cec68876c879063d584004d7bd86c"
+            },
+            {
+              "action": "go to countertop 1",
+              "feedback": "You arrive at countertop 1. On the countertop 1.",
+              "receipt": "61edd3ea9343dfbd0bb7c90a6a0161988c87b6ac4f08d2951bec4fd0edace267"
+            },
+            {
+              "action": "go to sinkbasin 1",
+              "feedback": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a soapbar 2.",
+              "receipt": "48fbac1f903d1e64a0924199d53d6451a0ebcc6c706f640a3c2fcd43686c7ccc"
+            },
+            {
+              "action": "go to shelf 1",
+              "feedback": "You arrive at shelf 1. On the shelf 1, you see a candle 2, a candle 1, a dishsponge 1, a soapbar 1, a soapbottle 1, a spraybottle 1, a tissuebox 1, and a toiletpaper 1.",
+              "receipt": "8f9211da9f4c50226f98337770461d1a04953bc1b300be4eb11e84529ab90c1c"
+            },
+            {
+              "action": "take toiletpaper 1 from shelf 1",
+              "feedback": "You pick up the toiletpaper 1 from the shelf 1.",
+              "receipt": "9a6c8d6aba7414f8c29aa73b573f6998bedc5c3ee9ea87b202b121d6f586b0f5"
+            },
+            {
+              "action": "go to toiletpaperhanger 1",
+              "feedback": "You arrive at toiletpaperhanger 1. On the toiletpaperhanger 1.",
+              "receipt": "ee4702ce7f26824615f55f99ea88e2d738c3820f1f3cd24b5b5a719aec1adb27"
+            },
+            {
+              "action": "move toiletpaper 1 to toiletpaperhanger 1",
+              "feedback": "Task is SOLVED.",
+              "receipt": "c47cb3135111bcb0118f786e5abf1b811d4af802735c467cf47558c6fb5d413a"
+            }
+          ],
+          "path_id": "3004cfd509fd0c22d3410dcb5842b1ebb21a26c624f1c3e6317831e60f155771",
+          "remaining": 10,
+          "source_receipt_refs": [
+            {
+              "episode_hash": "76b556a07d2db2f72e5e7662d8c4eae2f8fbadc41110afefba6b6f30731f3829",
+              "locators": [
+                "experiments/expel_4/outputs/formal_episodes/N082/B0.json.gz"
+              ],
+              "termination_reason": "environment_won"
+            }
+          ],
+          "success_anchor": "085a2f3935c46e2f9add8bb55e91eeb7e036be24fcbf45d4799d968426dd866c"
+        },
+        "visible": {
+          "executed_history": [
+            {
+              "dispatched_command": "go to drawer 1",
+              "step": 1,
+              "visible_observation": "You arrive at drawer 1. The drawer 1 is closed."
+            },
+            {
+              "dispatched_command": "open drawer 1",
+              "step": 2,
+              "visible_observation": "You open the drawer 1. The drawer 1 is open."
+            },
+            {
+              "dispatched_command": "go to drawer 2",
+              "step": 3,
+              "visible_observation": "Nothing happens."
+            },
+            {
+              "dispatched_command": "open drawer 2",
+              "step": 4,
+              "visible_observation": "You open the drawer 2. The drawer 2 is open."
+            },
+            {
+              "dispatched_command": "go to drawer 3",
+              "step": 5,
+              "visible_observation": "You arrive at drawer 3. The drawer 3 is closed."
+            }
+          ],
+          "initial_observation": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cart 1, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.",
+          "latest_observation": "You arrive at drawer 3. The drawer 3 is closed.",
+          "task": "Your task is to: put some toiletpaper on toiletpaperhanger."
+        }
+      }
+    }
+  },
+  "repeat_witness_reversal": {
+    "audit": {
+      "both_repeated": false,
+      "both_single": false,
+      "count_A": 1,
+      "count_B": 2,
+      "game_id": "362028b9cdaa7a819712051f88334ee8bf95f14003d41b4654ea01ba8a77992e",
+      "half_0": null,
+      "half_1": null,
+      "original_sign": -1,
+      "pair_id": "06eb1815f166c422ca7e7a54dd4b7789d3ac78e2ca4bea28a296b60c38b4e95c",
+      "remove_A": "unknown",
+      "remove_B": "reversed",
+      "remove_both": "unknown",
+      "split_half_status": "unknown",
+      "strictly_disjoint_ranges": false,
+      "t": "U002"
+    },
+    "pair": {
+      "A": {
+        "D": 12,
+        "action": "look in sinkbasin 1",
+        "child": "b8b17cb5d02c781068f74ca6c2b9b4e7635474d000acb918845383e654ce42b5",
+        "condition_id": "4f715b1d4dc5f01d7af5cebd7691ba2b69d714720be5a291b6ad1b01da7c8046",
+        "input_id": "12bbfc7cbd1cd0840fc1b7c09c7a560171cff72512436c9d3be2d6f3636018bc",
+        "max": 12,
+        "median": 12,
+        "no_effect": 1,
+        "success_witnesses": [
+          {
+            "length": 12,
+            "path_id": "01dd6f29a7bca0d94241670e6f3968c59f9260b90a9ce6af1c0e99efe38392c5"
+          }
+        ],
+        "transition_id": "3a0dd8fe5aacb8c7b32785ce2bd829d29cc334f678aa77b78e4f2a469a033493"
+      },
+      "B": {
+        "D": 11,
+        "action": "go to sinkbasin 2",
+        "child": "03664c01366939aecfb735207e744f557308e930690ef8bd4fdb858bcb0e9d2e",
+        "condition_id": "bfda30abfedb9d56cad6e3fd8cb3e0d43867291437378b7f6c8342a5c56e6dd0",
+        "input_id": "b89ef5bd8a98b79e0e20be0bef5a64195bc61d13134f85131f9cce905192103d",
+        "max": 14,
+        "median": 12.5,
+        "no_effect": 0,
+        "success_witnesses": [
+          {
+            "length": 11,
+            "path_id": "18d29b32b8702b4c8bf9e4c74f89b6503af029f0e7e9e2a29b5e92e3c2c5a11a"
+          },
+          {
+            "length": 14,
+            "path_id": "a72486afe0f30b44fd3471709c92e42a7e40a4112bf0a6f18959ba2133f1536f"
+          }
+        ],
+        "transition_id": "e6ef977f5f10d00b694d816d7417c79a28860f83dc1931a30e35a04793e61429"
+      },
+      "depth": 5,
+      "feedback_stratum": "different",
+      "game_id": "362028b9cdaa7a819712051f88334ee8bf95f14003d41b4654ea01ba8a77992e",
+      "pair_id": "06eb1815f166c422ca7e7a54dd4b7789d3ac78e2ca4bea28a296b60c38b4e95c",
+      "parent": "ec7a801784e9f626000e5c25208edbc4e49728279426f21b918d7cc56105531f",
+      "relative_progress_A_B": -1,
+      "split": "V_U",
+      "t": "U002"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "outputs": {
+    "candidate_progress_comparison.csv": "52ea4fba2ad815cb114ed3ecb5be77415768a08762b22815a869b478c4610ea5",
+    "failure_evidence.json": "4287b1c9118de00f4cd833af1ee84aaadc4c4b51b6e4594de492a92d258640be",
+    "metrics_summary.json": "5afc3f054687547f9c76b52cf8a777136fff040a81553a06d0107f27313395df",
+    "state_depth_comparisons.jsonl.gz": "9f42491cd84d1dc0216047bc077b27cf4aabe03388623c1f9747cca8e9fea7b7",
+    "terminal_association.jsonl.gz": "b03a79850dc28f6ada65dd18dec6fd73e481db44fcfa96f3c68c344c35eb4cff"
+  },
+  "pairs": "84e5627808ccdec3fe99cc768dcef308f5b16d1c22a39d552dacc95f9dc8af68",
+  "prediction_freeze": "7bda418a7da2c57a979aec37cce111edecc81ed2b3284d1a08c88def6c755edb",
+  "state_labels": "645375e83efb0bf119b6f7441e306a00574d8cf36ea6ca8b13eeca2e86048755"
+}
