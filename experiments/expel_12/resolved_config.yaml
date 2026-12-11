@@ -1,0 +1,32 @@
+base: 528704960ac4ae278d2b18878896f033bb34fd9f
+memory_split: UV_N
+four_state_fields: [task, opening, latest, history]
+retrieval_weights: [0.25, 0.25, 0.25, 0.25]
+missing_field_cosine: 0
+distinct_source_games: 3
+index: multi_action_exact_receipt_prefix
+encoder: all-mpnet-base-v2
+encoder_revision: e8c3b32edf5434bc2275fc9bab85f82640a19130
+native_content_tokens_per_segment: 382
+seed: 42
+world_seed: 1729
+model: Qwen3-8B-Q4_K_M
+model_sha256: d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785
+context: 40960
+temperature: 0
+top_k: 1
+top_p: 1
+min_p: 0
+repeat_penalty: 1
+max_tokens: -1
+enable_thinking: false
+static_P1_rules: 17
+max_environment_actions_including_prefix: 20
+candidate_attempts_per_arm_and_game: 1
+risk_diagnostic_only: ExpeL-7 UV_N/M2
+risk_sha256: e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323
+arms: [G0, G1]
+paired_bootstrap: 10000
+gate_net_wins: 3
+gate_total_G1_wins: 3
+gate_requires_verified_new_action_benefit: true

@@ -1,0 +1,34 @@
+{
+  "bank_checkpoint": "94b7d9ceabf3b2bd37f00e7248ebb21ade5dd717",
+  "branch_budget": 30,
+  "candidate_budget": 30,
+  "files": {
+    "experiments/expel_12/PROTOCOL.zh.md": "7a7234b833bcb3305e2262c4fc60eaf6f675aef746a0ab57efbf83b1cd3e2616",
+    "experiments/expel_12/build_action_memory.py": "b8f19f61227890e3bb3f6011e50e59665fdc096e1442ad02908ea8b7b5dedb92",
+    "experiments/expel_12/checkpoint.py": "f69a3e25409d27fc9dcf99bc8729b3d9374c584568f10b19f0480607ca50c4a2",
+    "experiments/expel_12/common12.py": "8dec227d1777f862b841ec344e437c2c9cdadc2163cace012562f3b0f2cfe6ae",
+    "experiments/expel_12/controlled_candidate_branch.py": "5109297c91bc7a4cee3b39b985da11b8a9f531f344b024ae757bf578b8744131",
+    "experiments/expel_12/design.json": "2041e11319c8839c4528ca5640eda80a7cd3242332aef60bfd61366ee9f4f0d7",
+    "experiments/expel_12/freeze12.py": "926b3b536b7f45e0d7e8b12fa80b37d1fec0a7d23ed16f95b73334bd046d3e90",
+    "experiments/expel_12/generate_experience_candidate.py": "856ba2053eb95812f77440fb84868dcb8595c15bc04d8557844751cf2c6e0a8f",
+    "experiments/expel_12/outputs/action_experience_bank.jsonl.gz": "9edb450ab776e1c77590de0668cb3961959bc6c0e57a2ed173bc6ff202823e98",
+    "experiments/expel_12/outputs/action_memory_manifest.json": "6a325898f69c12dbc6f9d9288b59c5b412ad9fd13f8b9edca2cd11b7a1679be2",
+    "experiments/expel_12/outputs/checkpoint_manifest.json": "9f655ce7d557cbdbb54d4ed88e8131f4a47764f0796df5eeee92a5fcb8d59429",
+    "experiments/expel_12/outputs/diagnostic_state_manifest.json": "bdb0bf76a8e3da10a9b60986a8a5cb22e2b0b2ef6d6bffbe90a5ea74bd710a93",
+    "experiments/expel_12/outputs/generation_inputs.jsonl.gz": "a3fb7c7d5f125daecdbc6eafb0ab947b06bd52a9d4ef6143f28918f8d7b5335f",
+    "experiments/expel_12/outputs/original_replay_proofs.jsonl": "f0146ed7227ba3ffd2b5403ef8c6ac28fbceb7ea50f974ec75e71b58ab0b287e",
+    "experiments/expel_12/outputs/retrieval_index.jsonl.gz": "5923844d00d851158cc3e24fd38457de438ea1cacb4126a63e33982f8d142244",
+    "experiments/expel_12/outputs/retrieval_index_manifest.json": "b08c6476dfd743a8e0a5e24f9a2b5b64ffd0a55f5d34d09ef1015bced4f353dc",
+    "experiments/expel_12/outputs/source_receipt_locators.jsonl.gz": "8c704ef9300ac4c8178d0fd9ae2867fe52646f3f8692631e5b75ef08c47b71fe",
+    "experiments/expel_12/resolved_config.yaml": "e4f1df42b250605b66415331b95f3748bc1fa74f105d0cc2f153705f82f23edd",
+    "experiments/expel_12/retrieve_action_evidence.py": "d0250573a946cea836ede159a0f6bba76936301b60e08d03de25f3208d30b6df",
+    "experiments/expel_12/risk12.py": "ce9d73c55a85c75ca2a339603f09b3515535912a4754f93e2b53791d32a6410c",
+    "experiments/expel_12/select_diagnostic_states.py": "a843ec3c2da4b7211be74c2da41a58863b5867ae170b01f5422d9a48bce05187"
+  },
+  "gate": {
+    "minimum_G1_success": 3,
+    "minimum_net_G1_over_G0": 3,
+    "requires_verified_new_action_and_benefit_beyond_stop_or_rewording": true
+  },
+  "historical_base": "528704960ac4ae278d2b18878896f033bb34fd9f"
+}

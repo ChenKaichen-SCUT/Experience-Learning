@@ -1,0 +1,32 @@
+{
+  "design": {
+    "candidate_or_outcome_used_for_ranking": false,
+    "distinct_games": 3,
+    "fields": [
+      "task",
+      "opening",
+      "latest",
+      "history"
+    ],
+    "metric": "mean cosine, float64 accumulation",
+    "missing": "zero vector; cosine contribution zero, even when both missing",
+    "tie": "ascending decision_state_id",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  },
+  "fields": [
+    "task",
+    "opening",
+    "latest",
+    "history"
+  ],
+  "games": 154,
+  "index_sha256": "5923844d00d851158cc3e24fd38457de438ea1cacb4126a63e33982f8d142244",
+  "memory_sha256": "9edb450ab776e1c77590de0668cb3961959bc6c0e57a2ed173bc6ff202823e98",
+  "mpnet": "5c69935dd91e65d46f1f354d7d20f2da869f0024861b068619cb833f2f45eb35",
+  "states": 782
+}
