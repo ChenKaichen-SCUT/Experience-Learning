@@ -1,0 +1,27 @@
+{
+  "candidate_freeze": "324981cc874aa1fba293085ff2d5198eedf678468bdd589da21016529a10232b",
+  "files": {
+    "experiments/expel_12/outputs/branches/X004-G0.json.gz": "6f04b1bee6f6ed04a1cffbce65768a3114f31604794079ecb0391e904dc2277c",
+    "experiments/expel_12/outputs/branches/X005-G0.json.gz": "a4e93f907f3f67c4e7d1016408378be0d329e281b7108ed81ef7e2e97ad02015",
+    "experiments/expel_12/outputs/branches/X009-G1.json.gz": "733b0db4c0ff5ba81aef906c25fa0a38993031cf4d84fc4f7452e909b7e1917e",
+    "experiments/expel_12/outputs/branches/X010-G0.json.gz": "d79c02f76e51d41bc32dce71a95a122035722e1d17ffdb31b241508b55d94875",
+    "experiments/expel_12/outputs/branches/X013-G1.json.gz": "7adef4e38894593ef1c9b06fec8b26046adaedae16c4f267408587fa21609116",
+    "experiments/expel_12/outputs/branches/X016-G0.json.gz": "5257322a12ea872b2f0039627ff2e2309b192491e833184d0ab0ca73b2712031",
+    "experiments/expel_12/outputs/branches/X016-G1.json.gz": "293c6630f71d64a31966070e22a7ed0535ede996ca2844b66d74c85e78bbbe03",
+    "experiments/expel_12/outputs/branches/X017-G0.json.gz": "8df64a0f730c633f102bf320f10dca6976832c062bce04dacbcf7fc855349829",
+    "experiments/expel_12/outputs/branches/X019-G1.json.gz": "3b91ae7c47c025d919af4be7ad8f9edef2d72e9fdf1e5763b0c3d9a02f2817d9",
+    "experiments/expel_12/outputs/branches/X024-G0.json.gz": "9f32d1f4130f5bf95a0e602dabad7b034aa43718a55ebfcbb56d41469c59a552",
+    "experiments/expel_12/outputs/branches/X024-G1.json.gz": "bfb64eea70b291f1b24776b6c6d823ce60b637d433fa1cd5c2fd74e9991df86d",
+    "experiments/expel_12/outputs/branches/X025-G0.json.gz": "d6acceaf2520deb8508202e05c6d8a22d3e97911584ca20858aa3ae1d8d4e4cb",
+    "experiments/expel_12/outputs/branches/X026-G0.json.gz": "5910dc23ca6fe4e88630c92d17b2997f4d8b1c0fbc1ad6031ab7703b0b939dd9",
+    "experiments/expel_12/outputs/branches/X026-G1.json.gz": "f69c1d1f1ed76132e46ae06e0c1118d3124f5ea4112e3dc5504b8725c696bd72",
+    "experiments/expel_12/outputs/branches/X029-G0.json.gz": "e97a0b14b26cdf29081b14b2f41bb025b058864d9466990ddaab1fd605071ad6",
+    "experiments/expel_12/outputs/branches/X029-G1.json.gz": "909ead7e801b42bf0436b477abb70603f1582e111f0774b42f4b7e6d07d68615",
+    "experiments/expel_12/outputs/branches/X030-G1.json.gz": "481e6f62627acae5e08a20b9d468e0991553d10eb86022cfcf7dd214af4c809a",
+    "experiments/expel_12/outputs/collection_time.json": "22fff3506daab3b5d55a2fd8500a3ed256e6a4859f0f493763e3883660984628",
+    "experiments/expel_12/outputs/controlled_execution_episodes.jsonl": "5b4af790bd0a7ad2fc4f79bd143b354f15249b9e1ab600e07249d02f1be84612",
+    "experiments/expel_12/outputs/prefix_verification.jsonl": "e019df3e82d805084eceaa04a5e3350e6f92207152f6e365f7f887242aecb9de"
+  },
+  "logical_conditions": 30,
+  "new_paths": 17
+}
