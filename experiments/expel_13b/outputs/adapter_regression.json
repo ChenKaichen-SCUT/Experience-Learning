@@ -1,0 +1,22 @@
+{
+  "formal_test_games_used_for_debug": 0,
+  "original_parser_and_dispatch": true,
+  "original_protocol_eligible": 0,
+  "retained_exclusion_checks": true,
+  "retained_native_tests": {
+    "live_engineering_environment_actions": 0,
+    "live_engineering_model_calls": 0,
+    "native_historical_tests": 17,
+    "native_witness_sha256": "22af493a9452c1bafc639f3f77871a4c7f94afa3fe6b41885f81ce8cd8f2961c",
+    "verified": [
+      "N/A and true staged replacement",
+      "A/B/C exact base request and response",
+      "B/C historical evidence field and single call",
+      "retrieval error retains original without candidate retry",
+      "unchanged and repeated dispatch boundaries from pinned historical tests"
+    ]
+  },
+  "selected_games": 32,
+  "shared_request_packets": 15,
+  "static_example_fields_exact": true
+}
