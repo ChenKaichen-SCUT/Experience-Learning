@@ -1,0 +1,14 @@
+{
+  "algorithm": "7eeba427c2cbef9411961ffa26457e9266dbe37e2528efa78a0a5d0d786f045d",
+  "files": {
+    "experiments/expel_12/outputs/additional_embeddings.jsonl.gz": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83",
+    "experiments/expel_12/outputs/candidate_generation_results.jsonl.gz": "80e8013aeb5b5e92c255aded7125794c89e3f40841e5d2d36e9b5b785569c1de",
+    "experiments/expel_12/outputs/candidate_risk_predictions.jsonl": "818f6c36d88a477d9f7ea622f79375b82dcccca7b7358bf795d3d7a9c0f2b82f",
+    "experiments/expel_12/outputs/encoding_events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/expel_12/outputs/generation_time.json": "e750d0e2830c9bcf20b9631eac65c3958fe67814952bfadfe2b57ce5c68b022c",
+    "experiments/expel_12/outputs/model_runtime.json": "3980f1ba7e4f46bbfa405cc04d90cb0ea0e8c1c3be9185c88766304e23564e74",
+    "experiments/expel_12/outputs/retrieved_evidence.jsonl.gz": "81659c62e1cfd1d8f86cf2df03abe5a3bb4570e4c8fef96cd766d6e599ec4caa"
+  },
+  "pairs": 15,
+  "qwen_attempts": 30
+}
