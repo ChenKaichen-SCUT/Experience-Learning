@@ -1,0 +1,89 @@
+{
+  "A": {
+    "all": {
+      "Brier": 0.05447104196815783,
+      "actions": 295,
+      "contributing_games": 32,
+      "game_equal_no_effect_rate": 0.14241151757599127,
+      "no_effect": 44,
+      "no_effect_rate": 0.14915254237288136,
+      "scored": 295
+    },
+    "high": {
+      "Brier": 0.10823117084863713,
+      "actions": 30,
+      "contributing_games": 12,
+      "game_equal_no_effect_rate": 0.9166666666666666,
+      "no_effect": 29,
+      "no_effect_rate": 0.9666666666666667,
+      "scored": 30
+    },
+    "low": {
+      "Brier": 0.04838498964206583,
+      "actions": 265,
+      "contributing_games": 32,
+      "game_equal_no_effect_rate": 0.043863565162907264,
+      "no_effect": 15,
+      "no_effect_rate": 0.05660377358490566,
+      "scored": 265
+    }
+  },
+  "B": {
+    "all": {
+      "Brier": 0.06228822917669823,
+      "actions": 330,
+      "contributing_games": 32,
+      "game_equal_no_effect_rate": 0.10782996861025111,
+      "no_effect": 41,
+      "no_effect_rate": 0.12424242424242424,
+      "scored": 330
+    },
+    "high": {
+      "Brier": 0.14236405817717426,
+      "actions": 20,
+      "contributing_games": 10,
+      "game_equal_no_effect_rate": 0.9,
+      "no_effect": 19,
+      "no_effect_rate": 0.95,
+      "scored": 20
+    },
+    "low": {
+      "Brier": 0.057122046660538495,
+      "actions": 310,
+      "contributing_games": 32,
+      "game_equal_no_effect_rate": 0.05314680696840139,
+      "no_effect": 22,
+      "no_effect_rate": 0.07096774193548387,
+      "scored": 310
+    }
+  },
+  "C": {
+    "all": {
+      "Brier": 0.08585079343437622,
+      "actions": 363,
+      "contributing_games": 32,
+      "game_equal_no_effect_rate": 0.10884111319966583,
+      "no_effect": 57,
+      "no_effect_rate": 0.15702479338842976,
+      "scored": 363
+    },
+    "high": {
+      "Brier": 0.14858360038927687,
+      "actions": 24,
+      "contributing_games": 7,
+      "game_equal_no_effect_rate": 0.9523809523809524,
+      "no_effect": 22,
+      "no_effect_rate": 0.9166666666666666,
+      "scored": 24
+    },
+    "low": {
+      "Brier": 0.08140953276500273,
+      "actions": 339,
+      "contributing_games": 32,
+      "game_equal_no_effect_rate": 0.0814039436548144,
+      "no_effect": 35,
+      "no_effect_rate": 0.10324483775811209,
+      "scored": 339
+    }
+  }
+}

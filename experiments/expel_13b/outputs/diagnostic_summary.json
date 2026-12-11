@@ -1,0 +1,263 @@
+{
+  "failed_games": {
+    "A": 10,
+    "B": 8,
+    "C": 9
+  },
+  "first_BC_action_divergence": {
+    "both_explicit_no_effect": 1,
+    "different_raw_feedback": 10,
+    "different_terminal_won": 1,
+    "games": 11
+  },
+  "internal_deduplication": {
+    "distinct_in_eligible_pool": {
+      "full_visible_task": 1522,
+      "game_id": 2410,
+      "game_sha256": 2410,
+      "initial_goal_fingerprint": 2410,
+      "initial_sha256": 2410,
+      "metadata_sha256": 2410,
+      "path": 2410,
+      "semantic_room_goal": 920
+    },
+    "distinct_in_final_roster": {
+      "full_visible_task": 32,
+      "game_id": 32,
+      "game_sha256": 32,
+      "initial_goal_fingerprint": 32,
+      "initial_sha256": 32,
+      "metadata_sha256": 32,
+      "path": 32,
+      "semantic_room_goal": 32
+    },
+    "eligible_records": 2410
+  },
+  "opening_overlap_subsets": {
+    "learning_opening_overlap": {
+      "comparisons": {
+        "B-A": {
+          "both_failed": 0,
+          "both_won": 4,
+          "delta": 0.0,
+          "discordant": 0,
+          "exact_two_sided_McNemar": 1.0,
+          "games": 4,
+          "harm": 0,
+          "net": 0,
+          "paired_95": [
+            0.0,
+            0.0
+          ],
+          "rescue": 0
+        },
+        "C-A": {
+          "both_failed": 0,
+          "both_won": 4,
+          "delta": 0.0,
+          "discordant": 0,
+          "exact_two_sided_McNemar": 1.0,
+          "games": 4,
+          "harm": 0,
+          "net": 0,
+          "paired_95": [
+            0.0,
+            0.0
+          ],
+          "rescue": 0
+        },
+        "C-B": {
+          "both_failed": 0,
+          "both_won": 4,
+          "delta": 0.0,
+          "discordant": 0,
+          "exact_two_sided_McNemar": 1.0,
+          "games": 4,
+          "harm": 0,
+          "net": 0,
+          "paired_95": [
+            0.0,
+            0.0
+          ],
+          "rescue": 0
+        }
+      },
+      "games": 4,
+      "wins": {
+        "A": 4,
+        "B": 4,
+        "C": 4
+      }
+    },
+    "outside_learning_openings": {
+      "comparisons": {
+        "B-A": {
+          "both_failed": 8,
+          "both_won": 18,
+          "delta": 0.07142857142857142,
+          "discordant": 2,
+          "exact_two_sided_McNemar": 0.5,
+          "games": 28,
+          "harm": 0,
+          "net": 2,
+          "paired_95": [
+            0.0,
+            0.17857142857142858
+          ],
+          "rescue": 2
+        },
+        "C-A": {
+          "both_failed": 8,
+          "both_won": 17,
+          "delta": 0.03571428571428571,
+          "discordant": 3,
+          "exact_two_sided_McNemar": 1.0,
+          "games": 28,
+          "harm": 1,
+          "net": 1,
+          "paired_95": [
+            -0.07142857142857142,
+            0.17857142857142858
+          ],
+          "rescue": 2
+        },
+        "C-B": {
+          "both_failed": 8,
+          "both_won": 19,
+          "delta": -0.03571428571428571,
+          "discordant": 1,
+          "exact_two_sided_McNemar": 1.0,
+          "games": 28,
+          "harm": 1,
+          "net": -1,
+          "paired_95": [
+            -0.10714285714285714,
+            0.0
+          ],
+          "rescue": 0
+        }
+      },
+      "games": 28,
+      "wins": {
+        "A": 18,
+        "B": 20,
+        "C": 19
+      }
+    }
+  },
+  "overlapping_failure_groups": {
+    "A": {
+      "budget_exhausted": [
+        "Y005"
+      ],
+      "new_non_no_effect_observation": [
+        "Y002",
+        "Y003",
+        "Y005",
+        "Y006",
+        "Y016",
+        "Y023",
+        "Y026",
+        "Y028",
+        "Y030",
+        "Y031"
+      ]
+    },
+    "B": {
+      "budget_exhausted": [
+        "Y003",
+        "Y005",
+        "Y026",
+        "Y028"
+      ],
+      "distinct_candidate_rejected": [
+        "Y002",
+        "Y023",
+        "Y028",
+        "Y030"
+      ],
+      "new_non_no_effect_observation": [
+        "Y002",
+        "Y003",
+        "Y005",
+        "Y016",
+        "Y023",
+        "Y026",
+        "Y028",
+        "Y030"
+      ],
+      "replacement_received_no_effect": [
+        "Y028"
+      ],
+      "trigger_without_distinct_candidate": [
+        "Y002",
+        "Y003",
+        "Y005",
+        "Y016",
+        "Y023",
+        "Y030"
+      ]
+    },
+    "C": {
+      "budget_exhausted": [
+        "Y003",
+        "Y023",
+        "Y026",
+        "Y028",
+        "Y030"
+      ],
+      "distinct_candidate_rejected": [
+        "Y002",
+        "Y003",
+        "Y005",
+        "Y023",
+        "Y027",
+        "Y030"
+      ],
+      "new_non_no_effect_observation": [
+        "Y002",
+        "Y003",
+        "Y005",
+        "Y016",
+        "Y023",
+        "Y026",
+        "Y027",
+        "Y028",
+        "Y030"
+      ],
+      "replacement_received_no_effect": [
+        "Y002",
+        "Y003",
+        "Y030"
+      ],
+      "trigger_without_distinct_candidate": [
+        "Y002",
+        "Y003",
+        "Y005",
+        "Y016",
+        "Y023",
+        "Y030"
+      ]
+    }
+  },
+  "scope": "Observable, overlapping categories on unsuccessful paths. A risk is post-hoc. Normal or novel feedback is not a task-progress label.",
+  "strict_state_generation": {
+    "accepted": {
+      "B_only": 0,
+      "C_only": 7,
+      "both": 5,
+      "neither": 7
+    },
+    "actual_non_no_effect": {
+      "B": 5,
+      "C": 11
+    },
+    "matched_trigger_count": 19,
+    "valid_distinct": {
+      "B_only": 1,
+      "C_only": 8,
+      "both": 6,
+      "neither": 4
+    }
+  }
+}

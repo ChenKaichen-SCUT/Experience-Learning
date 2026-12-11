@@ -1,0 +1,1251 @@
+{
+  "distinct_raw_episodes": 169,
+  "files": {
+    "experiments/expel_0/outputs/eval_full_expel.jsonl": "f646cd6a30e28c1667774d6695c2d610ab1533f4e61395ec5b977c24afb1e7e2",
+    "experiments/expel_0/outputs/eval_insights_only.jsonl": "2792f775a5c82217e169cfafacf91425602962e5ab2a0cee9c72dd42d8619a19",
+    "experiments/expel_0/outputs/eval_no_learning.jsonl": "8566d24f18b70b227e632dd0a826fb0377b857c75431032e0f28393197bf2b87",
+    "experiments/expel_1/outputs/eval_full_p1.jsonl": "eef2dbf1a90194ae09754e1bbbc7173b308f94110ec0560b0d1631f337c2494d",
+    "experiments/expel_1/outputs/eval_insights_p1.jsonl": "9386f1d9898aef3b928cae5464e1f66fcff9829d433d3159679d8dc26f644aa3",
+    "experiments/expel_1/outputs/independent/E0.jsonl": "498f2fc5ca8ed6f84b75266d43fcd4bca9e31cb16aff39537b51bfda2084b9e5",
+    "experiments/expel_1/outputs/independent/E2-P0.jsonl": "a880dc6631391d6aa44d55ae800d47dfaab9db9ec5c9ce4d29e63da645746c5c",
+    "experiments/expel_1/outputs/independent/E2-P1.jsonl": "faf191ac3f041f82d5e65dc3ca211426b74b21b8e97890e5d5a138f04ca55742",
+    "experiments/expel_1/outputs/independent/E3-P0.jsonl": "ecd852527412fb7653926735f5634dc52490b277def616c308e467b5dc7e90d7",
+    "experiments/expel_1/outputs/independent/E3-P1.jsonl": "86071ed95be64f360b1eda2a4bafe0814a4b7e85a594cb86da862272848a3a60",
+    "experiments/expel_2/outputs/episodes/U004.jsonl.gz": "f2e61f0f7fd1f65d2efb918f805deaeb2f9a5553280c7618e072b5dc7037355f",
+    "experiments/expel_2/outputs/episodes/U008.jsonl.gz": "aa8a86c80e24ab9b27fb5e19df4ab30ccac50682aa1d8ca95c3c733432ad712f",
+    "experiments/expel_2/outputs/episodes/U011.jsonl.gz": "d938990b032bfd748d509b5713619b6fbeef7e47f4d40dfc47c4e1179638bf88",
+    "experiments/expel_2/outputs/episodes/U012.jsonl.gz": "1701f34a391dbd6696e80c538f8b59dfdfd2fdc1c8676120ce9d9712c81b2bdc",
+    "experiments/expel_2/outputs/episodes/U028.jsonl.gz": "bfb964797f829a0d9e82a724458be96eb0ad56d78b8902df23ac6313d025a384",
+    "experiments/expel_2/outputs/episodes/U036.jsonl.gz": "31c75866658c0837137fd0db464e673cb8912c5180511402c5d2652dfebe801c",
+    "experiments/expel_2/outputs/episodes/U043.jsonl.gz": "f940e10d2266f5408152c5c1f68cdfec4f91258818b82178e7dbea79ca52265a",
+    "experiments/expel_2/outputs/episodes/U048.jsonl.gz": "0db511b7681d13838010e6cdbe747db1bc1905223dc718312da72ac123cad3c8",
+    "experiments/expel_2/outputs/episodes/U052.jsonl.gz": "75003fad96827f04ea8e7a955cd76f2afea95434c5c64a55c4bbaf10e92df59d",
+    "experiments/expel_2/outputs/episodes/U056.jsonl.gz": "02e8ac028091ba1b48faf1f05b22c6bcd7c2ec0fdec431bba815cc95f7b53c2a",
+    "experiments/expel_2/outputs/episodes/U058.jsonl.gz": "3997724049360cb2b229e6ae0ec92225c0875d4639e389c44ba72805338f7870",
+    "experiments/expel_2/outputs/episodes/U071.jsonl.gz": "bf8f135cf5516e4377d948765cda92a5cf13ac42ee73a0d979a44b94164503e7",
+    "experiments/expel_2/outputs/episodes/U074.jsonl.gz": "60729ed354530e1638c64f79f563fafe01426f406dcf1d17dc6661d3ca650b6f",
+    "experiments/expel_2/outputs/episodes/U078.jsonl.gz": "c9146ffc427da40f7f75e174ea3ea842e99b4e641223110eab1f8ac9e5e5eb46",
+    "experiments/expel_2/outputs/episodes/U088.jsonl.gz": "d4a043f7caacb7b2ea46c5613b5aa7b5b462369a9455c64d3c4f75148bea62e2",
+    "experiments/expel_2/outputs/episodes/U091.jsonl.gz": "e6f8ba5c74bbcab629b9cb0a1ece96ce87e75abff09d956376b6e7526b02fd17",
+    "experiments/expel_2/outputs/episodes/U096.jsonl.gz": "f9ded787ced51c0cf70780553e9dcbf9f1e28c03703c671da3f2dda002572c48",
+    "experiments/expel_2/outputs/episodes/U100.jsonl.gz": "d46775c4a6a87fc76ad6f8a2388f43a1be37b6fd01aa0855f2b1a6ace4b64612",
+    "experiments/expel_2/outputs/episodes/U117.jsonl.gz": "0bc64e597f3752f2dd3a84542e819f0738f82c78fb96b56a99858d290226a2e6",
+    "experiments/expel_2/outputs/episodes/U121.jsonl.gz": "4d4c92cd320989697042e2fe9a34201f5acd2c2a8c0e2ef830a7352734c76ca1",
+    "experiments/expel_2/outputs/episodes/U123.jsonl.gz": "085699f0cc3f73e51c2f6f59580d91bb85216c5c15cd96f14f38be105a268223",
+    "experiments/expel_2/outputs/episodes/U125.jsonl.gz": "fe806ba4a7ab66c145a3342ac97e7e5dfb1ea5c1161a5067779b849a6e469cb6",
+    "experiments/expel_2/outputs/episodes/V002.jsonl.gz": "a6f15e67102093f1f49f7706a32e9dfa733d0e5457566eb8d5cc1c4ab43a447d",
+    "experiments/expel_2/outputs/episodes/V017.jsonl.gz": "f61b91c22da68f2fed9bfcfa09fe1cca09dbb0f95b03df69bf59aadf30fead46",
+    "experiments/expel_2/outputs/episodes/V019.jsonl.gz": "919f3f370cc3b638fac84dad6bf33be2679bd80e766fa18d613e651903b292d2",
+    "experiments/expel_2/outputs/episodes/V025.jsonl.gz": "7e9c91a5771070b7bf39409c134113b023864529faf47e967d75eb1ea8258cfa",
+    "experiments/expel_2/outputs/episodes/V040.jsonl.gz": "faacd820e93cb251e22637b67dc7b5d69cfac4d12ef55821cd32373842ec2a65",
+    "experiments/expel_2/outputs/episodes/V041.jsonl.gz": "27c94be7d02124c44e962ce0eaef7462abb7cad78f0d0f3b612dc0d8627a5dc6",
+    "experiments/expel_2/outputs/episodes/V061.jsonl.gz": "25342f9c53ab8a01b7ded4c416de2f94d72e39c09c6ae03604b6568f0e7214ab",
+    "experiments/expel_2/outputs/episodes/V068.jsonl.gz": "ae61551b3b9ffa4b41dc0bc0e27900abdbf2f48de0fc0e546c49923fcd4f95d3",
+    "experiments/expel_2/outputs/episodes/V126.jsonl.gz": "bd9694bc8079fb53c8f10a53685e78259c55bf757860ab6b7513399ce407d012",
+    "experiments/expel_2/outputs/episodes/V135.jsonl.gz": "a17aa1e20dde40a028baea102c9d91c04242a744ddaca150a4f1ef3629678188",
+    "experiments/expel_2/outputs/episodes/V138.jsonl.gz": "d9c2dfec6a6869797cc41d9cae0e1ee191bd7bad625a71321d76bbb62382bf1b",
+    "experiments/expel_2/outputs/episodes/V139.jsonl.gz": "77531476415bd1421800d3cea85feaee091708f33f5078568152645d753d1052",
+    "experiments/expel_2/outputs/episodes/V140.jsonl.gz": "f6636f5c3eee968fb1eec0376fcb9008e2e9d2322ea9439c9a3ea5db290b6d6b",
+    "experiments/expel_4/outputs/state_episodes/U001.json.gz": "174053f6826e58afcaceef0e70942848ca1a67b3a4ebe61e065387a3dca00080",
+    "experiments/expel_4/outputs/state_episodes/U004.json.gz": "67ebc7e63501c0c7b57b1be81a03485d41a148040efdca881ff40efcd2de6279",
+    "experiments/expel_4/outputs/state_episodes/U006.json.gz": "8d591828c7c032b1e17c80a90454ee1ab4dd15c196beae1d8dd7a70ec6264f05",
+    "experiments/expel_4/outputs/state_episodes/U008.json.gz": "ec74eea35c9142f732ed9bb3e066a51a1d7fed64e2e5cf734dfec4037c0e47ba",
+    "experiments/expel_4/outputs/state_episodes/U049.json.gz": "4af20824955e831704a80d9cfe0d9b9059646901786212ea6217e2f13209d829",
+    "experiments/expel_4/outputs/state_episodes/U058.json.gz": "f3bd44a6e5643a6dbde0e700ee2651c60eb2d12cf042492a349f4d08a2e13d0f",
+    "experiments/expel_4/outputs/state_episodes/U071.json.gz": "a08c7d95a212e4781af55d1eb4980148b3dd7d38d954aea99bae520a631c8155",
+    "experiments/expel_4/outputs/state_episodes/U096.json.gz": "89a9e34d2b88878aac9c4909ddc3df2298e341e94be748fa537a551853ca6361",
+    "experiments/expel_4/outputs/state_episodes/U099.json.gz": "2727d50794125f8c2a13bda4d1a9450d69e3cdf0ccdaa1d3f01f9bc28d4bd0c1",
+    "experiments/expel_4/outputs/state_episodes/U111.json.gz": "23caba53b04832e9d9a1c6e796e57260d695cbba8129e7c1334bfb71569c5082",
+    "experiments/expel_4/outputs/state_episodes/U117.json.gz": "78730270db9488f07f878a635914282a35042105eee98bcfc94129562f96ec22",
+    "experiments/expel_4/outputs/state_episodes/U123.json.gz": "e80b67a719e1e6f94d9461bdd0b180d2f83e9c105afb54b87bc19650bfdd9657",
+    "experiments/expel_4/outputs/state_episodes/V002.json.gz": "ad7e8ebca8e1c66445caf9eed35919e161ec3fe0bdb99a02c17661398b66e36f",
+    "experiments/expel_4/outputs/state_episodes/V019.json.gz": "352e6857d3911a6503d8f9f433fd2cb9a42e22210bc71f08b2397efd8f7270ea",
+    "experiments/expel_4/outputs/state_episodes/V030.json.gz": "93abfa1183630569cd0c5eee768b561e2db2f7a2ad79e3f2ca4eb52d0fa69700",
+    "experiments/expel_4/outputs/state_episodes/V041.json.gz": "1299a0b5137bc9c60394630e7a945b4ec1d0ebd713122d13c92374bb4e9fca9b",
+    "experiments/expel_4/outputs/state_episodes/V061.json.gz": "845ab2eb35846a1bab5565444979b3e309ffb06ddf64b7f3bcf08bcb66bdd828",
+    "experiments/expel_4/outputs/state_episodes/V068.json.gz": "c91d0940610519206fced9869b96e27736e542f8795cb322820397efb2000ae1",
+    "experiments/expel_4/outputs/state_episodes/V135.json.gz": "6561b5a2afe557d484a1f3dd9312930396837ed017ee7ec01a1994a7faeb9609",
+    "experiments/expel_4/outputs/state_episodes/V138.json.gz": "49a11d408f7560c9834f6b00ac197c0874ffba4873148c04f3d90cbab799ee44",
+    "experiments/expel_4/outputs/state_episodes/V140.json.gz": "6577bfbf1125271d653c8226e76aa9021c1243a6074b2e19c48fe6dc43de2333"
+  },
+  "observed_outcome_witnesses": 196,
+  "unique_retrieved_choices": 176,
+  "witnesses": [
+    {
+      "episode_hash": "f0b8237311067edf19c784edeb00d17ceaf1bceb5a6d447942bcbd7d151bb5c5",
+      "experience_id": "0170a83bed344655bae1b354a58f04ca84769a140814093e2267cb7c7616c894",
+      "locator": "experiments/expel_4/outputs/state_episodes/V138.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "83e16ce77a967ea420348179680ede23feee7b3ce39d532272668ccb6d81e75d",
+      "experience_id": "03cded47bece9f7d054d9c06b40d6fbbed32c79f178498c39feadfde047d7211",
+      "locator": "experiments/expel_4/outputs/state_episodes/U096.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "3c67b7c0f3107eee7a83117d0d9aba64e81bc0787702ac163a2d8948eaddabda",
+      "experience_id": "05cd4d822d66cca4cad4b9f35b7afdb95c2634948635d02f8c6baa4ffdbfb523",
+      "locator": "experiments/expel_1/outputs/independent/E0.jsonl#62",
+      "outcome": true
+    },
+    {
+      "episode_hash": "f5a9c41ed9cfd9c9ede044f295fcc441cf7c9eafdaa2f20650689cc52ae79b4c",
+      "experience_id": "091e14678192d833b7fbc45c03e8c81bfcbd2800239d7be65a0b278c873bf005",
+      "locator": "experiments/expel_2/outputs/episodes/V025.jsonl.gz#4",
+      "outcome": true
+    },
+    {
+      "episode_hash": "aed3eb23cbc542bfc16ea8887167be5e23454a5706be8bc16b04b6acf9407bdb",
+      "experience_id": "0aa808dcaca4d89f1085bfeafe23af688710d2222264ec74f8e9f725107e1125",
+      "locator": "experiments/expel_2/outputs/episodes/U100.jsonl.gz#4",
+      "outcome": false
+    },
+    {
+      "episode_hash": "2d05efd41fcd112f13baff9875fa09ec421f8eed1af716090d2485d5ced648e9",
+      "experience_id": "0aa808dcaca4d89f1085bfeafe23af688710d2222264ec74f8e9f725107e1125",
+      "locator": "experiments/expel_2/outputs/episodes/U100.jsonl.gz#10",
+      "outcome": true
+    },
+    {
+      "episode_hash": "6d5f97d0cd5b03b4541680e0505a2c176c39f411f5b34864f8a9c3660530b546",
+      "experience_id": "0ae9f65bd3d7073522e543c65ed7cc245b50316a0d23aaa402c0a7ee8e04bddc",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#91",
+      "outcome": true
+    },
+    {
+      "episode_hash": "742666038a89ab955edade0c98d7715a88ea4405a93b8886cd3c1c190cca12ec",
+      "experience_id": "0c845f6c39256ad709cc5733c9bf5087c6c54bd2e108bbe8b0d0eb7ba2aafbf9",
+      "locator": "experiments/expel_2/outputs/episodes/V040.jsonl.gz#8",
+      "outcome": true
+    },
+    {
+      "episode_hash": "1e8206f04aa5e19b55a44a1be61dff25d73081db62bf23c97a3bfed8f27df3c7",
+      "experience_id": "0d0afaa30ef8324c084c13420ef00d6f730d9f491b9967d901daf54e8db4ce50",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#79",
+      "outcome": false
+    },
+    {
+      "episode_hash": "5cef6d9104d6f22931d250d36c5473b6e60dfa42553accf02fd5865ec0e5e8a6",
+      "experience_id": "110f2778feb255093dceefd78ceb915824bc14a4b1f05594ec7d27196d342e8a",
+      "locator": "experiments/expel_2/outputs/episodes/V019.jsonl.gz#9",
+      "outcome": false
+    },
+    {
+      "episode_hash": "fd2dc58f93ae9273a0e457c9f6172870b9b71c429aca277ced510d92d1628eb9",
+      "experience_id": "156cdb92defda66c65ce644d252b34e24b53036ab65838d022c79e3213fa18a2",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#15",
+      "outcome": false
+    },
+    {
+      "episode_hash": "49ff383a173c0321a8e3deac6f11892649e6903e8f7ec9b08273ee9ded512b68",
+      "experience_id": "162257ef6031379a6d8c78dc4034f1d530478ed8834b79f43b1538c79148f6ff",
+      "locator": "experiments/expel_1/outputs/independent/E3-P0.jsonl#128",
+      "outcome": true
+    },
+    {
+      "episode_hash": "581491c281c0910e5691204de60d88d55eb8b280f75885f1de1fe7262b02bc26",
+      "experience_id": "165770c07bf2c3f71de16cb529b30ec40f80c5cf59aacc06e48404bf70fb5969",
+      "locator": "experiments/expel_2/outputs/episodes/U071.jsonl.gz#1",
+      "outcome": false
+    },
+    {
+      "episode_hash": "4dd479c65446d0c1e959ef041ae4d8ea5e52b7a8c4222ab776e7a29d08745312",
+      "experience_id": "16ab4fabbea13d4530c0997d1995956eeff7c632929194aef6241f347f057e68",
+      "locator": "experiments/expel_0/outputs/eval_full_expel.jsonl#69",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ae2aeadaae3a419c0c6e4f613e3c9220077837675108a940c35e1559e188ca45",
+      "experience_id": "16dd20367b5d9df80b12c0f681352fdb0128a29ba128c2440f8010578902a14a",
+      "locator": "experiments/expel_4/outputs/state_episodes/V030.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "a0922a0278c553581cd6102c31dc953bcaf4da677876f3a447f491c887155af7",
+      "experience_id": "1734097b095d6c879a66bb6a62ff6c1a623a9029c558ae092df0c3bb98d98d6b",
+      "locator": "experiments/expel_0/outputs/eval_insights_only.jsonl#12",
+      "outcome": false
+    },
+    {
+      "episode_hash": "337a992e3d613ebe2ec94400e4e33f7842e04c5d8fa853ee9d5d8042ed03e339",
+      "experience_id": "17dfbd052e456e0033bb2ac879837cf0629c25eca7ce4297590d8c686dc04607",
+      "locator": "experiments/expel_1/outputs/independent/E0.jsonl#14",
+      "outcome": false
+    },
+    {
+      "episode_hash": "f9014d0f4351c916366d614ab889ddb5cd90cb38f01226cf9226b8ed632ece94",
+      "experience_id": "1929f1839908a42f396512f93207bd9f085049fa58718fb90b5f2fc576c98caa",
+      "locator": "experiments/expel_1/outputs/independent/E3-P1.jsonl#14",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ded5123110143a3f739f809cab9a90f037f305daf5970b02ce3a51e5443907ba",
+      "experience_id": "19a205c6d2baf856bd60a6cc422817c0e06c14a605c68b183bdafb201b30ef96",
+      "locator": "experiments/expel_2/outputs/episodes/U043.jsonl.gz#7",
+      "outcome": false
+    },
+    {
+      "episode_hash": "69a70925aabad1bb4dbcc068a05cf0e706b141b7a90f7ef72ad9fb1e01bbcb8f",
+      "experience_id": "1be9d204375498a2be798f9ff355f8c3927079d012498337c238ad557f6a0405",
+      "locator": "experiments/expel_0/outputs/eval_insights_only.jsonl#81",
+      "outcome": true
+    },
+    {
+      "episode_hash": "27aff31a86ef97cff00db33bbde0bfd809bb2f181c8338d9c7297f699265fd81",
+      "experience_id": "1befc5e8ea56072df622232b7005df8da7bec407db8d141ded3136f9dbfa5b9c",
+      "locator": "experiments/expel_2/outputs/episodes/U071.jsonl.gz#8",
+      "outcome": false
+    },
+    {
+      "episode_hash": "3d70c3c434f2433dad59b34d78e98d723f5fb3d4c85e6c230b9e232006157ec8",
+      "experience_id": "1e72f63dab2d5638e8e19f8f004f47d87ec6d9c0f2c9a8894cfb126f6db53826",
+      "locator": "experiments/expel_0/outputs/eval_insights_only.jsonl#71",
+      "outcome": true
+    },
+    {
+      "episode_hash": "2c8dfd674a55e436f737e86d2176db98ccf6b1030c43f2d42078c605886a8921",
+      "experience_id": "22d907945cd4981b29739424fd6147a8e26f8f3d230d8a6b9ee9387cac6d9412",
+      "locator": "experiments/expel_2/outputs/episodes/U056.jsonl.gz#1",
+      "outcome": false
+    },
+    {
+      "episode_hash": "e44ae3d524cdf1267e5a8db35688a111d3d6b4ec3d4f9c79aaafc3de81c7f5c6",
+      "experience_id": "25aae2708f053cc706ce086a33bda26c43f67b86226a28d36309b35b63242355",
+      "locator": "experiments/expel_1/outputs/eval_insights_p1.jsonl#100",
+      "outcome": false
+    },
+    {
+      "episode_hash": "074ba1765439c5e012e9abd0bdc5675b2993882c31c5e6983b26839988d34971",
+      "experience_id": "25aae2708f053cc706ce086a33bda26c43f67b86226a28d36309b35b63242355",
+      "locator": "experiments/expel_1/outputs/eval_full_p1.jsonl#100",
+      "outcome": true
+    },
+    {
+      "episode_hash": "056aff63429243de61aa720cef29e1edf10a69c958bf3dc8c6ad1398ea059e89",
+      "experience_id": "263b252271973e858e4cd4f733a2eab7485e2c068a156b761bbaf4025fb367fd",
+      "locator": "experiments/expel_0/outputs/eval_insights_only.jsonl#4",
+      "outcome": false
+    },
+    {
+      "episode_hash": "31a6cafdb3ee3bd1e489fcc6b6ad23e1fb79edb9958aad47f60abd858cd29b0c",
+      "experience_id": "263b252271973e858e4cd4f733a2eab7485e2c068a156b761bbaf4025fb367fd",
+      "locator": "experiments/expel_2/outputs/episodes/U004.jsonl.gz#1",
+      "outcome": true
+    },
+    {
+      "episode_hash": "7427890a9c344744564879701dea5c4f30ee4b9c9920adcb40b266225aca5423",
+      "experience_id": "2973b1449756ea75bbb62998982cf55b6ddcff0bac45e9f3daedce4d5599b33b",
+      "locator": "experiments/expel_4/outputs/state_episodes/V061.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "88afb7e83bbc1632a9ce792e71e9aade12c7a512d6bad98cc2fda2e297e63c0d",
+      "experience_id": "2a33cd660382739b78e55d01b245f5f7a074c323a04ee491ed945c9755a361b1",
+      "locator": "experiments/expel_2/outputs/episodes/V139.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "f11a07245f8639c74b8ee416926395884e84120ef122ff79bb0dbfeeee114e80",
+      "experience_id": "2bad6c1ea3fa20472d38e427bd8ff97a04e9d5bc427432ad1bfd2bffc6f36843",
+      "locator": "experiments/expel_2/outputs/episodes/U012.jsonl.gz#3",
+      "outcome": false
+    },
+    {
+      "episode_hash": "4f1c6fb1e6951d62382b376e37f4b4d630a43c6937b05d55c086d609c9cfbfc3",
+      "experience_id": "2d3801c0d6d8a24f1dd48038a17881cd26148e56385f5aefc89e4bed567c22b6",
+      "locator": "experiments/expel_1/outputs/eval_full_p1.jsonl#132",
+      "outcome": false
+    },
+    {
+      "episode_hash": "b096a0a8db9741355cb54bfbdc4f5d20c5d0a5fdfc183d6ee7d6ed289210f7cf",
+      "experience_id": "2d402330aebf8184d46926536a2c9dabc3c7a99f784d3bf83b7a6d2aed752fda",
+      "locator": "experiments/expel_2/outputs/episodes/U008.jsonl.gz#1",
+      "outcome": true
+    },
+    {
+      "episode_hash": "a42de2bf1b04709574136a4f7f2b5d08a55c4221e3f598f516ea99e4eddb2395",
+      "experience_id": "3244666b9534c711863c8a159ffe71a8488e408c7367020fd876c8dafdef6464",
+      "locator": "experiments/expel_2/outputs/episodes/V139.jsonl.gz#8",
+      "outcome": false
+    },
+    {
+      "episode_hash": "e4bcec1277d6cf8bf9f617ace5b7086b16417c289ac8ecc89fb1285ca6142f77",
+      "experience_id": "35762d948df4570d699470ca3551a74a708127e131895130db3ce6fe8c54e35c",
+      "locator": "experiments/expel_2/outputs/episodes/V140.jsonl.gz#10",
+      "outcome": false
+    },
+    {
+      "episode_hash": "f7905408aa889c6783e6f9cbd143a2e8a122e666940b9ab20cabbfcbc7d8c7d3",
+      "experience_id": "380ef1e05cb41ac80f2c2afe5724958f6f5b826bc18c6433699efcc7ee0cc0dd",
+      "locator": "experiments/expel_2/outputs/episodes/V138.jsonl.gz#9",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ce4a68c4d25a64670052562848b5fe148ce92521717346fcfd1dcdde3b64affd",
+      "experience_id": "380ef1e05cb41ac80f2c2afe5724958f6f5b826bc18c6433699efcc7ee0cc0dd",
+      "locator": "experiments/expel_2/outputs/episodes/V138.jsonl.gz#3",
+      "outcome": true
+    },
+    {
+      "episode_hash": "85d2e3bde7d2bd69622623b3d4b7e1451156ec23b21bdc07b794fde08d00b107",
+      "experience_id": "38724ac39e56256653605f343586e9496e15e82297735c6db14ca58627527d9a",
+      "locator": "experiments/expel_4/outputs/state_episodes/U099.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "f7905408aa889c6783e6f9cbd143a2e8a122e666940b9ab20cabbfcbc7d8c7d3",
+      "experience_id": "3cb689603af9510dea2555cb5251555d8b53cc8ade260a741711e51ad1f16cad",
+      "locator": "experiments/expel_2/outputs/episodes/V138.jsonl.gz#9",
+      "outcome": false
+    },
+    {
+      "episode_hash": "865188e39dc29e0c77fa4ac0686eaabe52ef8055493cd8d25a203d303e70defd",
+      "experience_id": "3dd922e136363e44c6dacf9838504dd68621e0556c3bc7a351630d4bf8bef539",
+      "locator": "experiments/expel_1/outputs/eval_full_p1.jsonl#99",
+      "outcome": false
+    },
+    {
+      "episode_hash": "82f3826a66f8f5dd09e7d4d0d7a9d7470da61f6f801d29727bdd95a1d57721af",
+      "experience_id": "3dd922e136363e44c6dacf9838504dd68621e0556c3bc7a351630d4bf8bef539",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#99",
+      "outcome": true
+    },
+    {
+      "episode_hash": "ae6534e513629c5a34d3059d3b6099503639bdf721f15321e5cb8d43bb9b8510",
+      "experience_id": "3e4d292e5628a5f4bef77290e05b31221081f584cd06dba07246d0b498a21d0e",
+      "locator": "experiments/expel_1/outputs/eval_insights_p1.jsonl#117",
+      "outcome": true
+    },
+    {
+      "episode_hash": "d30e2db84e30638d2c34c8fa15ae3d736c1904f8f58d0d789c3bbd6f92813033",
+      "experience_id": "403711c5d095e9a5759f492cae4dc7d2eb9f135f9149949f40c9dfe25001c713",
+      "locator": "experiments/expel_1/outputs/independent/E3-P0.jsonl#35",
+      "outcome": false
+    },
+    {
+      "episode_hash": "0c8a4aff66eeebdbe23a30fa058d3e9c336ee4e8c502793d4a0ba42596478194",
+      "experience_id": "4040f899a5f90314a3494eb0a9600bfd2889a33b3f8a7d5532c22097898b913d",
+      "locator": "experiments/expel_2/outputs/episodes/U123.jsonl.gz#7",
+      "outcome": false
+    },
+    {
+      "episode_hash": "24cb05d8ac081845a502c64e84709723f4f0fe2208ac60773fb1640ae10a3a31",
+      "experience_id": "4118bc1b4d203fbf9cf53ff836b6943035c55ba89d3f3737e1a48d85a24c932b",
+      "locator": "experiments/expel_2/outputs/episodes/V002.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "e82f75bbfe5e9ca630cb7d87348890d2ed17ee9757cfae2340aef525f6393ecf",
+      "experience_id": "4306b2555cebe5c0ed6acefa720d34e8b2b2ad79f42fdea1a8dc43a85ce0d44f",
+      "locator": "experiments/expel_4/outputs/state_episodes/U006.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "f9554c3ed2fd07c8eaae2089361e095cfa237cd6485c8cd43f6db8b9f941d0a9",
+      "experience_id": "440f966b8a8789a0ee246fa430db7eefe5a7f8559c7d710b0fa999462545df5e",
+      "locator": "experiments/expel_2/outputs/episodes/V140.jsonl.gz#5",
+      "outcome": false
+    },
+    {
+      "episode_hash": "8dd3daa06bf270e4a97ee3eb7e891cad5cea0ff228e50faf210cd8fdd1e276e3",
+      "experience_id": "45811a5534feccae573499b6c92030e5aa8d155e9994059151eaa5d56c07faca",
+      "locator": "experiments/expel_0/outputs/eval_full_expel.jsonl#15",
+      "outcome": false
+    },
+    {
+      "episode_hash": "6a9ea4b73ec89bb5f6a8b75a81a9ed693670097abbb4b6359a44b0a557b77a3b",
+      "experience_id": "464de550782d250d9b29d1dc268e7a7e5c4169659f4df1c0aba697983d7a46a2",
+      "locator": "experiments/expel_2/outputs/episodes/U048.jsonl.gz#11",
+      "outcome": false
+    },
+    {
+      "episode_hash": "918ceacfbe977603f5edd37034e8ee65a60fe0901747bea913b231beb4b0ede4",
+      "experience_id": "49f1f2ad828f2f5c058b1c2f1a6d865219662f50be25ba9224126da915c157aa",
+      "locator": "experiments/expel_4/outputs/state_episodes/V019.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "0652a4d731f6e189e8c2a53494e6e7dc387f8ca99e63be57b5556d2bfd4a8670",
+      "experience_id": "4b24b49ae153d88fc2aeeb0d9b51081d2155e82fd2923429d5be29d7e1674108",
+      "locator": "experiments/expel_2/outputs/episodes/U088.jsonl.gz#4",
+      "outcome": false
+    },
+    {
+      "episode_hash": "8cf30852c6649cc461df4447ba8454f96638e0c3b83a650699ae1acdcf7c95d2",
+      "experience_id": "4b24b49ae153d88fc2aeeb0d9b51081d2155e82fd2923429d5be29d7e1674108",
+      "locator": "experiments/expel_1/outputs/eval_insights_p1.jsonl#88",
+      "outcome": true
+    },
+    {
+      "episode_hash": "2cec861c217efc3352993713f877b1db059fbf552d8f4e89679adac03194e224",
+      "experience_id": "4bdcdbefa0c9ceb0c0ea2a5330e8bfd39da461e0f3b9c2c2fe3911cccf5222bb",
+      "locator": "experiments/expel_1/outputs/independent/E0.jsonl#27",
+      "outcome": false
+    },
+    {
+      "episode_hash": "056aff63429243de61aa720cef29e1edf10a69c958bf3dc8c6ad1398ea059e89",
+      "experience_id": "4d5ce60841a5c8fcf52daa79036439925dfcbea5b6b6ec32b36adcf7c0e5c381",
+      "locator": "experiments/expel_0/outputs/eval_insights_only.jsonl#4",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ea30c8664343167f877d8e837576ab26d80da72e24441c0b73a97c054c362685",
+      "experience_id": "4d85f514e1ed8059fc12da93545d7e5680df7a6cc3748deaf0e44a58e0b5b9f7",
+      "locator": "experiments/expel_2/outputs/episodes/U052.jsonl.gz#4",
+      "outcome": false
+    },
+    {
+      "episode_hash": "16563453e3ac979b5de05574b4b23347042791cfb0739533317aa0d4ca4401cb",
+      "experience_id": "4d85f514e1ed8059fc12da93545d7e5680df7a6cc3748deaf0e44a58e0b5b9f7",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#52",
+      "outcome": true
+    },
+    {
+      "episode_hash": "f9da6152a35374d608ee0fbd00badac2d413a9eb89cf86af3279039581b2e0c9",
+      "experience_id": "4f7741a93b7cc648e4d8a4a9abf665cb7a76e38e9199454d2a3d3e21df53ef19",
+      "locator": "experiments/expel_4/outputs/state_episodes/U117.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "04e9bbcc21cd3939024ab6782108a148f791042608cb537fba2bc6bdf6fcc855",
+      "experience_id": "523b91d73421517e2121e6253d92cb897a2de8aecb7215008dfc80ac6adac36f",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#1",
+      "outcome": false
+    },
+    {
+      "episode_hash": "2e417cda249e57f511645787b743a0be98d976013bd5b78c2597c8573bbf896f",
+      "experience_id": "523b91d73421517e2121e6253d92cb897a2de8aecb7215008dfc80ac6adac36f",
+      "locator": "experiments/expel_1/outputs/eval_full_p1.jsonl#1",
+      "outcome": true
+    },
+    {
+      "episode_hash": "3f9b08063270213dc34a27e5672a315ff89f7510c72d9ec3170405e9e7558c58",
+      "experience_id": "52c6188f02063f06280034efbcf2979f3328c638b8bf0853e8081f6789d4b8f8",
+      "locator": "experiments/expel_1/outputs/independent/E3-P0.jsonl#27",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ae9dec984e181fd2040fbf065483b286b3764463825063bb5b5aa32c593f07ca",
+      "experience_id": "54a7cb2a481e16858ed55e63620f5e85c5b2b6c14eab173ecefad607c785868c",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#58",
+      "outcome": false
+    },
+    {
+      "episode_hash": "7712121117aa44beec095ebe755aaa7ac08cf586f8e41c25425b710b2105156e",
+      "experience_id": "56c7387dd3e2a837bc8b9edf590fe65824ed8296e72fb5855a6954abe2ac8a93",
+      "locator": "experiments/expel_2/outputs/episodes/U071.jsonl.gz#5",
+      "outcome": false
+    },
+    {
+      "episode_hash": "9248e39722165165d8b05acd5ed8ce447d227486084cb3533c914139d7214041",
+      "experience_id": "58486a0efd8c74561b6ab6441536142bf24e9c98f946e211c1cf1d9b73a45eae",
+      "locator": "experiments/expel_0/outputs/eval_insights_only.jsonl#117",
+      "outcome": false
+    },
+    {
+      "episode_hash": "f0a4cfb2920b2afd7e1b038b691d18007cae74bcb40e3fd7b273400c2ae97850",
+      "experience_id": "596f1ed59651ad4a707bebf901576dac23ba4cfe9d36bdaf2d44bd702758e0ee",
+      "locator": "experiments/expel_2/outputs/episodes/V140.jsonl.gz#3",
+      "outcome": true
+    },
+    {
+      "episode_hash": "102ff3752eaa4bbc15797b914e20fa10a7153473d6bb5ad867157a0d94169e0a",
+      "experience_id": "5a50dc6603534b5be6cdda2b85b91ed695da7d7157506d517e96a4cc3c63076d",
+      "locator": "experiments/expel_2/outputs/episodes/U048.jsonl.gz#10",
+      "outcome": false
+    },
+    {
+      "episode_hash": "98d41200e65d56134339b4bcaacb805ec9cf87a3161e8ba794294774296d6dd5",
+      "experience_id": "5a50dc6603534b5be6cdda2b85b91ed695da7d7157506d517e96a4cc3c63076d",
+      "locator": "experiments/expel_2/outputs/episodes/U048.jsonl.gz#8",
+      "outcome": true
+    },
+    {
+      "episode_hash": "0cb1357bbd0de64b6295d4b2145c298509452a196b03e541b9015a76a02206e7",
+      "experience_id": "5a8e833b9c432b39b05a36880f2ede81a5136d2729c9908e2dcf42fb4f9ddd97",
+      "locator": "experiments/expel_2/outputs/episodes/U071.jsonl.gz#9",
+      "outcome": false
+    },
+    {
+      "episode_hash": "8ff07e588a43fa079e5274f7976bfc31fcfc123df484f66aa35620d1cd6d30f3",
+      "experience_id": "5ada8d66408d19aa867ed2a278d500e9d2040128701b9d93473fddc85250b7f5",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#8",
+      "outcome": true
+    },
+    {
+      "episode_hash": "481e7179b07d5700e3f5a1bc41c69001a846acf0327b41f11e11b557e18500d3",
+      "experience_id": "5ce8f682befc684315613d2f308e2bb16d6ce3e590466149b74ea5a410c7f8c6",
+      "locator": "experiments/expel_4/outputs/state_episodes/V140.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "55d2d247a91d35eebee1f73b8b585c65e47269e4456e66d434363fc9edc05fd6",
+      "experience_id": "5da5b9fc0bb9e8b3b7fa694ba863188a827ffe38474ed8f67f1ae2a42f549b9e",
+      "locator": "experiments/expel_4/outputs/state_episodes/U071.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "c08aaca4aae6db976f0cd42c18188dacbb5f70cdaa57cd3c3317eac3c0478f3e",
+      "experience_id": "5eb85f2511f3120c952e9bf0bda95cf209d4b56059bc266fa1d06473b7aa5fd2",
+      "locator": "experiments/expel_2/outputs/episodes/U058.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "bc46d6d512b3ee31747a39e64f7c4761443d0ade8d1d89cddae95bf1f7d29900",
+      "experience_id": "5ece7d90b8245e368ec37fba2e785eba4eae7b158494db24e9632d81d8709d79",
+      "locator": "experiments/expel_2/outputs/episodes/U121.jsonl.gz#3",
+      "outcome": false
+    },
+    {
+      "episode_hash": "43ff1526fb249b196459ef8772fe27adfd0b31e4c85bb9d65e717a6792684b7d",
+      "experience_id": "5f70ace89964b6d04b1b3e16d5c812a93fefa8db61f315a8845ead729045881b",
+      "locator": "experiments/expel_1/outputs/independent/E2-P0.jsonl#55",
+      "outcome": false
+    },
+    {
+      "episode_hash": "327f1aa127b544d64f703a7203dfbe311dd57eff41708a7beaaac90e8fe5fe52",
+      "experience_id": "62fd16c06f3a8a503e25dccfcb291762684792cdb86dd9d85e49289415ebc6da",
+      "locator": "experiments/expel_1/outputs/eval_full_p1.jsonl#69",
+      "outcome": false
+    },
+    {
+      "episode_hash": "b1c23100ecfd033d990076ac5fa2954f97cf2c03522ec4de2ce9e5bba5f2e534",
+      "experience_id": "632dfa2287d7e82f458d86bc6d723a829de7f2f2af2eecf8f48e577e75271fe8",
+      "locator": "experiments/expel_1/outputs/eval_insights_p1.jsonl#58",
+      "outcome": false
+    },
+    {
+      "episode_hash": "99d36269a0c78ee716767da06173ce2c6387051eba4b39d255357bd5788cf722",
+      "experience_id": "63596f14d7c5656c28b8b6a1caa59009ab4a2d93ba50c7654361bcba1aadd01e",
+      "locator": "experiments/expel_0/outputs/eval_full_expel.jsonl#50",
+      "outcome": false
+    },
+    {
+      "episode_hash": "b096a0a8db9741355cb54bfbdc4f5d20c5d0a5fdfc183d6ee7d6ed289210f7cf",
+      "experience_id": "643488f7ba540416169bcd8c5348fc4c1988674a58e9f8a86fb1a7a9bd6aa296",
+      "locator": "experiments/expel_2/outputs/episodes/U008.jsonl.gz#1",
+      "outcome": true
+    },
+    {
+      "episode_hash": "c3fa15ad3eca9aa017a63405ceb5cdf2ab68b01491cf3b4b91cf45c93407a88d",
+      "experience_id": "64b4c2224de477628a977f123bbb9c763e99296bcae5f32004128b234d18c46e",
+      "locator": "experiments/expel_1/outputs/independent/E2-P1.jsonl#114",
+      "outcome": false
+    },
+    {
+      "episode_hash": "b414c577881850b3aba3fa61816dd760c93eac08a9d4c0d95764d38a01913f0e",
+      "experience_id": "65c3d95f5f2e884b7bf0a89531257eaed86b2a31f6ce2a658d05270ff6c5b1cc",
+      "locator": "experiments/expel_2/outputs/episodes/U008.jsonl.gz#2",
+      "outcome": true
+    },
+    {
+      "episode_hash": "5cef6d9104d6f22931d250d36c5473b6e60dfa42553accf02fd5865ec0e5e8a6",
+      "experience_id": "65f93c4f3bd11486b0deb1ce927bbf2e3978be639b71174f08135b4c89947388",
+      "locator": "experiments/expel_2/outputs/episodes/V019.jsonl.gz#9",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ddd788ff964faa6d6adc5f8b2287e9331c150fb3fac07a42e441605fd32ce520",
+      "experience_id": "65f93c4f3bd11486b0deb1ce927bbf2e3978be639b71174f08135b4c89947388",
+      "locator": "experiments/expel_2/outputs/episodes/V019.jsonl.gz#5",
+      "outcome": true
+    },
+    {
+      "episode_hash": "08ad73a576a8f491921b3e281a4d37422ba2b92b3b793be62ae5d25aa9362f5a",
+      "experience_id": "6716bdb792daa18e82c6d37eac71ca93d801c34f2dc57f99057994e9c6f222b5",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#97",
+      "outcome": false
+    },
+    {
+      "episode_hash": "337a992e3d613ebe2ec94400e4e33f7842e04c5d8fa853ee9d5d8042ed03e339",
+      "experience_id": "673867ef4684fdf7629eec782ed0b58644ca5fb78173eb08b8b82a3cfa909b5e",
+      "locator": "experiments/expel_1/outputs/independent/E0.jsonl#14",
+      "outcome": false
+    },
+    {
+      "episode_hash": "dcecacf66ea94773bc3f88682ef503eee0546ee48fe479d555da611e5e52eaf3",
+      "experience_id": "68914708c822d8b4add4ad5a5b6e3c3afe9dd35cafe8c6ab62b032c9e22f24df",
+      "locator": "experiments/expel_2/outputs/episodes/U117.jsonl.gz#1",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ae6534e513629c5a34d3059d3b6099503639bdf721f15321e5cb8d43bb9b8510",
+      "experience_id": "68914708c822d8b4add4ad5a5b6e3c3afe9dd35cafe8c6ab62b032c9e22f24df",
+      "locator": "experiments/expel_1/outputs/eval_insights_p1.jsonl#117",
+      "outcome": true
+    },
+    {
+      "episode_hash": "ce1fbc4af2add7ad454cdc4dad7e5dc5d63185fb479fa3373914814455a896d7",
+      "experience_id": "6abb4f50336c9252262dcd23af5b9bbdda06f63525e4d18973b5ee0026534c6a",
+      "locator": "experiments/expel_2/outputs/episodes/U074.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "edeefa1aaba7c33145bdfa607cd16ea1f94d527aaff37b2b50cedc06792247e4",
+      "experience_id": "6bddfc0a532bc4f1044a0d0aa644680fa2b870a0f1a91f31afe716749096ba75",
+      "locator": "experiments/expel_2/outputs/episodes/U078.jsonl.gz#3",
+      "outcome": false
+    },
+    {
+      "episode_hash": "01e8cd8779ea084c9eed56f2eeb08d2f1fd89f845fb82babd18541f3ab4c3c70",
+      "experience_id": "6f004d34a8dcfceff5dd82684e70a972d6faccb5974754e925ca3930eb219582",
+      "locator": "experiments/expel_2/outputs/episodes/U011.jsonl.gz#3",
+      "outcome": true
+    },
+    {
+      "episode_hash": "58ac25227817d3be5d9f9fc504b1c368fef4eba27b9c4a4f9eb03439ed957c71",
+      "experience_id": "7023f6e2c8be034c051c54937f71fb43ac98e569fc18be10b452b7ad68ac5dba",
+      "locator": "experiments/expel_2/outputs/episodes/U074.jsonl.gz#10",
+      "outcome": false
+    },
+    {
+      "episode_hash": "264747109e9cb6390266d6b2de29565a9cd61f3b76ebbcd37626161af1665139",
+      "experience_id": "725075e9563c570828b1229fb09652f294b4440cacbf16241584a8285cfe7333",
+      "locator": "experiments/expel_2/outputs/episodes/V040.jsonl.gz#1",
+      "outcome": false
+    },
+    {
+      "episode_hash": "295807070c6eac0d4239990eac9981b0df685f9f6c2520cb96fb17fb6309beb7",
+      "experience_id": "72ce102178a1ef7f3ce9e34c5ca0755ac4af4d9e8614f1f5936fca1040ea9809",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#88",
+      "outcome": true
+    },
+    {
+      "episode_hash": "7436b617ac53d27d3c9d99b8a5a6b8dda9b7381583872289d0e9a8ded14f57e7",
+      "experience_id": "73d1af6c711b8e2d1b788da59ce9a606c552bcfe843ee940c779b550d9c6e17f",
+      "locator": "experiments/expel_4/outputs/state_episodes/U111.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "b8e7d40538e9494f2f6dd60052cb7de388295fadfbac81bb583585529ad012f2",
+      "experience_id": "74ac9277291139408506b8bebe5db3969fdefe286bf72f85368ba93d41e8eceb",
+      "locator": "experiments/expel_1/outputs/eval_insights_p1.jsonl#132",
+      "outcome": false
+    },
+    {
+      "episode_hash": "3578f41ad0619fc62cd1d8ceb3ee24f25e5016d5c78664ebf6275ec816cd68f2",
+      "experience_id": "74bd56d5e972031d2cb14870af5a0b25d67330c53c916eff707788e0b98b0370",
+      "locator": "experiments/expel_2/outputs/episodes/U096.jsonl.gz#2",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ef33de213e2fd79d1e40bd531c8675637dba0dfa8dccc1b3123a54f21b7a9c5a",
+      "experience_id": "75f2b7246c400c10ba4b832776434f5e02b0b7de8e8151bb3a794cf8b8d06b61",
+      "locator": "experiments/expel_0/outputs/eval_full_expel.jsonl#96",
+      "outcome": false
+    },
+    {
+      "episode_hash": "0da7080cc2aa95387a1015b25ee664a184de14e1d22846680c9b97f6bb014112",
+      "experience_id": "780324d183e92f2dc18b3cfa408edb3869b920780309f84402d85eb00f66b9db",
+      "locator": "experiments/expel_2/outputs/episodes/U091.jsonl.gz#7",
+      "outcome": false
+    },
+    {
+      "episode_hash": "28ec4c9246e22fb5ee7dc3085abc4985a0b83595b12273776b346401b3820eb0",
+      "experience_id": "7b266862819580ec63870ba6293a16906a6393594d7ea481a3faf560299779e6",
+      "locator": "experiments/expel_1/outputs/independent/E2-P1.jsonl#16",
+      "outcome": true
+    },
+    {
+      "episode_hash": "2a66f5c163001adc0c5a8877f5c638b9f558566cc20ee7118ea0ea14ee1902aa",
+      "experience_id": "7c7ee13e40e833730e21102d8211d33c1f9cc97c74d1343614a14469ce1e1a6c",
+      "locator": "experiments/expel_2/outputs/episodes/U096.jsonl.gz#5",
+      "outcome": true
+    },
+    {
+      "episode_hash": "1bc524bbb97be11257d3c6194b664cd0bdf5ea742f95053437ebf84ba361ab8e",
+      "experience_id": "7e665a5ca866536442ff9baecb20377a00153da6edba07cadbd625effc86900f",
+      "locator": "experiments/expel_2/outputs/episodes/U071.jsonl.gz#3",
+      "outcome": false
+    },
+    {
+      "episode_hash": "570122c73074bb9caa785390831e6aa6b1eb0465f626ab72c03e0396c7d4e880",
+      "experience_id": "7e665a5ca866536442ff9baecb20377a00153da6edba07cadbd625effc86900f",
+      "locator": "experiments/expel_2/outputs/episodes/U071.jsonl.gz#6",
+      "outcome": true
+    },
+    {
+      "episode_hash": "29d79be96a6ca3be6cc25120a374fb5da4d810eaa0fa5112a6f209d4f3722149",
+      "experience_id": "802e090a8c6c9bb0728a70ca3663cd890d864ee3efd524a71acd7db81271ba25",
+      "locator": "experiments/expel_4/outputs/state_episodes/U008.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "0d24c5ace318f485274dfa53e188dd755e26d27645b219cfa067602862559f24",
+      "experience_id": "81194151cdd02c5488f19bb3847085b67779345884d7e2865ecad863e0eac9ab",
+      "locator": "experiments/expel_2/outputs/episodes/U011.jsonl.gz#2",
+      "outcome": true
+    },
+    {
+      "episode_hash": "f0a4cfb2920b2afd7e1b038b691d18007cae74bcb40e3fd7b273400c2ae97850",
+      "experience_id": "8141558900ebae8cd8d3b0b00c620eb23e3e44d4d21a6e7f9b3a329780918eb5",
+      "locator": "experiments/expel_2/outputs/episodes/V140.jsonl.gz#3",
+      "outcome": true
+    },
+    {
+      "episode_hash": "bd73bf37a8082335856217544f5b9994331b2900cbda8c1d3014aefb6c4d1f9b",
+      "experience_id": "81da1be672fd7db3893413242d5f38f17632d76c8d06f2397c54205f63b3a7f4",
+      "locator": "experiments/expel_0/outputs/eval_insights_only.jsonl#97",
+      "outcome": false
+    },
+    {
+      "episode_hash": "7395bdf5f0ebff942e51c6d3759963d73695f8a97d81909a21d9d96b04c029a9",
+      "experience_id": "81da1be672fd7db3893413242d5f38f17632d76c8d06f2397c54205f63b3a7f4",
+      "locator": "experiments/expel_1/outputs/eval_insights_p1.jsonl#97",
+      "outcome": true
+    },
+    {
+      "episode_hash": "e3d2e9d343b4e0174c9f3c0aeb4d8c30b959d6f755b1268d51c2b2d4762feb24",
+      "experience_id": "81f16611a10bff26a834af5ad82a8f84c9b9d7fb6a6218252085d26aae3b13d5",
+      "locator": "experiments/expel_2/outputs/episodes/V126.jsonl.gz#1",
+      "outcome": false
+    },
+    {
+      "episode_hash": "371f75062c6279a7ac8a4327050aa9929f98d221c19cb8472bf7e36edb37692c",
+      "experience_id": "82981b8f50ceaed0c1222e505e2fa12437bac78382c09f87d614132b7c5f6d59",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#71",
+      "outcome": false
+    },
+    {
+      "episode_hash": "795fbd5c60d591400a882d1667ef7de0a9932568a0433cf380dbeeeaa0ffcec0",
+      "experience_id": "8344ca1aa09398c637e39d9b4f58971e9c3ff0363d602fe2874de1f7133a83c8",
+      "locator": "experiments/expel_4/outputs/state_episodes/U058.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "329dc8c065b74da120c6c4280462141ab64cd8ad09792ebd7c5e638e85418438",
+      "experience_id": "86c7397777b3f11fa86f002ce965da8b4bd6d3962c574af07ef267afbcef3632",
+      "locator": "experiments/expel_2/outputs/episodes/U012.jsonl.gz#2",
+      "outcome": false
+    },
+    {
+      "episode_hash": "6368945f2d4ce5dc5819bfd6a31e718336263afce7d151b5d2447262ad55a250",
+      "experience_id": "87f28023829d66335c128dd3e22c7fed7d1f48e6b149a0d6f05a90239f519f60",
+      "locator": "experiments/expel_2/outputs/episodes/U058.jsonl.gz#2",
+      "outcome": false
+    },
+    {
+      "episode_hash": "5b1a46334557c218ab4d959f90b4b57019eb02830fe8b91cc93bed5d949de5de",
+      "experience_id": "883b1e6bd61d0f4a39ed97f4c393aa5b2f3dcce89c97443875a8acab7c9580b5",
+      "locator": "experiments/expel_2/outputs/episodes/V068.jsonl.gz#1",
+      "outcome": true
+    },
+    {
+      "episode_hash": "b69d23564f1314e48318134ff68084dc826828c35826e3e62fea50b1abac8116",
+      "experience_id": "8849bdd47fa18f7adf767e84e3dc27c4f037b24d4b0763a5665575b011f974a0",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#4",
+      "outcome": true
+    },
+    {
+      "episode_hash": "60f19314cd3e9287e434f3fa890755cc336e3faf274c7e410477429edcf66540",
+      "experience_id": "886c46fc5754053f0f3a9bac3684022517b1acb63d26c1f636562989dfa25d7c",
+      "locator": "experiments/expel_2/outputs/episodes/V140.jsonl.gz#2",
+      "outcome": false
+    },
+    {
+      "episode_hash": "2c94f314d0515587a02c9cb8bebc2782092f59a6135f56c02138e8a7fe67d127",
+      "experience_id": "895106b617e78a1ece11e9881e6dd0fd302221a691d04d2588cd4cd391a2fede",
+      "locator": "experiments/expel_2/outputs/episodes/V017.jsonl.gz#3",
+      "outcome": false
+    },
+    {
+      "episode_hash": "990441f4aae3a520c7a85025ecab8ac3e4e6704389ba73037ed11a86972c8a54",
+      "experience_id": "8b97a9b8b6ca7a4b48e363f3180717d0419aff2d3a5ede13e730ce51540fc928",
+      "locator": "experiments/expel_1/outputs/independent/E2-P0.jsonl#14",
+      "outcome": false
+    },
+    {
+      "episode_hash": "0d9bc4192b2dac12e0d1570efa6445c1975a1ce5b8280a65a37c9374b9de5a1a",
+      "experience_id": "8f7b1bb6cee63278c9e17f205c5132f8d31d7f3aaeab430bf5e48fdf7b9e504f",
+      "locator": "experiments/expel_4/outputs/state_episodes/V068.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "320b5ab10be073d1605dc17c3ced352f16f6a1d7c8581c663f4b7c5d111cc381",
+      "experience_id": "91d0ae906ecf7dadbfd3bc223ec2a6b4005f72ff7396677a349f4786c36988d2",
+      "locator": "experiments/expel_4/outputs/state_episodes/U049.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "efe8b46b4b13e4029cc6160b426d47688c8fc42201650ed5ca8db0519c519cff",
+      "experience_id": "9350ffe876950a81f5086edafe1786e5ee0b7fd7589045621c5760f8eabf4868",
+      "locator": "experiments/expel_2/outputs/episodes/V019.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ee6700cf0aa73f8ee22f881f5416ab916b5989cc432deac82000d0604d38f059",
+      "experience_id": "9350ffe876950a81f5086edafe1786e5ee0b7fd7589045621c5760f8eabf4868",
+      "locator": "experiments/expel_2/outputs/episodes/V019.jsonl.gz#4",
+      "outcome": true
+    },
+    {
+      "episode_hash": "120d3e3874f4a361c2a373b81413a8982b34611094e279bdd31d83aa2f911ea0",
+      "experience_id": "939dd9f15e27c1131b6fd72ede843b0f00faf9bfa66903015e1865fc1181da67",
+      "locator": "experiments/expel_0/outputs/eval_full_expel.jsonl#7",
+      "outcome": false
+    },
+    {
+      "episode_hash": "06c7385811dbb3a23b0dd080310ffd6d68a1a26210e95aefbbfedca1fa40ade6",
+      "experience_id": "95a9fd75ac231c9fb5dae973e64d4e952151bb77dfec64f7ea313289aa1b760b",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#28",
+      "outcome": true
+    },
+    {
+      "episode_hash": "2b2ddae3cb388736f3eb4d4f48e0fdb7a0775cf927bd3ac897bd954b28662f7f",
+      "experience_id": "96d161ea026ac1da492774948245bcb533e771cb71df50c3dea7e6fcd3d6827d",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#111",
+      "outcome": false
+    },
+    {
+      "episode_hash": "cf101f4429c9d15dd990d804cd4621cb40e11b5c36e75d11da3eaa5cac539712",
+      "experience_id": "9990ebeabf471784846dc9f5ec84a8f4c730d97a598096dc80ff209b6afd8bb0",
+      "locator": "experiments/expel_2/outputs/episodes/U052.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "4b7477025c9051fa036e60b44ebea873bec67119e0e0c6da16511d47df0d2333",
+      "experience_id": "9a0c37015e96120a017be64e1880608b60be139f565eedb2e49f645039479c3f",
+      "locator": "experiments/expel_2/outputs/episodes/U121.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "90f37fffb4d5d443c014b9eafc0b8c4c07a8883c6d6fe4a1c2dabb53a9320a63",
+      "experience_id": "9a268d5ea5f85aadc38f8436f701bd30fb3be3f5ba6474157651a50300354edd",
+      "locator": "experiments/expel_2/outputs/episodes/U036.jsonl.gz#1",
+      "outcome": false
+    },
+    {
+      "episode_hash": "2243c414f2a76ef750f5c65365f987d1083ffe6776238a23b04e4a7ed2e839a4",
+      "experience_id": "9bd56a5acbdf63e18b05acd0326e9753d75247e455ee38288208605f06f95352",
+      "locator": "experiments/expel_1/outputs/independent/E2-P1.jsonl#27",
+      "outcome": false
+    },
+    {
+      "episode_hash": "896e7277245dd09a9f46f7a86a26cc0c6ae566e7507172c895222b679e33508c",
+      "experience_id": "9bf9e00cc7721d461e657afebaaef1bf2aec093e4e52440c2a8a326f3aa5ef2b",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#50",
+      "outcome": true
+    },
+    {
+      "episode_hash": "22c4fc71ffe13f8ff98e8b7f8dc59a82a35d94c44c3197a45e48acd6514f642f",
+      "experience_id": "9de85dac65880a9807b9fa0f9f47fda9e2ab291060605a79ed10b1275738db24",
+      "locator": "experiments/expel_4/outputs/state_episodes/U004.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "908f5462ec93e8bc1ea417726244ee77e6c52287d0c3201db2a2dc0ec41e05aa",
+      "experience_id": "9eef9281a3f68a8fcbb9dc921aa6759bfae21f5e13c08cc1d17e5513535b92cc",
+      "locator": "experiments/expel_2/outputs/episodes/U121.jsonl.gz#7",
+      "outcome": false
+    },
+    {
+      "episode_hash": "bbf90775ffde3ded873f4c4abfde75a98903d0097fa06b0529b08c8eba992b26",
+      "experience_id": "9ef9fbdc8f7196c7f4fcaf8ba691a23a0a0b95b057b44515f96cdb8d5b053a9a",
+      "locator": "experiments/expel_0/outputs/eval_insights_only.jsonl#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "3fd2664fca1f2c4261a0f3f59ad242b9b29c26cd8af9ae9624148fd6471a0aae",
+      "experience_id": "9fd3adef3106d6c89203f32b6a0ca9a983de5abcdb22b61296f4fefdb87e8bd6",
+      "locator": "experiments/expel_2/outputs/episodes/U100.jsonl.gz#3",
+      "outcome": false
+    },
+    {
+      "episode_hash": "074ba1765439c5e012e9abd0bdc5675b2993882c31c5e6983b26839988d34971",
+      "experience_id": "9fd3adef3106d6c89203f32b6a0ca9a983de5abcdb22b61296f4fefdb87e8bd6",
+      "locator": "experiments/expel_1/outputs/eval_full_p1.jsonl#100",
+      "outcome": true
+    },
+    {
+      "episode_hash": "31a6cafdb3ee3bd1e489fcc6b6ad23e1fb79edb9958aad47f60abd858cd29b0c",
+      "experience_id": "a21dbfa96259fe93baa5ab5041cadf6e306ed23efcd8f8746566677e4368a956",
+      "locator": "experiments/expel_2/outputs/episodes/U004.jsonl.gz#1",
+      "outcome": true
+    },
+    {
+      "episode_hash": "3fd2664fca1f2c4261a0f3f59ad242b9b29c26cd8af9ae9624148fd6471a0aae",
+      "experience_id": "a2466b39423360a7fba94b04ed4016ef1b4a4dcfa9706b1bc502a163ba067563",
+      "locator": "experiments/expel_2/outputs/episodes/U100.jsonl.gz#3",
+      "outcome": false
+    },
+    {
+      "episode_hash": "dbb049ae042603dafb6f6022766d60251d3d948e036c613ec14da8ca34aa0938",
+      "experience_id": "a307f45e20d7ef6caae2b62bd267b1abe8868341cbee6cc5bb47f2d4b6ab9135",
+      "locator": "experiments/expel_2/outputs/episodes/V041.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "d8b49c1fd01d89d2e82697181409ccd5054dc6dae1bc2998b3485689699677d6",
+      "experience_id": "a8a07c2ed68c1f417e7dcc7aafc7dd1129854e1961d23d0a1d7d01dc040b015e",
+      "locator": "experiments/expel_2/outputs/episodes/U078.jsonl.gz#5",
+      "outcome": true
+    },
+    {
+      "episode_hash": "d2648e596e8844fa87b0f430d7a917e4865644f0fd385c9a2524e9b0bb941f94",
+      "experience_id": "a90bec3445cf3c79505f60d1b635380050fe9d8772963259ae17778e08ad7458",
+      "locator": "experiments/expel_4/outputs/state_episodes/V002.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "4e3b22cbdc0f3812e7631bc9c92eb3c8e5851a34dbed67c6be9c174699c7a7aa",
+      "experience_id": "aacc16ecdda5978c0c57fa09531bc242678563388b223cc9bec9054a5e8d035c",
+      "locator": "experiments/expel_2/outputs/episodes/U121.jsonl.gz#4",
+      "outcome": false
+    },
+    {
+      "episode_hash": "918ceacfbe977603f5edd37034e8ee65a60fe0901747bea913b231beb4b0ede4",
+      "experience_id": "adc01ecf8f359ba7e8e0327b85de5a10cf244ac56d1cd8a53931f5e406240d5c",
+      "locator": "experiments/expel_4/outputs/state_episodes/V019.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "da4322080d574eb79f61f1599cdf03c92501a6532ba51b06d2ed1e7811260b28",
+      "experience_id": "adc01ecf8f359ba7e8e0327b85de5a10cf244ac56d1cd8a53931f5e406240d5c",
+      "locator": "experiments/expel_2/outputs/episodes/V019.jsonl.gz#8",
+      "outcome": true
+    },
+    {
+      "episode_hash": "11b3b3f7958a2821e7d6b1128b5b60097da9237ec0bd693e8a69bbdf7c47ab00",
+      "experience_id": "b0fe62518730df809d3f21cb00097696184b5c5df58be5bb600ac96a8e8f6ee7",
+      "locator": "experiments/expel_0/outputs/eval_full_expel.jsonl#132",
+      "outcome": false
+    },
+    {
+      "episode_hash": "47a3cc35d3db58baa3754c9b99ac699b9ec625101f7635be6308b346f20847c8",
+      "experience_id": "b1a0376915c40906faffd2908496d59d765e355c1a34368d42a4d70bd902f17e",
+      "locator": "experiments/expel_0/outputs/eval_insights_only.jsonl#79",
+      "outcome": false
+    },
+    {
+      "episode_hash": "8ef13e24ef2db00e7684ea2f63e340b227008bf6cf8f044690d1998615a33f06",
+      "experience_id": "b3765e0aca8c61421bb8f1864da071b895c185835725191879335cac609873d7",
+      "locator": "experiments/expel_2/outputs/episodes/U058.jsonl.gz#9",
+      "outcome": false
+    },
+    {
+      "episode_hash": "5c2226ff16de09f919ea3fa6b3eb5b5e328c30689d8965fc82909432a95c5d2f",
+      "experience_id": "b406ff578d2b23c3226dcb74883ab056fdc90bd6aecffb1249ae5a03424d87ae",
+      "locator": "experiments/expel_2/outputs/episodes/U058.jsonl.gz#4",
+      "outcome": false
+    },
+    {
+      "episode_hash": "35154453e6d380da6633be17046ef59f537da31e0377b5370b3701d002c5c7ec",
+      "experience_id": "b44929d8790f64b4d89d0c6dabc2c65314ae5a929f5f14bb58204d76c1d25394",
+      "locator": "experiments/expel_2/outputs/episodes/V135.jsonl.gz#1",
+      "outcome": true
+    },
+    {
+      "episode_hash": "43f75534ead1640a5d4884a9dc866ebbfb789f2949d91fd94da0a90c8c23c57d",
+      "experience_id": "b4739ef808a4b1ad6bad56ee023adf13ad1f2050af9e6c3d042a1e065594335e",
+      "locator": "experiments/expel_1/outputs/independent/E0.jsonl#35",
+      "outcome": false
+    },
+    {
+      "episode_hash": "6fb726ec9cf6d37c875157168146f0bdc983d883ff4fcbf7d6e160504fd2f1fb",
+      "experience_id": "b4739ef808a4b1ad6bad56ee023adf13ad1f2050af9e6c3d042a1e065594335e",
+      "locator": "experiments/expel_1/outputs/independent/E2-P0.jsonl#35",
+      "outcome": true
+    },
+    {
+      "episode_hash": "2cf465609946fc10ac4eb68a72b27637f2d83693a6db25c91dbcb4fe0d0b2861",
+      "experience_id": "b535c7a91417d2625185fcbbf88d10696c7eae626ceeeb39d23d3ec0a5190092",
+      "locator": "experiments/expel_2/outputs/episodes/U121.jsonl.gz#5",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ae2aeadaae3a419c0c6e4f613e3c9220077837675108a940c35e1559e188ca45",
+      "experience_id": "b7d4a54d5ebea631440c9aab7cd1a49398515de38cdf28b91858d43e16fc23f6",
+      "locator": "experiments/expel_4/outputs/state_episodes/V030.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "4b7477025c9051fa036e60b44ebea873bec67119e0e0c6da16511d47df0d2333",
+      "experience_id": "b83d3f79e342225fbe82c0a10db7131f00417080e84c37eddb49458a1023139a",
+      "locator": "experiments/expel_2/outputs/episodes/U121.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "6368945f2d4ce5dc5819bfd6a31e718336263afce7d151b5d2447262ad55a250",
+      "experience_id": "b9512d3492dca7b07b0687b1206b210ac719087a15cbdef5556ccd5fa5616a61",
+      "locator": "experiments/expel_2/outputs/episodes/U058.jsonl.gz#2",
+      "outcome": false
+    },
+    {
+      "episode_hash": "f0b8237311067edf19c784edeb00d17ceaf1bceb5a6d447942bcbd7d151bb5c5",
+      "experience_id": "b9daed6a07f29998acabc8f3d45067727d62937e8cce4a20572c040d45d5b4fa",
+      "locator": "experiments/expel_4/outputs/state_episodes/V138.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "0e267e067008a43ed95eea8784f6e5500a30debbe62a497fb5ad5c686ba660b6",
+      "experience_id": "ba241881f19b368bff45f46643e61bf4cfc570e625a37ceb2bdb5a8256b15dda",
+      "locator": "experiments/expel_1/outputs/eval_full_p1.jsonl#71",
+      "outcome": false
+    },
+    {
+      "episode_hash": "d6fff04cbab0fdb73d3aabf5569f0017252fa3e07a1d730a5c9292f9e5f97d05",
+      "experience_id": "bbd36875de82bae6ad929694fbe620eecb0454ebb89dc2838546240bd096612a",
+      "locator": "experiments/expel_1/outputs/independent/E0.jsonl#68",
+      "outcome": true
+    },
+    {
+      "episode_hash": "11f63ecc2a46504c84d9e4b553ecee11a1b5a8d9728e5ea4c03150bb2fbec972",
+      "experience_id": "bf82e878fb2e248084e733e47656e27a6c985d60374acdf0462de10a2ed55bb4",
+      "locator": "experiments/expel_1/outputs/independent/E2-P0.jsonl#68",
+      "outcome": true
+    },
+    {
+      "episode_hash": "8d1801374ed93b9761d9d82c30459f53711fe193c5cdd5e83d51f93d2f1bb884",
+      "experience_id": "c19b2484da0fe4db10704e507e3e379cc18611ebdcb00da6beb9718be17aa1f2",
+      "locator": "experiments/expel_2/outputs/episodes/V025.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ddd788ff964faa6d6adc5f8b2287e9331c150fb3fac07a42e441605fd32ce520",
+      "experience_id": "c2a7d3248e32c9e622b9a40dad70e2a240a26bf2148a0bb74e2837e3a2db76fa",
+      "locator": "experiments/expel_2/outputs/episodes/V019.jsonl.gz#5",
+      "outcome": true
+    },
+    {
+      "episode_hash": "df81aacf22f1f09d483f2c2fdd721761ec4b5bacae608d0414796fb55d873b7b",
+      "experience_id": "c3755aee660df9df6615912c763bb8cebd825378e69a4d866c7916b24da84277",
+      "locator": "experiments/expel_0/outputs/eval_full_expel.jsonl#38",
+      "outcome": false
+    },
+    {
+      "episode_hash": "2213c45e13dd54408de786d889a9877533fcf311895545fc194454e11f76662f",
+      "experience_id": "c52de3221003af7e5e2d989b13b40b2bcd1a82c8887db4266428886fc2e24209",
+      "locator": "experiments/expel_2/outputs/episodes/U125.jsonl.gz#9",
+      "outcome": false
+    },
+    {
+      "episode_hash": "f91dd466957b36ab47708fb34671b1ec89005fb0f7681cf7a6cb8c311190e825",
+      "experience_id": "c734688af2edfbd7738d8dacf93e8a7fb1da5b5662e7e3e09c8c78635b9f2ea6",
+      "locator": "experiments/expel_1/outputs/eval_insights_p1.jsonl#49",
+      "outcome": false
+    },
+    {
+      "episode_hash": "3974e4a2befb33aec509207d2adc284b8c807785c7b6679de0ce130e98674f3e",
+      "experience_id": "c83aebffd18a964407f55b63da81d42fd66c8fec475b5fac82a4a48fb0140933",
+      "locator": "experiments/expel_2/outputs/episodes/U043.jsonl.gz#3",
+      "outcome": false
+    },
+    {
+      "episode_hash": "103e570a282f5484d8b6b4ca6a33b4f29f623661688738e5d6cedf8bae23d0db",
+      "experience_id": "c91d768911c5aa0e9f58e6090d96a5c5581f816040d8126211b1e135530c06a9",
+      "locator": "experiments/expel_2/outputs/episodes/U052.jsonl.gz#10",
+      "outcome": true
+    },
+    {
+      "episode_hash": "a720e4f80e1f4c96602102cc221ea26643a7392182cea6ae0ac4713d331b7689",
+      "experience_id": "d1e6eef3d38a1d4fb8b5804fb0604541e334c4b8561d4ccd4953a91da9757138",
+      "locator": "experiments/expel_2/outputs/episodes/U125.jsonl.gz#11",
+      "outcome": false
+    },
+    {
+      "episode_hash": "da4322080d574eb79f61f1599cdf03c92501a6532ba51b06d2ed1e7811260b28",
+      "experience_id": "d5b0966ec5fe639bd199afd9b17fd6bc06a70631985359125f7863f017146e91",
+      "locator": "experiments/expel_2/outputs/episodes/V019.jsonl.gz#8",
+      "outcome": true
+    },
+    {
+      "episode_hash": "662d01d1ea04131211314b12d1d71d321cf7336ae7439847ef1c0448f6f7b2e5",
+      "experience_id": "d639919c2c73dc77b4b857e1fc3133261cdbdc0fcfd36b4f71e4f3efcccd9885",
+      "locator": "experiments/expel_2/outputs/episodes/V068.jsonl.gz#2",
+      "outcome": true
+    },
+    {
+      "episode_hash": "acb152039c966ef04c4ed31d9ad8efdbba452ece87dd7b03e63de92704fc3e13",
+      "experience_id": "d7313be191fd03ec3a98d06a05ea950e68141b236262991621989afc328307bf",
+      "locator": "experiments/expel_2/outputs/episodes/V138.jsonl.gz#12",
+      "outcome": true
+    },
+    {
+      "episode_hash": "73cf90a118148ef19f5a0e9fd0f09f643c9e9658bd275a155739c1c137da32c6",
+      "experience_id": "d7e9703652d5fa984544ffaa34eefb9120823a1cbacb2b91992ad12288eb4c58",
+      "locator": "experiments/expel_2/outputs/episodes/V138.jsonl.gz#10",
+      "outcome": true
+    },
+    {
+      "episode_hash": "81b5d5db2a42389502000333085358f015afefbe2245bff70af85f0fff4cb755",
+      "experience_id": "da2ba14bec27b91db10b971606b23ddeae84254864dbba5306ae105a8b6167f6",
+      "locator": "experiments/expel_1/outputs/eval_insights_p1.jsonl#38",
+      "outcome": false
+    },
+    {
+      "episode_hash": "197ac9a4f79b5c9d81090658f4f4f413fe91c912a8690d96e8d0ec5ec8ee2843",
+      "experience_id": "dabe4b215ffef283f906ac9560633bd6f783d41cbbb2c81b943a47490bda3476",
+      "locator": "experiments/expel_2/outputs/episodes/U004.jsonl.gz#2",
+      "outcome": true
+    },
+    {
+      "episode_hash": "aec69db92fc51f1d4257c762018f51e8ac07c1120cd93c6e00fde54181d4ce9d",
+      "experience_id": "db6ef1180d268e58538d1582f922279f431d8ed2581f0ffad81aa318568446df",
+      "locator": "experiments/expel_0/outputs/eval_no_learning.jsonl#81",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ebd915bed73870e353b9fc47c7c7c4681d37be9f1fcda32aed41b3bf66607000",
+      "experience_id": "de54c270cd34f2ed0db05c1a44643b474b7557014d5218df8e46cb41fb337049",
+      "locator": "experiments/expel_2/outputs/episodes/U074.jsonl.gz#4",
+      "outcome": false
+    },
+    {
+      "episode_hash": "b3e7c72bcbd266cf8bf61a21b57fdb809823fe0af8b3208d315f673646cb10c1",
+      "experience_id": "de54c270cd34f2ed0db05c1a44643b474b7557014d5218df8e46cb41fb337049",
+      "locator": "experiments/expel_2/outputs/episodes/U074.jsonl.gz#2",
+      "outcome": true
+    },
+    {
+      "episode_hash": "be8fe8c45b969429c0d1de5c36765405fc2b2d5e04c2b89cd375cabef785a6ca",
+      "experience_id": "e171f1e454e566bc1657502273f033f56a4ccaeda4f379536bb11242e4d7a0d6",
+      "locator": "experiments/expel_1/outputs/eval_full_p1.jsonl#7",
+      "outcome": false
+    },
+    {
+      "episode_hash": "55725949040db60e2c15897481e01cd6e07dcfdd59e77af865439186d515b40b",
+      "experience_id": "e2a01b3d658c9f25db405c12a0dd4e773720f5228b3bd0afd96781fe97ef6ff9",
+      "locator": "experiments/expel_2/outputs/episodes/U012.jsonl.gz#4",
+      "outcome": false
+    },
+    {
+      "episode_hash": "43f75534ead1640a5d4884a9dc866ebbfb789f2949d91fd94da0a90c8c23c57d",
+      "experience_id": "e3686b30ebdb929f0bd77396a9f798ff3fa2c7482bf2325591d5c73727e0f05e",
+      "locator": "experiments/expel_1/outputs/independent/E0.jsonl#35",
+      "outcome": false
+    },
+    {
+      "episode_hash": "5c2226ff16de09f919ea3fa6b3eb5b5e328c30689d8965fc82909432a95c5d2f",
+      "experience_id": "e378d5762d234bd4177969c6a740145525a7c21fab74c8150e4e9ec82be9b231",
+      "locator": "experiments/expel_2/outputs/episodes/U058.jsonl.gz#4",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ce4a68c4d25a64670052562848b5fe148ce92521717346fcfd1dcdde3b64affd",
+      "experience_id": "e4169af4e2fde03b64153398b8494585ca9b255328d6f1d6767b858ce9a28833",
+      "locator": "experiments/expel_2/outputs/episodes/V138.jsonl.gz#3",
+      "outcome": true
+    },
+    {
+      "episode_hash": "e879eaffabb7ae6b4df4257d038eb4f30d4857f11e032c6a241be96703faa64d",
+      "experience_id": "e661f1c9648780218a681b2932420994cfc4e2d2448052c09387293121476f78",
+      "locator": "experiments/expel_2/outputs/episodes/U056.jsonl.gz#9",
+      "outcome": false
+    },
+    {
+      "episode_hash": "8b3dfb9b6bf55646ae2dd6ef738252125633f81ea6c55a8afea84865a0175847",
+      "experience_id": "e77adb2ff4739beab02c314341f1a4b7344913fd55c4492fc8e1ec80cfcafd0e",
+      "locator": "experiments/expel_4/outputs/state_episodes/V135.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "03b20d7781d5dc0cf512200ff984ff7cb1e4c6c626ee07f023403f0c301d8a31",
+      "experience_id": "ec48cd94c080b5916b06caa83501a124e00cbd4c5fc1d7f6f8bbd88059ba01bc",
+      "locator": "experiments/expel_2/outputs/episodes/U058.jsonl.gz#7",
+      "outcome": false
+    },
+    {
+      "episode_hash": "02aad7ffc97064d408edbf40004a9b8276c6a8899bb0d72fc0a09b25d24d5dfa",
+      "experience_id": "f124710fbbfda2d37ad22a37331e1e904ab00043916ee64c9d5edb04aa52df0a",
+      "locator": "experiments/expel_2/outputs/episodes/V017.jsonl.gz#11",
+      "outcome": false
+    },
+    {
+      "episode_hash": "cbf3d6b16496ec682c7b368371d8e57cc219e9dd97a5cd4a7058f4151b82c645",
+      "experience_id": "f13e69cec8fc410e82e4f4d9c59fa698f950d01f68bc79376fc2e0d41a126234",
+      "locator": "experiments/expel_4/outputs/state_episodes/U123.json.gz",
+      "outcome": false
+    },
+    {
+      "episode_hash": "39de180d18e72f0beb57b86a1db24f2013d9e120ff95b1b91623f47535a831b3",
+      "experience_id": "f3872cb06027907abaabeda062e71a3788a3de8f12e08159e1b46e935990a6fd",
+      "locator": "experiments/expel_2/outputs/episodes/U036.jsonl.gz#9",
+      "outcome": false
+    },
+    {
+      "episode_hash": "dcecacf66ea94773bc3f88682ef503eee0546ee48fe479d555da611e5e52eaf3",
+      "experience_id": "f3c430c29d3be3adf11739e8a2fdd30fdec11667391e403974544576c137acaa",
+      "locator": "experiments/expel_2/outputs/episodes/U117.jsonl.gz#1",
+      "outcome": false
+    },
+    {
+      "episode_hash": "6fb726ec9cf6d37c875157168146f0bdc983d883ff4fcbf7d6e160504fd2f1fb",
+      "experience_id": "f429bfddf9ba012b65ea481232553403167fe727b57ab80b47a357325da4f587",
+      "locator": "experiments/expel_1/outputs/independent/E2-P0.jsonl#35",
+      "outcome": true
+    },
+    {
+      "episode_hash": "aaaff643a754ed45259d695b6b50d3f22b7997b622ded3ff7c649f7fda1df49a",
+      "experience_id": "f622f9e2b4d33670a10dd9ed0f8e51ab419f5b6e3fb482c712e7fe9a7a1f5f95",
+      "locator": "experiments/expel_2/outputs/episodes/V017.jsonl.gz#10",
+      "outcome": false
+    },
+    {
+      "episode_hash": "735421f27d4f712c082c50d70e256e9d03f620ef88e9f624febaf6d88fc34235",
+      "experience_id": "f69fc197a90850bce203c17e55cad01da9fbf7c2325380572620a3b914408363",
+      "locator": "experiments/expel_0/outputs/eval_full_expel.jsonl#74",
+      "outcome": false
+    },
+    {
+      "episode_hash": "efe8b46b4b13e4029cc6160b426d47688c8fc42201650ed5ca8db0519c519cff",
+      "experience_id": "f7f2eeacc2d9d6884b889ab27392b41ba53083f48254c15a7ed828ea07d7f48f",
+      "locator": "experiments/expel_2/outputs/episodes/V019.jsonl.gz#6",
+      "outcome": false
+    },
+    {
+      "episode_hash": "ee6700cf0aa73f8ee22f881f5416ab916b5989cc432deac82000d0604d38f059",
+      "experience_id": "f7f2eeacc2d9d6884b889ab27392b41ba53083f48254c15a7ed828ea07d7f48f",
+      "locator": "experiments/expel_2/outputs/episodes/V019.jsonl.gz#4",
+      "outcome": true
+    },
+    {
+      "episode_hash": "1a1da257a759b8edeb69aaebc2290beed85d1c33e25e270ce2f79de39dc5de94",
+      "experience_id": "f97b3de8a9a3e87120fb2fa8a849626edd9026c3ea4cf95719841b7e6bd6104d",
+      "locator": "experiments/expel_4/outputs/state_episodes/V041.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "872cd359091f51b0d0dfda1758ee4ae5064b5bc983788ba54077ad041033b8e0",
+      "experience_id": "fba67fe8830336d696390320162e90e370ceafd2da7270f7f630e4bf8a912b4f",
+      "locator": "experiments/expel_2/outputs/episodes/V017.jsonl.gz#1",
+      "outcome": false
+    },
+    {
+      "episode_hash": "3f9b08063270213dc34a27e5672a315ff89f7510c72d9ec3170405e9e7558c58",
+      "experience_id": "fd6beb78dadfb489f6a0611349b97e20ef6e4052d7611ef06e1e22ba2672559e",
+      "locator": "experiments/expel_1/outputs/independent/E3-P0.jsonl#27",
+      "outcome": false
+    },
+    {
+      "episode_hash": "3578f41ad0619fc62cd1d8ceb3ee24f25e5016d5c78664ebf6275ec816cd68f2",
+      "experience_id": "fe76424652a884cfaf0fa9c30c839fc47fdb80822cd87c494f4a1fe409cd50cc",
+      "locator": "experiments/expel_2/outputs/episodes/U096.jsonl.gz#2",
+      "outcome": false
+    },
+    {
+      "episode_hash": "83e16ce77a967ea420348179680ede23feee7b3ce39d532272668ccb6d81e75d",
+      "experience_id": "fe76424652a884cfaf0fa9c30c839fc47fdb80822cd87c494f4a1fe409cd50cc",
+      "locator": "experiments/expel_4/outputs/state_episodes/U096.json.gz",
+      "outcome": true
+    },
+    {
+      "episode_hash": "31a7d2ab9d52e6922152da665c2c6fbccd4714ee5d1d9a208781fd651770c5b6",
+      "experience_id": "fe8ec67456ca0f1bb4d3a3b36d1847fa78c9a24b3fbabfc2caebf07ee5b7d193",
+      "locator": "experiments/expel_2/outputs/episodes/V061.jsonl.gz#1",
+      "outcome": false
+    },
+    {
+      "episode_hash": "29938b46d5c5734b3e6206910a70629f9fc51a70ba16438c205d0e12011150f5",
+      "experience_id": "ff6e4c6102996b3e668c21bb2e6a07fc659dd2ac28f19b4f165c70b398e4669c",
+      "locator": "experiments/expel_2/outputs/episodes/U028.jsonl.gz#5",
+      "outcome": true
+    },
+    {
+      "episode_hash": "b26ed466186baf00f617ab04924635538bc36edef094f984b9328cbb3ee2ba83",
+      "experience_id": "ff9649094e44778c7339e8c6b768b69d8a281981b065bafc78d9a8767b39c6fb",
+      "locator": "experiments/expel_4/outputs/state_episodes/U001.json.gz",
+      "outcome": true
+    }
+  ]
+}

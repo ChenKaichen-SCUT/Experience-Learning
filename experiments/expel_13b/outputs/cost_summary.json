@@ -1,0 +1,169 @@
+{
+  "MPNet_seconds": 124.4064886001288,
+  "actual_actions": 988,
+  "archived_reselection_seconds": 2.9904802999808453,
+  "by_arm": {
+    "A": {
+      "candidate": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "refused_input_tokens": 0,
+        "requests": 0,
+        "responses": 0,
+        "seconds": 0.0
+      },
+      "environment": {
+        "action": 295,
+        "reset_start": 32
+      },
+      "environment_action_seconds": 13.67135269951541,
+      "exact_request_reuses": 0,
+      "logical_base": {
+        "input_tokens": 1515518,
+        "output_tokens": 49166,
+        "refused_input_tokens": 0,
+        "requests": 556,
+        "responses": 556,
+        "seconds": 1422.6960458999383
+      },
+      "physical_base": {
+        "input_tokens": 1515518,
+        "output_tokens": 49166,
+        "refused_input_tokens": 0,
+        "requests": 556,
+        "responses": 556,
+        "seconds": 1422.6960458999383
+      },
+      "recall_calls": 0,
+      "recall_seconds": 0.0,
+      "risk_scores": 295,
+      "risk_seconds_including_encoding": 26.283336299355142,
+      "sum_episode_seconds": 1503.0277752000256
+    },
+    "B": {
+      "candidate": {
+        "input_tokens": 118293,
+        "output_tokens": 417,
+        "refused_input_tokens": 0,
+        "requests": 36,
+        "responses": 36,
+        "seconds": 52.59879789990373
+      },
+      "environment": {
+        "action": 330,
+        "reset_start": 32
+      },
+      "environment_action_seconds": 14.401845499465708,
+      "exact_request_reuses": 514,
+      "logical_base": {
+        "input_tokens": 1720696,
+        "output_tokens": 50444,
+        "refused_input_tokens": 0,
+        "requests": 622,
+        "responses": 622,
+        "seconds": 1469.1296809995547
+      },
+      "physical_base": {
+        "input_tokens": 343538,
+        "output_tokens": 39166,
+        "refused_input_tokens": 0,
+        "requests": 108,
+        "responses": 108,
+        "seconds": 1193.2518101998721
+      },
+      "recall_calls": 0,
+      "recall_seconds": 0.0,
+      "risk_scores": 352,
+      "risk_seconds_including_encoding": 73.53333150042454,
+      "sum_episode_seconds": 1362.7251493997173
+    },
+    "C": {
+      "candidate": {
+        "input_tokens": 324780,
+        "output_tokens": 585,
+        "refused_input_tokens": 0,
+        "requests": 62,
+        "responses": 62,
+        "seconds": 139.68637780001154
+      },
+      "environment": {
+        "action": 363,
+        "reset_start": 32
+      },
+      "environment_action_seconds": 15.98410789994523,
+      "exact_request_reuses": 500,
+      "logical_base": {
+        "input_tokens": 1918498,
+        "output_tokens": 15638,
+        "refused_input_tokens": 0,
+        "requests": 686,
+        "responses": 686,
+        "seconds": 387.1476086999173
+      },
+      "physical_base": {
+        "input_tokens": 582294,
+        "output_tokens": 4865,
+        "refused_input_tokens": 0,
+        "requests": 186,
+        "responses": 186,
+        "seconds": 122.20746750017861
+      },
+      "recall_calls": 62,
+      "recall_seconds": 0.09653520002029836,
+      "risk_scores": 415,
+      "risk_seconds_including_encoding": 31.10733169998275,
+      "sum_episode_seconds": 339.0078258999856
+    }
+  },
+  "formal_collection_seconds": 3222.6046688000206,
+  "formal_invocations": 1,
+  "formal_paths": 96,
+  "formal_resets": 96,
+  "formal_successful_collection_seconds": 3219.854426599981,
+  "logical_base": {
+    "input_tokens": 5154712,
+    "output_tokens": 115248,
+    "refused_input_tokens": 0,
+    "requests": 1864,
+    "responses": 1864,
+    "seconds": 3278.9733355994103
+  },
+  "native_new_MPNet_texts": 540,
+  "new_experience_distillation": 0,
+  "old_controlled_environment_paths": 0,
+  "physical_Qwen_requests": 948,
+  "physical_base": {
+    "input_tokens": 2441350,
+    "output_tokens": 93197,
+    "refused_input_tokens": 0,
+    "requests": 850,
+    "responses": 850,
+    "seconds": 2738.155323599989
+  },
+  "physical_candidates": {
+    "input_tokens": 443073,
+    "output_tokens": 1002,
+    "refused_input_tokens": 0,
+    "requests": 98,
+    "responses": 98,
+    "seconds": 192.28517569991527
+  },
+  "physical_input_tokens": 2884423,
+  "physical_output_tokens": 94199,
+  "post_A_seconds": 27.76082269998733,
+  "progress_training": 0,
+  "restore_resets": 0,
+  "retrievals": 62,
+  "reused_screen_receipts": 3489,
+  "reused_screen_receipts_by_study": {
+    "E10_screen_only": 1409,
+    "E13_screen_only": 2080
+  },
+  "risk_scoring_seconds": 130.92399949976243,
+  "risk_training": 0,
+  "screening_resets": 0,
+  "technical_replay_actions": 0,
+  "total_measured_execution_seconds": 3253.3559717999888,
+  "total_time_scope": "Non-overlapping wall time for archived re-selection, all collection invocations and post-seal A scoring. Per-operation times are nested.",
+  "value_training": 0
+}

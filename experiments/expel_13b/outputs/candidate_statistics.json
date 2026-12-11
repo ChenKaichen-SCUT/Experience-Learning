@@ -1,0 +1,107 @@
+{
+  "B": {
+    "decision_reasons": {
+      "alternative_risk_too_high": 6,
+      "below_trigger": 294,
+      "candidate_parse_failure": 5,
+      "replace": 16,
+      "same_dispatched_command": 9
+    },
+    "decisions": 330,
+    "funnel": {
+      "actually_replaced": {
+        "count": 16,
+        "fraction_of_decisions": 0.048484848484848485,
+        "fraction_of_previous": 1.0
+      },
+      "also_meets_reduction": {
+        "count": 16,
+        "fraction_of_decisions": 0.048484848484848485,
+        "fraction_of_previous": 1.0
+      },
+      "alternative_below_half": {
+        "count": 16,
+        "fraction_of_decisions": 0.048484848484848485,
+        "fraction_of_previous": 0.7272727272727273
+      },
+      "high_risk": {
+        "count": 36,
+        "fraction_of_decisions": 0.10909090909090909,
+        "fraction_of_previous": 0.10909090909090909
+      },
+      "valid_distinct": {
+        "count": 22,
+        "fraction_of_decisions": 0.06666666666666667,
+        "fraction_of_previous": 0.6111111111111112
+      }
+    },
+    "games_with_replacement": 8,
+    "generated": 36,
+    "generation_status": {
+      "candidate_parse_failure": 5,
+      "same_dispatched_command": 9,
+      "valid_distinct": 22
+    },
+    "replaced_no_effect": 1,
+    "replaced_no_effect_rate": 0.0625
+  },
+  "C": {
+    "decision_reasons": {
+      "alternative_risk_too_high": 13,
+      "below_trigger": 301,
+      "candidate_parse_failure": 5,
+      "insufficient_reduction": 1,
+      "replace": 38,
+      "same_dispatched_command": 5
+    },
+    "decisions": 363,
+    "funnel": {
+      "actually_replaced": {
+        "count": 38,
+        "fraction_of_decisions": 0.1046831955922865,
+        "fraction_of_previous": 1.0
+      },
+      "also_meets_reduction": {
+        "count": 38,
+        "fraction_of_decisions": 0.1046831955922865,
+        "fraction_of_previous": 0.9743589743589743
+      },
+      "alternative_below_half": {
+        "count": 39,
+        "fraction_of_decisions": 0.10743801652892562,
+        "fraction_of_previous": 0.75
+      },
+      "high_risk": {
+        "count": 62,
+        "fraction_of_decisions": 0.17079889807162535,
+        "fraction_of_previous": 0.17079889807162535
+      },
+      "valid_distinct": {
+        "count": 52,
+        "fraction_of_decisions": 0.14325068870523416,
+        "fraction_of_previous": 0.8387096774193549
+      }
+    },
+    "games_with_replacement": 11,
+    "generated": 62,
+    "generation_status": {
+      "candidate_parse_failure": 5,
+      "same_dispatched_command": 5,
+      "valid_distinct": 52
+    },
+    "replaced_no_effect": 9,
+    "replaced_no_effect_rate": 0.23684210526315788
+  },
+  "shared_BC": {
+    "accepted": {
+      "B": 5,
+      "C": 12
+    },
+    "different_candidates_both_retained": 3,
+    "triggers": 19,
+    "valid": {
+      "B": 7,
+      "C": 14
+    }
+  }
+}

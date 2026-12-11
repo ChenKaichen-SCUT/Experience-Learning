@@ -1,4 +1,5 @@
 """Reconstruct all admitted games, native decisions, real feedback, endpoints, costs and source receipts."""
+import ast
 import base64
 from common13b import *
 from checkpoint13b import checkpoint
@@ -18,7 +19,41 @@ def evidence_vectors():
         assert sum(parts)==m["content_tokens"] and max(parts)<=382 and all(k==382 for k in parts[:-1])
     return len(keys)
 
+def capacity_receipts():
+    source=E[0].parent/"capacity.py"
+    assert git("rev-parse",PARENT_REVISION+":"+rel(source))==git("hash-object",str(source))
+    node=next(n for n in ast.parse(source.read_bytes()).body if getattr(n,"name","")=="confirmed_boundary")
+    scope={"CONTEXT":40960}
+    exec(compile(ast.Module([node],[]),str(source),"exec"),scope)
+    checked=[]
+    for g in games():
+        for arm in ARMS:
+            ep=unz(episode_path(g["task_id"],arm))
+            err=ep["native_capacity_receipt"]
+            assert (err is not None)==(ep["termination_reason"]=="native_context_exhausted")
+            if err is None:continue
+            assert scope["confirmed_boundary"](err) and not ep["success"]
+            if err["response"] is None:
+                item=ep["refused_requests"][-1]
+                assert item["receipt"]==err
+            else:
+                item=ep["base_calls"][-1]
+                assert item["parsed_type"]=="native_context_exhausted" and item["response"]==err["response"]
+            assert tag(item["request"])==err["request_sha256"] and item["request"]["max_tokens"]==-1
+            checked.append((g["task_id"],arm))
+    return checked
+
+def check_paired_reference():
+    old_rows=csvrows(E[11]/"task_comparison.csv")
+    sample=[{k:int(row[k]) for k in ("A_won","B_won")} for row in old_rows]
+    calculated=parent.aggregate_pair(sample,"A","B")
+    reference=get(E[11]/"metrics_summary.json")["paired"]
+    fields={"paired_95":"paired_95_interval","both_won":"both_success","both_failed":"both_fail","delta":"delta",
+            "exact_two_sided_McNemar":"exact_two_sided_McNemar","rescue":"rescue","harm":"harm","net":"net"}
+    assert len(sample)==32 and all(calculated[k]==reference[v] for k,v in fields.items())
+
 def verify(full=True):
+    check_paired_reference()
     assert checkpoint(remote=False)==get(OUT/"checkpoint_manifest.json")
     cv=cohort()
     for name in ("historical_joint_replay","predictor_regression","retrieval_regression","integration_protocol_tests"):
@@ -55,7 +90,7 @@ def verify(full=True):
     result=dict(parent_primary_evaluable=False,inventory=cv["inventory"],reset_receipts=cv["prior_reset_receipts"],eligible=cv["eligible"],
             games=len(tasks),paths=paths,physical_Qwen=native["physical_Qwen_requests"],actual_actions=len(rows),
             audited_choices=raw_sources["unique_retrieved_choices"],raw_source_episodes=raw_sources["distinct_raw_episodes"],
-            wins={a:metrics["arms"][a]["wins"] for a in ARMS})
+            confirmed_native_capacity_terminals=len(capacity_receipts()),wins={a:metrics["arms"][a]["wins"] for a in ARMS})
     print(json.dumps(result,sort_keys=True),flush=True)
     return result
 

@@ -1,0 +1,9 @@
+{
+  "files": {
+    "experiments/expel_13b/outputs/A_posthoc_risks.jsonl.gz": "0e0c8e900772c7188f560ae55a5183a0f1d374ec05d3b06fd2fe3ac51612adf9",
+    "experiments/expel_13b/outputs/diagnostic_time.json": "a574bf29e355601ba45931d8ac8a7d88439ddf8368d975b69919ffd3285f0ef0",
+    "experiments/expel_13b/outputs/encoding_events.jsonl": "ed577955865ed361154726aa2afaf69c2863156be048c873e93f1baf29032c96",
+    "experiments/expel_13b/outputs/online_embeddings.jsonl.gz": "130aec45bb7a4c405f67fdfaf5ee3b812fead1d4c164d39e0f06a6a274967973"
+  },
+  "outcome_sha256": "12f9c9cd5052578b3fa3faf869cbc4d96aebe2b74837210adc0b2bd2c4435e0f"
+}
