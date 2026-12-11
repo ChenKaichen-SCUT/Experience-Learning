@@ -1,0 +1,11 @@
+{
+  "algorithm_changed": false,
+  "changed_condition": "registered_opening",
+  "design_sha256": "41119de6bbf50613d32e6ede7070487198d45acf1c5e84d1e8d287a9905758b2",
+  "new_behavior": "record_only",
+  "old_behavior": "reject",
+  "previous_design_sha256": "e3fedf56c7268fa64bc7b4374feb3917619198dd360140cf2401f52fe7dba3bf",
+  "previous_protocol": "ExpeL-13",
+  "previous_protocol_sha256": "25da5baaf3c44cf96ff5c6c033cb780fd7c80ffce6a0e933c67f46a7e3ffe75d",
+  "protocol_sha256": "b17e3b8088d7fc2286cbd52390e7e98c71bbec0344f9fa47969b99bee9ff1473"
+}

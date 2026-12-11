@@ -1,0 +1,53 @@
+{
+  "arms": [
+    "A",
+    "B",
+    "C"
+  ],
+  "bootstrap": 10000,
+  "conditional_on_strict_eligibility": true,
+  "engineering_base": "30cace04b793fe45fe8be70e8728ddb2d1588d7d",
+  "family_quota": [
+    6,
+    6,
+    5,
+    5,
+    5,
+    5
+  ],
+  "gate": {
+    "C_minus_A_net": 4,
+    "C_minus_B_net": 3,
+    "C_only_wins": 2,
+    "require_action_and_receipt_evidence": true
+  },
+  "minimum_reduction": 0.2,
+  "native_action_limit": 20,
+  "native_context": 40960,
+  "p_alternative_strict_max": 0.5,
+  "p_original_min": 0.5,
+  "policy": "A native static P1; B and C share ExpeL-11 risk choice and ExpeL-12 one-shot candidate protocol, C supplies frozen retrieved evidence",
+  "primary": [
+    "C-A",
+    "C-B"
+  ],
+  "requested_games": 32,
+  "seed": 42,
+  "selection": "Recompute the archived census. Only registered_opening becomes record_only. Keep all six identity fields, static example opening, full task, semantic room/goal and static task exclusions. Use the sealed eligible_order unchanged. Execute only with 32 unique games.",
+  "splits": [
+    "valid_train",
+    "train"
+  ],
+  "stage_order": [
+    "tags and checkpoint",
+    "algorithm",
+    "cohort",
+    "regression and formal freeze",
+    "all executions",
+    "outcome seal",
+    "post-hoc analysis",
+    "GitHub and fresh checkout"
+  ],
+  "static_rules": 17,
+  "world_seed": 1729
+}

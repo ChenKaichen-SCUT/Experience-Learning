@@ -1,0 +1,63 @@
+{
+  "engineering_base": "30cace04b793fe45fe8be70e8728ddb2d1588d7d",
+  "files": {
+    "experiments/expel_10/outputs/discovery_resets.jsonl.gz": "d3b5ce489e9d5cb124d79909ed6d9672d21c93cd208f9fee4f5f3a9b23a945ad",
+    "experiments/expel_12/outputs/action_experience_bank.jsonl.gz": "9edb450ab776e1c77590de0668cb3961959bc6c0e57a2ed173bc6ff202823e98",
+    "experiments/expel_12/outputs/release_manifest.json": "6c0c425f411002c1f79e658af8c467f6c1e691fa021b1809e0df2b857495491b",
+    "experiments/expel_12/outputs/retrieval_index.jsonl.gz": "5923844d00d851158cc3e24fd38457de438ea1cacb4126a63e33982f8d142244",
+    "experiments/expel_13/outputs/checkpoint_manifest.json": "7e32abfc0dee75be6047dad07601cc307627513a9e0cd00ee6ba8f5b3fedb850",
+    "experiments/expel_13/outputs/coverage_diagnostics.json": "5a3c2790594581ad675bb9c44443180b6378da7d7515a0f7143387b551f6f460",
+    "experiments/expel_13/outputs/formal_evaluation_freeze.json": "8de64ff2ce465366d98cf733a37c0e7772e329b34ecb80569aed6dc90dcfe7d6",
+    "experiments/expel_13/outputs/historical_joint_replay.json": "c2dd30b1d8637d1b5054d3b01b07a7ca63909deef9b009b8fc771be79a35f3ae",
+    "experiments/expel_13/outputs/identity_audit.json": "12540044bb95211db88a0dc819557349cdfe962496c6b0e4e45541ba5456dbb7",
+    "experiments/expel_13/outputs/metrics_summary.json": "2f2cf3cfa284d4a77e5634883f62892406a667a4e1d2c96fe63b8348d1d25c52",
+    "experiments/expel_13/outputs/milestone_source_hashes.json": "e897861a825ae66814d71eb0b8eacd4c51e89ed4835b67f74c19a044c9137405",
+    "experiments/expel_13/outputs/new_game_manifest.json": "106037ffcda51651fd9ce7f0945132dae18bf02b8774219a922b0f5c74bae464",
+    "experiments/expel_13/outputs/new_screen_receipts.jsonl.gz": "cf67a4322cdaf6e60cf5049f4be1978189480f2221b52926a50c5e067b080e88",
+    "experiments/expel_13/outputs/official_catalog_audit.json": "9043eccdd8e5380d3d3644d83c4a58a4ec74f3eb56d0127d60948f2fbc3032c3",
+    "experiments/expel_13/outputs/official_identity_index.jsonl.gz": "480d2a9c699edf6ada949894dccd72781e6869dc7f6812b1c93937692694ddd4",
+    "experiments/expel_13/outputs/release_manifest.json": "1a4297d042d29aa89a44e284a8464a1572c4ec3a92ba07d009adee621546f627",
+    "experiments/expel_13/outputs/screened_inventory.jsonl.gz": "ef935848078a297d45bb87f8b2644352a1966c569d9ba9f28d318ba4aaf0224c",
+    "experiments/expel_7/outputs/models/UV_N/M2/parameters.npz": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323"
+  },
+  "milestone_refs": {
+    "refs/tags/expel-12-action-proposal-v1": "eb26080daad263281e465386a8ea29127e20c6cd",
+    "refs/tags/expel-12-action-proposal-v1^{}": "4a8f45df6ba0c26645fef2b126e272719638db42",
+    "refs/tags/expel-7-action-effect-v1": "fb29eaaec5e40d5ba8fcba5e2d8f9ccf134edcd8",
+    "refs/tags/expel-7-action-effect-v1^{}": "55c97fa57e674375f5d7d40b513af867ed719dfe",
+    "refs/tags/expel-9-task-progress-v1": "8d2b125ed139f1d4f8886ffbdf2e019640a6ea8e",
+    "refs/tags/expel-9-task-progress-v1^{}": "9929df5e80cd8560e5cc79cdc4dee1ea0c30be55"
+  },
+  "parent_release_files": 64,
+  "parent_verification": {
+    "archived_M2": 3795,
+    "archived_requests": 30,
+    "archived_retrievals": 15,
+    "audited_formal_historical_choices": 0,
+    "formal": {
+      "base_logical_requests": 0,
+      "candidate_requests": 0,
+      "max_absolute_risk_error": null,
+      "real_paths": 0,
+      "recomputed_risks": 0,
+      "retrievals": 0
+    },
+    "historical_B_replacements": 2,
+    "historical_C_replacements": 6,
+    "primary_evaluable": false,
+    "registered_games": 0,
+    "verified_catalog": 3753,
+    "verified_screen": 3489
+  },
+  "protocol_change": {
+    "algorithm_changed": false,
+    "changed_condition": "registered_opening",
+    "design_sha256": "41119de6bbf50613d32e6ede7070487198d45acf1c5e84d1e8d287a9905758b2",
+    "new_behavior": "record_only",
+    "old_behavior": "reject",
+    "previous_design_sha256": "e3fedf56c7268fa64bc7b4374feb3917619198dd360140cf2401f52fe7dba3bf",
+    "previous_protocol": "ExpeL-13",
+    "previous_protocol_sha256": "25da5baaf3c44cf96ff5c6c033cb780fd7c80ffce6a0e933c67f46a7e3ffe75d",
+    "protocol_sha256": "b17e3b8088d7fc2286cbd52390e7e98c71bbec0344f9fa47969b99bee9ff1473"
+  }
+}
