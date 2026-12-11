@@ -1,0 +1,37 @@
+{
+  "accepted": {
+    "B": [
+      "X004",
+      "X010"
+    ],
+    "C": [
+      "X004",
+      "X009",
+      "X010",
+      "X013",
+      "X024",
+      "X026"
+    ]
+  },
+  "formal_games_used": 0,
+  "high_risk_queries": 8,
+  "historical_mock_requests": 16,
+  "native": {
+    "live_engineering_environment_actions": 0,
+    "live_engineering_model_calls": 0,
+    "native_historical_tests": 17,
+    "native_witness_sha256": "22af493a9452c1bafc639f3f77871a4c7f94afa3fe6b41885f81ce8cd8f2961c",
+    "verified": [
+      "N/A and true staged replacement",
+      "A/B/C exact base request and response",
+      "B/C historical evidence field and single call",
+      "retrieval error retains original without candidate retry",
+      "unchanged and repeated dispatch boundaries from pinned historical tests"
+    ]
+  },
+  "three_G1_only_wins": [
+    "X009",
+    "X024",
+    "X026"
+  ]
+}

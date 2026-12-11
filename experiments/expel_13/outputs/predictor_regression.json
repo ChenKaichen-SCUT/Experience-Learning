@@ -1,0 +1,16 @@
+{
+  "adapter_archived_actions": 45,
+  "historical_M2_regression": {
+    "actual_dispatches": 3795,
+    "conditions": 3795,
+    "feature_version": "b1cc943e0dcfb13cfc8f4beb3ff19251c25620de39c57d6dc8cb019553eaa561",
+    "max_absolute_error": 0.0,
+    "model": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323",
+    "rejected_future_or_hidden_fields": 4,
+    "risk_module_only": true,
+    "single_row_max_error": 0.0,
+    "tolerance": 1e-07
+  },
+  "maximum_adapter_error": 0.0,
+  "parameters_sha256": "e400e7ddfcf030e867dfa8f2bcf8d016f9e54e42e68605b176049bf398c80323"
+}

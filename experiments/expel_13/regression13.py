@@ -3,11 +3,17 @@ from common13 import *
 from online_joint import Risk13, Retriever, decide, messages, parsed, field_texts
 from risk_intervention import choose
 from threadpoolctl import threadpool_limits
+from importlib.util import spec_from_file_location, module_from_spec
+
+def pinned_eleven(name):
+    spec=spec_from_file_location("expel13_reference_"+name,E[11].parent/(name+".py"))
+    module=module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 def regress(record=True):
     import tempfile
-    from regression import run as regression_m2
-    regression,_=regression_m2()
+    regression,_=pinned_eleven("regression").run()
     assert regression==get(E[11]/"predictor_regression.json")
     risk=Risk13("regression")
     retriever=Retriever(risk.bank)
@@ -65,8 +71,13 @@ def engineering():
     from online_joint import decide
     wit=get(E[6]/"native_adapter_witness.json")
     assert wit==witness()
-    from protocol_tests import run as historical_tests
-    oldtests=historical_tests()
+    previous_module=sys.modules.get("evaluate_agent")
+    try:
+        sys.modules["evaluate_agent"]=pinned_eleven("evaluate_agent")
+        oldtests=pinned_eleven("protocol_tests").run()
+    finally:
+        if previous_module is None:sys.modules.pop("evaluate_agent",None)
+        else:sys.modules["evaluate_agent"]=previous_module
     assert oldtests["count"]==17 and oldtests["formal_games_used"]==0
     # Exercise this runner against fixed replies/real static construction in all three modes.
     import online_run13 as runner
