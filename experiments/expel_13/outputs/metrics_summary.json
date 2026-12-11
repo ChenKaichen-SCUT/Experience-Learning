@@ -1,0 +1,195 @@
+{
+  "arms": {
+    "A": {
+      "games": 0,
+      "rate": null,
+      "stops": {},
+      "successful_path_steps": [],
+      "wins": 0
+    },
+    "B": {
+      "games": 0,
+      "rate": null,
+      "stops": {},
+      "successful_path_steps": [],
+      "wins": 0
+    },
+    "C": {
+      "games": 0,
+      "rate": null,
+      "stops": {},
+      "successful_path_steps": [],
+      "wins": 0
+    }
+  },
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 42,
+  "cluster_bootstrap_95": null,
+  "evaluable": false,
+  "fixed_criteria": {
+    "C_minus_A_net": 4,
+    "C_minus_B_net": 3,
+    "C_only_wins": 2,
+    "require_action_and_receipt_evidence": true
+  },
+  "numerical_gate_met": null,
+  "pairs": {
+    "B-A": {
+      "both_failed": 0,
+      "both_won": 0,
+      "delta": null,
+      "discordant": 0,
+      "exact_two_sided_McNemar": null,
+      "games": 0,
+      "harm": 0,
+      "net": 0,
+      "paired_95": null,
+      "rescue": 0
+    },
+    "C-A": {
+      "both_failed": 0,
+      "both_won": 0,
+      "delta": null,
+      "discordant": 0,
+      "exact_two_sided_McNemar": null,
+      "games": 0,
+      "harm": 0,
+      "net": 0,
+      "paired_95": null,
+      "rescue": 0
+    },
+    "C-B": {
+      "both_failed": 0,
+      "both_won": 0,
+      "delta": null,
+      "discordant": 0,
+      "exact_two_sided_McNemar": null,
+      "games": 0,
+      "harm": 0,
+      "net": 0,
+      "paired_95": null,
+      "rescue": 0
+    }
+  },
+  "patterns_ABC": {
+    "000": [],
+    "001": [],
+    "010": [],
+    "011": [],
+    "100": [],
+    "101": [],
+    "110": [],
+    "111": []
+  },
+  "subsets": {
+    "family": {
+      "look_at_obj": {
+        "games": 0,
+        "net": {
+          "B-A": 0,
+          "C-A": 0,
+          "C-B": 0
+        },
+        "wins": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "pick_and_place": {
+        "games": 0,
+        "net": {
+          "B-A": 0,
+          "C-A": 0,
+          "C-B": 0
+        },
+        "wins": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "pick_clean_then_place": {
+        "games": 0,
+        "net": {
+          "B-A": 0,
+          "C-A": 0,
+          "C-B": 0
+        },
+        "wins": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "pick_cool_then_place": {
+        "games": 0,
+        "net": {
+          "B-A": 0,
+          "C-A": 0,
+          "C-B": 0
+        },
+        "wins": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "pick_heat_then_place": {
+        "games": 0,
+        "net": {
+          "B-A": 0,
+          "C-A": 0,
+          "C-B": 0
+        },
+        "wins": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "pick_two_obj": {
+        "games": 0,
+        "net": {
+          "B-A": 0,
+          "C-A": 0,
+          "C-B": 0
+        },
+        "wins": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      }
+    },
+    "opening": {},
+    "split": {
+      "train": {
+        "games": 0,
+        "net": {
+          "B-A": 0,
+          "C-A": 0,
+          "C-B": 0
+        },
+        "wins": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "valid_train": {
+        "games": 0,
+        "net": {
+          "B-A": 0,
+          "C-A": 0,
+          "C-B": 0
+        },
+        "wins": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      }
+    }
+  }
+}

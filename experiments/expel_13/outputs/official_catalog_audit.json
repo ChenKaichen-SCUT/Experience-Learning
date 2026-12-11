@@ -1,0 +1,19 @@
+{
+  "archive_lock": "ccf514967fc13a3e619bec27130a74fb04cd42ebccf3c977974feb2ee91641ef",
+  "archive_sha256": {
+    "json_2.1.1_json.zip": "25171f16e20ad7b048c47275c45b0babf3aa1cbab29cec97387922350a9844bc",
+    "json_2.1.1_pddl.zip": "913942ebed06659ea0da2f8122512d98bc6add30d84961ca803132d8fbcad585",
+    "json_2.1.3_tw-pddl.zip": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf"
+  },
+  "game_triplets": 3753,
+  "identity_fields": [
+    "path",
+    "game_id",
+    "game_sha256",
+    "metadata_sha256",
+    "initial_sha256",
+    "initial_goal_fingerprint"
+  ],
+  "member_index_sha256": "8a71bc8da08d91b17c79b08a174d8745cf2e8d8ac615483905bbd37635308b8b",
+  "scope": "All game, initial PDDL and metadata bytes from the three original locked ZIPs"
+}

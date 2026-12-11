@@ -1,0 +1,86 @@
+{
+  "B": {
+    "decision_reasons": {},
+    "decisions": 0,
+    "funnel": {
+      "actually_replaced": {
+        "count": 0,
+        "fraction_of_decisions": null,
+        "fraction_of_previous": null
+      },
+      "also_meets_reduction": {
+        "count": 0,
+        "fraction_of_decisions": null,
+        "fraction_of_previous": null
+      },
+      "alternative_below_half": {
+        "count": 0,
+        "fraction_of_decisions": null,
+        "fraction_of_previous": null
+      },
+      "high_risk": {
+        "count": 0,
+        "fraction_of_decisions": null,
+        "fraction_of_previous": null
+      },
+      "valid_distinct": {
+        "count": 0,
+        "fraction_of_decisions": null,
+        "fraction_of_previous": null
+      }
+    },
+    "games_with_replacement": 0,
+    "generated": 0,
+    "generation_status": {},
+    "replaced_no_effect": 0,
+    "replaced_no_effect_rate": null
+  },
+  "C": {
+    "decision_reasons": {},
+    "decisions": 0,
+    "funnel": {
+      "actually_replaced": {
+        "count": 0,
+        "fraction_of_decisions": null,
+        "fraction_of_previous": null
+      },
+      "also_meets_reduction": {
+        "count": 0,
+        "fraction_of_decisions": null,
+        "fraction_of_previous": null
+      },
+      "alternative_below_half": {
+        "count": 0,
+        "fraction_of_decisions": null,
+        "fraction_of_previous": null
+      },
+      "high_risk": {
+        "count": 0,
+        "fraction_of_decisions": null,
+        "fraction_of_previous": null
+      },
+      "valid_distinct": {
+        "count": 0,
+        "fraction_of_decisions": null,
+        "fraction_of_previous": null
+      }
+    },
+    "games_with_replacement": 0,
+    "generated": 0,
+    "generation_status": {},
+    "replaced_no_effect": 0,
+    "replaced_no_effect_rate": null
+  },
+  "shared_BC": {
+    "accepted": {
+      "B": 0,
+      "C": 0
+    },
+    "different_candidates_both_retained": 0,
+    "triggers": 0,
+    "valid": {
+      "B": 0,
+      "C": 0
+    }
+  }
+}

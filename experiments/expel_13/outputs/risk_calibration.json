@@ -1,0 +1,89 @@
+{
+  "A": {
+    "all": {
+      "Brier": null,
+      "actions": 0,
+      "contributing_games": 0,
+      "game_equal_no_effect_rate": null,
+      "no_effect": 0,
+      "no_effect_rate": null,
+      "scored": 0
+    },
+    "high": {
+      "Brier": null,
+      "actions": 0,
+      "contributing_games": 0,
+      "game_equal_no_effect_rate": null,
+      "no_effect": 0,
+      "no_effect_rate": null,
+      "scored": 0
+    },
+    "low": {
+      "Brier": null,
+      "actions": 0,
+      "contributing_games": 0,
+      "game_equal_no_effect_rate": null,
+      "no_effect": 0,
+      "no_effect_rate": null,
+      "scored": 0
+    }
+  },
+  "B": {
+    "all": {
+      "Brier": null,
+      "actions": 0,
+      "contributing_games": 0,
+      "game_equal_no_effect_rate": null,
+      "no_effect": 0,
+      "no_effect_rate": null,
+      "scored": 0
+    },
+    "high": {
+      "Brier": null,
+      "actions": 0,
+      "contributing_games": 0,
+      "game_equal_no_effect_rate": null,
+      "no_effect": 0,
+      "no_effect_rate": null,
+      "scored": 0
+    },
+    "low": {
+      "Brier": null,
+      "actions": 0,
+      "contributing_games": 0,
+      "game_equal_no_effect_rate": null,
+      "no_effect": 0,
+      "no_effect_rate": null,
+      "scored": 0
+    }
+  },
+  "C": {
+    "all": {
+      "Brier": null,
+      "actions": 0,
+      "contributing_games": 0,
+      "game_equal_no_effect_rate": null,
+      "no_effect": 0,
+      "no_effect_rate": null,
+      "scored": 0
+    },
+    "high": {
+      "Brier": null,
+      "actions": 0,
+      "contributing_games": 0,
+      "game_equal_no_effect_rate": null,
+      "no_effect": 0,
+      "no_effect_rate": null,
+      "scored": 0
+    },
+    "low": {
+      "Brier": null,
+      "actions": 0,
+      "contributing_games": 0,
+      "game_equal_no_effect_rate": null,
+      "no_effect": 0,
+      "no_effect_rate": null,
+      "scored": 0
+    }
+  }
+}

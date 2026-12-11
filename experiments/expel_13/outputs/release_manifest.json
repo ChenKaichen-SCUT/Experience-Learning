@@ -1,0 +1,135 @@
+{
+  "base": "4a8f45df6ba0c26645fef2b126e272719638db42",
+  "files": {
+    "experiments/expel_13/EXPEL_13_FAILURE_INVESTIGATION.md": "678f6bc72b65603eaae2e31bdb8b25103f6cfecfe60118f945af38a74f63559d",
+    "experiments/expel_13/EXPEL_13_REPORT.md": "3f87828097589d1da0dd65613b387aa373a0b016cda2491de2f45722b2924711",
+    "experiments/expel_13/PROTOCOL.zh.md": "25da5baaf3c44cf96ff5c6c033cb780fd7c80ffce6a0e933c67f46a7e3ffe75d",
+    "experiments/expel_13/README.md": "b727c5d53570414101f269e64658f966fd6a0b17d9d4432ee6e46f7f6ec8c025",
+    "experiments/expel_13/analyze13.py": "c70f648927eeecc24544cf86b819857bbf2e08c70d709112647fefd5efea600c",
+    "experiments/expel_13/catalog_audit13.py": "851fcfd1c6ac17bce3154a5c2cb56777c05fe8ab6e9bc73c61b3c1bc1903dee4",
+    "experiments/expel_13/checkpoint13.py": "8624a6cb9f806c79aeb5bd27e896f905de46c4e1b70c17557654d2d9fb495121",
+    "experiments/expel_13/cohort13.py": "a00ffad1059935148a0e8f39b72f1afb57c4524ef483f1aade4862664dd9fb90",
+    "experiments/expel_13/common13.py": "a15266d6acf497175fe2b5d2fd855983ee140c395c2e434ba6907f0a54267656",
+    "experiments/expel_13/costs13.py": "2e4cee3afef0a12359895f0042774e8fe4c0e6788c8791da87b2b0b2131c6dda",
+    "experiments/expel_13/design.json": "e3fedf56c7268fa64bc7b4374feb3917619198dd360140cf2401f52fe7dba3bf",
+    "experiments/expel_13/freeze13.py": "f22dd4bf827f369560de2b5e711026148679dbb1c391ebbb448c17254677a2f5",
+    "experiments/expel_13/milestones13.py": "05f15fe2b5b2310d50d2fff5137b4e1660ad38c6e0c94c8b4b2ced2174e0bbb8",
+    "experiments/expel_13/online_joint.py": "33a6848f3c54a295386413b33b7e20382faf675dcc9d8c24730c5024f18aedfc",
+    "experiments/expel_13/online_run13.py": "dbb5010e4154469219d140522280a8c8d5d2e2d08b8d9ef276ef4038a1732406",
+    "experiments/expel_13/opening_witnesses13.py": "157211a57a96aafef62edc369fb02f2511515b429422f3817bac15160d02afc9",
+    "experiments/expel_13/outputs/A_posthoc_risks.jsonl.gz": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83",
+    "experiments/expel_13/outputs/candidate_statistics.json": "e5cc1be89c3b606273532580d7912d2faaaafed2ef7c6c97c6245ec48f923ee4",
+    "experiments/expel_13/outputs/checkpoint_manifest.json": "7e32abfc0dee75be6047dad07601cc307627513a9e0cd00ee6ba8f5b3fedb850",
+    "experiments/expel_13/outputs/collection_runs.jsonl": "af9f2d1e3df864ffb56cf5e2d451924188d0972af4d4aa6ecd8bbcd279fe869e",
+    "experiments/expel_13/outputs/cost_summary.json": "09274cc7036155734c5b9722b2cd27ea02fceed9aa2499c07234b99c340f1b45",
+    "experiments/expel_13/outputs/coverage_diagnostics.json": "5a3c2790594581ad675bb9c44443180b6378da7d7515a0f7143387b551f6f460",
+    "experiments/expel_13/outputs/decision_trace.jsonl.gz": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83",
+    "experiments/expel_13/outputs/diagnostic_freeze.json": "c769fa995ed9351b511a1fde9678a27fd2f5c31abf872549879d2a5a74f714be",
+    "experiments/expel_13/outputs/diagnostic_time.json": "09508ae05369d9db94d78873a76acc2670697452525bf474689a0f351ff9d975",
+    "experiments/expel_13/outputs/encoding_events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/expel_13/outputs/execution_episodes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/expel_13/outputs/first_divergence_evidence.jsonl.gz": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83",
+    "experiments/expel_13/outputs/formal_evaluation_freeze.json": "8de64ff2ce465366d98cf733a37c0e7772e329b34ecb80569aed6dc90dcfe7d6",
+    "experiments/expel_13/outputs/historical_joint_replay.json": "c2dd30b1d8637d1b5054d3b01b07a7ca63909deef9b009b8fc771be79a35f3ae",
+    "experiments/expel_13/outputs/identity_audit.json": "12540044bb95211db88a0dc819557349cdfe962496c6b0e4e45541ba5456dbb7",
+    "experiments/expel_13/outputs/integration_protocol_tests.json": "4544a5f5636e705b22ee3b7a9dd3dfc0763a50a3573b717672dbbf6f9170d463",
+    "experiments/expel_13/outputs/matched_BC_candidates.jsonl.gz": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83",
+    "experiments/expel_13/outputs/metrics_summary.json": "2f2cf3cfa284d4a77e5634883f62892406a667a4e1d2c96fe63b8348d1d25c52",
+    "experiments/expel_13/outputs/milestone_source_hashes.json": "e897861a825ae66814d71eb0b8eacd4c51e89ed4835b67f74c19a044c9137405",
+    "experiments/expel_13/outputs/native_replay_reference.json": "42bcf164a04e2fe6125ce56ca66b8ea29857839647d9ec957d500b9a08750b65",
+    "experiments/expel_13/outputs/new_game_manifest.json": "106037ffcda51651fd9ce7f0945132dae18bf02b8774219a922b0f5c74bae464",
+    "experiments/expel_13/outputs/new_resets.json.gz": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368",
+    "experiments/expel_13/outputs/new_screen_receipts.jsonl.gz": "cf67a4322cdaf6e60cf5049f4be1978189480f2221b52926a50c5e067b080e88",
+    "experiments/expel_13/outputs/no_formal_games.json": "817fd1b19b403047f440097513f88bd804f11f47a3d1e1e5a1fa82cbe8d5e9b4",
+    "experiments/expel_13/outputs/official_catalog_audit.json": "9043eccdd8e5380d3d3644d83c4a58a4ec74f3eb56d0127d60948f2fbc3032c3",
+    "experiments/expel_13/outputs/official_identity_index.jsonl.gz": "480d2a9c699edf6ada949894dccd72781e6869dc7f6812b1c93937692694ddd4",
+    "experiments/expel_13/outputs/online_embeddings.jsonl.gz": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83",
+    "experiments/expel_13/outputs/opening_overlap_witnesses.jsonl.gz": "cca21ae3ee8340c126101e078ba639b0107b39d61be37e76f08e56172b547a15",
+    "experiments/expel_13/outputs/outcome_freeze.json": "ff50721d88c081d853b56b99cb00390037f5e3898cb7009ea45e748fa38acc68",
+    "experiments/expel_13/outputs/predictor_regression.json": "8414905111bcbcbb7b331716e1617992da733c0db6358be9bf0019c3890831fa",
+    "experiments/expel_13/outputs/retrieval_regression.json": "8fd8b49bd01480d0c94a32d549a9ad1d5bae4fb6bee68ee5973c185caee1aaf6",
+    "experiments/expel_13/outputs/retrieved_evidence.jsonl.gz": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83",
+    "experiments/expel_13/outputs/retrieved_source_audit.json": "62db34b9d53bcdb9383a9fa14c1779ff78c4bb1e4943057edd77ae56c06c9836",
+    "experiments/expel_13/outputs/risk_calibration.json": "1b9ac4bc75c1f559d91db99c41f8f861580e49d1acdf030e2516f17fefdfb72a",
+    "experiments/expel_13/outputs/screen_time.json": "abe856fe10ee6bc5c42decb18618acbd87abd75f1ddbf08fcd9d09480f50daf2",
+    "experiments/expel_13/outputs/screened_inventory.jsonl.gz": "ef935848078a297d45bb87f8b2644352a1966c569d9ba9f28d318ba4aaf0224c",
+    "experiments/expel_13/outputs/task_comparison.csv": "5089c0838907d3adb704e8de95f140e0ea60d0d254acb76ed8d975dd5f455c71",
+    "experiments/expel_13/regression13.py": "e9d5e35e96f191d8ccca98902a3761b16485643eeebb70507e0d5b9fbd2c4ffb",
+    "experiments/expel_13/release13.py": "f5282f7a7a7aedca48928f819fa855793cc51308b1c2e127764f1fd5f87c9cbf",
+    "experiments/expel_13/remote_verify.py": "a3646578b2fc1126118fc0c2b9ec93bfe5d2f387bb90331ac4865585a07c01f7",
+    "experiments/expel_13/resolved_config.yaml": "441bd98f580c001c5bc4a433d088cfe6e6998189d854b90fba285edf519705eb",
+    "experiments/expel_13/run.py": "9c0b0b026d82b4bd98c9dc09683745f5eaff64788bff3ba75d1aee982c2ca80e",
+    "experiments/expel_13/run_commands.md": "6b63eebd2c77c59c7dd7745373a7cf8536cda4de07876aecd67327ebd5d51ca3",
+    "experiments/expel_13/score_a13.py": "1384c0e6e86e9ed5bd61bb413b77b40050c5e8572c77bb7cebb7a89dbf98148c",
+    "experiments/expel_13/source_audit13.py": "454c478f93e59911de591f1094e10436c5e3e8b27206788519f3ef6c55eaa032",
+    "experiments/expel_13/verify13.py": "1c0a73b45f927b7322dadee30b17ed4d195a0d5759821fe6e0cdc9674d4fef4f",
+    "experiments/expel_13/verify_cohort13.py": "129105ac3e8484864678b0c2a82fb4aa7e01a9239f5b0af7816584651f7529d1",
+    "experiments/expel_13/verify_paths13.py": "2cd7dc40c6f57fdf29c014f96b82ed3f2700970e05c9d7ec33f0e1a4078613ba"
+  },
+  "stages": [
+    {
+      "commit": "c9c9d4b2c5fc754b9e7b79ea65a11c5cf3ca5c5c",
+      "files": [
+        "experiments/expel_13/outputs/checkpoint_manifest.json",
+        "experiments/expel_13/design.json",
+        "experiments/expel_13/online_joint.py"
+      ],
+      "milestone": "tag and frozen algorithms"
+    },
+    {
+      "commit": "5891df3e4bee98747b8f3a78572db58db5962408",
+      "files": [
+        "experiments/expel_13/cohort13.py"
+      ],
+      "milestone": "identity selection algorithm"
+    },
+    {
+      "commit": "f307b07bec3af43af91bf32a8d70e02579650ee1",
+      "files": [
+        "experiments/expel_13/online_run13.py",
+        "experiments/expel_13/resolved_config.yaml"
+      ],
+      "milestone": "independent native online runner"
+    },
+    {
+      "commit": "a9694d09faf2913da761bef58f1b50f9ef93deda",
+      "files": [
+        "experiments/expel_13/outputs/identity_audit.json",
+        "experiments/expel_13/outputs/new_game_manifest.json",
+        "experiments/expel_13/outputs/new_resets.json.gz",
+        "experiments/expel_13/outputs/coverage_diagnostics.json"
+      ],
+      "milestone": "complete identity screening and roster"
+    },
+    {
+      "commit": "4654b0693ef9ac97325c744653c201a7ea1f399a",
+      "files": [
+        "experiments/expel_13/outputs/integration_protocol_tests.json",
+        "experiments/expel_13/outputs/predictor_regression.json",
+        "experiments/expel_13/outputs/retrieval_regression.json"
+      ],
+      "milestone": "engineering regression"
+    },
+    {
+      "commit": "7f988ee119e44a3c58979755c9d214ff1b67b19a",
+      "files": [
+        "experiments/expel_13/outputs/formal_evaluation_freeze.json",
+        "experiments/expel_13/outputs/historical_joint_replay.json"
+      ],
+      "milestone": "formal configuration"
+    },
+    {
+      "commit": "ec0b94ef61626f2e619a588ff94ca31bbad481e1",
+      "files": [
+        "experiments/expel_13/outputs/outcome_freeze.json",
+        "experiments/expel_13/outputs/collection_runs.jsonl"
+      ],
+      "milestone": "formal outcome seal"
+    }
+  ],
+  "tags": {
+    "expel-12-action-proposal-v1": "4a8f45df6ba0c26645fef2b126e272719638db42",
+    "expel-7-action-effect-v1": "55c97fa57e674375f5d7d40b513af867ed719dfe",
+    "expel-9-task-progress-v1": "9929df5e80cd8560e5cc79cdc4dee1ea0c30be55"
+  }
+}
