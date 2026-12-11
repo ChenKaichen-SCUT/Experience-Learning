@@ -1,0 +1,46 @@
+{
+  "MPNet_new_chunks": 0,
+  "MPNet_new_texts": 0,
+  "MPNet_online_seconds": 0,
+  "controlled_collection_wall_seconds": 243.49518189998344,
+  "diagnostic_risk_scores": 45,
+  "generation": {
+    "G0": {
+      "calls": 15,
+      "input_tokens": 39712,
+      "output_tokens": 208,
+      "seconds": 17.917570600053295
+    },
+    "G1": {
+      "calls": 15,
+      "input_tokens": 62818,
+      "output_tokens": 161,
+      "seconds": 25.89961690013297
+    }
+  },
+  "generation_and_forecast_wall_seconds": 56.17085350002162,
+  "logical_branches": 30,
+  "new_base": {
+    "calls": 300,
+    "input_tokens": 843391,
+    "output_tokens": 6252,
+    "seconds": 147.76522370032035
+  },
+  "new_base_refusals": 0,
+  "physical_Qwen_calls": 330,
+  "physical_actions": 241,
+  "physical_fork_and_subsequent_actions": 183,
+  "physical_prefix_actions": 58,
+  "physical_resets": 17,
+  "physically_new_branches": 17,
+  "progress_training_runs": 0,
+  "replayed_archived_base_calls": 149,
+  "reused_original": 8,
+  "risk_training_runs": 0,
+  "shared_new_branch": 5,
+  "sum_new_path_wall_seconds": 232.77988380001625,
+  "technical_replay_actions": 0,
+  "technical_restores": 0,
+  "total_input_tokens": 945921,
+  "total_output_tokens": 6621
+}
