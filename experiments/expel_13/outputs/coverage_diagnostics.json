@@ -1,0 +1,33 @@
+{
+  "distinct_screened_openings": 105,
+  "family_reset_counts": {
+    "look_at_obj": 299,
+    "pick_and_place": 777,
+    "pick_clean_then_place": 649,
+    "pick_cool_then_place": 522,
+    "pick_heat_then_place": 450,
+    "pick_two_obj": 792
+  },
+  "inventory": 3753,
+  "native_ineligible": 0,
+  "newly_obtained_receipts": 2080,
+  "overlapping_exclusion_reasons": {
+    "original_example_opening": 530,
+    "original_example_task": 25,
+    "registered_full_visible_text": 309,
+    "registered_opening": 3489,
+    "registered_semantic_room_goal": 635
+  },
+  "registered_X_opening_count": 8,
+  "registered_identities_skipped": 264,
+  "registered_opening_count": 108,
+  "reset_verified": 3489,
+  "reused_E10_receipts": 1409,
+  "screened_opening_scopes": {
+    "X_openings": 88,
+    "pre_X_openings": 3401
+  },
+  "selected": 0,
+  "strictly_eligible": 0,
+  "unique_openings_beyond_history": 0
+}

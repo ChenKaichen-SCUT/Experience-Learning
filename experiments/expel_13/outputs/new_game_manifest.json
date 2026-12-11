@@ -1,0 +1,15 @@
+{
+  "count": 0,
+  "design_sha256": "e3fedf56c7268fa64bc7b4374feb3917619198dd360140cf2401f52fe7dba3bf",
+  "eligible_count": 0,
+  "games": [],
+  "quota": {
+    "look_at_obj": 6,
+    "pick_and_place": 5,
+    "pick_clean_then_place": 5,
+    "pick_cool_then_place": 5,
+    "pick_heat_then_place": 5,
+    "pick_two_obj": 6
+  },
+  "seed": 42
+}
