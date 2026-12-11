@@ -1,0 +1,6 @@
+{
+  "native_witness": "22af493a9452c1bafc639f3f77871a4c7f94afa3fe6b41885f81ce8cd8f2961c",
+  "process_observation": "def process_observation(obs):\n    if obs.startswith('You arrive at loc '):\n        obs = obs[obs.find('. ') + 2:]\n    return obs",
+  "source_sha256": "9e30275141ff438919e4d7975829f56bbd65cf908fb41e516d39d9fbae6c1df7",
+  "static": {}
+}

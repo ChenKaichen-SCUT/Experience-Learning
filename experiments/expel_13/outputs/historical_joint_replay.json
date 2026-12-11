@@ -1,0 +1,40 @@
+{
+  "accepted": {
+    "B": [
+      "X004",
+      "X010"
+    ],
+    "C": [
+      "X004",
+      "X009",
+      "X010",
+      "X013",
+      "X024",
+      "X026"
+    ]
+  },
+  "fallback": "original static path; all eight original paths failed",
+  "games": [
+    "X004",
+    "X009",
+    "X010",
+    "X012",
+    "X013",
+    "X024",
+    "X026",
+    "X032"
+  ],
+  "population": "ExpeL-12 previously failed diagnostic games",
+  "raw_index_sha256": "5b4af790bd0a7ad2fc4f79bd143b354f15249b9e1ab600e07249d02f1be84612",
+  "wins_on_selected_archived_branches": {
+    "B": [
+      "X004"
+    ],
+    "C": [
+      "X004",
+      "X009",
+      "X024",
+      "X026"
+    ]
+  }
+}
