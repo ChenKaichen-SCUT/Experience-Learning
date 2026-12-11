@@ -1,0 +1,54 @@
+{
+  "changed_reasons": [
+    "registered_opening"
+  ],
+  "files": {
+    "experiments/expel_13b/outputs/new_game_manifest.json": "9f1fa4113b7edec47f60545f24efe193092562e18cf4435cee4448a538235371",
+    "experiments/expel_13b/outputs/new_resets.json.gz": "a4082a18086b1a7b7612f905758823d5a0e9d1d48f3fdf24feb79dbc6538c290",
+    "experiments/expel_13b/outputs/revised_coverage_diagnostics.json": "2125ed47cfa57979be840d539443cb07a98d21894dfde064dfef273803ea072c",
+    "experiments/expel_13b/outputs/revised_screening_inventory.jsonl.gz": "a5158cd64dda6511873ae43e570e0db62d38815747f3a8502fe23d22b5d6ee3a",
+    "experiments/expel_13b/outputs/static_match_metadata.jsonl.gz": "ce43f1e865db60e8bf35cf91a70cec2146f343b5400054ea8bd08298f9adbea8"
+  },
+  "historical_field_hashes": {
+    "game_id": "68656526b32cce2c71bdabc09af5eb13576e89c345f89fbf3c3c291f39e9cc23",
+    "game_sha256": "1a0734087f38132891d1f8855599b883f50520d88f58dd075cdcb79bc376daaa",
+    "initial_goal_fingerprint": "7491d7a6be3ee2bc1237c2084a0b38bbb734e134e930bf9e966580caaabd435e",
+    "initial_sha256": "25a751da29552f2f073ded35bc2a5f9dc53ab4b503c3aae443531938eb7da2c4",
+    "metadata_sha256": "d5c0e72b72029879142581d66287b988a6dfb0e4603a5cb67bf724434962206c",
+    "path": "15fff333ca6dfdce093c87f91208c6f3994b38c45fdc2973cb0dec7ffc5e11c5"
+  },
+  "reset_counts": {
+    "E10_screen_only": 1409,
+    "E13B_screen_only": 0,
+    "E13_screen_only": 2080
+  },
+  "screen_Qwen": 0,
+  "screen_actions": 0,
+  "source_files": {
+    "experiments/expel_0/data.py": "8540236eb4f984bc948e50abb6d3509b4df9b5f6e4faf8147f9d3b97300c189d",
+    "experiments/expel_0/outputs/retrieval_catalog.json": "d35e1aa1de52ec4c72cd877704a1f038e5e3072dc110b1f1d293e2e17c2c39d1",
+    "experiments/expel_0/outputs/test_manifest.json": "142ff00af0d7f159e8eb56e8619601d67797bb6e94fefa674f6b53d7afbc2ef7",
+    "experiments/expel_1/outputs/cohort_audit_inputs.json": "612932eebd3c587e26ccfa0e7eede7cdbb7822233caace177a7c6a2d3f0aa987",
+    "experiments/expel_1/outputs/independent_manifest.json": "b85d4f817e0667a6645993222972ba9db4c37e0dafe3683cf9e6f0b859728815",
+    "experiments/expel_10/outputs/discovery_resets.jsonl.gz": "d3b5ce489e9d5cb124d79909ed6d9672d21c93cd208f9fee4f5f3a9b23a945ad",
+    "experiments/expel_10/outputs/new_game_manifest.json": "6aaeb3580a9e67cbe9913604ab70a2f386bd5709d13d903b70f25996dc159f91",
+    "experiments/expel_11/outputs/new_game_manifest.json": "6aaeb3580a9e67cbe9913604ab70a2f386bd5709d13d903b70f25996dc159f91",
+    "experiments/expel_12/outputs/action_experience_bank.jsonl.gz": "9edb450ab776e1c77590de0668cb3961959bc6c0e57a2ed173bc6ff202823e98",
+    "experiments/expel_12/outputs/action_memory_manifest.json": "6a325898f69c12dbc6f9d9288b59c5b412ad9fd13f8b9edca2cd11b7a1679be2",
+    "experiments/expel_12/outputs/diagnostic_state_manifest.json": "bdb0bf76a8e3da10a9b60986a8a5cb22e2b0b2ef6d6bffbe90a5ea74bd710a93",
+    "experiments/expel_13/cohort13.py": "a00ffad1059935148a0e8f39b72f1afb57c4524ef483f1aade4862664dd9fb90",
+    "experiments/expel_13/outputs/coverage_diagnostics.json": "5a3c2790594581ad675bb9c44443180b6378da7d7515a0f7143387b551f6f460",
+    "experiments/expel_13/outputs/formal_evaluation_freeze.json": "8de64ff2ce465366d98cf733a37c0e7772e329b34ecb80569aed6dc90dcfe7d6",
+    "experiments/expel_13/outputs/identity_audit.json": "12540044bb95211db88a0dc819557349cdfe962496c6b0e4e45541ba5456dbb7",
+    "experiments/expel_13/outputs/new_screen_receipts.jsonl.gz": "cf67a4322cdaf6e60cf5049f4be1978189480f2221b52926a50c5e067b080e88",
+    "experiments/expel_13/outputs/official_catalog_audit.json": "9043eccdd8e5380d3d3644d83c4a58a4ec74f3eb56d0127d60948f2fbc3032c3",
+    "experiments/expel_13/outputs/official_identity_index.jsonl.gz": "480d2a9c699edf6ada949894dccd72781e6869dc7f6812b1c93937692694ddd4",
+    "experiments/expel_13/outputs/screened_inventory.jsonl.gz": "ef935848078a297d45bb87f8b2644352a1966c569d9ba9f28d318ba4aaf0224c",
+    "experiments/expel_4/outputs/independent_test_manifest.json": "54c0c4d90ebbcd3782a8d33de90eb9292a71235023b86f5f6062511ca276df41",
+    "experiments/expel_7/outputs/game_identities.json": "9de687921066e5d00c1fa14727295594ba4def544d1a7b5da8ac711b25d7f915",
+    "protocol/alf0/sample_manifest.json": "65748a5159a57b358b827969f8bbe95f79e611d414667b2ce1abb25d36348274",
+    "protocol/alf1/sample_manifest.json": "3bd0fe2b08649fc53204ae7ffd8786ba45c8112c70f8efc25e0ac07d4d542246",
+    "protocol/alf2/sample_manifest.json": "e4759520224f29265564bbb1720c2c6378e0eac4dc4b03ff8cfecdfc5e46ba2d",
+    "protocol/alf3/sample_manifest.json": "9ff7115fe86d7fd3133e05b2295ffc4a9df31c64feb40c1ba099671a61b8d13b"
+  }
+}
