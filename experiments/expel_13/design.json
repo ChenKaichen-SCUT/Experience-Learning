@@ -1,0 +1,53 @@
+{
+  "engineering_base": "4a8f45df6ba0c26645fef2b126e272719638db42",
+  "arms": [
+    "A",
+    "B",
+    "C"
+  ],
+  "policy": "A native static P1; B and C share ExpeL-11 risk choice and ExpeL-12 one-shot candidate protocol, C supplies frozen retrieved evidence",
+  "p_original_min": 0.5,
+  "p_alternative_strict_max": 0.5,
+  "minimum_reduction": 0.2,
+  "stage_order": [
+    "tags and checkpoint",
+    "algorithm",
+    "cohort",
+    "regression and formal freeze",
+    "all executions",
+    "outcome seal",
+    "post-hoc analysis",
+    "GitHub and fresh checkout"
+  ],
+  "seed": 42,
+  "splits": [
+    "valid_train",
+    "train"
+  ],
+  "selection": "Full inventory, native eligibility, all prior identities and visible openings, then deduplicate across selected games. Seed 42 orders families and identities. Within each round prefer least represented current opening, valid_train, then hashed identity. First fill family quotas with cap two per opening, then lift cap, then transfer unused slots to least represented available families.",
+  "family_quota": [
+    6,
+    6,
+    5,
+    5,
+    5,
+    5
+  ],
+  "requested_games": 32,
+  "conditional_on_strict_eligibility": true,
+  "bootstrap": 10000,
+  "primary": [
+    "C-A",
+    "C-B"
+  ],
+  "gate": {
+    "C_minus_A_net": 4,
+    "C_minus_B_net": 3,
+    "C_only_wins": 2,
+    "require_action_and_receipt_evidence": true
+  },
+  "world_seed": 1729,
+  "native_context": 40960,
+  "native_action_limit": 20,
+  "static_rules": 17
+}
