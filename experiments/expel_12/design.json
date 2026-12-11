@@ -1,0 +1,51 @@
+{
+  "engineering_start": "528704960ac4ae278d2b18878896f033bb34fd9f",
+  "bank": "all UV_N training conditions only, including failures and mixed outcomes",
+  "index": "only states with multiple actual dispatched commands sharing game, reset and exact receipt prefix",
+  "retrieval": {
+    "fields": [
+      "task",
+      "opening",
+      "latest",
+      "history"
+    ],
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "missing": "zero vector; cosine contribution zero, even when both missing",
+    "distinct_games": 3,
+    "tie": "ascending decision_state_id",
+    "metric": "mean cosine, float64 accumulation",
+    "candidate_or_outcome_used_for_ranking": false
+  },
+  "arms": [
+    "G0",
+    "G1"
+  ],
+  "candidate_attempts_per_arm": 1,
+  "gate": {
+    "minimum_net_G1_over_G0": 3,
+    "minimum_G1_success": 3,
+    "requires_verified_new_action_and_benefit_beyond_stop_or_rewording": true
+  },
+  "primary": "all 15 diagnostic games, real paired G1 vs G0 terminal wins",
+  "statistics": {
+    "paired_bootstrap": 10000,
+    "seed": 42,
+    "interval": "percentile 95%",
+    "mcnemar": "exact two sided",
+    "sensitivity": "leave one opening group out"
+  },
+  "strata": {
+    "first_high": 8,
+    "never_high": 7
+  },
+  "policy": "one forced decision then unchanged static P1; no forecast-based selection",
+  "max_total_actions": 20,
+  "max_candidates": 30,
+  "context": 40960,
+  "extra_token_limit": null
+}
